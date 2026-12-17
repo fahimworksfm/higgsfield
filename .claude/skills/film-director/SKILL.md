@@ -52,6 +52,19 @@ For a new character, or a reference sheet or plate with an extra or smaller face
 ### 7. Motion, dialogue, edit
 Follow the playbook's video rules, voice workflow and pipeline. Visual anchors from the location kit should be named in the motion prompt so the model keeps orientation.
 
+## Tool routing (user's subscriptions)
+| Job | Tool | Why |
+|---|---|---|
+| Stills, storyboards, location plates | Gemini AI Pro → Nano Banana 3; or Higgsfield Nano Banana 3 / Seedream 5.5 (free usage) | Included or free |
+| Video drafts and most shots | Higgsfield Happy Wan 720p / Seedance 2.5 Draft 480p (free usage) | Free within the 5-hour limit |
+| 2–3 silent hero shots | Higgsfield Kling 4.0 / Wan 3.0 / MAGI-2 (50 credits) | Best motion |
+| Dialogue voices (Voice Design, clones, TTS) | **ElevenLabs Starter** | Already paid; playbook §9 settings |
+| Lip-sync | **ElevenLabs Lip sync** (Starter allowance ~742 s) | Check the first clip for a watermark |
+| Sound effects and music | **ElevenLabs** Sound Effects and Music | Already paid |
+| Edit, grade, mix | CapCut or DaVinci Resolve | Free |
+
+Never spend Higgsfield credits on audio (its ElevenLabs and Seed Audio models cost credits) and never use ElevenLabs video on Starter (watermarked, 720p, ~211 s/month). For every dialogue shot, give the exact ElevenLabs line, voice, stability and file name (`S06_apurbo.mp3`), and record voices **before** animating so line lengths set clip durations.
+
 ## Shot balance
 Every shot list must mix sizes, and you check it before delivering:
 - Roughly: 2–3 wides/establishers, 4–6 mediums, 3–5 close-ups, 2–3 prop inserts.
