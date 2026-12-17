@@ -28,3 +28,26 @@ Study these for **how the effect serves the story**, then build our own version.
 - **Giant hologram (Blade Runner 2049):** a vast holographic advert hanging over Brick Lane in the rain, a character small beneath it. Use for a near-future "Kingdom" episode. Keep the advert clothed and non-branded.
 - **Light, silence, late sound (Oppenheimer):** a blinding white light blooms on the horizon over the Thames; faces lit white; silence; the sound arrives seconds later in the edit. Avoid "explosion" in prompts: describe only light and faces (playbook §6). Add the low boom in ElevenLabs sound effects, delayed.
 - **Free-model reality check:** these work best as **silent hero shots**. Draft on Seedance 2.5 Draft or Happy Wan (free), and spend credits (Kling 4.0) only on the one shot that must look perfect.
+
+---
+
+# Cinematic reference scenes (craft, no CGI focus), chosen 17 Dec 2026
+
+| # | Film | Scene | Craft | Lesson |
+|---|---|---|---|---|
+| 8 | **Taxi Driver** (1976) ★ Scorsese, DOP Michael Chapman, writer Paul Schrader | Travis talks to himself in the mirror: "You talkin' to me?" | Locked-off medium on a mirror; a lonely room; Bernard Herrmann's score | A character confronting himself; the mirror as a second character; a monologue that is really a dialogue |
+| 9 | **No Country for Old Men** (2007) ★ Coens, Deakins | The coin toss at the gas station: "Call it." | Plain shot / reverse shot across a counter; flat daylight; almost no music | Menace through ordinary talk; an everyday object decides fate; the pause is the threat |
+| 10 | **Blade Runner 2049** (2017) ★ Deakins | K walks through the orange haze of abandoned Las Vegas | One colour fills the world; giant statues half-hidden in haze; a tiny figure | Colour as atmosphere; scale and loneliness; haze hides and reveals |
+| 11 | **Interstellar** (2014) ★ van Hoytema | The spinning docking manoeuvre, scored by Hans Zimmer | Miniatures and practical light; the camera fixed to the craft; cuts to the pilot's face | Music + one face + scale; a decision made in silence, then the music carries it |
+
+## Lessons from these four
+1. **A one-person scene can carry a film** (Taxi Driver): a mirror, a doorway or a window gives a solo character someone to talk to.
+2. **Talk is the action** (No Country): the most frightening scene has no violence. Matches the house writers (Coens, Tarantino).
+3. **One colour, one world** (Blade Runner 2049): pick a single dominant colour for a location and commit (sodium orange for Whitechapel nights, cold blue for dawn).
+4. **The face carries the spectacle** (Interstellar): always cut back to a close-up during the big moment.
+
+## Using these ideas in our pipeline
+- **Mirror scene (Taxi Driver):** @Fahim alone at a bathroom mirror at night, rehearsing what he'll say to the brother who betrayed him. Locked-off medium close, mirror reflection sharp, the real man soft in the foreground. Lip-sync friendly (front-on face in the mirror). One face, one location: the cheapest powerful scene there is. Do not recreate the original's gun or lines.
+- **Ordinary object decides fate (No Country):** a stranger and @Rakib across a corner-shop counter; a coin, a lottery scratchcard or a set of keys on the counter between them; flat fluorescent light, no music, slow push-ins. The threat lives in the words (house writers). Never copy the coin toss itself: use our own object and our own question.
+- **One colour, one world (Blade Runner 2049):** a whole location soaked in one colour by haze: East London fog turned sodium orange, @Fahim small in the middle of an empty street. Deakins anchor: "dense orange haze, single colour, figure small in frame, silhouette".
+- **Face during the spectacle (Interstellar):** for any big hero shot, plan a matching 5 s close-up of the character watching it, eyes lit by it, and cut between them. Music (Suno) carries the scene; record no dialogue.
