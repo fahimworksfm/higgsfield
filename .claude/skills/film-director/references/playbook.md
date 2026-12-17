@@ -235,3 +235,5 @@ My three chosen influences: **Martin Scorsese, Satyajit Ray and Quentin Tarantin
 - **Quentin Tarantino** for structure and tension: chapters, non-linear order, everyday dialogue that becomes a threat, trunk shots, slow-motion crew walks.
 
 Full style bible: `references/directors.md` in the film-director skill. Cinematographer anchors: `references/cinematographers.md`.
+
+**House crew** (chosen December 17, 2026): DOPs **Roger Deakins, Subrata Mitra, Robert Richardson, Hoyte van Hoytema**; screenwriters **Quentin Tarantino, Satyajit Ray, Joel & Ethan Coen, Eric Roth**. Details: `references/house-crew.md`.
