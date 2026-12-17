@@ -107,7 +107,7 @@ Sound: pounding hooves and splashing water in shot 1; a sharp echoing two-note w
 2. **Rakib's eyeline.** He rode down to the creek and then looked *up* while talking. The prompt never said who is higher and which way each person looks.
 3. **"Mizar" instead of "Mizan".** The model's voice guessed the pronunciation of an unfamiliar name.
 
-**Keep from take 1:** 0:19–0:27 (the riders on the ridge, and Udoy's close-up). Those work.
+**Keep from take 1:** 0:19–0:24, the riders on the ridge (reviewed, works). Udoy's close-up (0:24–0:27) wasn't reviewed: keep it only if his face, glasses and line are right, otherwise use Fix C.
 
 **Decision:** Rakib now **stays on the rim** for the whole conversation. Him above and them below is a stronger power image, it's a classic Western composition, and models handle it better than a horse riding down a steep slope.
 
@@ -149,6 +149,19 @@ Sound: wind across the rim, silence after the line, then one low drum hit.
 
 ### Assemble in CapCut
 1. Fix A (0–18 s)
-2. Take 1, 0:19–0:27 (riders on the ridge, then Udoy's close-up)
-3. Fix B (5 s)
+2. Take 1, 0:19–0:24 (riders on the ridge)
+3. Take 1, 0:24–0:27 (Udoy's close-up), or Fix C if it doesn't hold up
+4. Fix B (5 s)
 Total ≈ 31 s. Trim to 30 by shortening the riders shot by a second.
+
+### Fix C: Udoy's close-up, only if take 1's doesn't work (4 s)
+Attach: the @Udoy Element, Image 1 = `scene1_frames/s1_udoy_journal.jpg` (costume and glasses).
+
+```
+Reference images: Image 1 shows @Udoy's face, glasses and costume; use it only for those, not its location.
+Cinematic western, 1899 American frontier, bright afternoon daylight. One shot, 4 seconds. Only @Udoy appears.
+@Udoy wears his glasses, a dark brown tweed three-piece suit over a cream collarless shirt with the cuffs turned back, and no hat. He sits on his chestnut brown horse in a shallow creek at the bottom of a deep canyon, the granite wall in shade behind him.
+Close-up of @Udoy, eye level, slow push-in. He looks up and to his left at a distant ridge high above the canyon, eyes narrowing behind his glasses, a small line of distant riders reflected faintly in the lenses. He says quietly: "That's not the law." No one else speaks.
+Style: Roger Deakins natural daylight, hard sun above with soft shade in the canyon, 35mm film grain, shallow depth of field, realistic motion, keep his face exactly as in the reference.
+Sound: wind and the creek, a single sustained low guitar note.
+```
