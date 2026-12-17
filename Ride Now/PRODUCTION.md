@@ -9,14 +9,18 @@ House look: Roger Deakins natural daylight; Morricone-style sound (whistle, harm
 ### Characters
 | Character | Role | Wardrobe (exact) | Horse (exact) |
 |---|---|---|---|
-| @Fahim | Leader, calm | weathered long brown duster coat, grey wool waistcoat over a collarless cream shirt, black flat-brim hat | dark brown horse |
-| @Udoy | The gang's bookkeeper; keeps the journal | his glasses, dusty dark tweed three-piece suit, rolled shirt sleeves | grey horse |
+| @Fahim | Leader, calm | weathered long brown duster coat, grey tweed waistcoat over a cream button-front henley shirt, black flat-brim hat | very dark brown, almost black horse |
+| @Udoy | The gang's bookkeeper; keeps the journal | his glasses, dark brown tweed three-piece suit over a cream collarless shirt with the cuffs turned back, no hat | chestnut brown horse |
 | @Rakib | Old gang brother; scout and enforcer, short fuse, loyal (from scene 2) | black wool sack coat over a faded maroon shirt, brown leather waistcoat, battered grey felt hat, dark red bandana at the neck | black-and-white paint horse |
 
-**Check against your scene 1 result:** if a horse or costume came out differently, change the words above to match what was generated, then use them everywhere.
+**Updated from the scene 1 result** (frames in `scene1_frames/`): Udoy has no hat and rides a chestnut brown horse (not grey); Fahim's horse is very dark brown, almost black; Fahim's shirt is a cream button-front henley. Attach `scene1_frames/s1_camp_two_shot.jpg` to every scene as the costume reference.
+
+### Camp props (as generated)
+- Udoy writes with a **quill pen** in the leather journal.
+- Coffee: the model made a modern stovetop espresso pot, which didn't exist in 1899. From now on write **"a dented enamel tin coffee pot"**.
 
 ### Props
-- **Wanted poster:** yellowed paper, hand-drawn ink sketch of @Udoy's face wearing his glasses, large bold letters "WANTED" and "$5,000 REWARD". No other faces.
+- **Wanted poster:** the final version is `props/wanted_poster_udoy.jpg` (@Udoy's face with glasses and a neckerchief; "WANTED", "DEAD OR ALIVE", "$5,000 REWARD", "FOR ARMED ROBBERY & GRAND LARCENY"). If it ever appears again, attach this image rather than describing it.
 - **Journal:** worn brown leather journal with a strap.
 
 ### Story so far
@@ -52,10 +56,10 @@ Sound: river flowing, wind through pines and grass, horse hooves on dirt, a crac
 References to attach: @Fahim, @Udoy, @Rakib (Elements, or portrait + front image for each). Strongly recommended: one still frame from scene 1 showing Fahim and Udoy on their horses, labelled "costume and horse reference".
 
 ```
-Cinematic western, 1899 American frontier, bright afternoon daylight, the same day as before. Eight shots, 30 seconds. The only people seen clearly are @Fahim, @Udoy and @Rakib. Their horses: a dark brown horse for @Fahim, a grey horse for @Udoy, a black-and-white paint horse for @Rakib.
-@Fahim wears a weathered long brown duster coat, a grey wool waistcoat over a collarless cream shirt and a black flat-brim hat. @Udoy wears his glasses, a dusty dark tweed three-piece suit and rolled shirt sleeves. @Rakib wears a black wool sack coat over a faded maroon shirt, a brown leather waistcoat, a battered grey felt hat and a dark red bandana at his neck.
+Cinematic western, 1899 American frontier, bright afternoon daylight, the same day as before. Eight shots, 30 seconds. The only people seen clearly are @Fahim, @Udoy and @Rakib. Their horses: a very dark brown, almost black horse for @Fahim, a chestnut brown horse for @Udoy, a black-and-white paint horse for @Rakib.
+@Fahim wears a weathered long brown duster coat, a grey tweed waistcoat over a cream button-front henley shirt and a black flat-brim hat. @Udoy wears his glasses, a dark brown tweed three-piece suit over a cream collarless shirt with the cuffs turned back, and no hat. @Rakib wears a black wool sack coat over a faded maroon shirt, a brown leather waistcoat, a battered grey felt hat and a dark red bandana at his neck.
 
-Shot 1 (0–4s): Aerial tracking shot. @Fahim on his dark brown horse and @Udoy on his grey horse gallop hard along a shallow creek through a narrow granite canyon, water splashing up from the hooves, dust in the sunlight, tall pines on the rim.
+Shot 1 (0–4s): Aerial tracking shot. @Fahim on his very dark brown horse and @Udoy on his chestnut brown horse gallop hard along a shallow creek through a narrow granite canyon, water splashing up from the hooves, dust in the sunlight, tall pines on the rim.
 
 Shot 2 (4–8s): Medium two-shot. A sharp two-note whistle echoes off the canyon walls. @Fahim and @Udoy rein their horses to a sudden stop in the creek, water swirling around the hooves. Both look up toward the top of the canyon wall. @Udoy, wearing his glasses, shades his eyes against the sun.
 
