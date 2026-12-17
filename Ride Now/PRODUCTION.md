@@ -165,3 +165,44 @@ Close-up of @Udoy, eye level, slow push-in. He looks up and to his left at a dis
 Style: Roger Deakins natural daylight, hard sun above with soft shade in the canyon, 35mm film grain, shallow depth of field, realistic motion, keep his face exactly as in the reference.
 Sound: wind and the creek, a single sustained low guitar note.
 ```
+
+---
+
+## Scene 2, take 2: the whole scene in one generation (30 s)
+
+The user prefers one continuous generation to stitched fixes. This version folds in every take 1 fix: an open canyon, Rakib staying on the rim, eyelines, and the phonetic "Meezaan". It also uses take 1's two best shots as references.
+
+**Use the `_clean` frames** (interface cropped out). Attach the @Fahim, @Udoy and @Rakib Elements, then upload in this order:
+1. `scene1_frames/s1_camp_two_shot_clean.jpg`
+2. `scene1_frames/s1_ride_away_clean.jpg`
+3. `scene2_frames/s2_take1_rakib_line1_clean.jpg`
+4. `scene2_frames/s2_take1_riders_ridge_clean.jpg`
+5. `scene2_frames/s2_take1_udoy_lookup_clean.jpg`
+
+Settings: Seedance 2.5, Draft, Reference mode, 30 s, same aspect ratio as take 1, audio on.
+
+```
+Reference images: Image 1 shows @Fahim and @Udoy's costumes and @Fahim's horse. Image 2 shows both horses from behind. Image 3 shows @Rakib's costume. Use Images 1–3 only for faces, costumes and horses, not their locations. Image 4 shows the line of riders on the ridge for shot 6. Image 5 shows @Udoy's close-up for shot 7; match its framing, light and expression.
+Cinematic western, 1899 American frontier, bright afternoon daylight, one continuous scene. Eight shots, 30 seconds. The only people seen clearly are @Fahim, @Udoy and @Rakib. Horses: a very dark brown, almost black horse for @Fahim, a chestnut brown horse for @Udoy, a black-and-white paint horse for @Rakib.
+@Fahim wears a weathered long brown duster coat, a grey tweed waistcoat over a cream button-front henley shirt and a black flat-brim hat. @Udoy wears his glasses, a dark brown tweed three-piece suit over a cream collarless shirt, and no hat. @Rakib wears a black wool coat over a maroon shirt and waistcoat, a wide-brim grey felt hat and a dark red bandana at his neck.
+Geography for every shot: a long, deep granite canyon with a shallow creek along the bottom. The trail follows the creek straight ahead and opens into a wide sunlit valley in the far distance. @Fahim and @Udoy stay down in the creek at the bottom. @Rakib stays on top of the left canyon wall, high above them, and never comes down. The riders appear on the canyon rim behind them, back the way they came.
+
+Shot 1 (0–4s): Aerial tracking shot from behind and above, following @Fahim on his very dark brown horse and @Udoy on his chestnut brown horse as they gallop along the creek down the long canyon, water splashing, the canyon stretching far ahead toward open sky and the distant valley.
+
+Shot 2 (4–8s): Medium two-shot at creek level. A sharp two-note whistle echoes off the canyon walls. @Fahim and @Udoy rein their horses to a stop in the creek, water swirling around the hooves, and both look up at the top of the left canyon wall. @Udoy, wearing his glasses, shades his eyes against the sun.
+
+Shot 3 (8–12s): Low-angle shot from the creek looking straight up the tall left canyon wall. High on the rim, @Rakib sits still on his black-and-white paint horse, a dark shape against the bright blue sky, looking down at the two riders below. He stays on the rim.
+
+Shot 4 (12–16s): Low-angle close-up of @Rakib on the rim, the camera below him, blue sky and pine tops behind his head. He looks down toward the riders far below and calls down in a rough, low voice: "You're riding the wrong way, brother." No one else speaks.
+
+Shot 5 (16–19s): High-angle close-up of @Fahim from above, as if seen from the rim, creek water behind him. He looks up toward the rim, calm, and answers: "Says who?" No one else speaks.
+
+Shot 6 (19–24s): Low-angle wide shot from the creek, looking up at the canyon rim behind them, as in Image 4. A long line of about thirty riders on horseback stands along the rim in silhouette against the bright hazy sky, small dark shapes with no visible faces, dust rising behind them, tall pines at both sides. They stay still in a line.
+
+Shot 7 (24–27s): Close-up of @Udoy at creek level, as in Image 5, wearing his glasses, the granite canyon wall soft behind him. He looks up at the riders on the rim, worried, and says quietly: "That's not the law." No one else speaks.
+
+Shot 8 (27–30s): Low-angle close-up of @Rakib on the rim, blue sky behind him. He lifts his eyes from the two riders below and looks back along the canyon toward the riders on the far rim, serious. He says quietly, in a rough, low voice: "No. That's Meezaan." Then he holds still in silence, wind moving his bandana.
+
+Style: Roger Deakins natural daylight, hard afternoon sun with deep shade inside the canyon, warm granite, green pine, deep blue sky, large-format scale on the wide shots, 35mm film grain, shallow depth of field on close-ups, realistic motion, keep faces exactly as in the references.
+Sound: pounding hooves and splashing water in shot 1; a sharp echoing two-note whistle in shot 2; then near silence with only wind and the creek; voices echo slightly off the canyon walls. In shot 6, a low rumble of distant hooves like thunder, a single sustained twangy guitar note and deep low brass swelling. Silence on the last line, then one low drum hit.
+```
