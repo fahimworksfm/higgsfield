@@ -239,3 +239,5 @@ Full style bible: `references/directors.md` in the film-director skill. Cinemato
 **House crew** (chosen December 17, 2026): DOPs **Roger Deakins, Subrata Mitra, Robert Richardson, Hoyte van Hoytema**; screenwriters **Quentin Tarantino, Satyajit Ray, Joel & Ethan Coen, Eric Roth**. Details: `references/house-crew.md`.
 
 **CGI reference scenes** (chosen December 17, 2026): Inception's folding Paris, Life of Pi's tiger and glowing whale, Gravity's opening take, Interstellar's black hole and wave, Blade Runner 2049's hologram, Dune's sandworm, Oppenheimer's Trinity test. Lessons and how we use them: `references/scene-library.md`.
+
+**Cinematic reference scenes** (chosen December 17, 2026): Taxi Driver's mirror monologue, No Country for Old Men's coin toss, Blade Runner 2049's orange haze walk, Interstellar's docking scene. Lessons and how we use them: `references/scene-library.md`.
