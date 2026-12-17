@@ -243,3 +243,5 @@ Full style bible: `references/directors.md` in the film-director skill. Cinemato
 **Cinematic reference scenes** (chosen December 17, 2026): Taxi Driver's mirror monologue, No Country for Old Men's coin toss, Blade Runner 2049's orange haze walk, Interstellar's docking scene. Lessons and how we use them: `references/scene-library.md`.
 
 **House composers** (chosen December 17, 2026): Ennio Morricone, Ravi Shankar, Hans Zimmer, Ludwig Göransson, A.R. Rahman, Vangelis. Suno descriptions for each sound (never the composer's name): `references/house-crew.md`.
+
+**Prompt pre-flight rule** (added December 17, 2026): anything not specified is invented by the model. A wanted poster came out with a random face and had to be fixed by hand. Every prompt now specifies whose face is on any poster, photo or screen (or says "no portrait"), exact short text, the number of people and animals, @Name in every shot, and prop states. Checklist: `references/prompt-preflight.md`.
