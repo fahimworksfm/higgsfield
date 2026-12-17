@@ -1,0 +1,50 @@
+# Prompt pre-flight: think like the model before sending
+
+Image and video models fill every gap with their own guess. Anything not specified is invented, often wrong. Before delivering any still or motion prompt, read it **as the model would**, literally, and close every gap below. Added after a real fix: a wanted poster in a Seedance shot came out with a random stranger's face; the user had to regenerate it with @Udoy's face and edit it in.
+
+## 1. Images inside the image (posters, photos, screens, paintings, IDs, newspapers)
+- The model **always** puts a face on a portrait-style object unless told otherwise, and it will be a random person.
+- Decide every time, and write it:
+  - **Whose face** it shows: "a wanted poster with a hand-drawn ink sketch of @Udoy's face" (and include @Udoy's reference), or
+  - **No face**: "a text-only wanted poster, no portrait, no drawing".
+- Spell out the text exactly, in quotes, and keep it short (2–4 words). Long text comes out garbled. Example: `large bold letters "WANTED" and "$5,000 REWARD"`.
+- Best practice for hero props with a face: generate the prop as its own still first (Nano Banana, with the character reference), then pass it to the video model as a reference image or start frame.
+
+## 2. People count
+- Say exactly how many people are in the shot and who they are: "only @Fahim and @Udoy, no other people". Otherwise models add extras, riders, figures in the background.
+- Distant figures: say who they are ("a single rider, @Fahim") or the model may invent a stranger.
+
+## 3. Identity across shots
+- Repeat the `@Name` tag in **every shot** the person appears in, even small or distant shots.
+- Repeat the full wardrobe line the first time in each shot; models forget between shots in multi-shot prompts.
+- Signature features that models drop: Udoy's glasses, Mizan's long beard. Name them in every shot.
+- Silhouettes and backs: say who it is ("@Fahim seen from behind").
+
+## 4. Props and continuity
+- Every prop gets the same exact description every time (colour, material, size).
+- Say where props are and who holds them; models move objects between hands and shots.
+- Animals: say how many and what colour ("two horses: a dark brown horse for @Fahim, a grey horse for @Udoy"), or the count and colours change.
+- If something must disappear or change (paper burns, cup empties), say the start and end state.
+
+## 5. Text, signs, logos
+- Only include text that is needed; every word is a chance for gibberish.
+- No real brands or logos. Say "unbranded" for cars, bottles, cans, phones.
+
+## 6. Dialogue
+- Say who speaks, in what order, and that the other person stays silent: `@Udoy says quietly: "…" Then @Fahim answers: "…"`.
+- Keep lines short; one line per speaker per shot.
+- If voices come from ElevenLabs, ask for "mouth moving naturally" with audio off.
+
+## 7. Time, light and weather
+- State it once in the header and again where it might drift ("still bright daylight").
+- Avoid words the model reads as a light change (fire glow, stars, sunset) unless intended.
+
+## 8. Camera and framing
+- One camera instruction per shot. Say the shot size and angle.
+- For multi-shot prompts, give timecodes and keep each shot to one action.
+
+## 9. Policy words (playbook §6)
+- Scan for anything a model may refuse and swap it before sending.
+
+## Final check (do this every time)
+Read the prompt once more and ask: **"What will the model have to guess here?"** For each answer, either specify it or remove the element. Tell the user any remaining risk in one line ("the poster text may come out misspelled; fix in edit").
