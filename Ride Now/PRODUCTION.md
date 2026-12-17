@@ -53,9 +53,10 @@ Sound: river flowing, wind through pines and grass, horse hooves on dirt, a crac
 
 ## Scene 2: "The Pass" (30 s)
 
-References to attach: @Fahim, @Udoy, @Rakib (Elements, or portrait + front image for each). Strongly recommended: one still frame from scene 1 showing Fahim and Udoy on their horses, labelled "costume and horse reference".
+References to attach: the @Fahim, @Udoy and @Rakib Elements, plus Image 1 = `scene1_frames/s1_camp_two_shot.jpg` and Image 2 = `scene1_frames/s1_ride_away.jpg`. Do not attach the poster, the valley wide shot or the close-ups.
 
 ```
+Reference images: Image 1 shows @Fahim and @Udoy's costumes and @Fahim's horse. Image 2 shows both horses from behind. Use them only for costumes, faces and horses; do not reuse their riverside camp location.
 Cinematic western, 1899 American frontier, bright afternoon daylight, the same day as before. Eight shots, 30 seconds. The only people seen clearly are @Fahim, @Udoy and @Rakib. Their horses: a very dark brown, almost black horse for @Fahim, a chestnut brown horse for @Udoy, a black-and-white paint horse for @Rakib.
 @Fahim wears a weathered long brown duster coat, a grey tweed waistcoat over a cream button-front henley shirt and a black flat-brim hat. @Udoy wears his glasses, a dark brown tweed three-piece suit over a cream collarless shirt with the cuffs turned back, and no hat. @Rakib wears a black wool sack coat over a faded maroon shirt, a brown leather waistcoat, a battered grey felt hat and a dark red bandana at his neck.
 
