@@ -1,0 +1,10 @@
+﻿Story boarding using nano banana before all video generation
+In the script building prompts, use reference photo in claude and make the shots there. Ask claude to ask you questions on the scenes and camera angles and almost everything a cinema and cinematic scene carries
+Ask for prompts for wide shots of 4 angle and side of a location or scene to get a 360 location view but in camera view to use for reference in different camera angle scene
+Talk about casting options, outfits and props
+Look up Bangladeshi stories without a movie or filmed yet
+Blurred out the 3 set character photo from wide shot to have consistency. 2 face in one image of the same character might conflict in generation
+Prepare a version with smaller face removed
+Having visual anchors in the image of the locations or scene for clear prompt and understanding for the model while generating the video. 
+Need views of reverse angle for every scenes for locations 
+Prop descriptions and balance the shots
