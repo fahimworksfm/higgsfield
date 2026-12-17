@@ -35,6 +35,17 @@ Image and video models fill every gap with their own guess. Anything not specifi
 - Keep lines short; one line per speaker per shot.
 - If voices come from ElevenLabs, ask for "mouth moving naturally" with audio off.
 
+## 6b. Names and unusual words in spoken lines
+- Video models' voices guess pronunciation. In dialogue the model will speak, **spell names the way they sound**: "Meezaan" for Mizan, "Oo-doy" for Udoy if needed. (Lesson: "Mizan" came out as "Mizar".)
+- Keep the correct spelling for subtitles and title cards; only the spoken text changes.
+- For a fix without regenerating a whole clip: regenerate only that shot, and pass the character's voice from the earlier clip as an audio reference.
+
+## 6c. Geography and eyelines
+- Say **where the path leads** for any movement: "the trail runs straight ahead for a long way and opens into a valley". (Lesson: "narrow canyon" with no direction ended in a cliff face.)
+- Write a **geography line** for every scene: who is where, who is higher, and that it stays that way in every shot.
+- For every speaking close-up, say the **camera angle and eyeline**: "low-angle close-up, he looks down at the riders below". (Lesson: Rakib was meant to be above them but looked up while talking.)
+- Avoid big vertical moves (a horse riding down a steep slope) when a static position tells the story just as well.
+
 ## 7. Time, light and weather
 - State it once in the header and again where it might drift ("still bright daylight").
 - Avoid words the model reads as a light change (fire glow, stars, sunset) unless intended.

@@ -97,3 +97,58 @@ Sound: pounding hooves and splashing water in shot 1; a sharp echoing two-note w
 - The light is restated so it doesn't drift toward sunset.
 - No weapons: the threat is the number of riders, the dust and the sound.
 - Remaining risk: the reflection in Udoy's glasses may not render. If not, it still works as a plain close-up.
+
+---
+
+## Scene 2, take 1 review and fix
+
+**Problems in take 1** (frames in `scene2_frames/`):
+1. **Riding toward a wall.** "Narrow granite canyon" plus "aerial tracking" made the model end the canyon in a cliff face. The prompt never said where the trail leads.
+2. **Rakib's eyeline.** He rode down to the creek and then looked *up* while talking. The prompt never said who is higher and which way each person looks.
+3. **"Mizar" instead of "Mizan".** The model's voice guessed the pronunciation of an unfamiliar name.
+
+**Keep from take 1:** 0:19–0:27 (the riders on the ridge, and Udoy's close-up). Those work.
+
+**Decision:** Rakib now **stays on the rim** for the whole conversation. Him above and them below is a stronger power image, it's a classic Western composition, and models handle it better than a horse riding down a steep slope.
+
+### Fix A: shots 1–5, regenerate (18 s)
+Attach: the @Fahim, @Udoy, @Rakib Elements, Image 1 = `scene1_frames/s1_camp_two_shot.jpg`, Image 2 = `scene1_frames/s1_ride_away.jpg`, Image 3 = `scene2_frames/s2_take1_rakib_line1.jpg` (Rakib's costume as generated).
+
+```
+Reference images: Image 1 shows @Fahim and @Udoy's costumes and @Fahim's horse. Image 2 shows both horses from behind. Image 3 shows @Rakib's costume. Use them only for costumes, faces and horses; do not reuse their locations.
+Cinematic western, 1899 American frontier, bright afternoon daylight. Five shots, 18 seconds. The only people seen clearly are @Fahim, @Udoy and @Rakib. Horses: a very dark brown, almost black horse for @Fahim, a chestnut brown horse for @Udoy, a black-and-white paint horse for @Rakib.
+@Fahim wears a weathered long brown duster coat, a grey tweed waistcoat over a cream button-front henley shirt and a black flat-brim hat. @Udoy wears his glasses, a dark brown tweed three-piece suit over a cream collarless shirt with the cuffs turned back, and no hat. @Rakib wears a black wool coat over a maroon shirt and waistcoat, a wide-brim grey felt hat and a dark red bandana at his neck.
+Geography for every shot: a long, deep canyon with a shallow creek along the bottom. The trail follows the creek straight ahead for a long way and opens into a wide sunlit valley in the far distance. @Fahim and @Udoy are always down in the creek at the bottom. @Rakib is always on top of the left canyon wall, high above them, and he never comes down.
+
+Shot 1 (0–4s): Aerial tracking shot from behind and above, following @Fahim on his very dark brown horse and @Udoy on his chestnut brown horse as they gallop along the creek down the long canyon, water splashing, the canyon stretching far ahead of them toward open sky and the distant valley.
+
+Shot 2 (4–8s): Medium two-shot at creek level. A sharp two-note whistle echoes off the canyon walls. @Fahim and @Udoy rein their horses to a stop in the creek, water swirling around the hooves. Both tilt their heads back and look up at the top of the left canyon wall. @Udoy, wearing his glasses, shades his eyes against the sun.
+
+Shot 3 (8–12s): Low-angle shot from the creek, looking straight up the tall left canyon wall. High on the rim, @Rakib sits still on his black-and-white paint horse, small against the bright blue sky, looking down at the two riders below him. He stays on the rim.
+
+Shot 4 (12–15s): Low-angle close-up of @Rakib on the rim, the camera below him, blue sky and pine tops behind his head. He tilts his head down and looks down toward the riders far below. He calls down in a rough, low voice: "You're riding the wrong way, brother." No one else speaks.
+
+Shot 5 (15–18s): High-angle close-up of @Fahim from above, as if seen from the rim, the creek water behind him. He looks up toward the rim, calm, and answers: "Says who?" No one else speaks.
+
+Style: Roger Deakins natural daylight, hard afternoon sun with deep shade inside the canyon, warm granite, green pine, deep blue sky, 35mm film grain, shallow depth of field on close-ups, realistic motion, keep faces exactly as in the references.
+Sound: pounding hooves and splashing water in shot 1, a sharp echoing two-note whistle in shot 2, then near silence with only wind and the creek; voices echo slightly off the canyon walls.
+```
+
+### Fix B: the last line, regenerate (5 s)
+Attach: the @Rakib Element, Image 1 = `scene2_frames/s2_take1_rakib_line1.jpg` (costume). Optional: Rakib's voice from take 1 as an audio reference (export the audio of 0:12–0:16 from take 1 in CapCut), so the voice matches.
+
+```
+Reference images: Image 1 shows @Rakib's costume; use it only for his face and costume, not its location.
+Cinematic western, 1899 American frontier, bright afternoon daylight. One shot, 5 seconds. Only @Rakib appears.
+@Rakib wears a black wool coat over a maroon shirt and waistcoat, a wide-brim grey felt hat and a dark red bandana at his neck. He sits on his black-and-white paint horse on top of a tall canyon rim, blue sky and pine tops behind him.
+Low-angle close-up of @Rakib, slow push-in. He turns his head to his right and looks across the canyon at a distant ridge, eyes fixed on it, serious. He says quietly, in a rough, low voice: "No. That's Meezaan." Then he holds still in silence, wind moving the bandana.
+Style: Roger Deakins natural daylight, hard afternoon sun, 35mm film grain, shallow depth of field, realistic motion, keep his face exactly as in the reference.
+Sound: wind across the rim, silence after the line, then one low drum hit.
+```
+"Meezaan" is the name spelled the way it sounds, so the voice says *MEE-zahn*. Only the audio changes; subtitles, if any, still say "Mizan".
+
+### Assemble in CapCut
+1. Fix A (0–18 s)
+2. Take 1, 0:19–0:27 (riders on the ridge, then Udoy's close-up)
+3. Fix B (5 s)
+Total ≈ 31 s. Trim to 30 by shortening the riders shot by a second.
