@@ -107,7 +107,7 @@ Sound: pounding hooves and splashing water in shot 1; a sharp echoing two-note w
 2. **Rakib's eyeline.** He rode down to the creek and then looked *up* while talking. The prompt never said who is higher and which way each person looks.
 3. **"Mizar" instead of "Mizan".** The model's voice guessed the pronunciation of an unfamiliar name.
 
-**Keep from take 1:** 0:19–0:24, the riders on the ridge (reviewed, works). Udoy's close-up (0:24–0:27) wasn't reviewed: keep it only if his face, glasses and line are right, otherwise use Fix C.
+**Keep from take 1:** 0:19–0:27, the riders on the ridge and Udoy's close-up (both reviewed; Udoy's came out perfect, frame `scene2_frames/s2_take1_udoy_lookup.jpg`).
 
 **Decision:** Rakib now **stays on the rim** for the whole conversation. Him above and them below is a stronger power image, it's a classic Western composition, and models handle it better than a horse riding down a steep slope.
 
@@ -150,11 +150,11 @@ Sound: wind across the rim, silence after the line, then one low drum hit.
 ### Assemble in CapCut
 1. Fix A (0–18 s)
 2. Take 1, 0:19–0:24 (riders on the ridge)
-3. Take 1, 0:24–0:27 (Udoy's close-up), or Fix C if it doesn't hold up
+3. Take 1, 0:24–0:27 (Udoy's close-up, keep)
 4. Fix B (5 s)
 Total ≈ 31 s. Trim to 30 by shortening the riders shot by a second.
 
-### Fix C: Udoy's close-up, only if take 1's doesn't work (4 s)
+### Fix C: Udoy's close-up (not needed; take 1 is perfect. Kept as a template)
 Attach: the @Udoy Element, Image 1 = `scene1_frames/s1_udoy_journal.jpg` (costume and glasses).
 
 ```
