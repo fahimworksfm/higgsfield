@@ -11,7 +11,7 @@ House look: Roger Deakins natural daylight; Morricone-style sound (whistle, harm
 |---|---|---|---|
 | @Fahim | Leader, calm | weathered long brown duster coat, grey wool waistcoat over a collarless cream shirt, black flat-brim hat | dark brown horse |
 | @Udoy | The gang's bookkeeper; keeps the journal | his glasses, dusty dark tweed three-piece suit, rolled shirt sleeves | grey horse |
-| @Rakib | Old gang brother; enforcer, short fuse, loyal (from scene 2) | black wool sack coat over a faded maroon shirt, brown leather waistcoat, battered grey felt hat, dark red bandana at the neck | black-and-white paint horse |
+| @Rakib | Old gang brother; scout and enforcer, short fuse, loyal (from scene 2) | black wool sack coat over a faded maroon shirt, brown leather waistcoat, battered grey felt hat, dark red bandana at the neck | black-and-white paint horse |
 
 **Check against your scene 1 result:** if a horse or costume came out differently, change the words above to match what was generated, then use them everywhere.
 
@@ -21,7 +21,8 @@ House look: Roger Deakins natural daylight; Morricone-style sound (whistle, harm
 
 ### Story so far
 - **Scene 1, "Ride Now"** (late morning): Fahim rides into Udoy's riverside camp, burns the wanted poster. "They'll be here by sundown." / "Then we ride now." They ride off toward the mountains.
-- **Scene 2, "The Pass"** (afternoon, same day): Rakib blocks the canyon trail holding another copy of the poster. Is he collecting the bounty, or joining them?
+- **Scene 2, "The Pass"** (afternoon, same day): Galloping through a canyon, Fahim and Udoy are stopped by a whistle. Rakib rides down from the rim: they're riding the wrong way. Behind them, thirty riders crest the ridge. "That's not the law." "No. That's Mizan."
+- **Next:** who is Mizan to them, and why is he hunting them? (Scene 3 introduces @Mizan.)
 
 ---
 
@@ -48,38 +49,46 @@ Sound: river flowing, wind through pines and grass, horse hooves on dirt, a crac
 
 ## Scene 2: "The Pass" (30 s)
 
-References to attach: @Fahim, @Udoy, @Rakib (Elements, or portrait + front image for each). Optional but strong: one still frame from scene 1 showing Fahim and Udoy on their horses, labelled "costume and horse reference".
+References to attach: @Fahim, @Udoy, @Rakib (Elements, or portrait + front image for each). Strongly recommended: one still frame from scene 1 showing Fahim and Udoy on their horses, labelled "costume and horse reference".
 
 ```
-Cinematic western, 1899 American frontier, bright afternoon daylight, the same day as before. Seven shots, 30 seconds. Only @Fahim, @Udoy and @Rakib appear; no other people anywhere. Three horses only: a dark brown horse for @Fahim, a grey horse for @Udoy, a black-and-white paint horse for @Rakib.
+Cinematic western, 1899 American frontier, bright afternoon daylight, the same day as before. Eight shots, 30 seconds. The only people seen clearly are @Fahim, @Udoy and @Rakib. Their horses: a dark brown horse for @Fahim, a grey horse for @Udoy, a black-and-white paint horse for @Rakib.
 @Fahim wears a weathered long brown duster coat, a grey wool waistcoat over a collarless cream shirt and a black flat-brim hat. @Udoy wears his glasses, a dusty dark tweed three-piece suit and rolled shirt sleeves. @Rakib wears a black wool sack coat over a faded maroon shirt, a brown leather waistcoat, a battered grey felt hat and a dark red bandana at his neck.
 
-Shot 1 (0–4s): Extreme wide shot from high above. A narrow granite canyon pass with tall pines on the rim and a shallow creek running along the trail. @Fahim on his dark brown horse and @Udoy on his grey horse ride slowly into the pass side by side, small in the frame, afternoon sun cutting a bright stripe across the canyon floor.
+Shot 1 (0–4s): Aerial tracking shot. @Fahim on his dark brown horse and @Udoy on his grey horse gallop hard along a shallow creek through a narrow granite canyon, water splashing up from the hooves, dust in the sunlight, tall pines on the rim.
 
-Shot 2 (4–8s): Medium shot, the trail ahead. In the middle of the trail, in the bright stripe of sunlight, @Rakib sits still on his black-and-white paint horse, blocking the way. His face is shaded under his battered grey felt hat. He does not move.
+Shot 2 (4–8s): Medium two-shot. A sharp two-note whistle echoes off the canyon walls. @Fahim and @Udoy rein their horses to a sudden stop in the creek, water swirling around the hooves. Both look up toward the top of the canyon wall. @Udoy, wearing his glasses, shades his eyes against the sun.
 
-Shot 3 (8–12s): Two-shot. @Fahim and @Udoy pull their horses to a stop. @Udoy, wearing his glasses, glances sideways at @Fahim. @Fahim keeps his eyes on the rider ahead, calm. Dust drifts past them.
+Shot 3 (8–12s): Low-angle shot up the canyon wall against the bright blue sky. @Rakib sits on his black-and-white paint horse at the very edge of the rim, a dark silhouette against the sun. Then he urges the horse down the steep rocky slope in a cloud of dust and loose stones.
 
-Shot 4 (12–17s): Close-up of @Rakib. He lifts his head and the sunlight reaches his face. He holds up a folded yellowed wanted poster with a hand-drawn ink sketch of @Udoy's face wearing his glasses and large bold letters "WANTED" and "$5,000 REWARD". @Rakib says in a rough, low voice: "Five thousand dollars for the bookkeeper."
+Shot 4 (12–16s): Close-up of @Rakib on his horse in the creek, sunlight on his face under his battered grey felt hat, breathing hard. He says in a rough, low voice: "You're riding the wrong way, brother." No one else speaks.
 
-Shot 5 (17–21s): Close-up of @Fahim, slow push-in, still bright daylight. @Fahim stays calm and answers quietly: "You here to collect, Rakib?" @Udoy and @Rakib stay silent.
+Shot 5 (16–19s): Close-up of @Fahim, calm, still bright daylight. He answers quietly: "Says who?" No one else speaks.
 
-Shot 6 (21–26s): Close-up of @Rakib, slow push-in. A long pause. Then he tears the wanted poster in half, lets the pieces fall into the creek and says: "I'm here to ride." The two torn halves float away on the water.
+Shot 6 (19–24s): Extreme wide shot looking back up the canyon. On the far ridge against the bright sky, a long line of about thirty riders appears in silhouette, small dark shapes on horseback with no visible faces, a huge cloud of dust rising behind them. They stop and wait in a line along the ridge.
 
-Shot 7 (26–30s): Wide shot from behind. @Rakib turns his black-and-white paint horse around and rides on ahead. @Fahim on his dark brown horse and @Udoy on his grey horse follow him. The three riders ride in single file deeper into the canyon, small against the tall granite walls.
+Shot 7 (24–27s): Close-up of @Udoy, wearing his glasses, the distant line of riders reflected in the lenses. He says quietly: "That's not the law." No one else speaks.
 
-Style: Roger Deakins natural daylight, hard afternoon sun with deep shade inside the canyon, a single bright stripe of sunlight on the trail, warm granite and green pine, 35mm film grain, shallow depth of field on close-ups, slow deliberate camera, realistic motion, keep faces exactly as in the references.
-Sound: wind through the canyon, the creek trickling over stones, a horse snorting, hooves on rock. Silence under the standoff, only wind. A lone whistled melody with reverb-drenched twangy guitar and a harmonica enters when the poster is torn and builds as they ride away.
+Shot 8 (27–30s): Close-up of @Rakib, slow push-in. He keeps looking at the ridge and says: "No. That's Mizan." Hold on his face in silence.
+
+Style: Roger Deakins natural daylight, hard afternoon sun with deep shade inside the canyon, warm granite, green pine and deep blue sky, large-format scale on the wide shots, 35mm film grain, shallow depth of field on close-ups, realistic motion, keep faces exactly as in the references.
+Sound: pounding hooves and splashing water in shot 1; a sharp echoing two-note whistle; then near silence, only wind and the creek. In shot 6, a low rumble of distant hooves like thunder before the riders appear, a single sustained twangy guitar note and deep low brass swelling. Total silence on the last line, then one low drum hit.
 ```
 
+### Why it hooks
+- **Starts in motion:** they're already running, so the audience feels the chase from frame one.
+- **Rakib is introduced by sound first** (the whistle), then as a silhouette on the rim, a classic hero entrance.
+- **The reveal is heard before it's seen:** the rumble before the riders appear (the Dune lesson), and the reaction shown in Udoy's glasses (the Interstellar lesson: the face carries the spectacle).
+- **It ends on a name:** "That's Mizan." The audience doesn't know who he is, and has to see the next scene.
+
 ### Split option (2 × 15 s, better face accuracy)
-- **Part A (0–15 s):** shots 1–4. End on Rakib's line.
-- **Part B (15–30 s):** shots 5–7. Re-time to 0–4 s, 4–10 s, 10–15 s. Use the last frame of Part A as the start image.
+- **Part A (0–16 s):** shots 1–4, ending on Rakib's line.
+- **Part B (14 s):** shots 5–8, re-timed 0–3 s, 3–8 s, 8–11 s, 11–14 s. Use the last frame of Part A as the start image.
 
 ### Pre-flight notes
-- The poster's face is specified (@Udoy with glasses) and it's the only face on it.
-- People and horses are counted, and every person gets their @Name and wardrobe in every shot.
-- Dialogue: one speaker per shot, and the others are told to stay silent.
-- The light is restated ("still bright daylight") so it doesn't drift toward sunset.
-- No weapons: the tension comes from the stillness, the pause and the poster.
-- Remaining risk: the poster text may be misspelled in close-up. Fix it in the edit, or make the poster as a still first (see below).
+- The distant riders are specified as silhouettes with no visible faces, so the model doesn't paste our cast's faces onto them.
+- Every named person has their @Name, wardrobe and horse; Udoy's glasses are restated in every shot he's in.
+- Dialogue: one speaker per shot, and "no one else speaks".
+- The light is restated so it doesn't drift toward sunset.
+- No weapons: the threat is the number of riders, the dust and the sound.
+- Remaining risk: the reflection in Udoy's glasses may not render. If not, it still works as a plain close-up.
