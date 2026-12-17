@@ -223,3 +223,15 @@ Name everything by shot number (S01, S02…) and character in lowercase.
 - [ ] Dialogue shot uses only a slow push-in or locked-off frame
 - [ ] No policy-risk words
 - [ ] Test one shot before batching
+
+---
+
+## 14. House directors (added December 17, 2026)
+
+My three chosen influences: **Martin Scorsese, Satyajit Ray and Quentin Tarantino.** Every film should learn from them.
+
+- **Satyajit Ray** for the heart: humanism, family, faces, silence, natural bounced light, weather as emotion.
+- **Martin Scorsese** for the world and energy: crime as family, loyalty and guilt, voiceover narration, needle drops, Steadicam, slow-motion glances, freeze frames.
+- **Quentin Tarantino** for structure and tension: chapters, non-linear order, everyday dialogue that becomes a threat, trunk shots, slow-motion crew walks.
+
+Full style bible: `references/directors.md` in the film-director skill. Cinematographer anchors: `references/cinematographers.md`.
