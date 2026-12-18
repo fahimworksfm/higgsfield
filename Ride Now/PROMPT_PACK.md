@@ -110,13 +110,17 @@ Optional: make the four horses Elements too (category **Object**).
 
 A1 and D2 are already done in Step 2. Upload the images listed, in order.
 
+**Faces from Nano Banana, world from Soul.** Every face still uses the Soul location plate (`mission_front`) as a reference, even close-ups, and ends with this line so its colour, light and grain match Soul's look:
+`Match the colour grade, lighting, film grain and atmosphere of the mission courtyard image exactly.`
+For B2, C1 and C2, add `mission_front` as the last uploaded image and paste that line at the end of the prompt.
+
 `s4_A2`: Image 1 = `udoy_front`, Image 2 = `mizan_front`, Image 3 = `mission_front`, Image 4 = `journal`
 ```
-Image 1 is @Udoy, Image 2 is @Mizan, Image 3 is the location, Image 4 is the journal. Medium-wide shot at eye level across a bonfire in the mission courtyard of Image 3, night. On the left of the fire, @Udoy sits on a wooden crate, hands on his knees, wearing his glasses, firelight on the lenses, looking toward the right of the frame. On the right of the fire, @Mizan stands, long black beard, holding the closed leather journal of Image 4, looking toward the left of the frame at @Udoy. Costumes exactly as in Images 1 and 2. Only these two people. Roger Deakins night look, bonfire as the only warm light, deep blue shadows, 35mm film grain, photorealistic.
+Image 1 is @Udoy, Image 2 is @Mizan, Image 3 is the location, Image 4 is the journal. Medium-wide shot at eye level across a bonfire in the mission courtyard of Image 3, night. On the left of the fire, @Udoy sits on a wooden crate, hands on his knees, wearing his glasses, firelight on the lenses, looking toward the right of the frame. On the right of the fire, @Mizan stands, long black beard, holding the closed leather journal of Image 4, looking toward the left of the frame at @Udoy. Costumes exactly as in Images 1 and 2. Only these two people. Roger Deakins night look, bonfire as the only warm light, deep blue shadows, 35mm film grain, photorealistic. Match the colour grade, lighting, film grain and atmosphere of the mission courtyard image exactly.
 ```
 `s4_B1`: Image 1 = `sumit_front`, Image 2 = `sumit_closeup`, Image 3 = `mission_front`, Image 4 = `journal`
 ```
-Image 1 and Image 2 are @Sumit. Image 3 is the location. Image 4 is the journal. Medium shot at eye level. @Sumit steps out of one of the lantern-lit arched doorways of Image 3 into the courtyard at night, his face clearly visible and lit warm by the lantern. A hand in a pale grey coat sleeve, coming from the left edge of the frame, holds out the closed leather journal of Image 4; he reaches for it with a small, polite nod. Costume exactly as in Image 1. Only @Sumit's face is visible. Roger Deakins night look, 35mm film grain, photorealistic.
+Image 1 and Image 2 are @Sumit. Image 3 is the location. Image 4 is the journal. Medium shot at eye level. @Sumit steps out of one of the lantern-lit arched doorways of Image 3 into the courtyard at night, his face clearly visible and lit warm by the lantern. A hand in a pale grey coat sleeve, coming from the left edge of the frame, holds out the closed leather journal of Image 4; he reaches for it with a small, polite nod. Costume exactly as in Image 1. Only @Sumit's face is visible. Roger Deakins night look, 35mm film grain, photorealistic. Match the colour grade, lighting, film grain and atmosphere of the mission courtyard image exactly.
 ```
 `s4_B2`: Image 1 = `sumit_closeup`, Image 2 = `sumit_front`, Image 3 = `journal`
 ```
@@ -141,6 +145,8 @@ Image 1 shows the clothing; Image 2 is the journal. Extreme close-up insert, han
 ## Step 6: Video (Seedance 2.5, Draft ON, free)
 
 Four clips, each using its first still as the **start frame** and its second still as a **reference image**. I'll write them once Step 5 is approved, with any fixes the stills show.
+
+Each clip combines both: the **start frame** is the Nano Banana still (faces right), and the references add the **Soul location plate** (world right) plus the characters' "(Ride Now)" Elements.
 
 | Clip | Start frame | Reference | Length |
 |---|---|---|---|
