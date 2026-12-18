@@ -187,7 +187,7 @@ The user prefers one continuous generation to stitched fixes. This version folds
 4. `scene2_frames/s2_take1_riders_ridge_clean.jpg`
 5. `scene2_frames/s2_take1_udoy_lookup_clean.jpg`
 
-Settings: Seedance 2.5, Draft, Reference mode, 30 s, same aspect ratio as take 1, audio on.
+Settings: Seedance 2.5, Draft, Reference mode, 30 s, 16:9, audio on.
 
 ```
 Reference images: Image 1 shows @Fahim and @Udoy's costumes and @Fahim's horse. Image 2 shows both horses from behind. Image 3 shows @Rakib's costume. Use Images 1–3 only for faces, costumes and horses, not their locations. Image 4 shows the line of riders on the ridge for shot 6. Image 5 shows @Udoy's close-up for shot 7; match its framing, light and expression.
@@ -228,7 +228,7 @@ Sound: pounding hooves and splashing water in shot 1; a sharp echoing two-note w
 3. `scene2_frames/s2_take1_rakib_line1_clean.jpg`
 4. `scene2_frames/s2_take1_udoy_lookup_clean.jpg`
 
-Settings: Seedance 2.5, Draft, Reference mode, 30 s, same aspect ratio as scenes 1–2, audio on.
+Settings: Seedance 2.5, Draft, Reference mode, 30 s, 16:9, audio on.
 
 ```
 Reference images: Image 1 shows @Fahim and @Udoy's costumes and @Fahim's horse. Image 2 shows @Fahim's and @Udoy's horses. Image 3 shows @Rakib's costume. Image 4 shows @Udoy's face and glasses. Use them only for faces, costumes and horses, not their locations.
@@ -279,7 +279,7 @@ Sound: galloping hooves out of the canyon; then wind over the grass and horses b
 1. `scene2_frames/s2_take1_udoy_lookup_clean.jpg` (Udoy's face and glasses)
 2. a clean frame of Mizan from your scene 3 result (his costume as generated)
 
-Settings: Seedance 2.5, Draft, Reference mode, 30 s, same aspect ratio as before, audio on.
+Settings: Seedance 2.5, Draft, Reference mode, 30 s, 16:9, audio on.
 
 ```
 Reference images: Image 1 shows @Udoy's face, glasses and costume. Image 2 shows @Mizan's face and costume. Use them only for faces and costumes, not their locations.
@@ -330,7 +330,7 @@ Sound: crackling bonfire, horses shifting, a distant coyote; pages turning; a sl
 
 **New rule (all scenes from now on):** one clip = 1–3 shots, 5–10 seconds, and only the references of the people clearly seen in it. Build the location in clip A, then pass a frame from clip A to the later clips as the location reference.
 
-Settings for every clip: Seedance 2.5, Draft, Reference mode, audio on, same aspect ratio as before.
+Settings for every clip: Seedance 2.5, Draft, Reference mode, audio on, 16:9.
 
 ### Clip A: the camp, Udoy and Mizan (8 s)
 Attach: @Udoy, @Mizan (Elements or portrait + front image); Image 1 = `scene2_frames/s2_take1_udoy_lookup_clean.jpg`; Image 2 = a clean frame of Mizan from scene 3.

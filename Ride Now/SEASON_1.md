@@ -1,6 +1,6 @@
 # RIDE NOW: Season 1
 
-**Format:** 9 episodes × about 90 seconds. Each episode is built from 6–8 Seedance 2.5 clips of 10–15 seconds (30 seconds only for a single continuous shot with no dialogue), edited in DaVinci Resolve. Aspect 4:3 (matching the footage so far), 24 fps.
+**Format:** 9 episodes × about 90 seconds. Each episode is built from 6–8 Seedance 2.5 clips of 10–15 seconds (30 seconds only for a single continuous shot with no dialogue), edited in DaVinci Resolve. Aspect 16:9 (matching the footage so far), 24 fps.
 
 **Logline:** Twelve years after a railroad robbery went wrong, six Bengali brothers-in-arms scattered across the American frontier are pulled back together when their old leader comes hunting for the money — and the truth about who sold them out is written on one torn page of a ledger.
 

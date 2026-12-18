@@ -1,8 +1,8 @@
 # Ride Now: prompt pack (free tools only)
 
 Everything here runs on free allowances:
-- **SOUL** = Higgsfield web app, **Soul 2.0**, free usage. Faceless images only. **Prompt enhancement OFF.** No reference image. Aspect **4:3**.
-- **GEMINI** = Nano Banana in the Gemini app, unlimited. Anything with a face. Aspect **4:3** unless stated.
+- **SOUL** = Higgsfield web app, **Soul 2.0**, free usage. Faceless images only. **Prompt enhancement OFF.** No reference image. Aspect **16:9**.
+- **GEMINI** = Nano Banana in the Gemini app, unlimited. Anything with a face. Aspect **16:9** unless stated.
 - **VIDEO** = Higgsfield web app, **Seedance 2.5 with Draft ON** (free). Check Draft is on before every video: with Draft off, a 30 s clip can cost hundreds of credits.
 
 Save every result into the Ride Now project, folder **Reference kit**, with the file name given. Send me each batch before moving to the next step.
@@ -13,7 +13,7 @@ Save every result into the Ride Now project, folder **Reference kit**, with the 
 
 One page, eight pencil panels, to check the story flow before anything else.
 ```
-A film storyboard page, eight panels in a grid of two columns and four rows, each panel a 4:3 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, like a professional film storyboard artist's work, no colour, no speech bubbles, no other text. Night scene, 1899 American frontier, the courtyard of a ruined adobe mission with a bonfire in the centre and lanterns in three arched doorways.
+A film storyboard page, eight panels in a grid of two columns and four rows, each panel a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, like a professional film storyboard artist's work, no colour, no speech bubbles, no other text. Night scene, 1899 American frontier, the courtyard of a ruined adobe mission with a bonfire in the centre and lanterns in three arched doorways.
 Panel 1: extreme wide shot, the small mission glowing in a dark valley under stars, a ridge on the right.
 Panel 2: medium-wide across the bonfire; on the left a seated man in glasses and a three-piece suit on a crate looking right; on the right a standing bearded man in a long pale frock coat and wide-brim hat holding a book, looking left.
 Panel 3: medium shot; a neat man in a black suit and bowler hat steps out of a lit arched doorway, reaching for a book held out by a hand from the left edge.

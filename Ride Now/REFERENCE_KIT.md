@@ -1,7 +1,7 @@
 # Ride Now: reference kit
 
 Make these stills once, then attach only what each clip shows (about 6 references at most per clip).
-Model: **Nano Banana Pro** on Higgsfield, or Nano Banana in Gemini. Aspect 9:16 for people, 16:9 for horses, props and locations.
+Model: **Nano Banana Pro** on Higgsfield, or Nano Banana in Gemini. Aspect 16:9 for everything except the costume sheets (9:16).
 Rule for every image: one subject, one face (or none), plain and well lit. Check each result before saving.
 
 ---

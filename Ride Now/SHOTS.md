@@ -3,9 +3,9 @@
 Scene 1 is already shot. Story: `STORY.md`. Sketches: `STORYBOARDS.md`.
 
 ## How to read this file
-- **[SOUL]** = Higgsfield web app, Soul (free). Prompt enhancement **off**, **no character**, aspect **4:3**. Only for images with no recognisable faces.
-- **[NB]** = Gemini, Nano Banana (unlimited). Anything with a face. Upload the listed references **in the order given**, aspect **4:3**.
-- **[VIDEO]** = Higgsfield web app, Seedance 2.5 with **Draft ON** (free), Reference mode, audio on, 4:3. Start frame = the clip's first still; references = the clip's second still, the location plate and the characters seen.
+- **[SOUL]** = Higgsfield web app, Soul (free). Prompt enhancement **off**, **no character**, aspect **16:9**. Only for images with no recognisable faces.
+- **[NB]** = Gemini, Nano Banana (unlimited). Anything with a face. Upload the listed references **in the order given**, aspect **16:9**.
+- **[VIDEO]** = Higgsfield web app, Seedance 2.5 with **Draft ON** (free), Reference mode, audio on, 16:9. Start frame = the clip's first still; references = the clip's second still, the location plate and the characters seen.
 - File names in `code` are what to save each result as, and how later prompts refer to it.
 
 ## Reference names

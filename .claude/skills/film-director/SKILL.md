@@ -22,7 +22,7 @@ The user's chosen influences are **Martin Scorsese, Satyajit Ray and Quentin Tar
 - Every shot gets a **still prompt** and a **motion prompt**, with dialogue lines listed separately.
 - Characters are `@Name`. Never describe face, skin, hair or beard; the reference photos carry the look. Describe wardrobe, props, pose, expression, setting, light and camera.
 - Serious, grounded tone (crime, heist, prestige drama). No comedy unless asked.
-- Under 60 seconds, 6–8 s clips, 7–15 shots. **Vertical 9:16** unless told otherwise.
+- Under 60 seconds, 6–8 s clips, 7–15 shots. **Vertical 9:16** unless told otherwise. **Ride Now is 16:9** throughout (user's decision, 18 Dec 2026).
 - No weapons, violence, blood, crashes on screen. Use the playbook's safe-word swaps.
 - Always mention credit-saving moves: draft cheap, finish expensive; test one shot first.
 

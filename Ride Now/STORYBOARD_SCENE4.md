@@ -9,7 +9,7 @@ Two passes: **Pass 1, pencil sketches** of every shot to judge composition, eyel
 ### Option A: the whole scene on one page (fastest)
 No uploads needed.
 ```
-A film storyboard page, eight panels in a grid of two columns and four rows, each panel a 4:3 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, like a professional film storyboard artist's work, no colour, no speech bubbles, no other text. Night scene, 1899 American frontier, the courtyard of a ruined adobe mission with a bonfire in the centre and lanterns in three arched doorways.
+A film storyboard page, eight panels in a grid of two columns and four rows, each panel a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, like a professional film storyboard artist's work, no colour, no speech bubbles, no other text. Night scene, 1899 American frontier, the courtyard of a ruined adobe mission with a bonfire in the centre and lanterns in three arched doorways.
 Panel 1: extreme wide shot, the small mission glowing in a dark valley under stars, a ridge on the right.
 Panel 2: medium-wide across the bonfire; on the left a seated man in glasses and a three-piece suit on a crate looking right; on the right a standing bearded man in a long pale frock coat and wide-brim hat holding a book, looking left.
 Panel 3: medium shot; a neat man in a black suit and bowler hat steps out of a lit arched doorway, reaching for a book held out by a hand from the left edge.
@@ -23,7 +23,7 @@ Panel 8: extreme wide from a dark ridge; two riders on horseback seen from behin
 ### Option B: one sketch per shot (if the page comes out muddled)
 Use this wrapper, and paste in the panel description from Option A:
 ```
-A single film storyboard frame, 4:3, thin black border, loose graphite pencil sketch with light grey shading, professional film storyboard style, no colour, no text. Night, 1899 American frontier, the courtyard of a ruined adobe mission with a bonfire and lanterns in arched doorways. [PANEL DESCRIPTION]
+A single film storyboard frame, 16:9, thin black border, loose graphite pencil sketch with light grey shading, professional film storyboard style, no colour, no text. Night, 1899 American frontier, the courtyard of a ruined adobe mission with a bonfire and lanterns in arched doorways. [PANEL DESCRIPTION]
 ```
 
 ### What to judge on the sketches
@@ -38,7 +38,7 @@ Tell me what to change; I'll adjust the shots before Pass 2.
 ## Pass 2: photoreal stills (after the sketches are approved)
 
 One still per shot, 8 in total, made in **Gemini (Nano Banana)**. Make the reference kit first (`REFERENCE_KIT.md`), then use its images here.
-Aspect ratio: **the same as your scene 1–3 footage** (it looks 4:3; check and use that everywhere).
+Aspect ratio: **16:9** for everything (series standard).
 
 **Why:** the stills are free, so fix faces, costumes, horses and eyelines here. Then use each clip's **first still as the start frame** of that video clip, and attach the **second still as a reference image**, so the video starts already right.
 
