@@ -82,6 +82,16 @@ Follow the playbook's video rules, voice workflow and pipeline. Visual anchors f
 
 Never spend Higgsfield credits on audio (its ElevenLabs, music and Seed Audio models cost credits) and never use ElevenLabs video on Starter (watermarked, 720p, ~211 s/month). For every dialogue shot, give the exact ElevenLabs line, voice, stability and file name (`S06_apurbo.mp3`), and record voices **before** animating so line lengths set clip durations.
 
+## Voice roster and re-voicing
+ElevenLabs clones made (18 Dec 2026): **Udoy EN, Udoy BN, Sumit EN, Sumit BN** (Instant Voice Clones). Still needed: Fahim, Mizan, Rakib, Apurbo (record with the playbook §9 script). Never store voice recordings in the repository: it is public.
+
+To put a real voice on a video model's generated dialogue (for example a Seedance clip), keep the clip's timing and lip movement and swap only the voice:
+1. Export the audio of just that line from the clip (CapCut).
+2. ElevenLabs **Voice Isolator**: strip music and sound effects, leaving the dialogue.
+3. ElevenLabs **Voice Changer** (speech to speech): pick the character's clone. Timing and emotion stay; the voice becomes theirs.
+4. In CapCut, place the new line over the original and lower the original audio for exactly that line.
+Use Text to Speech plus lip-sync only for new lines that have no existing performance.
+
 ## Shot balance
 Every shot list must mix sizes, and you check it before delivering:
 - Roughly: 2–3 wides/establishers, 4–6 mediums, 3–5 close-ups, 2–3 prop inserts.
