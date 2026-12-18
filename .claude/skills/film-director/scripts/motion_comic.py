@@ -1,10 +1,10 @@
 """Render a motion comic (16:9 MP4) from cut storyboard panels.
-Usage: motion_comic.py <panels_dir> <fonts_dir> <out_dir> <episode numbers...>"""
+Usage: motion_comic.py <panels_dir> <fonts_dir> <out_dir> <edition: sketch|photoreal> <episode numbers...>"""
 import subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-panels_dir, fonts_dir, out_dir = sys.argv[1:4]
-episodes = [int(x) for x in sys.argv[4:]]
+panels_dir, fonts_dir, out_dir, edition = sys.argv[1:5]
+episodes = [int(x) for x in sys.argv[5:]]
 W, H, FPS, FADE = 1920, 1080, 24, 0.35
 BG = (13, 11, 9)
 CREAM = (238, 226, 200)
@@ -26,7 +26,7 @@ def card(lines):
 
 def panel_frames(img, secs, k):
     """Slow push-in on odd panels, gentle sideways drift on even panels; never crops the panel."""
-    base_w = 1700; sc = base_w / img.width
+    sc = min(1700 / img.width, 940 / img.height); base_w = int(img.width * sc)  # fit any panel shape
     big = img.resize((int(img.width * sc * 1.09), int(img.height * sc * 1.09)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.2, 60, 2))
     n = int(secs * FPS)
     for i in range(n):
@@ -44,7 +44,7 @@ def hold(im, secs):
     for _ in range(int(secs * FPS)): yield im
 
 def render(ep):
-    out = f"{out_dir}/RideNow_S1E{ep:02d}_motion_comic.mp4"
+    out = f"{out_dir}/RideNow_S1E{ep:02d}_motion_comic{'_' + edition if edition != 'sketch' else ''}.mp4"
     ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-shortest",
                            "-c:v", "libx264", "-preset", "slow", "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k",
@@ -54,7 +54,7 @@ def render(ep):
         img = Image.open(f"{panels_dir}/EP{ep}_{k:02d}.png").convert("RGB")
         secs = min(max(2.8 + 0.38 * WORDS[ep][k - 1], 2.8), 7.5)
         segs.append(panel_frames(img, secs, k))
-    segs.append(hold(card([("RIDE NOW", rye(90)), (f"Season 1 · Episode {ep}", pfi(44)), ("Storyboard animatic", pfi(32))]), 2.5))
+    segs.append(hold(card([("RIDE NOW", rye(90)), (f"Season 1 · Episode {ep}", pfi(44)), (f"Storyboard animatic · {edition}", pfi(32))]), 2.5))
     prev_tail = None; frames = 0
     for seg in segs:
         seg = list(seg); nf = int(FADE * FPS)
