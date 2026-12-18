@@ -89,6 +89,8 @@ Follow the playbook's video rules, voice workflow and pipeline. Visual anchors f
 
 Never spend Higgsfield credits on audio (its ElevenLabs, music and Seed Audio models cost credits) and never use ElevenLabs video on Starter (watermarked, 720p, ~211 s/month). For every dialogue shot, give the exact ElevenLabs line, voice, stability and file name (`S06_apurbo.mp3`), and record voices **before** animating so line lengths set clip durations.
 
+**Ride Now Elements (Cinema Studio, set up 18 Dec 2026):** write prompts with the user's @tags, never file uploads: characters `@char_<name>_v1` (fahim, udoy, rakib, mizan, sumit, apurbo, mateo, luis, agnes, colonel, cutter, doc, elijah, joseph, rosa), places `@loc_river-camp`, `@loc_granite-canyon`, `@loc_railcar-1887`, horses `@prop_horse-fahim`, `@prop_horse-udoy`, `@prop_horse-rakib`, props `@prop_wanted-poster`, `@prop_journal-udoy`. Keep wardrobe written in each prompt. New Elements follow the same pattern; record them here. Project folders: 01 Cast, 02 Locations, 03 Horses, 04 Props, 05 Episode N (Start frames, B-roll, Video clips, Tests), 06 Voices. Example sheet: `Ride Now/EP01_SHOOT_ELEMENTS.md`.
+
 **On-screen text (Ride Now):** never generate text into frames except story props. Every episode uses the five devices in `Ride Now/TEXT_AND_TITLES.md`: ledger name cards, the day and time tracker, subtitles with dialect tags, a 5-second "previously", and the history card (Ep 1 and Ep 9). Include a text table in every episode's edit plan.
 
 ## Dialects (cast origins, set by the user 18 Dec 2026)
