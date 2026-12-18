@@ -45,3 +45,7 @@ Veo is excluded: the user dislikes its output and it blocks crime themes.
 - 9 shots: Happy Wan 720p (free), drafted first on Seedance 2.5 Draft 480p (free).
 - 3 silent hero shots within the 50 credits: for example 2 × Kling 4.0 (37.5) + 1 × Kling 4.0 Flash (7.5) = 45 credits, leaving 5 for a retake. Three Kling 4.0 shots (56) would exceed it.
 - Failed generations still cost credits; test one shot before batching.
+
+
+## Update, 18 Dec 2026: paid plan
+The user upgraded (the CLI reports 714 credits). This unlocks **Cinema Studio** (`cinematic_studio_video_4_0` and earlier versions): camera body, lens and aperture choices, era, genre, colour palette, light presets and pacing; reference mode with up to 30 images; start and end frames; and **video extension** (continue an existing clip forward or backward), which is the best tool for keeping a scene continuous across short clips. Full Seedance 2.5 at 720p/1080p is also unlocked. Re-check prices in the app before quoting them.
