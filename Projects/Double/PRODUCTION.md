@@ -9,10 +9,10 @@ Rules kept: no guns, fights or explosions on screen; threat through light, sound
 Two operatives who've never met each receive the same black envelope: Mizan at a Mayfair gala, Fahim in a disused Underground tunnel. At 3 a.m. they meet on a rain-soaked rooftop car park. "They sent you." "They sent you too." Each turns his dossier round: Mizan's target is Fahim, and Fahim's is Mizan. A helicopter searchlight pins them both. Someone wants them both gone.
 
 ## References (upload in this order)
-1. Mizan portrait: `The Firm/01_references/Mizan_Forward_facing_Portrait.jpg`
-2. Mizan full body: `references/split/Mizan_front.jpg`
-3. Fahim portrait: `The Firm/01_references/Fahim_Forward_Facing_Portrait.jpg`
-4. Fahim full body: `references/split/Fahim_front.jpg`
+1. Mizan portrait: `Cast/Mizan/Mizan_Forward_facing_Portrait.jpg`
+2. Mizan full body: `Cast/Mizan/split/Mizan_front.jpg`
+3. Fahim portrait: `Cast/Fahim/Fahim_Forward_Facing_Portrait.jpg`
+4. Fahim full body: `Cast/Fahim/split/Fahim_front.jpg`
 
 ## Prompt
 ```
