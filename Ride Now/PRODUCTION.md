@@ -11,6 +11,7 @@ House look: Roger Deakins natural daylight; Morricone-style sound (whistle, harm
 |---|---|---|---|
 | @Fahim | Leader, calm | weathered long brown duster coat, grey tweed waistcoat over a cream button-front henley shirt, black flat-brim hat | very dark brown, almost black horse |
 | @Udoy | The gang's bookkeeper; keeps the journal | his glasses, dark brown tweed three-piece suit over a cream collarless shirt with the cuffs turned back, no hat | chestnut brown horse |
+| @Sumit | Mizan's lawyer and fixer; smooth, polished, loyalty unknown (from scene 4) | black three-piece suit, white wing-collar shirt, black silk cravat, gold pocket-watch chain, black bowler hat | none (on foot) |
 | @Mizan | Former leader of their old gang; wants Udoy's journal (from scene 3) | pale grey frock coat, black waistcoat, black string tie, light grey wide-brim hat | white horse |
 | @Rakib | Old gang brother; scout and enforcer, short fuse, loyal (from scene 2) | black wool sack coat over a faded maroon shirt, brown leather waistcoat, battered grey felt hat, dark red bandana at the neck | black-and-white paint horse |
 
@@ -28,7 +29,9 @@ House look: Roger Deakins natural daylight; Morricone-style sound (whistle, harm
 - **Scene 1, "Ride Now"** (late morning): Fahim rides into Udoy's riverside camp, burns the wanted poster. "They'll be here by sundown." / "Then we ride now." They ride off toward the mountains.
 - **Scene 2, "The Pass"** (afternoon, same day): Galloping through a canyon, Fahim and Udoy are stopped by a whistle. Rakib rides down from the rim: they're riding the wrong way. Behind them, thirty riders crest the ridge. "That's not the law." "No. That's Mizan."
 - **Scene 3, "Sundown"** (golden hour, same day): They burst out of the canyon into an open valley. Mizan is waiting alone on a white horse; his thirty riders close the canyon behind them. "Evening, Udoy. You've got something of mine." Fahim: "He's not going anywhere with you." Udoy rides forward with the journal: "I'll go."
-- **The journal** is the MacGuffin: Udoy keeps the old gang's ledger. What's in it, and why does Mizan want it? (Scene 4.)
+- **The journal** is the MacGuffin: Udoy keeps the old gang's ledger.
+- **Scene 4, "The Bait"** (night): Mizan's camp in an abandoned mission. Sumit, Mizan's lawyer, reads the journal: "Twelve years of numbers. Every dollar, every name." Mizan: "It was never about the book." Udoy understands: "It's about Fahim." Unseen, Sumit tears out one page and pockets it. On the dark ridge above, Fahim and Rakib look down at the fire.
+- **Open questions:** what's on the page Sumit took, and whose side is he on? Mizan has set a trap, and Fahim is riding into it.
 
 ---
 
@@ -263,3 +266,55 @@ Sound: galloping hooves out of the canyon; then wind over the grass and horses b
 | @Udoy | "I'll go." | His clone: Voice Isolator, then Voice Changer with **Udoy EN**, then swap the line in CapCut |
 | @Mizan | "Evening, Udoy. You've got something of mine." | Seedance's voice for now (no clone yet) |
 | @Fahim | "He's not going anywhere with you." | Seedance's voice for now (no clone yet) |
+
+
+---
+
+## Scene 4: "The Bait" (30 s)
+
+**References:** the @Udoy, @Mizan, @Sumit, @Fahim, @Rakib Elements (or portrait + `references/split/<Name>_front.jpg` for any without one). Then upload:
+1. `scene2_frames/s2_take1_udoy_lookup_clean.jpg` (Udoy's face and glasses)
+2. a clean frame of Mizan from your scene 3 result (his costume as generated)
+
+Settings: Seedance 2.5, Draft, Reference mode, 30 s, same aspect ratio as before, audio on.
+
+```
+Reference images: Image 1 shows @Udoy's face, glasses and costume. Image 2 shows @Mizan's face and costume. Use them only for faces and costumes, not their locations.
+Cinematic western, 1899 American frontier, night, the same night as before. Eight shots, 30 seconds. The only people seen clearly are @Udoy, @Mizan and @Sumit; @Fahim and @Rakib appear only in shot 8, seen from behind. Any other people are distant silhouettes with no visible faces.
+@Udoy wears his glasses, a dark brown tweed three-piece suit over a cream collarless shirt, and no hat. @Mizan wears a pale grey frock coat, a black waistcoat, a black string tie and a light grey wide-brim hat; he has a long full black beard. @Sumit wears a sharp black three-piece suit, a white wing-collar shirt, a black silk cravat, a gold pocket-watch chain across his waistcoat and a black bowler hat; he is clean, polished and calm. @Fahim wears a weathered long brown duster coat and a black flat-brim hat. @Rakib wears a black wool coat and a wide-brim grey felt hat.
+The journal: a worn brown leather journal with a strap, its pages full of handwritten columns of numbers and names.
+Geography for every shot: Mizan's camp in the courtyard of an abandoned adobe mission in the valley. A bonfire burns in the centre; lanterns hang in the arched doorways. @Udoy sits on a wooden crate on the left of the fire, @Mizan stands on the right of the fire, @Sumit comes out of the arched doorway behind them. A dark ridge rises above the mission.
+
+Shot 1 (0–4s): Extreme wide establishing shot. Night under a sky full of stars. The ruined adobe mission glows in the dark valley, a bonfire in its courtyard, lanterns in the arches, horses tied along the walls, distant silhouettes of men standing around the edges.
+
+Shot 2 (4–8s): Medium shot. @Udoy sits on a wooden crate on the left of the fire, hands resting on his knees, firelight flickering on his glasses. Across the fire on the right, @Mizan stands holding the worn leather journal, turning it over in his hands.
+
+Shot 3 (8–12s): Low tracking shot on a pair of polished black shoes stepping out of the lantern-lit arched doorway onto the dust. The camera rises to reveal @Sumit in his black three-piece suit and bowler hat, gold watch chain catching the firelight. He takes the journal from @Mizan's hand with a small, polite nod.
+
+Shot 4 (12–16s): Close-up of @Sumit, lit by a lantern beside him, turning the pages of the journal slowly, columns of handwritten numbers. A small, knowing smile. He says smoothly, without looking up: "Twelve years of numbers. Every dollar, every name." No one else speaks.
+
+Shot 5 (16–19s): Close-up of @Mizan, eye level, firelight on one side of his face, long black beard. He looks across the fire at @Udoy and says calmly: "It was never about the book." No one else speaks.
+
+Shot 6 (19–23s): Close-up of @Udoy, firelight in his glasses. His face changes as he understands. He says quietly, almost to himself: "It's about Faheem." No one else speaks.
+
+Shot 7 (23–26s): Close-up insert, hands only. @Sumit's hands, with the black suit cuff and gold watch chain, quietly tear one page out of the journal and slip it inside his waistcoat. Nobody else sees.
+
+Shot 8 (26–30s): Extreme wide shot from the dark ridge above the mission. In the foreground, @Fahim on his very dark brown horse and @Rakib on his black-and-white paint horse, seen only from behind as dark silhouettes, sit still and look down at the firelit mission below. Hold.
+
+Style: Roger Deakins night look, the bonfire and lanterns as the only warm sources against deep blue moonlight, faces half in shadow, 35mm film grain, shallow depth of field on close-ups, realistic motion, keep faces exactly as in the references.
+Sound: crackling bonfire, horses shifting, a distant coyote; pages turning; a slow solo harmonica; silence under Udoy's line; a single low twangy guitar note and the wind on the ridge in shot 8.
+```
+
+### Pre-flight notes
+- "Faheem" is Fahim's name spelled the way it sounds, so Udoy's voice gets it right.
+- Sumit is introduced shoes-first and rising (a classic character entrance), so his look lands before his face.
+- Three clear faces in the scene, never more than two in one shot; Fahim and Rakib only as silhouettes from behind.
+- The torn page is hands-only, so the model doesn't have to show who notices: nobody does.
+- Night is intended and stated; light sources are named (fire, lanterns, moon).
+
+### Voices
+| Character | Line | Voice |
+|---|---|---|
+| @Sumit | "Twelve years of numbers. Every dollar, every name." | His clone: Voice Isolator, then Voice Changer with **Sumit EN** |
+| @Udoy | "It's about Fahim." | His clone: Voice Changer with **Udoy EN** |
+| @Mizan | "It was never about the book." | Seedance's voice (no clone yet) |
