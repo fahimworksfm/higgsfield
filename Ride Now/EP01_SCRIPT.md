@@ -1,7 +1,7 @@
 # RIDE NOW, Episode 1: "Ride Now" (about 90 s)
 
 Shooting script: 8 clips, each 10–15 seconds, cut together in DaVinci Resolve.
-Conventions as in `SHOTS.md`: **[SOUL]** = Higgsfield Soul, free, prompt enhancement off, no character, 4:3. **[NB]** = Nano Banana in Gemini, references in the order given, 4:3. **[VIDEO]** = Seedance 2.5, **Draft ON**, Reference mode, audio on, 16:9; start frame = the clip's first still; references = its other stills + the location + the characters seen.
+Conventions as in `SHOTS.md`: **[SOUL]** = Higgsfield Soul, free, prompt enhancement off, no character, 16:9. **[NB]** = Nano Banana in Gemini, references in the order given, 16:9. **[VIDEO]** = Seedance 2.5, **Draft ON**, Reference mode, audio on, 16:9; start frame = the clip's first still; references = its other stills + the location + the characters seen.
 
 Costume lines: **@Fahim**: long brown duster coat, grey tweed waistcoat, cream henley shirt, black flat-brim hat. **@Udoy**: his glasses, dark brown tweed three-piece suit, cream collarless shirt, no hat. **@Rakib**: black wool coat, maroon shirt and waistcoat, dark red bandana, wide-brim grey felt hat.
 
