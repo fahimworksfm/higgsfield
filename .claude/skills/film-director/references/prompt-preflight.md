@@ -61,6 +61,14 @@ Image and video models fill every gap with their own guess. Anything not specifi
 - Build the location in the first clip, then pass a clean frame of it to later clips as the location reference.
 - Always crop app interface (play buttons, progress bars) out of frames before using them as references.
 
+## 8c. Reference kit per film (what to make before shooting)
+Build these once per film, then attach only what each clip shows:
+1. **Character-in-costume Elements** (most important): each character in the film's costume, as front, side and back stills plus a face close-up, one face per image. Make them as stills first (Nano Banana or Higgsfield image), or from the best generated frames, and save them as a separate Element, for example "Fahim (Ride Now)". This stops costume drift.
+2. **Location plates** for any location used in more than one clip: 2–4 empty angles (location-kit.md), or a Location Element for places the story returns to.
+3. **Hero props** that recur or matter to the plot (the journal, the poster): one clean still each, attached only in clips where the prop is seen.
+4. **Animals and vehicles** that recur (the horses): one clear side-view still each, from the best frame, so colours and markings stop changing.
+Per clip, attach at most about 6 references, in this priority: characters seen, location, prop seen, animal seen.
+
 ## 9. Policy words (playbook §6)
 - Scan for anything a model may refuse and swap it before sending.
 
