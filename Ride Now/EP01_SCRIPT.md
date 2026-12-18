@@ -1,5 +1,7 @@
 # RIDE NOW, Episode 1: "Ride Now" (about 1:37)
 
+> **B-roll and transitions:** see `EP01_BROLL_AND_TRANSITIONS.md` for the 12 bridge shots, the scene joins and the revised edit (about 1:52), which replaces the edit plan below.
+
 Shooting script: 10 clips, each 7–15 seconds, including the river ford chase (clips 6–8), cut together in DaVinci Resolve.
 Conventions as in `SHOTS.md`: **[SOUL]** = Higgsfield Soul, free, prompt enhancement off, no character, 16:9. **[NB]** = Nano Banana in Gemini, references in the order given, 16:9. **[VIDEO]** = Seedance 2.5, **Draft ON**, Reference mode, audio on, 16:9; start frame = the clip's first still; references = its other stills + the location + the characters seen.
 

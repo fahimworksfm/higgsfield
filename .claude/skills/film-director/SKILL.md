@@ -70,6 +70,8 @@ For a new character, or a reference sheet or plate with an extra or smaller face
 ### 7. Motion, dialogue, edit
 Follow the playbook's video rules, voice workflow and pipeline. Visual anchors from the location kit should be named in the motion prompt so the model keeps orientation.
 
+**B-roll and transitions pass.** After the story clips are written and before the edit plan, run `references/broll-transitions.md`: design every scene join (match cut, sound bridge, J/L-cut, story cause, insert, eye-lead, plant, time passing), add 2–4 faceless B-roll shots per scene as free Soul stills, and pay for them by trimming dialogue clips. Every edit plan names the technique at each scene change. Example: `Ride Now/EP01_BROLL_AND_TRANSITIONS.md`.
+
 ## Tool routing (user's subscriptions)
 | Job | Tool | Why |
 |---|---|---|
