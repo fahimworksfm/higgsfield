@@ -75,6 +75,7 @@ Follow the playbook's video rules, voice workflow and pipeline. Visual anchors f
 | Stills, storyboards, location plates | Gemini AI Pro → Nano Banana 3; or Higgsfield Nano Banana 3 / Seedream 5.5 (free usage) | Included or free |
 | Stills with no faces or one character: location plates, props, horses, establishing wides, mood frames | **Higgsfield Soul 2.0 / Soul Cinematic** (user has 5,000 free Soul 2.0 generations) | Most cinematic photographic look. Limits: **one image reference per generation**, and style presets can't be combined with a reference. For a recognisable face, use the character's trained **Soul ID** (`custom_reference_id`) |
 | Stills with two or more characters, costume sheets for Elements, fixes and edits | **Nano Banana** (Gemini, unlimited) | Takes many references at once and edits precisely |
+| Combining them | Generate locations in Soul first, then make every face still in Nano Banana **with the Soul plate as a reference** and the line "Match the colour grade, lighting, film grain and atmosphere of [the location image] exactly." In video, use the Nano Banana still as the start frame and add the Soul plate as a reference | Faces from Nano Banana, world from Soul, one consistent look |
 | Video drafts and most shots | Higgsfield Happy Wan 720p / Seedance 2.5 Draft 480p (free usage) | Free within the 5-hour limit |
 | 2–3 silent hero shots | Higgsfield Kling 4.0 / Wan 3.0 / MAGI-2 (50 credits) | Best motion |
 | Dialogue voices (Voice Design, clones, TTS) | **ElevenLabs Starter** | Already paid; playbook §9 settings |
