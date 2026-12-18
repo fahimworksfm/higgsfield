@@ -8,7 +8,7 @@ Rule for every image: one subject, one face (or none), plain and well lit. Check
 
 ## 1. Characters in costume (most important)
 
-For each character make **4 images**: front, side, back, face close-up. Upload their two face references first: the portrait from `The Firm/01_references/` and `references/split/<Name>_front.jpg`. Where listed, also upload a costume frame from the scenes.
+For each character make **4 images**: front, side, back, face close-up. Upload their two face references first: the portrait from `Cast/<Name>/` and `Cast/<Name>/split/<Name>_front.jpg`. Where listed, also upload a costume frame from the scenes.
 
 Then create a new Element for each, named **"<Name> (Ride Now)"**, with the 4 images plus the original portrait. Use these Elements for every Ride Now clip.
 

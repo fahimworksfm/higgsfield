@@ -222,7 +222,7 @@ Sound: pounding hooves and splashing water in shot 1; a sharp echoing two-note w
 
 **Before generating:** scene 2 take 2 should be final, so scene 3 starts where it ends.
 
-**References:** the @Fahim, @Udoy, @Rakib Elements; for Mizan, the @Mizan Element if made, otherwise his portrait (`The Firm/01_references/Mizan_Forward_facing_Portrait.jpg`) + `references/split/Mizan_front.jpg`. Then upload:
+**References:** the @Fahim, @Udoy, @Rakib Elements; for Mizan, the @Mizan Element if made, otherwise his portrait (`Cast/Mizan/Mizan_Forward_facing_Portrait.jpg`) + `Cast/Mizan/split/Mizan_front.jpg`. Then upload:
 1. `scene1_frames/s1_camp_two_shot_clean.jpg`
 2. `scene1_frames/s1_ride_away_clean.jpg`
 3. `scene2_frames/s2_take1_rakib_line1_clean.jpg`
@@ -275,7 +275,7 @@ Sound: galloping hooves out of the canyon; then wind over the grass and horses b
 
 ## Scene 4: "The Bait" (30 s)
 
-**References:** the @Udoy, @Mizan, @Sumit, @Fahim, @Rakib Elements (or portrait + `references/split/<Name>_front.jpg` for any without one). Then upload:
+**References:** the @Udoy, @Mizan, @Sumit, @Fahim, @Rakib Elements (or portrait + `Cast/<Name>/split/<Name>_front.jpg` for any without one). Then upload:
 1. `scene2_frames/s2_take1_udoy_lookup_clean.jpg` (Udoy's face and glasses)
 2. a clean frame of Mizan from your scene 3 result (his costume as generated)
 
@@ -347,7 +347,7 @@ Sound: crackling bonfire, horses shifting, a distant coyote.
 **After clip A:** save one clean frame of the empty-ish courtyard (fire, arches, lanterns) as `scene4_courtyard.jpg` for clips B–C.
 
 ### Clip B: Sumit's entrance (10 s)
-Attach: only @Sumit (Element, or portrait + `references/split/Sumit_front.jpg`); Image 1 = `scene4_courtyard.jpg`.
+Attach: only @Sumit (Element, or portrait + `Cast/Sumit/split/Sumit_front.jpg`); Image 1 = `scene4_courtyard.jpg`.
 ```
 Reference images: @Sumit is the man in his own reference photos. Image 1 is the location: the same mission courtyard, bonfire and lanterns.
 Cinematic western, 1899 American frontier, night. Two shots, 10 seconds. Only @Sumit is seen clearly. Any other person appears only as a hand.
