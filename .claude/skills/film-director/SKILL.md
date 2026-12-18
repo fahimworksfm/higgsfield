@@ -29,6 +29,7 @@ The user's chosen influences are **Martin Scorsese, Satyajit Ray and Quentin Tar
 ## Production method (follow in order)
 
 ### 1. Story
+- **Series format (Ride Now and later shows):** seasons of 8–10 episodes of about 90 seconds, each built from 6–8 Seedance clips of 10–15 s (30 s only for one continuous shot with no dialogue), edited in DaVinci Resolve. Every episode opens cold and ends on a hook. Keep a series bible (characters: want, secret, voice) and write dialogue that reveals character in few words; for each episode deliver a shooting script with clip-by-clip still and video prompts and an edit table.
 - **It does not have to be a complete story.** Pick the format that suits the idea and the budget, and say which it is:
   - **Single scene / clip** (10–30 s, one location, 3–6 shots): a moment from a bigger world, no setup needed.
   - **Trailer or teaser** (20–60 s): fragments, title cards, music-led, no ending revealed; mix of mood shots and one or two lines.
