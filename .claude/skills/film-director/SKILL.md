@@ -60,10 +60,10 @@ Before final stills or any video, write cheap storyboard-frame prompts for the w
 Use the playbook's image template and rules. For each shot list which references to upload and in what order ("Image 1 is @Fahim portrait, image 2 is @Fahim full body, image 3 is the location plate").
 
 **Reference hygiene:** exactly one visible face per reference image. Never upload the original three-angle sheet, which puts three faces in one image. Prefer, at the repo root:
-1. `references/prepared/<Name>_Prepared_Reference.jpg`: one image, front full body with the face blanked, back view, and portrait (Higgsfield's "prepared character reference" layout). One upload per character.
-2. Or the portrait plus `references/single_view/<Name>_Full_Body_Front.jpg` (two uploads).
+1. `Cast/<Name>/prepared/<Name>_Prepared_Reference.jpg`: one image, front full body with the face blanked, back view, and portrait (Higgsfield's "prepared character reference" layout). One upload per character.
+2. Or the portrait plus `Cast/<Name>/single_view/<Name>_Full_Body_Front.jpg` (two uploads).
 
-**@Udoy** (added after the playbook): reference wardrobe is a black two-button suit jacket over a black tee, black trousers, black derby shoes and dark rectangular glasses. Keep the glasses in every shot; they are part of his look. Originals: `The Firm/01_references/Udoy.jpg` and `Uody_full_body.jpg`.
+**@Udoy** (added after the playbook): reference wardrobe is a black two-button suit jacket over a black tee, black trousers, black derby shoes and dark rectangular glasses. Keep the glasses in every shot; they are part of his look. Originals: `Cast/Udoy/Udoy.jpg` and `Uody_full_body.jpg`.
 
 For a new character, or a reference sheet or plate with an extra or smaller face, build the prepared version with `scripts/prep_refs.py` (blanks the face on the full-body view, keeps outfit and hair) or ask the user to blur it.
 
