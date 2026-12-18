@@ -49,3 +49,9 @@ Veo is excluded: the user dislikes its output and it blocks crime themes.
 
 ## Update, 18 Dec 2026: paid plan
 The user upgraded (the CLI reports 714 credits). This unlocks **Cinema Studio** (`cinematic_studio_video_4_0` and earlier versions): camera body, lens and aperture choices, era, genre, colour palette, light presets and pacing; reference mode with up to 30 images; start and end frames; and **video extension** (continue an existing clip forward or backward), which is the best tool for keeping a scene continuous across short clips. Full Seedance 2.5 at 720p/1080p is also unlocked. Re-check prices in the app before quoting them.
+
+## Lessons from the CLI (18 Dec 2026)
+- **Free allowances apply in the web app only.** Jobs run from the CLI are charged credits even for models with free usage (a Soul 2.0 test cost 0.12 credits). When the user wants to use only free allowances, write the prompts and let the user run them in the web app. Never generate from the CLI unless the user accepts the credit cost.
+- **Soul 2.0 with one image reference (CLI)**: its prompt enhancer rewrote the prompt from the reference photo (a studio portrait) and the face didn't match. Nano Banana 3 with the same reference and prompt followed the prompt and kept the face. In the web app, turn prompt enhancement off when using a reference. Use Soul for faceless images; use Nano Banana for people.
+- Project uploads are free: upload with `higgsfield upload create`, then attach with `higgsfield project assets add <project> --type media_input --source <id>`. Removing needs `--confirm <placement-id>`.
+- Ride Now project ID: `348ddb46-f753-45b1-a933-fdd45982e110`; folders: "Reference kit", "Character Refer…" (the user's own character references), "Voices".
