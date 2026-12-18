@@ -9,7 +9,7 @@
 ## The world
 **1899, the American West.** The brothers came to America as young men: ship hands and peddlers from Bengal, part of the real but little-known story of Bengali peddlers and seamen who travelled the United States in the 1880s and 1890s. In 1887 they robbed a railroad payroll. The law was waiting. Someone had sold them out. They split, and nobody talked about it again.
 
-**Language:** English with outsiders, Sylheti-English among themselves, as in your playbook (*bhai*, *amrar*, *ami zaimu*). It marks who is family. Keep the Sylheti to a few words per episode and check the spelling before recording.
+**Language:** English with outsiders; among themselves, Bangla-English mixed, **each in his own dialect**: Mizan speaks **Sylheti** (the only one, the outsider of the old crew), Fahim and Udoy speak **Chittagonian**, Rakib, Sumit and Apurbo speak **Dhaka Bangla**. Fahim and Udoy share a private dialect the others can't follow. Chittagonian lines are written in English and marked for Fahim and Udoy to phrase themselves; all Bangla lines are checked before recording. A few words per line, never whole speeches.
 
 **Rules of the show**
 - **No gun is ever drawn on screen.** Power changes hands through words, silence, and a ledger. (It is also what the video models allow.)
@@ -54,11 +54,11 @@
 
 ### Ep 3: "Sundown"
 - **Cold open:** Mizan on the white horse, hands on the saddle horn, watching them come. He smiles.
-- **MIZAN:** "Evening, Udoy. You still keep your sums?" **UDOY:** "Somebody had to." **MIZAN:** "You've got something of mine."
+- **MIZAN:** "*Kita khobor,* Udoy?" (What news, Udoy?) "You still keep your sums?" **UDOY:** "Somebody had to." **MIZAN:** "You've got something of mine."
 - His men close the canyon mouth behind them.
 - **FAHIM:** "He's not going anywhere with you." **MIZAN:** "Then nobody's going anywhere, Fahim. We'll all just sit here and get old."
 - Udoy looks at Fahim. A decision in a glance.
-- **UDOY:** "*Ami zaimu.*" (I'll go.) **FAHIM:** "Udoy." **UDOY:** "Somebody has to close the book."
+- **UDOY:** "I'll go." `[Chittagonian: Fahim/Udoy to say it]` **FAHIM:** "Udoy." **UDOY:** "Somebody has to close the book."
 - **Hook:** Udoy rides toward the sunset and Mizan. Fahim's hand reaches after him, too late.
 
 ### Ep 4: "The Bait"
@@ -72,8 +72,8 @@
 ### Ep 5: "The Kid"
 - **Cold open:** Apurbo slipping out of the mission at night, past sleeping men, a folded page in his fist.
 - On the ridge, Rakib spins round. Apurbo climbs into the moonlight, out of breath.
-- **RAKIB:** "*Kun kotha koise?*" (Who's been talking?) **APURBO:** "Nobody. I came by myself."
-- Fahim kneels to his height. **FAHIM:** "Little brother." **APURBO:** "You said you'd come back for me." **FAHIM:** "I'm here now." **APURBO:** "*Onek deri korla.*" (You took very long.)
+- **RAKIB:** "*Ke pathaise tore?*" (Dhaka Bangla: Who sent you?) **APURBO:** "Nobody. I came by myself."
+- Fahim kneels to his height. **FAHIM:** "Little brother." **APURBO:** "You said you'd come back for me." **FAHIM:** "I'm here now." **APURBO:** "*Onek deri korla, bhai.*" (Dhaka Bangla: You took very long, brother.)
 - Apurbo hands over the page. Fahim unfolds it in the moonlight: one line underlined twice. *MIZAN — PAID BY RAILROAD.*
 - **APURBO:** "Sumit gave it to me. He says it's time they knew."
 - **Hook:** **FAHIM** (looking down at the fire): "Then we ride in at dawn."
@@ -82,7 +82,7 @@
 - **Cold open:** The torn page lying on a rock, lit by a match.
 - A ruined chapel in the hills, candlelight. Fahim, Rakib and Apurbo. The plan.
 - **RAKIB:** "Three of us. Thirty of them." **FAHIM:** "Thirty of his. Not one of them knows what he did."
-- Rakib and Apurbo, alone by the horses. **RAKIB:** "I should've come back for you." **APURBO:** "You're here now. *He amrar bhai.*" (He's our brother.)
+- Rakib and Apurbo, alone by the horses. **RAKIB:** "I should've come back for you." **APURBO:** "You're here now. *Uni amago bhai.*" (Dhaka Bangla: He's our brother.)
 - **APURBO:** "Where's the money, Fahim? Mizan says you buried it." **FAHIM:** "Mizan says a lot of things."
 - **Hook:** Fahim, alone, opens his coat: a small bundle of old letters tied with string. He looks at them. He doesn't explain.
 
@@ -107,7 +107,7 @@
 ### Ep 9: "The Last Ride"
 - **Cold open:** Morning. Udoy on horseback writes a last line in the ledger and closes it. **UDOY:** "Last entry."
 - The five ride together at a walk. Rakib and Apurbo side by side, Apurbo on a small pony. **RAKIB:** "That's not a horse." **APURBO:** "He's faster than yours." **RAKIB:** "Everything's faster than mine."
-- **SUMIT:** "Where to?" **FAHIM:** "Somewhere they've never heard of us." **UDOY:** "*Amrar sobar lagi.*" (For all of us.)
+- **SUMIT:** "Where to?" **FAHIM:** "Somewhere they've never heard of us." **UDOY:** "For all of us." `[Chittagonian: Fahim/Udoy to say it]`
 - Five riders on the ridge against the morning sky. Title: RIDE NOW.
 - **Post-credits hook (Season 2):** In a frontier town, a gloved hand nails a new poster to a wall: five faces, the railroad's seal, "$25,000". The wind lifts the corner.
 

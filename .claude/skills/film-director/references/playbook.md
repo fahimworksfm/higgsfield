@@ -247,3 +247,5 @@ Full style bible: `references/directors.md` in the film-director skill. Cinemato
 **Prompt pre-flight rule** (added December 17, 2026): anything not specified is invented by the model. A wanted poster came out with a random face and had to be fixed by hand. Every prompt now specifies whose face is on any poster, photo or screen (or says "no portrait"), exact short text, the number of people and animals, @Name in every shot, and prop states. Checklist: `references/prompt-preflight.md`.
 
 **Voice clones** (December 18, 2026): Udoy EN, Udoy BN, Sumit EN, Sumit BN made in ElevenLabs. Still to record: Fahim, Mizan, Rakib, Apurbo. To re-voice an AI-generated line: Voice Isolator, then Voice Changer with the clone, then swap the line in CapCut.
+
+**Cast origins and dialects** (December 18, 2026): Mizan is from Sylhet (speaks Sylheti, the only one); Fahim and Udoy are from Chittagong (Chittagonian); Rakib, Sumit and Apurbo are from Dhaka (Dhaka Bangla). The Sylheti phrases in section 9 are for Mizan only.
