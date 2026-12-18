@@ -54,6 +54,13 @@ Image and video models fill every gap with their own guess. Anything not specifi
 - One camera instruction per shot. Say the shot size and angle.
 - For multi-shot prompts, give timecodes and keep each shot to one action.
 
+## 8b. Clip length and reference load (quality control)
+- **One generation = 1–3 shots, 5–10 seconds,** never long multi-shot scenes. Long prompts drop characters and drift. (Lesson: a 30 s, 8-shot, 5-character scene never showed Sumit; the model invented another man.)
+- **Attach only the references of people clearly seen in that clip.** A character introduced for the first time gets a clip of their own.
+- **Show a new character's face early and clearly.** Feet-first or back-first entrances let the model swap the person.
+- Build the location in the first clip, then pass a clean frame of it to later clips as the location reference.
+- Always crop app interface (play buttons, progress bars) out of frames before using them as references.
+
 ## 9. Policy words (playbook §6)
 - Scan for anything a model may refuse and swap it before sending.
 
