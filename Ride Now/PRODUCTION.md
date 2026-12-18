@@ -11,6 +11,7 @@ House look: Roger Deakins natural daylight; Morricone-style sound (whistle, harm
 |---|---|---|---|
 | @Fahim | Leader, calm | weathered long brown duster coat, grey tweed waistcoat over a cream button-front henley shirt, black flat-brim hat | very dark brown, almost black horse |
 | @Udoy | The gang's bookkeeper; keeps the journal | his glasses, dark brown tweed three-piece suit over a cream collarless shirt with the cuffs turned back, no hat | chestnut brown horse |
+| @Mizan | Former leader of their old gang; wants Udoy's journal (from scene 3) | pale grey frock coat, black waistcoat, black string tie, light grey wide-brim hat | white horse |
 | @Rakib | Old gang brother; scout and enforcer, short fuse, loyal (from scene 2) | black wool sack coat over a faded maroon shirt, brown leather waistcoat, battered grey felt hat, dark red bandana at the neck | black-and-white paint horse |
 
 **Updated from the scene 1 result** (frames in `scene1_frames/`): Udoy has no hat and rides a chestnut brown horse (not grey); Fahim's horse is very dark brown, almost black; Fahim's shirt is a cream button-front henley. Attach `scene1_frames/s1_camp_two_shot.jpg` to every scene as the costume reference.
@@ -26,7 +27,8 @@ House look: Roger Deakins natural daylight; Morricone-style sound (whistle, harm
 ### Story so far
 - **Scene 1, "Ride Now"** (late morning): Fahim rides into Udoy's riverside camp, burns the wanted poster. "They'll be here by sundown." / "Then we ride now." They ride off toward the mountains.
 - **Scene 2, "The Pass"** (afternoon, same day): Galloping through a canyon, Fahim and Udoy are stopped by a whistle. Rakib rides down from the rim: they're riding the wrong way. Behind them, thirty riders crest the ridge. "That's not the law." "No. That's Mizan."
-- **Next:** who is Mizan to them, and why is he hunting them? (Scene 3 introduces @Mizan.)
+- **Scene 3, "Sundown"** (golden hour, same day): They burst out of the canyon into an open valley. Mizan is waiting alone on a white horse; his thirty riders close the canyon behind them. "Evening, Udoy. You've got something of mine." Fahim: "He's not going anywhere with you." Udoy rides forward with the journal: "I'll go."
+- **The journal** is the MacGuffin: Udoy keeps the old gang's ledger. What's in it, and why does Mizan want it? (Scene 4.)
 
 ---
 
@@ -206,3 +208,58 @@ Shot 8 (27–30s): Low-angle close-up of @Rakib on the rim, blue sky behind him.
 Style: Roger Deakins natural daylight, hard afternoon sun with deep shade inside the canyon, warm granite, green pine, deep blue sky, large-format scale on the wide shots, 35mm film grain, shallow depth of field on close-ups, realistic motion, keep faces exactly as in the references.
 Sound: pounding hooves and splashing water in shot 1; a sharp echoing two-note whistle in shot 2; then near silence with only wind and the creek; voices echo slightly off the canyon walls. In shot 6, a low rumble of distant hooves like thunder, a single sustained twangy guitar note and deep low brass swelling. Silence on the last line, then one low drum hit.
 ```
+
+
+---
+
+## Scene 3: "Sundown" (30 s)
+
+**Before generating:** scene 2 take 2 should be final, so scene 3 starts where it ends.
+
+**References:** the @Fahim, @Udoy, @Rakib Elements; for Mizan, the @Mizan Element if made, otherwise his portrait (`The Firm/01_references/Mizan_Forward_facing_Portrait.jpg`) + `references/split/Mizan_front.jpg`. Then upload:
+1. `scene1_frames/s1_camp_two_shot_clean.jpg`
+2. `scene1_frames/s1_ride_away_clean.jpg`
+3. `scene2_frames/s2_take1_rakib_line1_clean.jpg`
+4. `scene2_frames/s2_take1_udoy_lookup_clean.jpg`
+
+Settings: Seedance 2.5, Draft, Reference mode, 30 s, same aspect ratio as scenes 1–2, audio on.
+
+```
+Reference images: Image 1 shows @Fahim and @Udoy's costumes and @Fahim's horse. Image 2 shows @Fahim's and @Udoy's horses. Image 3 shows @Rakib's costume. Image 4 shows @Udoy's face and glasses. Use them only for faces, costumes and horses, not their locations.
+Cinematic western, 1899 American frontier, golden hour, the sun low and about to set, the same day as before. Eight shots, 30 seconds. The only people seen clearly are @Fahim, @Udoy, @Rakib and @Mizan. Horses: a very dark brown, almost black horse for @Fahim, a chestnut brown horse for @Udoy, a black-and-white paint horse for @Rakib, a white horse for @Mizan.
+@Fahim wears a weathered long brown duster coat, a grey tweed waistcoat over a cream button-front henley shirt and a black flat-brim hat. @Udoy wears his glasses, a dark brown tweed three-piece suit over a cream collarless shirt, and no hat; a worn brown leather journal with a strap is tucked inside his coat. @Rakib wears a black wool coat over a maroon shirt and waistcoat, a wide-brim grey felt hat and a dark red bandana. @Mizan wears a pale grey frock coat, a black waistcoat, a black string tie and a light grey wide-brim hat; he has a long full black beard.
+Geography for every shot: the narrow canyon opens into a wide golden valley. @Fahim, @Udoy and @Rakib stop in the middle of the valley, side by side, facing the setting sun. @Mizan waits alone ahead of them, between them and the sun. Behind them, at the canyon mouth, about thirty riders appear only as distant silhouettes with no visible faces.
+
+Shot 1 (0–4s): Aerial shot. @Fahim, @Udoy and @Rakib gallop out of the narrow canyon mouth into a wide golden valley at sunset, long shadows, dust glowing in the low sun.
+
+Shot 2 (4–8s): Medium tracking shot from the side. The three riders pull their horses up hard. They stare ahead. In the middle of the valley, a single rider on a white horse waits, completely still, the setting sun directly behind him, his long shadow stretching toward them.
+
+Shot 3 (8–12s): Low-angle medium shot of @Mizan on his white horse, the sun behind him making a golden rim around his hat and shoulders, his face in soft shadow. He sits calmly, both hands resting on the saddle horn.
+
+Shot 4 (12–15s): Wide shot from behind @Mizan's shoulder. The three riders sit small in the middle of the golden valley. Far behind them, at the canyon mouth, a line of about thirty silhouetted riders rides out and stops, closing the way back. The three are trapped between them.
+
+Shot 5 (15–19s): Close-up of @Mizan, eye level, warm golden light on one side of his face, long black beard. He looks at @Udoy and says calmly, almost kindly: "Evening, Oodoy. You've got something of mine." No one else speaks.
+
+Shot 6 (19–22s): Close-up of @Udoy, wearing his glasses, the sunset reflected in the lenses. He presses one hand flat against the leather journal inside his coat and glances sideways at @Fahim. He says nothing.
+
+Shot 7 (22–26s): Close-up of @Fahim, eye level, the sun on his face, jaw set. He looks straight at @Mizan and says quietly: "He's not going anywhere with you." No one else speaks.
+
+Shot 8 (26–30s): Medium shot from behind @Fahim and @Rakib. @Udoy nudges his chestnut horse forward, past them, slowly riding toward @Mizan and the setting sun, holding up the worn leather journal. Without turning round, @Udoy says quietly: "I'll go." @Fahim reaches out a hand toward him, too late. Hold.
+
+Style: Roger Deakins golden-hour light, the setting sun as the only source, strong backlight and long shadows, warm amber and deep orange, large-format scale on the wides, 35mm film grain, shallow depth of field on close-ups, realistic motion, keep faces exactly as in the references.
+Sound: galloping hooves out of the canyon; then wind over the grass and horses breathing; a distant rumble of thirty horses behind them; a slow whistled melody and harmonica with reverb-drenched twangy guitar under Mizan's line; silence before "I'll go"; one low cello note holding to the end.
+```
+
+### Pre-flight notes
+- "Oodoy" is Udoy's name spelled the way it sounds (OO-doy), so Mizan's voice gets it right. If the model still says it wrong, fix it with Voice Changer.
+- Four named people with horses, costumes and positions; the thirty riders are silhouettes with no faces.
+- The light change to golden hour is intended and stated (the "by sundown" promise from scene 1).
+- The journal is described the same way as in scene 1.
+- One speaker per shot, and the others are told to stay silent.
+
+### Voices
+| Character | Lines | Voice |
+|---|---|---|
+| @Udoy | "I'll go." | His clone: Voice Isolator, then Voice Changer with **Udoy EN**, then swap the line in CapCut |
+| @Mizan | "Evening, Udoy. You've got something of mine." | Seedance's voice for now (no clone yet) |
+| @Fahim | "He's not going anywhere with you." | Seedance's voice for now (no clone yet) |
