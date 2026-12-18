@@ -3,7 +3,7 @@
 - **From:** Mizan (second submission)
 - **Received:** 17 Dec 2026
 - **Notes:**
-- **Status:** in development as the teaser *DOUBLE* (`Double/PRODUCTION.md`), credited "Based on an idea by Mizan"
+- **Status:** in development as the teaser *DOUBLE* (`Projects/Double/PRODUCTION.md`), credited "Based on an idea by Mizan"
 
 ## Submission (as sent)
 
