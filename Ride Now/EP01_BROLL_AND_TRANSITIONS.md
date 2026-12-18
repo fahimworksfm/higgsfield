@@ -131,4 +131,4 @@ Two shots, 3 seconds, no people. Shot 1 (0–1.5s): close on the canyon wall at 
 | 1:49.5 | Title: RIDE NOW | 3 | |
 
 **Running time:** about 1:52 with the title, 1:58 with the history card. That's 15 s over the 1:37 cut. Trimming clips 4, 5, 7 and 8 already paid for part of the B-roll.
-To get back to 1:30, cut in this order: B02, B07, B10, clip 2 shot 1 to 3 s, then clip 3 to 5 s. The joins (B01, B03, B05/B06, B09, B11) are the ones to keep: they carry the story.
+**Decision (18 Dec 2026): keep about 1:52.** Episodes run about 1:50 from now on. If a later cut runs long, trim in this order: B02, B07, B10, clip 2 shot 1 to 3 s, then clip 3 to 5 s. Always keep the joins (B01, B03, B05/B06, B09, B11): they carry the story.

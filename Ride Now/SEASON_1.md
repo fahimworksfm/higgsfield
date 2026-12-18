@@ -1,6 +1,6 @@
 # RIDE NOW: Season 1, "Two Flags"
 
-**Format:** 9 episodes × about 90 seconds, each built from 6–8 Seedance 2.5 clips of 10–15 seconds (30 seconds only for one continuous shot with no dialogue), edited in DaVinci Resolve. **16:9**, 24 fps.
+**Format:** 9 episodes × **about 1:50** (decided 18 Dec 2026), each built from 8–10 Seedance 2.5 story clips of 5–15 seconds plus 10–12 B-roll inserts (see `EP01_BROLL_AND_TRANSITIONS.md`) (30 seconds only for one continuous shot with no dialogue), edited in DaVinci Resolve. **16:9**, 24 fps.
 
 **Logline:** 1899. Two outlaw gangs, born from one crew of Bengali brothers, go to war over a railroad's money, a valley that isn't theirs, and one torn page that proves who sold them out twelve years ago.
 
@@ -66,7 +66,7 @@ Running joke: Rakib picks up Spanish words wrong; Rosa corrects his Bangla. A fe
 ---
 
 ## Episodes
-Each episode: cold open, story beats, **ACTION** set-piece, hook. About 90 seconds.
+Each episode: cold open, story beats, **ACTION** set-piece, hook. About 1:50, with designed scene joins and B-roll.
 
 ### Ep 1: "Ride Now"
 - **Cold open, 1887:** rain, a lantern at a railroad car. A hand in a **pale grey sleeve** (Mizan's) takes an envelope from a **white-gloved hand** (Pierce's). Train whistle. Title.
