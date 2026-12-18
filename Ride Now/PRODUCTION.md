@@ -1,5 +1,7 @@
 # RIDE NOW: a frontier Western in scenes
 
+**Current working files:** `STORY.md` (full 7-scene story), `STORYBOARDS.md` (sketch pages), `SHOTS.md` (every still and clip prompt, scenes 2–7). The sections below are the production history.
+
 Original story in the spirit of a frontier outlaw epic (1899). Nothing taken from any existing game or film.
 Model: Seedance 2.5 Draft (free in trial), Reference mode, 9:16, audio on.
 House look: Roger Deakins natural daylight; Morricone-style sound (whistle, harmonica, twangy guitar).
@@ -11,6 +13,7 @@ House look: Roger Deakins natural daylight; Morricone-style sound (whistle, harm
 |---|---|---|---|
 | @Fahim | Leader, calm | weathered long brown duster coat, grey tweed waistcoat over a cream button-front henley shirt, black flat-brim hat | very dark brown, almost black horse |
 | @Udoy | The gang's bookkeeper; keeps the journal | his glasses, dark brown tweed three-piece suit over a cream collarless shirt with the cuffs turned back, no hat | chestnut brown horse |
+| @Apurbo | The little brother left behind with Mizan, now grown (from scene 5) | faded blue work shirt, brown braces, patched brown trousers, worn flat cap, small grey scarf | small dun pony |
 | @Sumit | Mizan's lawyer and fixer; smooth, polished, loyalty unknown (from scene 4) | black three-piece suit, white wing-collar shirt, black silk cravat, gold pocket-watch chain, black bowler hat | none (on foot) |
 | @Mizan | Former leader of their old gang; wants Udoy's journal (from scene 3) | pale grey frock coat, black waistcoat, black string tie, light grey wide-brim hat | white horse |
 | @Rakib | Old gang brother; scout and enforcer, short fuse, loyal (from scene 2) | black wool sack coat over a faded maroon shirt, brown leather waistcoat, battered grey felt hat, dark red bandana at the neck | black-and-white paint horse |
