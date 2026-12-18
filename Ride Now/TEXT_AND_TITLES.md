@@ -48,15 +48,15 @@ Freeze frame for name cards: hold the character's frame for the card's duration,
 The season covers three days. Stamp the first shot of each new scene.
 | Episode | Stamps |
 |---|---|
-| 1 | Cold open: **1887** (centre, large), then **TWELVE YEARS LATER**. Camp: *DAY ONE — 11:40 A.M.* Canyon: *DAY ONE — 2:15 P.M.* |
+| 1 | Cold open: **1887** (centre, large), then **TWELVE YEARS LATER**. Camp: *DAY ONE — 11:40 A.M.* River ford: *DAY ONE — 12:30 P.M.* Canyon: *DAY ONE — 2:15 P.M.* |
 | 2 | *DAY ONE — 2:16 P.M.* Valley exit: *DAY ONE — 6:48 P.M.* |
 | 3 | *DAY ONE — SUNDOWN* |
 | 4 | *DAY ONE — 11:05 P.M.* |
 | 5 | *DAY TWO — 1:30 A.M.* |
-| 6 | Rosa's ranch: *DAY TWO — 3:10 A.M.* Joseph arrives: *DAY TWO — 4:40 A.M.* |
+| 6 | Rosa's ranch: *DAY TWO — 3:10 A.M.* Joseph arrives: *DAY TWO — 4:40 A.M.* Stampede: *DAY TWO — 5:15 A.M.* |
 | 7 | *DAY TWO — DAWN* |
 | 8 | *DAY TWO — NOON* |
-| 9 | *DAY THREE — MORNING* |
+| 9 | Train: *DAY THREE — NOON*. After: *DAY THREE — AFTERNOON* |
 
 ---
 
@@ -84,7 +84,7 @@ Three quick flashes (1.5 s each) ending on the last episode's hook line, with th
 | 6 | Apurbo on the ridge · "Little brother" · the page | Fahim: "Then we need Rosa." |
 | 7 | Rosa on the porch · Elijah · Joseph | Joseph: "Then prove it by morning." |
 | 8 | The page held up · Cutter turning · men leaving | Mizan galloping out with the ledger |
-| 9 | The empty strongbox · "It was never ours." · Agnes | Agnes: "Pierce just put twenty-five thousand on the rest of you." |
+| 9 | The empty strongbox · the fight in the church · Agnes | Agnes: "And his payroll train comes through tomorrow." |
 
 ---
 
