@@ -318,3 +318,64 @@ Sound: crackling bonfire, horses shifting, a distant coyote; pages turning; a sl
 | @Sumit | "Twelve years of numbers. Every dollar, every name." | His clone: Voice Isolator, then Voice Changer with **Sumit EN** |
 | @Udoy | "It's about Fahim." | His clone: Voice Changer with **Udoy EN** |
 | @Mizan | "It was never about the book." | Seedance's voice (no clone yet) |
+
+---
+
+## Scene 4, version 2: four short clips
+
+**Take 1 problems:** Sumit never appeared; the model invented another man. Causes: five characters' references in one 30-second generation, Sumit introduced feet-first with his face coming late, and eight shots in one prompt.
+
+**New rule (all scenes from now on):** one clip = 1–3 shots, 5–10 seconds, and only the references of the people clearly seen in it. Build the location in clip A, then pass a frame from clip A to the later clips as the location reference.
+
+Settings for every clip: Seedance 2.5, Draft, Reference mode, audio on, same aspect ratio as before.
+
+### Clip A: the camp, Udoy and Mizan (8 s)
+Attach: @Udoy, @Mizan (Elements or portrait + front image); Image 1 = `scene2_frames/s2_take1_udoy_lookup_clean.jpg`; Image 2 = a clean frame of Mizan from scene 3.
+```
+Reference images: Image 1 shows @Udoy's face, glasses and costume. Image 2 shows @Mizan's face and costume. Use them only for faces and costumes.
+Cinematic western, 1899 American frontier, night. Two shots, 8 seconds. Only @Udoy and @Mizan are seen clearly; any other people are distant silhouettes with no faces.
+@Udoy wears his glasses, a dark brown tweed three-piece suit over a cream collarless shirt, and no hat. @Mizan wears a pale grey frock coat, a black waistcoat, a black string tie and a light grey wide-brim hat; he has a long full black beard.
+Location: the courtyard of an abandoned adobe mission at night, a bonfire in the centre, lanterns hanging in arched doorways, horses tied along the walls, stars above. @Udoy sits on a wooden crate on the left of the fire; @Mizan stands on the right of the fire.
+Shot 1 (0–4s): Extreme wide establishing shot of the ruined adobe mission glowing in a dark valley under a sky full of stars, the bonfire in its courtyard, lanterns in the arches.
+Shot 2 (4–8s): Medium shot across the bonfire. @Udoy sits on the crate on the left, hands on his knees, firelight on his glasses. @Mizan stands on the right holding a worn brown leather journal with a strap, turning it over in his hands. Neither speaks.
+Style: Roger Deakins night look, bonfire and lanterns as the only warm light against deep blue moonlight, 35mm film grain, realistic motion, keep faces exactly as in the references.
+Sound: crackling bonfire, horses shifting, a distant coyote.
+```
+**After clip A:** save one clean frame of the empty-ish courtyard (fire, arches, lanterns) as `scene4_courtyard.jpg` for clips B–C.
+
+### Clip B: Sumit's entrance (10 s)
+Attach: only @Sumit (Element, or portrait + `references/split/Sumit_front.jpg`); Image 1 = `scene4_courtyard.jpg`.
+```
+Reference images: @Sumit is the man in his own reference photos. Image 1 is the location: the same mission courtyard, bonfire and lanterns.
+Cinematic western, 1899 American frontier, night. Two shots, 10 seconds. Only @Sumit is seen clearly. Any other person appears only as a hand.
+@Sumit wears a sharp black three-piece suit, a white wing-collar shirt, a black silk cravat, a gold pocket-watch chain across his waistcoat and a black bowler hat. He is clean, polished and calm. His face is clearly visible in both shots.
+Shot 1 (0–5s): Medium shot, eye level. @Sumit steps out of a lantern-lit arched doorway into the courtyard of Image 1, his face lit warm by the lantern, the bonfire glowing behind. A hand in a pale grey coat sleeve holds out a worn brown leather journal with a strap; @Sumit takes it with a small, polite nod.
+Shot 2 (5–10s): Close-up of @Sumit, lit by the lantern beside him, slowly turning the pages of the journal, columns of handwritten numbers. A small, knowing smile. He says smoothly, without looking up: "Twelve years of numbers. Every dollar, every name."
+Style: Roger Deakins night look, warm lantern light on his face, deep blue shadows, 35mm film grain, shallow depth of field, realistic motion, keep his face exactly as in his reference photos.
+Sound: crackling fire, pages turning, a slow harmonica.
+```
+
+### Clip C: Mizan and Udoy (8 s)
+Attach: @Mizan, @Udoy; Image 1 = Mizan frame from scene 3; Image 2 = `s2_take1_udoy_lookup_clean.jpg`; Image 3 = `scene4_courtyard.jpg`.
+```
+Reference images: Image 1 shows @Mizan's face and costume. Image 2 shows @Udoy's face, glasses and costume. Image 3 is the location. Use Images 1 and 2 only for faces and costumes.
+Cinematic western, 1899 American frontier, night, the mission courtyard of Image 3. Two shots, 8 seconds. Only @Mizan and @Udoy are seen.
+@Mizan wears a pale grey frock coat, a black waistcoat, a black string tie and a light grey wide-brim hat; he has a long full black beard. @Udoy wears his glasses, a dark brown tweed three-piece suit over a cream collarless shirt, and no hat.
+Shot 1 (0–4s): Close-up of @Mizan, eye level, firelight on one side of his face. He looks across the fire to his right at @Udoy and says calmly: "It was never about the book." @Udoy does not speak.
+Shot 2 (4–8s): Close-up of @Udoy, firelight in his glasses, looking across the fire to his left at @Mizan. His face changes as he understands. He says quietly, almost to himself: "It's about Faheem." @Mizan does not speak.
+Style: Roger Deakins night look, bonfire as the only warm light, deep blue shadows, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references.
+Sound: crackling fire, then near silence under Udoy's line.
+```
+
+### Clip D: the torn page and the ridge (8 s)
+Attach: Image 1 = a frame of Sumit from clip B (for the suit cuff and watch chain); Image 2 = `scene1_frames/s1_ride_away_clean.jpg` (the horses).
+```
+Reference images: Image 1 shows @Sumit's black suit, cuff and gold watch chain; use it only for his clothes and hands. Image 2 shows the two horses from behind.
+Cinematic western, 1899 American frontier, night. Two shots, 8 seconds. No faces are shown in this clip.
+Shot 1 (0–4s): Close-up insert, hands only, lantern light. Hands in a black suit cuff, a gold watch chain visible on the waistcoat, quietly tear one page out of a worn brown leather journal and slip it inside the waistcoat.
+Shot 2 (4–8s): Extreme wide shot from a dark ridge high above a valley. Far below, a ruined adobe mission glows with a bonfire and lanterns. In the foreground, two riders on horseback, seen only from behind as dark silhouettes against the deep blue night sky: on the left a very dark brown horse, on the right a black-and-white paint horse. They sit still and look down at the fire. Hold.
+Style: Roger Deakins night look, moonlight and distant firelight, 35mm film grain, realistic motion.
+Sound: a page tearing softly; then wind on the ridge and a single low twangy guitar note.
+```
+
+### Assembly: A → B → C → D (about 34 s). Swap Sumit's and Udoy's lines for their real voices with Voice Changer.
