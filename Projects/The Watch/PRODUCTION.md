@@ -34,7 +34,7 @@ Balance: 3 wides, 3 mediums, 2 close-ups, 3 inserts. First test shot: **S07**.
 | @Apurbo | Younger brother; ashamed, protective | Beige shirt (reference) under a dark padded jacket wet with rain; sleeve pulled over the wrist |
 | Pawnbroker | Extra | Hands only: older man's hands, gold ring, grey cardigan cuff |
 
-References: `references/prepared/Fahim_Prepared_Reference.jpg`, `references/prepared/Apurbo_Prepared_Reference.jpg`.
+References: `Cast/Fahim/prepared/Fahim_Prepared_Reference.jpg`, `Cast/Apurbo/prepared/Apurbo_Prepared_Reference.jpg`.
 
 ## 3. Props (describe identically every time)
 
