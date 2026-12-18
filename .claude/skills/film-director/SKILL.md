@@ -87,6 +87,8 @@ Follow the playbook's video rules, voice workflow and pipeline. Visual anchors f
 
 Never spend Higgsfield credits on audio (its ElevenLabs, music and Seed Audio models cost credits) and never use ElevenLabs video on Starter (watermarked, 720p, ~211 s/month). For every dialogue shot, give the exact ElevenLabs line, voice, stability and file name (`S06_apurbo.mp3`), and record voices **before** animating so line lengths set clip durations.
 
+**On-screen text (Ride Now):** never generate text into frames except story props. Every episode uses the five devices in `Ride Now/TEXT_AND_TITLES.md`: ledger name cards, the day and time tracker, subtitles with dialect tags, a 5-second "previously", and the history card (Ep 1 and Ep 9). Include a text table in every episode's edit plan.
+
 ## Dialects (cast origins, set by the user 18 Dec 2026)
 | Character | From | Speaks |
 |---|---|---|

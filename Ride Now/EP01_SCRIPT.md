@@ -121,3 +121,17 @@ One shot, 10 seconds. Low-angle close-up of @Rakib on the canyon rim on his blac
 **Voices:** Udoy's three lines → **Udoy EN** via Voice Changer. Fahim and Rakib keep Seedance's voices until their clones exist.
 **Music:** one Morricone-style cue from Suno (whistle, harmonica, twangy guitar) entering at clip 6 and cutting dead on the whistle in clip 7.
 **Grade:** one grade across the episode; warm daylight, deep shadows, light film grain.
+
+## Text and titles (see `TEXT_AND_TITLES.md` for fonts and style)
+| Time | Text |
+|---|---|
+| Before 0:00 | History card, 6 s (the episode starts after it) |
+| Clip 1 | **1887** centre; then **TWELVE YEARS LATER** on black |
+| Clip 2, first frame | Tracker: *DAY ONE — 11:40 A.M.* |
+| Clip 2, Udoy looks up | Freeze + ledger card: *UDOY — Chittagong — Keeper of this book.* |
+| Clip 3, Fahim dismounts | Freeze + ledger card: *FAHIM — Chittagong — Share: one sixth. Kept: nothing.* |
+| Clips 4–5 | Subtitles only for hard-to-hear English; *bhai* needs none |
+| Clip 6, canyon shot | Tracker: *DAY ONE — 2:15 P.M.* |
+| Clip 8, after Rakib's line | Freeze + ledger card: *RAKIB — Dhaka — Owes: nothing. Owed: twelve years.* |
+| After the drum hit | **RIDE NOW** + *Episode 1: "Ride Now"*; then the end card |
+Allow about 10 seconds for cards: trim the camp and ride clips slightly to keep the episode near 1:35.
