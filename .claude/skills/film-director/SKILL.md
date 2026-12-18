@@ -52,6 +52,7 @@ Produce a cast sheet for the film: role per character (use heights and energy fr
 For every location, follow `references/location-kit.md`: 2–3 visual anchors, four empty wide plates (front, back, left, right) from the same camera height, and reverse-angle plates. These become the background references for every shot in that location.
 
 ### 5. Storyboard pass
+The user has unlimited Nano Banana in Gemini, so storyboard every scene as **one still per shot** before any video: check faces, costumes, props, eyelines and light on the stills, then use each clip's first still as its **start frame** and the next still as a reference image. Write screen direction ("looks toward the left of the frame") into every storyboard prompt.
 Before final stills or any video, write cheap storyboard-frame prompts for the whole film (simple, fast, same framing as the final shot). The user generates them in Nano Banana and reviews the full sequence for flow, eyelines, 180° rule and shot balance. Fix the plan here; it is the cheapest place to change anything.
 
 ### 6. Final stills
