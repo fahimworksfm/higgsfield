@@ -1,6 +1,6 @@
-# RIDE NOW, Episode 1: "Ride Now" (about 90 s)
+# RIDE NOW, Episode 1: "Ride Now" (about 1:37)
 
-Shooting script: 8 clips, each 10–15 seconds, cut together in DaVinci Resolve.
+Shooting script: 10 clips, each 7–15 seconds, including the river ford chase (clips 6–8), cut together in DaVinci Resolve.
 Conventions as in `SHOTS.md`: **[SOUL]** = Higgsfield Soul, free, prompt enhancement off, no character, 16:9. **[NB]** = Nano Banana in Gemini, references in the order given, 16:9. **[VIDEO]** = Seedance 2.5, **Draft ON**, Reference mode, audio on, 16:9; start frame = the clip's first still; references = its other stills + the location + the characters seen.
 
 Costume lines: **@Fahim**: long brown duster coat, grey tweed waistcoat, cream henley shirt, black flat-brim hat. **@Udoy**: his glasses, dark brown tweed three-piece suit, cream collarless shirt, no hat. **@Rakib**: black wool coat, maroon shirt and waistcoat, dark red bandana, wide-brim grey felt hat.
@@ -78,29 +78,57 @@ Stills: reuse `E1-07` and `E1-06`.
 Three shots, 15 seconds, shot and reverse shot, late morning. Shot 1 (0–4s): close-up of @Fahim, looking down toward the left of the frame; he says: "They'll be here by sundown." @Udoy does not speak. Shot 2 (4–10s): close-up of @Udoy, looking up toward the right of the frame, quietly: "Twelve years, bhai. Twelve years nobody came." @Fahim does not speak. Shot 3 (10–15s): close-up of @Fahim, a beat of silence, then: "Twelve years is a long time to be lucky." @Udoy does not speak. Sound: the river; a single low cello note under the last line.
 ```
 
-## CLIP 6: The ride (15 s)
-`E1-08` [SOUL]
+## CLIP 6: Spotted (10 s)
+`E1-08`: already in the kit (Fahim and Udoy riding away from the camp).
+`E1-09` [SOUL]
 ```
-Wide shot from behind, late morning. Two riders ride side by side across a wide sunlit valley toward snow-capped mountains, dust trailing: on the left a very dark brown horse with a rider in a long duster coat and black flat-brim hat, on the right a chestnut brown horse with a hatless rider in a tweed suit. A small camp with a smoking fire is left behind in the foreground. No faces visible. 1899 American frontier, cinematic natural light, 35mm film grain, photorealistic.
+Medium-wide shot on a grassy ridge above a sunlit mountain valley, late morning, 1899 American frontier. Two riders sit still on horseback at the edge of the ridge, seen from the side and slightly behind, faces not clearly visible: on the left a man in a wide black sombrero with silver trim on a dark bay horse, on the right a younger man in a straw sombrero on a chestnut horse with white socks, pointing down into the valley. Far below, two small riders cross the valley floor. Cinematic natural light, 35mm film grain, photorealistic, 16:9. No text.
 ```
-`E1-09` [SOUL]: use your Ep 2 / scene 2 aerial still `S2-01` (two riders galloping down the canyon).
-[VIDEO] start `E1-08`, refs `E1-09`, `L2_canyon`, 15 s
+[VIDEO] start `E1-08`, refs `E1-09`, 10 s
 ```
-Two shots, 15 seconds, no faces. Shot 1 (0–8s): wide from behind; two riders, one on a very dark brown horse and one on a chestnut brown horse, ride away across the sunlit valley toward the mountains, the camp smoke behind them. Shot 2 (8–15s): aerial tracking shot from behind and above; the same two riders gallop along a shallow creek down a long, deep granite canyon that opens into a valley far ahead, water splashing. Sound: a whistled melody with reverb-drenched twangy guitar and harmonica building, hooves, splashing water.
-```
-
-## CLIP 7: The whistle (10 s)
-Stills: `S2-02` (Fahim and Udoy stop in the creek) and `S2-03` (rider on the rim), from `SHOTS.md`.
-[VIDEO] start `S2-02`, refs `S2-03`, `L2_canyon`, @Fahim, @Udoy, 10 s
-```
-Two shots, 10 seconds, bright afternoon. Shot 1 (0–5s): medium two-shot in the creek; the music cuts out; a sharp two-note whistle echoes off the canyon walls; @Fahim and @Udoy rein their horses to a stop and both look up at the top of the left canyon wall; @Udoy shades his eyes. Shot 2 (5–10s): low angle straight up the left wall; high on the rim, a single rider on a black-and-white paint horse sits still, a silhouette against the sky. No dialogue. Sound: the echo of the whistle, then only wind and water.
+Two shots, 10 seconds, late morning. Shot 1 (0–5s): wide from behind; @Fahim on a very dark, almost black horse and @Udoy on a red-brown horse ride away from the camp across the sunlit valley. Shot 2 (5–10s): on a ridge above, two riders in sombreros sit still; the younger one points down at them; the older one spurs his horse forward. No dialogue. Sound: hooves, wind, then a sharp whistle between the two scouts.
 ```
 
-## CLIP 8: The hook (10 s)
-Still: `S2-04` (Rakib on the rim, looking down).
-[VIDEO] start `S2-04`, refs `L2_canyon`, @Rakib, 10 s
+## CLIP 7: The ford and the lasso (10 s) — ACTION
+`E1-10` [NB]: Fahim (Ride Now) portrait, Udoy (Ride Now) portrait, `kit/H_fahim`, `kit/H_udoy`
 ```
-One shot, 10 seconds. Low-angle close-up of @Rakib on the canyon rim on his black-and-white paint horse, blue sky and pine tops behind his head, slow push-in. He looks down at the riders far below, lets the silence sit, then calls down in a rough, low voice: "You're riding the wrong way, brother." He holds the look. No one else speaks. Sound: wind across the rim, silence after the line, then one low drum hit.
+Image 1 is @Fahim and Image 2 is @Udoy; keep both faces exactly as in Images 1 and 2, and keep @Udoy's glasses. Images 3 and 4 are their horses. Dynamic action shot, low angle at water level: @Fahim on the very dark, almost black horse of Image 3 and @Udoy on the red-brown horse of Image 4 gallop side by side into a wide shallow river ford, water exploding up around the horses' legs, both riders leaning forward. @Fahim wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat. @Udoy wears his glasses, a dark brown tweed three-piece suit and a cream collarless shirt, and no hat. Bright midday sun on the spray, pine forest and mountains behind. Only these two people. 1899 American frontier, cinematic, Roger Deakins natural light, 35mm film grain, photorealistic, 16:9. No text, no captions, no borders.
+```
+`E1-11` [NB]: Fahim (Ride Now) portrait, Mateo Ortega portrait, Luis Ortega portrait, `kit/H_fahim`
+```
+Image 1 is @Fahim, Image 2 is @Mateo Ortega, Image 3 is @Luis Ortega; keep all faces exactly as in the images. Image 4 is @Fahim's horse. Action shot in the middle of a wide shallow river at midday: @Fahim on the very dark, almost black horse of Image 4 twists in the saddle and throws a rope lasso back over his shoulder, the loop flying through the air toward @Luis Ortega, who gallops behind him through the spray; @Mateo Ortega follows further back. @Fahim wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat. @Luis Ortega wears a tan shirt, a brown waistcoat, a red bandana and a straw sombrero, on a chestnut horse with white socks. @Mateo Ortega wears a short black charro jacket with silver buttons, a red sash and a wide black sombrero with silver trim, on a dark bay horse. Water spraying, motion in the horses. No weapons. 1899 American frontier, cinematic, Roger Deakins natural light, 35mm film grain, photorealistic, 16:9. No text, no captions, no borders.
+```
+[VIDEO] start `E1-10`, refs `E1-11`, `kit/H_fahim`, `kit/H_udoy`, @Fahim, @Udoy, @Luis Ortega, @Mateo Ortega, 10 s
+```
+Two shots, 10 seconds, bright midday. Shot 1 (0–4s): low angle at water level; @Fahim and @Udoy gallop side by side into a wide shallow river ford, water exploding around the horses' legs. Shot 2 (4–10s): mid-river; @Fahim twists in the saddle and swings a rope lasso, then throws it back over his shoulder; the loop flies toward @Luis Ortega galloping behind through the spray, with @Mateo Ortega further back. One action per shot, realistic horse motion. No dialogue. Sound: pounding hooves in water, spray, the rope whistling through the air.
+```
+
+## CLIP 8: "I said ride" (10 s) — ACTION
+`E1-12` [NB]: Luis Ortega portrait
+```
+Image 1 is @Luis Ortega; keep his face exactly as in Image 1. Action shot in a wide shallow river at midday: a rope loop tight around @Luis Ortega's shoulders yanks him backward out of the saddle; he falls toward the water with a huge splash, his straw sombrero flying off, his chestnut horse with white socks running on without him. @Luis Ortega wears a tan shirt, a brown waistcoat, a red bandana and a straw sombrero, on a chestnut horse with white socks. Only one person clearly visible. No weapons, no injury. 1899 American frontier, cinematic, Roger Deakins natural light, 35mm film grain, photorealistic, 16:9. No text, no captions, no borders.
+```
+`E1-13` [NB]: Fahim (Ride Now) portrait, Udoy (Ride Now) portrait, `kit/H_fahim`, `kit/H_udoy`, `kit/L2_canyon`
+```
+Image 1 is @Fahim and Image 2 is @Udoy; keep both faces exactly as in Images 1 and 2. Images 3 and 4 are their horses. Image 5 is the canyon ahead. Tracking shot from the side at full gallop: @Fahim on the very dark horse of Image 3 and @Udoy on the red-brown horse of Image 4 race side by side toward the mouth of the granite canyon of Image 5, soaked from the river. @Udoy's glasses sit crooked on his nose and he looks across at @Fahim, exasperated; @Fahim looks straight ahead, the faintest smile. @Fahim wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat. @Udoy wears his glasses, a dark brown tweed three-piece suit and a cream collarless shirt, and no hat. Only these two people. 1899 American frontier, cinematic, Roger Deakins natural light, 35mm film grain, photorealistic, 16:9. No text, no captions, no borders.
+```
+[VIDEO] start `E1-12`, refs `E1-13`, `kit/L2_canyon`, @Luis Ortega, @Fahim, @Udoy, 10 s
+```
+Two shots, 10 seconds, midday. Shot 1 (0–4s): the rope pulls @Luis Ortega backward out of the saddle into the river with a huge splash; his straw sombrero flies off. Shot 2 (4–10s): tracking from the side at full gallop, @Fahim and @Udoy race toward the canyon mouth, soaked; @Udoy, his glasses crooked, shouts across: "You could have warned me about the river." @Fahim, eyes ahead, answers flatly: "I did. I said ride." One speaker at a time. Sound: a huge splash, then hooves, and a whistled melody with twangy guitar kicking in.
+```
+
+## CLIP 9: The canyon and the whistle (10 s)
+Stills: `S2-01` (canyon, from the start-frame set), `S2-02` (the whistle).
+[VIDEO] start `S2-01`, refs `S2-02`, `kit/L2_canyon`, @Fahim, @Udoy, 10 s
+```
+Two shots, 10 seconds, bright afternoon. Shot 1 (0–5s): high wide shot from behind; @Fahim on his very dark horse and @Udoy on his red-brown horse gallop side by side along the shallow creek down the long granite canyon, water splashing. Shot 2 (5–10s): medium two-shot at creek level; the music cuts out; a sharp two-note whistle echoes; they rein to a stop in the creek and both look up at the top of the left canyon wall; @Udoy shades his eyes. No dialogue. Sound: hooves, the music, then the whistle and silence.
+```
+
+## CLIP 10: The rim and the hook (10 s)
+Stills: `kit/S2-03` (rider on the rim), `S2-04` (Rakib close-up).
+[VIDEO] start `kit/S2-03`, refs `S2-04`, `kit/H_rakib`, @Rakib, 10 s
+```
+Two shots, 10 seconds. Shot 1 (0–4s): low angle straight up the sheer granite wall; high on the rim, @Rakib sits still on his black-and-white paint horse, small against the sky. Shot 2 (4–10s): low-angle close-up of @Rakib on the rim, the camera far below, blue sky behind; he looks down, lets the silence sit, then calls down in a rough, low voice: "You're riding the wrong way, brother." No one else speaks. Sound: wind across the rim, silence after the line, then one low drum hit.
 ```
 **Edit:** cut to black on the drum hit. Title card: RIDE NOW.
 
@@ -109,15 +137,34 @@ One shot, 10 seconds. Low-angle close-up of @Rakib on the canyon rim on his blac
 ## Edit plan (DaVinci Resolve)
 | # | Clip | Use | Running time |
 |---|---|---|---|
-| 1 | Cold open | 8 s + 1887 cards 3 s | 0:00–0:11 |
-| 2 | The camp | 12 s | 0:11–0:23 |
-| 3 | The poster | 9 s | 0:23–0:32 |
-| 4 | "A poor likeness" | 14 s | 0:32–0:46 |
-| 5 | "A long time to be lucky" | 14 s | 0:46–1:00 |
-| 6 | The ride | 13 s | 1:00–1:13 |
-| 7 | The whistle | 9 s | 1:13–1:22 |
-| 8 | The hook | 8 s + title | 1:22–1:32 |
+| — | History card | 6 s | before 0:00 |
+| 1 | Cold open | 7 s + 1887 cards 3 s | 0:00–0:10 |
+| 2 | The camp | 9 s | 0:10–0:19 |
+| 3 | The poster | 7 s | 0:19–0:26 |
+| 4 | "A poor likeness" | 12 s | 0:26–0:38 |
+| 5 | "A long time to be lucky" | 12 s | 0:38–0:50 |
+| 6 | Spotted | 8 s | 0:50–0:58 |
+| 7 | The ford and the lasso (action) | 10 s | 0:58–1:08 |
+| 8 | "I said ride" (action) | 9 s | 1:08–1:17 |
+| 9 | Canyon and whistle | 8 s | 1:17–1:25 |
+| 10 | The rim and the hook | 9 s + title 3 s | 1:25–1:37 |
 
-**Voices:** Udoy's three lines → **Udoy EN** via Voice Changer. Fahim and Rakib keep Seedance's voices until their clones exist.
-**Music:** one Morricone-style cue from Suno (whistle, harmonica, twangy guitar) entering at clip 6 and cutting dead on the whistle in clip 7.
+About **1:37** plus the 6-second history card. To get closer to 1:30, trim the camp and poster clips first; keep the action and the dialogue.
+**Voices:** Udoy's lines → **Udoy EN** via Voice Changer (including "You could have warned me about the river"). Fahim and Rakib keep Seedance's voices until their clones exist.
+**Music:** one Morricone-style cue (whistle, harmonica, twangy guitar) entering at clip 8 as they race for the canyon and cutting dead on the whistle in clip 9.
+**Action edit:** cut on movement (the lasso throw to the splash), keep shots short, let the sound do the impact.
 **Grade:** one grade across the episode; warm daylight, deep shadows, light film grain.
+
+## Text and titles (see `TEXT_AND_TITLES.md` for fonts and style)
+| Time | Text |
+|---|---|
+| Before 0:00 | History card, 6 s |
+| Clip 1 | **1887** centre; then **TWELVE YEARS LATER** on black |
+| Clip 2, first frame | Tracker: *DAY ONE — 11:40 A.M.* |
+| Clip 2, Udoy looks up | Freeze + ledger card: *UDOY — Chittagong — Keeper of this book.* |
+| Clip 3, Fahim dismounts | Freeze + ledger card: *FAHIM — Chittagong — Share: one sixth. Kept: nothing.* |
+| Clip 6, the scouts | Typed card: *MATEO & LUIS ORTEGA — Hired riders* |
+| Clip 7, first frame | Tracker: *DAY ONE — 12:30 P.M.* |
+| Clip 9, first frame | Tracker: *DAY ONE — 2:15 P.M.* |
+| Clip 10, after Rakib's line | Freeze + ledger card: *RAKIB — Dhaka — Owes: nothing. Owed: twelve years.* |
+| After the drum hit | **RIDE NOW** + *Episode 1: "Ride Now"*; then the end card |

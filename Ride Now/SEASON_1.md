@@ -1,119 +1,149 @@
-# RIDE NOW: Season 1
+# RIDE NOW: Season 1, "Two Flags"
 
-**Format:** 9 episodes × about 90 seconds. Each episode is built from 6–8 Seedance 2.5 clips of 10–15 seconds (30 seconds only for a single continuous shot with no dialogue), edited in DaVinci Resolve. Aspect 16:9 (matching the footage so far), 24 fps.
+**Format:** 9 episodes × about 90 seconds, each built from 6–8 Seedance 2.5 clips of 10–15 seconds (30 seconds only for one continuous shot with no dialogue), edited in DaVinci Resolve. **16:9**, 24 fps.
 
-**Logline:** Twelve years after a railroad robbery went wrong, six Bengali brothers-in-arms scattered across the American frontier are pulled back together when their old leader comes hunting for the money — and the truth about who sold them out is written on one torn page of a ledger.
+**Logline:** 1899. Two outlaw gangs, born from one crew of Bengali brothers, go to war over a railroad's money, a valley that isn't theirs, and one torn page that proves who sold them out twelve years ago.
 
 ---
 
 ## The world
-**1899, the American West.** The brothers came to America as young men: ship hands and peddlers from Bengal, part of the real but little-known story of Bengali peddlers and seamen who travelled the United States in the 1880s and 1890s. In 1887 they robbed a railroad payroll. The law was waiting. Someone had sold them out. They split, and nobody talked about it again.
+**1899, the American West.** The brothers came to America as young men: ship hands and peddlers from Bengal, part of the real but little-known story of the Bengali peddlers and seamen who travelled the US in the 1880s and 1890s and married into Black, Creole and Mexican communities. In 1887 their crew robbed a railroad payroll. The law was waiting. Someone had sold them out.
 
-**Language:** English with outsiders, Sylheti-English among themselves, as in your playbook (*bhai*, *amrar*, *ami zaimu*). It marks who is family. Keep the Sylheti to a few words per episode and check the spelling before recording.
+The crew split into **two gangs**:
+- **Fahim's crew, "the Ledger Boys":** an old code. They rob only the railroad, they never kill, and they look after their own.
+- **Mizan's gang, "the Railroad Riders":** they sold out. Now they do the railroad's dirty work: clearing land, breaking strikes, collecting debts.
 
-**Rules of the show**
-- **No gun is ever drawn on screen.** Power changes hands through words, silence, and a ledger. (It is also what the video models allow.)
-- **Every episode ends on a hook:** a name, a face, a door, a page.
-- **Every episode opens cold:** no recap, straight into a moment.
-- **Faces carry it** (Ray), **talk is action** (Tarantino, the Coens), **brotherhood is everything and costs everything** (Scorsese).
+Both gangs filled out with everyone the frontier threw away, so the war is brother against brother, with a mixed crew behind each.
 
-## The brothers
-| Character | Who he is | What he wants | What he hides | How he talks |
+**Above both of them: the railroad.** Colonel Harlan Pierce wants a valley where the River People live, a Mexican family runs horses, and the Ledger Boys hide. Mizan is his tool.
+
+## Language
+English with outsiders; among themselves, Bangla-English mixed, **each in his own dialect**:
+- **Mizan:** Sylheti (the only one, the outsider of the old crew)
+- **Fahim, Udoy:** Chittagonian (a private dialect the others can't follow); written in English and marked for Fahim and Udoy to say in their own words
+- **Rakib, Sumit, Apurbo:** Dhaka Bangla
+- **Rosa, the Ortega brothers:** Spanish-English
+- **Joseph Two Rivers:** English, and his own language with his people
+Running joke: Rakib picks up Spanish words wrong; Rosa corrects his Bangla. A few words per line, never whole speeches; every non-English line is checked before recording.
+
+## Rules of the show
+- **Every episode has one action set-piece** (about 20–25 seconds): chases, brawls, stampedes, a train. Built for AI video: one action per 5-second clip, mostly wide and medium shots, every blow in three beats (swing, impact, reaction), sound effects sell the hit.
+- **Guns exist but stay holstered.** When a gun is drawn, cut at the draw: a hand on the holster, a crack on the soundtrack, then the aftermath. No blood, no wounds, no one shot on screen. (Test one wide-shot draw in Seedance Draft before relying on it.)
+- **Every episode opens cold and ends on a hook.**
+- **No more than two clear faces in a dialogue shot.** Crowds and fights in wide shots; faces matter less in motion.
+- **The River People are not villains and not props.** Their conflict is with the railroad; they have their own leader, goals and suspicion of everyone, the Bengali outlaws included. A fictional band, no sacred regalia as costume.
+
+---
+
+## The two gangs
+
+### The Ledger Boys (Fahim's crew)
+| Character | Who | Want | Secret | Voice |
 |---|---|---|---|---|
-| **@Fahim** | The one they followed after the split. Calm, few words. | To keep the others alive. | Where the money really went. | Short sentences. Never raises his voice. |
-| **@Udoy** | The bookkeeper. Kept the ledger of every dollar and every name for twelve years. | To close the book honestly. | He suspected Mizan all along and never said so. | Precise, dry, quietly funny. |
-| **@Rakib** | The enforcer. Loyal to the bone, short fuse. | For Fahim to stop running. | He blames Fahim for leaving Apurbo behind. | Rough, blunt, calls everyone *bhai*. |
-| **@Mizan** | Their old leader. Charming, patient, dangerous. | The money, and to be the one they need again. | He sold them to the railroad in 1887. | Warm, slow, almost kind. Every kindness is a threat. |
-| **@Sumit** | Mizan's lawyer for twelve years. Polished, unreadable. | To undo what he helped Mizan bury. | He has been waiting for the right moment to switch sides. | Smooth, legal, ironic. |
-| **@Apurbo** | The youngest, left with Mizan as a boy. Now grown. | To belong to his brothers again. | He's afraid they never wanted him. | Earnest, quick, a little too honest. |
+| **@Fahim** (Chittagong) | Leader. Calm, few words. | Keep his people alive. | Where the money went. | Short sentences, never raised. |
+| **@Udoy** (Chittagong) | Bookkeeper; the ledger is his. | Close the book honestly. | He suspected Mizan all along. | Precise, dry, quietly funny. |
+| **@Rakib** (Dhaka) | Enforcer. Loyal, short fuse. | Fahim to stop running. | Blames Fahim for leaving Apurbo. | Blunt; calls everyone *bhai*. |
+| **@Apurbo** (Dhaka) | Youngest, left with Mizan as a boy. | To belong again. | Afraid they never wanted him. | Earnest, too honest. |
+| **@Sumit** (Dhaka) | Mizan's lawyer, secretly switching sides. | Undo what he helped bury. | Has the page. | Smooth, legal, ironic. |
+| **Rosa Delgado** | Mexican vaquera and horse trader; hides the gang. | Keep her family's land. | She and Fahim were almost something. | Sharp, warm, Spanish-English. |
+| **Elijah Stone** | Black ex-cavalry trooper (a "Buffalo Soldier"), works Rosa's horses; best tracker alive. | A quiet life he never gets. | The railroad buried his brother. | Slow Southern drawl, every word counts. |
+| **Doc Whitlock** | White, disgraced surgeon, drinks; patches them up. | One more chance. | Why he lost his licence. | Educated, rambling, funny until he isn't. |
 
-## Season arc
-**Act 1 (Ep 1–3): The hunt.** Mizan comes for Udoy and the ledger. Fahim, Udoy and Rakib run, are trapped, and Udoy gives himself up.
-**Act 2 (Ep 4–6): The truth.** Inside Mizan's camp, Sumit reads the ledger and tears out a page. Apurbo brings it to Fahim: Mizan's name, paid by the railroad. The brothers plan.
-**Act 3 (Ep 7–9): The reckoning.** Fahim rides in alone at dawn and turns Mizan's own men against him. Mizan runs for the money. The money was never there. The brothers ride out together, and a new poster goes up behind them.
+### The Railroad Riders (Mizan's gang)
+| Character | Who | Want | Secret | Voice |
+|---|---|---|---|---|
+| **@Mizan** (Sylhet) | Their old leader. Charming, patient, dangerous. | The money, and to be needed again. | He sold them in 1887. | Warm, slow; every kindness a threat. |
+| **Cutter** | Black strikebreaker, Mizan's right hand. | To be paid what he's owed. | The railroad cheated him too. | Few words, heavy. |
+| **Mateo and Luis Ortega** | Mexican brothers, hired riders. | Money. | Luis wants out. | Mateo cold, Luis nervous; Spanish-English. |
+
+### Above and outside
+| Character | Who | Voice |
+|---|---|---|
+| **Colonel Harlan Pierce** | White railroad agent, the real villain. | Polite, patient, Southern-genteel. |
+| **Agnes Beaumont** | White Pinkerton detective hunting both gangs. | Crisp, Northern, amused. |
+| **Joseph Two Rivers** | Negotiator for the River People; mission-educated, trusts no outsider. | Measured, exact, never wastes a word. |
 
 ---
 
 ## Episodes
+Each episode: cold open, story beats, **ACTION** set-piece, hook. About 90 seconds.
 
 ### Ep 1: "Ride Now"
-- **Cold open:** 1887. Rain, a lantern at a railroad car. A hand in a pale grey sleeve takes an envelope of money from a gloved hand. A train whistle. Title.
-- Fahim rides into Udoy's river camp and drops a wanted poster into the fire: Udoy's face, $5,000.
-- **UDOY:** "That's a poor likeness." **FAHIM:** "It's a good enough one."
-- **UDOY:** "How long?" **FAHIM:** "They'll be here by sundown." **UDOY:** "Twelve years, *bhai*. Twelve years nobody came." **FAHIM:** "Twelve years is a long time to be lucky."
-- They ride. A canyon. A two-note whistle echoes. A rider on the rim.
-- **Hook:** **RAKIB:** "You're riding the wrong way, brother."
+- **Cold open, 1887:** rain, a lantern at a railroad car. A hand in a **pale grey sleeve** (Mizan's) takes an envelope from a **white-gloved hand** (Pierce's). Train whistle. Title.
+- Fahim rides into Udoy's camp and burns a wanted poster with Udoy's face. **UDOY:** "That's a poor likeness." **FAHIM:** "It's a good enough one." **UDOY:** "How long?" **FAHIM:** "They'll be here by sundown." **UDOY:** "Twelve years, *bhai*. Twelve years nobody came." **FAHIM:** "Twelve years is a long time to be lucky."
+- **ACTION: the river ford chase.** Leaving camp, two Ortega scouts spot them from a ridge. A gallop through a wide river ford, spray everywhere, the Ortegas behind. Fahim swings a lasso and pulls Luis out of the saddle into the water. Udoy's glasses get knocked crooked. **UDOY:** "You could have warned me about the river." **FAHIM:** "I did. I said ride."
+- They lose the Ortegas in a granite canyon. A whistle. **Hook:** **RAKIB** on the rim: "You're riding the wrong way, brother."
 
 ### Ep 2: "The Pass"
-- **Cold open:** Rakib, alone on the rim earlier that day, watching dust rise behind the canyon.
-- **FAHIM:** "Says who?" **RAKIB:** "Says thirty riders and a white horse." Rakib looks back. The riders appear on the far rim.
-- Down in the creek, the three talk fast while the horses drink. **RAKIB:** "You left the kid with him, Fahim. Twelve years." **FAHIM:** "I left him alive." **RAKIB:** "Same thing, to you."
-- **UDOY** (looking up at the riders): "That's not the law." **RAKIB:** "No. That's Mizan."
-- They gallop for the canyon mouth.
-- **Hook:** They burst out into the golden valley. A single rider on a white horse is waiting, the sun behind him.
+- **Cold open:** Rakib, earlier, watching dust rise behind the canyon.
+- **FAHIM:** "Says who?" **RAKIB:** "Says thirty riders and a white horse." The riders pour into the canyon behind them, the Ortegas in front.
+- **ACTION: the rock slide.** Rakib jams a pole under a boulder on the rim and heaves. **RAKIB:** "Come on..." The boulder tips; half the wall comes down between the brothers and the riders. Dust. **RAKIB:** "You're welcome, *bhai*."
+- In the creek, the horses blowing: **RAKIB:** "You left the kid with him, Fahim. Twelve years." **FAHIM:** "I left him alive." **RAKIB:** "Same thing, to you."
+- **UDOY** (looking up at riders on the far rim): "That's not the law." **RAKIB:** "No. That's Mizan."
+- **Hook:** They burst out into the golden valley. A rider on a white horse waits, the sun behind him; Cutter beside him.
 
 ### Ep 3: "Sundown"
-- **Cold open:** Mizan on the white horse, hands on the saddle horn, watching them come. He smiles.
-- **MIZAN:** "Evening, Udoy. You still keep your sums?" **UDOY:** "Somebody had to." **MIZAN:** "You've got something of mine."
-- His men close the canyon mouth behind them.
-- **FAHIM:** "He's not going anywhere with you." **MIZAN:** "Then nobody's going anywhere, Fahim. We'll all just sit here and get old."
-- Udoy looks at Fahim. A decision in a glance.
-- **UDOY:** "*Ami zaimu.*" (I'll go.) **FAHIM:** "Udoy." **UDOY:** "Somebody has to close the book."
-- **Hook:** Udoy rides toward the sunset and Mizan. Fahim's hand reaches after him, too late.
+- **Cold open:** Mizan on the white horse, smiling as they come.
+- **MIZAN:** "*Kita khobor,* Udoy? You still keep your sums?" **UDOY:** "Somebody had to." **MIZAN:** "You've got something of mine." The Ortegas close the canyon behind them.
+- **CUTTER** (to Rakib): "Don't."
+- **ACTION: Rakib vs Cutter.** Rakib swings anyway. Cutter blocks, drives a shoulder into him; they crash into the dust. Rakib gets up, swings, misses; Cutter lifts him and slams him down. Cutter's fist rises. **MIZAN:** "Enough." **CUTTER** (stepping back): "Told you. Don't."
+- **FAHIM:** "He's not going anywhere with you." **MIZAN:** "Then nobody's going anywhere. We'll all sit here and get old."
+- **UDOY:** "I'll go." `[Chittagonian: Fahim/Udoy to say it]` **FAHIM:** "Udoy." **UDOY:** "Somebody has to close the book."
+- **Hook:** Udoy rides toward the sunset and Mizan. Fahim's hand reaches after him.
 
 ### Ep 4: "The Bait"
-- **Cold open:** Night. A bonfire in a ruined mission courtyard. Udoy on a crate. Thirty men in the dark.
-- Sumit steps out of a lantern-lit archway and takes the journal. **SUMIT:** "Twelve years of numbers. Every dollar, every name. You have beautiful handwriting, Mr. Udoy."
-- **UDOY:** "And you're still his lawyer." **SUMIT:** "Somebody has to be."
-- **MIZAN:** "It was never about the book." **UDOY** (understanding): "It's about Fahim." **MIZAN:** "Fahim always comes back for his people. It's his worst habit."
-- Unseen, Sumit tears one page out of the ledger and slips it inside his waistcoat.
-- **Hook:** On the ridge above, Fahim and Rakib look down at the fire. Behind them, a stone rolls in the dark.
+- **Cold open:** Night, the mission courtyard, a bonfire. Udoy on a crate. Mizan's men in the dark; Luis Ortega, soaked and bruised from the river, can't look at him.
+- Sumit takes the ledger. **SUMIT:** "Twelve years of numbers. Every dollar, every name. You have beautiful handwriting, Mr. Udoy." **UDOY:** "And you're still his lawyer." **SUMIT:** "Somebody has to be."
+- A buggy. **Colonel Pierce** steps down, white gloves. **PIERCE:** "The book is your business, Mizan. The valley is mine. By the end of the week."
+- **MIZAN:** "It was never about the book." **UDOY:** "It's about Fahim." **MIZAN:** "Fahim always comes back for his people. It's his worst habit."
+- Unseen, Sumit tears a page from the ledger.
+- **ACTION: the silent takedown.** Outside the wall, Fahim and Rakib creep up on the gate sentry. Rakib's arm around his neck, a hand over his mouth, the man lowered limp to the ground. **FAHIM** (whispering): "Quiet." Through an archway they see Udoy and thirty men: too many. They pull back.
+- **Hook:** On the ridge, Fahim and Rakib look down at the fire. Behind them, a stone rolls in the dark.
 
 ### Ep 5: "The Kid"
-- **Cold open:** Apurbo slipping out of the mission at night, past sleeping men, a folded page in his fist.
-- On the ridge, Rakib spins round. Apurbo climbs into the moonlight, out of breath.
-- **RAKIB:** "*Kun kotha koise?*" (Who's been talking?) **APURBO:** "Nobody. I came by myself."
-- Fahim kneels to his height. **FAHIM:** "Little brother." **APURBO:** "You said you'd come back for me." **FAHIM:** "I'm here now." **APURBO:** "*Onek deri korla.*" (You took very long.)
-- Apurbo hands over the page. Fahim unfolds it in the moonlight: one line underlined twice. *MIZAN — PAID BY RAILROAD.*
-- **APURBO:** "Sumit gave it to me. He says it's time they knew."
-- **Hook:** **FAHIM** (looking down at the fire): "Then we ride in at dawn."
+- **Cold open:** Apurbo slipping out of the mission past sleeping men, a page in his fist; a guard sees him.
+- **ACTION: the fight on the ridge.** Apurbo scrambles up the rocks in the dark, two of Mizan's men climbing after him with torches. Fahim drops off a boulder onto the first. Rakib and the second roll among the rocks; the man tumbles down the slope in a slide of stones. Fahim pulls Apurbo up by the hand.
+- **RAKIB:** "*Ke pathaise tore?*" (Who sent you?) **APURBO:** "Nobody. I came by myself."
+- **FAHIM:** "Little brother." **APURBO:** "You said you'd come back for me." **FAHIM:** "I'm here now." **APURBO:** "*Onek deri korla, bhai.*" (You took very long.)
+- The page: *MIZAN — PAID BY RAILROAD.* **APURBO:** "Sumit gave it to me. He says it's time they knew. And Pierce wants the river valley cleared. Mizan rides at dawn." **RAKIB:** "Rosa's valley." **FAHIM:** "And the River People's."
+- **Hook:** **FAHIM:** "Then we need Rosa."
 
-### Ep 6: "The Night Before"
-- **Cold open:** The torn page lying on a rock, lit by a match.
-- A ruined chapel in the hills, candlelight. Fahim, Rakib and Apurbo. The plan.
-- **RAKIB:** "Three of us. Thirty of them." **FAHIM:** "Thirty of his. Not one of them knows what he did."
-- Rakib and Apurbo, alone by the horses. **RAKIB:** "I should've come back for you." **APURBO:** "You're here now. *He amrar bhai.*" (He's our brother.)
-- **APURBO:** "Where's the money, Fahim? Mizan says you buried it." **FAHIM:** "Mizan says a lot of things."
-- **Hook:** Fahim, alone, opens his coat: a small bundle of old letters tied with string. He looks at them. He doesn't explain.
+### Ep 6: "Rosa"
+- **Cold open:** A horse ranch at night, lamplight. Rosa Delgado on the porch, arms folded, watching three riders come in.
+- **ROSA:** "Twelve years, Fahim. You could have written." **FAHIM:** "I'm not much for writing." **ROSA:** "No. That's your friend with the glasses."
+- **ELIJAH** (in the barn door): "Railroad's surveyors been staking the river all week." **RAKIB:** "*Gracias,* uh... *amigo.*" **ROSA:** "*Hermano.* And it's *de nada*."
+- **DOC** (stitching Rakib's arm from the ridge fight): "Hold still. I've done this drunk and sober, and sober's worse."
+- Joseph Two Rivers rides in before dawn. **JOSEPH:** "The railroad's men say outlaws will clear us out. Are you those outlaws?" **FAHIM:** "We're the other ones." **JOSEPH:** "Then prove it by morning."
+- **ACTION: the stampede.** At first light, surveyors and hired men come to burn Rosa's fences with torches. **ROSA:** "*¡Ahora!*" (Now!) She throws open the corral; Elijah drives forty horses out with a whistle and his hat. The herd thunders through the surveyors' camp; tents flatten, torches fall, men scatter. Dust settles. **ELIJAH:** "They'll be back." **ROSA:** "Let them."
+- **Hook:** Joseph, who watched from the ridge, nods once to Fahim and rides away.
 
 ### Ep 7: "Dawn"
 - **Cold open:** Mist in the valley. One rider on a dark horse. The mission gate.
-- Fahim rides into the courtyard alone. Thirty men turn. **MIZAN:** "You came alone." **FAHIM:** "Never alone."
-- He holds the page up to the light. **FAHIM** (to the men): "Twelve years ago the law was waiting for us. Somebody told them where."
-- Sumit steps out to stand beside Fahim's horse. **SUMIT:** "I drew up the contract myself. Two thousand dollars, paid by the railroad. He sold every one of you."
-- One by one, the men lead their horses out through the gate.
+- **MIZAN:** "You came alone." **FAHIM:** "Never alone." On the ridge: Elijah, Rosa, Joseph and his men, in silhouette.
+- Fahim holds up the page: "Twelve years ago the law was waiting for us. Somebody told them where." **SUMIT:** "Two thousand dollars, paid by the railroad. He sold every one of you." **CUTTER:** "And Pierce pays you how much to clear that valley, Mizan?" Silence. "Thought so." He walks to Fahim's side; Luis follows.
 - **MIZAN** (to Udoy): "You knew." **UDOY:** "I kept the numbers. They never added up."
-- **Hook:** Mizan snatches the journal from Sumit's hands, swings onto the white horse and gallops out through the gate.
+- **ACTION: the courtyard brawl and the chase.** Mizan snatches the ledger and runs. Mateo jumps Cutter; the courtyard erupts. Rakib tackles a man into the water trough; Cutter throws Mateo over a wagon wheel. Mizan's white horse bursts through the gate; Fahim swings onto his own and goes after him into the mist.
+- **Hook:** Mizan glances back, the ledger under his arm. Fahim is gaining.
 
 ### Ep 8: "Red Creek"
-- **Cold open:** The white horse at full gallop across a dry riverbed at midday.
-- An abandoned church at Red Creek. Mizan tears up the floorboards under the altar and finds a strongbox.
-- Fahim is already sitting in the back pew. **FAHIM:** "It's open."
-- Inside: no money. Bundles of letters and receipts. **FAHIM:** "Forty-one families. Every man the railroad buried laying that track. I sent it to their widows. Twelve years, a little at a time."
-- **MIZAN:** "That was *ours*." **FAHIM:** "It was never ours."
-- Mizan sits down on the altar step, the journal in his lap, and laughs, then stops.
-- **Hook:** Hoofbeats outside. Sumit in the doorway with a US Marshal behind him (seen only as a badge and a coat). **SUMIT:** "I told you, Mizan. I'm a very good lawyer."
+- **Cold open:** The white horse at full gallop across a dry riverbed at noon, the dark horse behind it.
+- An abandoned church. Mizan tears up the floor under the altar: a strongbox. Fahim walks in behind him. **FAHIM:** "It's open."
+- No money. Letters and receipts. **FAHIM:** "Forty-one families. Every man the railroad buried laying that track: Chinese, Irish, Mexican, Black. I sent it to their widows." **MIZAN:** "That was *ours*." **FAHIM:** "It was never ours."
+- **ACTION: brother against brother.** Mizan lunges. They crash through a pew; Fahim pins him against the altar; the strongbox tips and the letters fly. Mizan breaks free and catches Fahim on the jaw. They end on their knees in the scattered letters, breathing hard, neither able to stand.
+- **Agnes Beaumont** in the doorway, badge on her coat, Sumit behind her. **AGNES:** "That's enough, gentlemen. Mizan, the Pinkerton Agency would like a word about 1887." **SUMIT:** "I told you, Mizan. I'm a very good lawyer."
+- **Hook:** **AGNES** (to Fahim, quietly): "Pierce just put twenty-five thousand on the rest of you. And his payroll train comes through tomorrow."
 
 ### Ep 9: "The Last Ride"
-- **Cold open:** Morning. Udoy on horseback writes a last line in the ledger and closes it. **UDOY:** "Last entry."
-- The five ride together at a walk. Rakib and Apurbo side by side, Apurbo on a small pony. **RAKIB:** "That's not a horse." **APURBO:** "He's faster than yours." **RAKIB:** "Everything's faster than mine."
-- **SUMIT:** "Where to?" **FAHIM:** "Somewhere they've never heard of us." **UDOY:** "*Amrar sobar lagi.*" (For all of us.)
-- Five riders on the ridge against the morning sky. Title: RIDE NOW.
-- **Post-credits hook (Season 2):** In a frontier town, a gloved hand nails a new poster to a wall: five faces, the railroad's seal, "$25,000". The wind lifts the corner.
+- **Cold open:** A steam train crossing an open plain at noon. Riders appear on the horizon.
+- **ACTION: the train.** The crew rides alongside: the brothers, Cutter, Elijah, Rosa. Fahim leaps from his horse to the train's ladder. On the roof, Rakib fights a railroad guard with a club; Cutter throws the guard off into a sandbank. Apurbo pulls the coupling pin; the payroll car slows and stops on the plain while the train runs on. **FAHIM** (on the roof): "For 1887."
+- They hand the payroll to Joseph Two Rivers and the widows' fund. **JOSEPH:** "The railroad will come back." **FAHIM:** "So will we." They shake hands, neither smiling.
+- **RAKIB** (to Apurbo's pony): "That's not a horse." **APURBO:** "He's faster than yours." **RAKIB:** "Everything's faster than mine." **ROSA:** "You'll write this time?" **FAHIM:** "Udoy will."
+- **SUMIT:** "Where to?" **FAHIM:** "Somewhere they've never heard of us." Udoy writes a last line and closes the ledger. **UDOY:** "Last entry." Then: "For all of us." `[Chittagonian: Fahim/Udoy to say it]`
+- Eight riders on the ridge against the afternoon sky. Title: RIDE NOW.
+- **Post-credits (Season 2):** In a frontier town, a white-gloved hand nails up a new poster: eight faces, the railroad's seal, "$25,000". Pierce walks away. The wind lifts the corner.
 
 ---
 
-## Using the footage already made
-- **Scene 1** → Ep 1, clips 2–4 (replace the dialogue in the edit, or regenerate the dialogue clips with the new lines).
-- **Scene 2 takes** → Ep 1 ending and Ep 2.
-- **Scene 3** → Ep 3. **Scene 4** → Ep 4. Their clip prompts in `SHOTS.md` still work; update the dialogue to the lines above.
+## Using what's already made
+- Episodes 1–4: existing footage and `SHOTS.md` prompts still work for the story beats; the action set-pieces are new; the thirty riders are now Mizan's mixed gang (silhouettes, so no change needed), and Cutter and the Ortegas get their own clips.
+- New supporting characters: see `CAST_SUPPORTING.md` (character sheets, Elements and voices).

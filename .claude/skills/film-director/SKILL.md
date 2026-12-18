@@ -87,6 +87,16 @@ Follow the playbook's video rules, voice workflow and pipeline. Visual anchors f
 
 Never spend Higgsfield credits on audio (its ElevenLabs, music and Seed Audio models cost credits) and never use ElevenLabs video on Starter (watermarked, 720p, ~211 s/month). For every dialogue shot, give the exact ElevenLabs line, voice, stability and file name (`S06_apurbo.mp3`), and record voices **before** animating so line lengths set clip durations.
 
+**On-screen text (Ride Now):** never generate text into frames except story props. Every episode uses the five devices in `Ride Now/TEXT_AND_TITLES.md`: ledger name cards, the day and time tracker, subtitles with dialect tags, a 5-second "previously", and the history card (Ep 1 and Ep 9). Include a text table in every episode's edit plan.
+
+## Dialects (cast origins, set by the user 18 Dec 2026)
+| Character | From | Speaks |
+|---|---|---|
+| Mizan | Sylhet | Sylheti (the only Sylheti in the crew) |
+| Fahim, Udoy | Chittagong | Chittagonian (Chatgaiya) |
+| Rakib, Sumit, Apurbo | Dhaka | Dhaka Bangla |
+Each man's Bangla marks where he's from. Write Chittagonian lines **in English and mark them `[Chittagonian: Fahim/Udoy to say it]`**: the real Fahim and Udoy are from Chittagong and will phrase them; don't invent Chittagonian. Dhaka Bangla and Sylheti lines are written out but always flagged for the user to check. The playbook's Sylheti phrase list applies to Mizan only.
+
 ## Voice roster and re-voicing
 ElevenLabs clones made (18 Dec 2026): **Udoy EN, Udoy BN, Sumit EN, Sumit BN** (Instant Voice Clones). Still needed: Fahim, Mizan, Rakib, Apurbo (record with the playbook §9 script). Never store voice recordings in the repository: it is public.
 
