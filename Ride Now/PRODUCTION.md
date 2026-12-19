@@ -382,3 +382,46 @@ Sound: a page tearing softly; then wind on the ridge and a single low twangy gui
 ```
 
 ### Assembly: A → B → C → D (about 34 s). Swap Sumit's and Udoy's lines for their real voices with Voice Changer.
+
+---
+
+## Scene 5: "The Kid" (night), two 15-second prompts
+Same night, on the ridge above Mizan's mission. Someone climbs up out of the dark: **Apurbo**, the little brother they left behind twelve years ago, now grown. He carries the page Sumit tore out: Mizan's own name, paid by the railroad. Mizan sold them out.
+
+**Settings for both:** Cinema Studio, Seedance 2.5, Reference mode, **15 s**, audio on, same aspect ratio as scenes 1–4.
+**Before you start:** save a clean frame of the dark ridge from scene 4, clip D, as **`scene4_ridge.jpg`**. Both prompts use it, so the ridge matches.
+**Tags:** if a tag turns red in the video model, remove it and attach that person's Ride Now portrait image instead.
+
+### Prompt 5A: the ridge and the kid (15 s)
+Attach: **@char_rakib_v1**, **@char_apurbo_v1** · Image 1 = `scene4_ridge.jpg`. Fahim is only seen from behind here, so he gets no tag.
+```
+Image 1 is the location: the dark ridge above the mission at night. @char_rakib_v1 and @char_apurbo_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, night, the same night as before. Three shots, 15 seconds. Only @char_rakib_v1 and @char_apurbo_v1 are seen clearly; the third man is seen only from behind.
+@char_rakib_v1 wears a black wool coat, a maroon shirt and waistcoat, a dark red bandana and a wide-brim grey felt hat. The man seen from behind wears a long brown duster coat and a black flat-brim hat. @char_apurbo_v1 is short and slight; he wears a faded blue work shirt with rolled sleeves, brown braces, patched brown trousers, a worn flat cap and a small grey scarf.
+Geography: two men crouch at the edge of the rocky ridge among boulders, looking down at the small glowing mission far below. Rakib is on the right. Dark rocks and pines are on the left of the frame. Two horses are tied to a pine behind them: a very dark brown, almost black horse and a black-and-white paint horse.
+Shot 1 (0–4s): Wide shot from behind. The two men crouch at the ridge edge in silver moonlight, looking down at the firelit mission far below. Wind moves the pines.
+Shot 2 (4–8s): Close-up of @char_rakib_v1, moonlight on his face. Loose stones rattle somewhere in the dark. He turns his head sharply toward the rocks on the left of the frame, alert, listening. He does not speak.
+Shot 3 (8–15s): Medium shot. @char_apurbo_v1 climbs over a boulder on the left into the moonlight, his face clearly visible from the first moment, out of breath, a folded yellowed paper clutched in one hand. He looks toward the right of the frame at the men and whispers, breathless: "Faheem bhai." No one else speaks.
+Style: Roger Deakins night look, silver-blue moonlight, the distant warm glow of the mission fire, deep shadows, 35mm film grain, shallow depth of field on close-ups, realistic motion, keep faces exactly as in the references.
+Sound: wind in the pines, a distant coyote, loose stones rattling down the rocks, heavy breathing, then silence on his whisper.
+```
+**After 5A:** save a clean frame of Apurbo in the moonlight as **`scene5_apurbo.jpg`** for prompt 5B.
+
+### Prompt 5B: the page (15 s)
+Attach: **@char_fahim_v1**, **@char_apurbo_v1** · Image 1 = `scene4_ridge.jpg` · Image 2 = `scene5_apurbo.jpg`.
+```
+Image 1 is the location: the dark ridge above the mission at night. Image 2 shows @char_apurbo_v1's face and costume in this light. @char_fahim_v1 and @char_apurbo_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, night, on the ridge of Image 1. Three shots, 15 seconds. Only @char_fahim_v1 and @char_apurbo_v1 are seen.
+@char_fahim_v1 is tall; he wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat. @char_apurbo_v1 is short and slight; he wears a faded blue work shirt, brown braces, a worn flat cap and a small grey scarf.
+Geography: @char_apurbo_v1 stands on the left of the frame; @char_fahim_v1 is on the right. The small glowing mission is far below, beyond the ridge edge on the right.
+Shot 1 (0–5s): Two-shot at eye level with @char_apurbo_v1. @char_fahim_v1 kneels on one knee so his face is level with him and puts a hand on his shoulder. Both faces are clearly visible in the moonlight. @char_fahim_v1 says quietly: "Little brother." @char_apurbo_v1 does not speak; he holds out the folded paper.
+Shot 2 (5–8s): Extreme close-up insert, hands only, no faces. Large hands in the sleeves of a long brown duster coat unfold a torn, yellowed ledger page in silver moonlight. One handwritten line in brown ink is underlined: "MIZAN — PAID BY RAILROAD".
+Shot 3 (8–15s): Two-shot in profile against the night sky, the mission glowing far below. @char_apurbo_v1 looks up at @char_fahim_v1 and says, earnest and a little afraid: "Sumit says it's time they knew." Then @char_fahim_v1 looks down toward the distant mission, decided, and answers quietly: "Then we ride in at dawn." One speaker at a time.
+Style: Roger Deakins night look, silver-blue moonlight, the faint warm glow of the mission fire in their eyes, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references.
+Sound: wind on the ridge, paper unfolding, near silence under the lines, then one low twangy guitar note on "dawn".
+```
+
+### Assembly: 5A → 5B (about 30 s)
+- **The page insert:** if the handwriting comes out garbled, freeze the cleanest frame and type the line over it in DaVinci in a brown ink-style font.
+- **Voices:** Apurbo, Fahim and Rakib have no clones yet, so keep Seedance's voices for now. "Faheem" is spelled the way it sounds so Apurbo says it right.
+- **Sumit's name:** if the model says it wrong ("Soo-mit" instead of "Shoo-mit"), regenerate only 5B with the line written as "Shoomit says it's time they knew."
