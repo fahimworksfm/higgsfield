@@ -102,3 +102,17 @@ Save as `locations/mission_front.jpg` and `locations/mission_reverse.jpg`. Optio
 - Location → its plate, only if the clip is there.
 - Prop or horse → only if visible in that clip.
 - About 6 references at most per clip.
+
+---
+
+## Kit for Episodes 6–9 (added 19 Dec 2026)
+Locations in Cinema Studio **Soul Location** (free, "Ride Now" colour preset, Anamorphic, **4:3**), except the mission at dawn, which is a Gemini edit of the Scene 4 frames so it stays the same building. Horses in Soul too. Each becomes an Element: locations `loc_…`, horses `prop_horse-…`. Full prompts are in the chat of 19 Dec 2026 and below.
+
+| Element | Made from |
+|---|---|
+| `loc_mission-dawn` | Gemini edit of `scene4_frames/scene4_courtyard_take?` and `scene4_ridge_take?` |
+| `loc_church-exterior`, `loc_church-interior` | Soul Location |
+| `loc_river-people-camp` | Soul Location |
+| `loc_town-street`, `loc_saloon` | Soul Location |
+| `loc_train-plain` | Soul Location |
+| `prop_horse-mizan` white · `prop_horse-rosa` palomino · `prop_horse-elijah` grey · `prop_horse-joseph` spotted grey pony · `prop_horse-tara` liver chestnut with flaxen mane · `prop_horse-cutter` black with white blaze · `prop_horse-mateo` dark bay · `prop_horse-luis` chestnut with white socks | Soul, one full side view each |
