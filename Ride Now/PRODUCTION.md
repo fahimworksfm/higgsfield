@@ -579,3 +579,123 @@ Sound: hooves thundering, canvas ripping, shouting fading away, then quiet; a wh
 - **Joseph Two Rivers:** a fictional band. Keep him dignified and in charge of his own decision; no feathers, paint or sacred items.
 - **Voices:** Rosa, Elijah, Doc and Joseph get ElevenLabs Voice Design voices later (descriptions in `CAST_SUPPORTING.md`); keep Seedance's voices for now.
 - **Udoy** is still Mizan's prisoner, so he isn't in this scene. **Next:** Scene 7, "Dawn".
+
+---
+
+## Scene 7: "Dawn", eight 15-second prompts (about 2:00)
+Dawn after the stampede. Fahim prays alone on the ridge, then rides into Mizan's mission by himself. In a storeroom, **Nasreen**, Mizan's wife, unlocks Udoy's door. In the courtyard: "You came alone." "Never alone." On the ridge behind him: Rosa, Elijah, Tara, Rakib, Apurbo and Joseph's riders. Fahim holds up the torn page; **Sumit** confirms it; **Cutter** walks to Fahim's side, and Luis follows. Udoy walks out free: "I kept the numbers. They never added up." Mizan snatches the ledger and runs; the courtyard erupts (**Rakib vs Kalu**, boli khela); Mizan's white horse bursts through the gate and Fahim rides after him into the mist.
+
+**Settings:** Seedance, Reference mode, **15 s**, audio on, **4:3**. In Cinema Studio use the @tags; in the standard Video page, if the tags don't appear, attach each person's portrait and the location image instead.
+**Elements to make first:** `loc_mission-dawn`, `prop_horse-mizan`, `char_nasreen_v1`, `char_kalu_v1`, `prop_gamchha-red`, `prop_torn-page`. Until they exist, leave the tag out; the description in the prompt carries it.
+**If credits are short:** ★ marks the three that tell the story on their own: 7C, 7D, 7H (135 credits).
+
+### 7A · Cold open: the dawn prayer
+Attach: @char_fahim_v1, @prop_horse-fahim, @loc_mission-dawn
+```
+@char_fahim_v1 is the man in his reference photos; keep his face exactly. @loc_mission-dawn is the location: the adobe mission at dawn in mist, seen from the ridge above.
+Cinematic western, 1899 American frontier, first light, cold blue mist with the first gold on the hills. Three shots, 15 seconds. Only @char_fahim_v1 is seen. No dialogue.
+@char_fahim_v1 wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat.
+Shot 1 (0–5s): Extreme wide shot from behind. On the ridge above the misty valley, @char_fahim_v1 kneels alone on a small plain cloth on the dirt, his hat on the ground beside him, facing the rising light; far below, the mission rises out of the mist. His very dark horse @prop_horse-fahim stands behind him.
+Shot 2 (5–10s): Medium side shot in profile. @char_fahim_v1 bows forward in prayer, still and calm, the gold light touching his face.
+Shot 3 (10–15s): Wide shot. He stands, folds the cloth into his coat, puts on his hat, swings onto his horse and rides down the slope alone toward the mission in the mist.
+Style: Roger Deakins dawn, soft cold light warming to gold, mist, 35mm film grain, realistic motion, keep his face exactly as in the references. Respectful and quiet.
+Sound: wind, a distant bird, silence; hooves on stones as he rides down.
+```
+
+### 7B · Nasreen opens the door
+Attach: @char_nasreen_v1, @char_udoy_v1
+```
+@char_nasreen_v1 and @char_udoy_v1 are the people in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, dawn, inside a small adobe storeroom in the mission: sacks, barrels, one high barred window with cold blue light. Three shots, 15 seconds. Only @char_nasreen_v1 and @char_udoy_v1 are seen. One speaker at a time.
+@char_nasreen_v1 is a Bengali woman in her early 30s; she wears a deep green silk sari with a thin gold border, a fitted black buttoned jacket over it, gold bangles and a small gold nose stud, black hair in a low bun. @char_udoy_v1 wears his glasses and a dark brown tweed three-piece suit, rumpled from the night, no hat.
+Shot 1 (0–5s): Medium shot. @char_udoy_v1 sits on a sack, awake, his wrists loosely tied. The door lock clicks; he looks up. @char_nasreen_v1 steps in, her face clearly visible in the blue window light, a key in her hand, her bangles chiming softly. She cuts the cord at his wrists with a small knife and says quietly: "Go. Before he wakes."
+Shot 2 (5–9s): Close-up of @char_udoy_v1, rubbing his wrists, studying her. He asks: "Why?"
+Shot 3 (9–15s): Close-up of @char_nasreen_v1, calm, tired eyes. She says: "Because I know what he did in eighteen eighty-seven. I married him anyway." She steps aside from the open door.
+Style: cold blue dawn light through the window, deep shadows, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references.
+Sound: the lock, bangles chiming, the cord cut, distant roosters.
+```
+
+### 7C · ★ "Never alone"
+Attach: @char_mizan_v1, @char_fahim_v1, @prop_horse-mizan, @loc_mission-dawn
+```
+@char_mizan_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly. @loc_mission-dawn is the location: the mission courtyard at dawn, mist on the ground.
+Cinematic western, 1899 American frontier, dawn. Three shots, 15 seconds. Only @char_mizan_v1 and @char_fahim_v1 are seen clearly; Mizan's men along the walls and the riders on the ridge are seen only as silhouettes with no faces. One speaker at a time.
+@char_mizan_v1 has a long full black beard and wears a pale grey frock coat, a black waistcoat, a black string tie and a light grey wide-brim hat. @char_fahim_v1 wears his long brown duster coat and black flat-brim hat, on his very dark horse.
+Geography: @char_mizan_v1 stands in the middle of the courtyard on the left, his white horse @prop_horse-mizan behind him; @char_fahim_v1 rides in through the gate on the right. The ridge rises behind the gate.
+Shot 1 (0–5s): Wide shot. @char_fahim_v1 rides slowly in through the open gate alone, mist swirling around the hooves. Thirty men in silhouette line the walls. @char_mizan_v1 waits in the middle, smiling. He says warmly: "You came alone."
+Shot 2 (5–9s): Close-up of @char_fahim_v1 on his horse, calm, looking toward the left of the frame at Mizan. He says: "Never alone."
+Shot 3 (9–15s): Wide shot looking past Mizan's shoulder up to the ridge beyond the gate: one by one, a long line of riders rises into silhouette against the dawn sky. Mizan's smile fades.
+Style: Roger Deakins dawn, cold mist and the first gold light, 35mm film grain, realistic motion, keep faces exactly as in the references.
+Sound: hooves in the quiet, a rooster, then the low rumble of many horses on the ridge and a single low drum.
+```
+
+### 7D · ★ The page
+Attach: @char_fahim_v1, @char_sumit_v1, @prop_torn-page, @loc_mission-dawn
+```
+@char_fahim_v1 and @char_sumit_v1 are the men in their reference photos; keep their faces exactly. @loc_mission-dawn is the location: the mission courtyard at dawn.
+Cinematic western, 1899 American frontier, dawn. Three shots, 15 seconds. Only @char_fahim_v1 and @char_sumit_v1 are seen clearly; the men along the walls are silhouettes. One speaker at a time.
+@char_fahim_v1: long brown duster coat, black flat-brim hat. @char_sumit_v1: black three-piece suit, white wing collar, black silk cravat, gold pocket-watch chain, black bowler hat.
+Shot 1 (0–5s): Medium shot. @char_fahim_v1 dismounts and holds up @prop_torn-page so the men along the walls can see it. He says, loud and steady: "Twelve years ago the law was waiting for us. Somebody told them where."
+Shot 2 (5–8s): Extreme close-up insert of @prop_torn-page in his hand in the dawn light: the underlined line "MIZAN — PAID BY RAILROAD" clearly readable.
+Shot 3 (8–15s): Medium shot. @char_sumit_v1 steps out from the arched doorway, adjusting his cuffs, calm and clear, and says: "Two thousand dollars, paid by the railroad. He sold every one of you."
+Style: Roger Deakins dawn, 35mm film grain, shallow depth of field on the insert, realistic motion, keep faces exactly as in the references.
+Sound: murmurs along the walls, paper in the wind, then silence under Sumit's line.
+```
+
+### 7E · Cutter turns
+Attach: @char_cutter_v1, @char_mizan_v1, @char_luis_v1, @prop_gamchha-red
+```
+@char_cutter_v1, @char_mizan_v1 and @char_luis_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, dawn, the mission courtyard. Three shots, 15 seconds. At most two faces in any shot. One speaker at a time.
+@char_cutter_v1 is a big Black man with a shaved head, a short thick beard and a scar through one eyebrow; he wears a long dark brown oilskin coat, a black waistcoat over a grey collarless shirt and a black low-crowned hat. @char_mizan_v1: pale grey frock coat, light grey hat, long black beard. @char_luis_v1 is a nervous young Mexican man in a tan shirt, a brown waistcoat and a straw sombrero, a bruise on his cheek.
+Shot 1 (0–5s): Close-up of @char_cutter_v1, unreadable, looking toward the right of the frame at Mizan. He says slowly: "And Pierce pays you how much to clear that valley, Mizan?"
+Shot 2 (5–8s): Close-up of @char_mizan_v1, saying nothing, his jaw tight.
+Shot 3 (8–15s): Wide shot. @char_cutter_v1 says: "Thought so." He walks across the courtyard to stand beside Fahim. After a beat, @char_luis_v1 follows him, pulls a red-and-white checked gamchha (@prop_gamchha-red) from his pocket and ties it round his neck.
+Style: Roger Deakins dawn, 35mm film grain, realistic motion, keep faces exactly as in the references.
+Sound: heavy boots on packed earth, a horse snorting, silence.
+```
+
+### 7F · "They never added up"
+Attach: @char_mizan_v1, @char_udoy_v1
+```
+@char_mizan_v1 and @char_udoy_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, dawn, the mission courtyard. Three shots, 15 seconds. Only @char_mizan_v1 and @char_udoy_v1 are seen clearly. One speaker at a time.
+@char_mizan_v1: pale grey frock coat, black string tie, light grey hat, long black beard. @char_udoy_v1: his glasses, dark brown tweed three-piece suit rumpled from the night, no hat, red marks on his wrists.
+Shot 1 (0–5s): Wide shot. @char_udoy_v1 walks out of a dark doorway into the courtyard, free, and stops on the left of the frame. @char_mizan_v1, on the right, turns and sees him.
+Shot 2 (5–9s): Close-up of @char_mizan_v1, looking toward the left of the frame, quiet and wounded. He says: "You knew."
+Shot 3 (9–15s): Close-up of @char_udoy_v1, the dawn light in his glasses, looking toward the right of the frame. He says dryly: "I kept the numbers. They never added up."
+Style: Roger Deakins dawn, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references.
+Sound: wind, a rooster, near silence under the lines.
+```
+
+### 7G · ACTION: Rakib vs Kalu, boli khela
+Attach: @char_rakib_v1, @char_kalu_v1, @prop_gamchha-red
+```
+@char_rakib_v1 and @char_kalu_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western action, 1899 American frontier, dawn, the mission courtyard erupting into a brawl, dust everywhere. Three shots, 15 seconds, one action per shot. Only @char_rakib_v1 and @char_kalu_v1 are seen clearly; other fighters are blurred shapes in the background with no faces. No punches, no weapons: traditional Bengali boli khela wrestling, grips and throws.
+@char_rakib_v1 wears a black wool coat, a maroon shirt and waistcoat, a red-and-white checked gamchha (@prop_gamchha-red) knotted at his neck and a wide-brim grey felt hat. @char_kalu_v1 is a huge, heavy-set Bengali man with a shaved head and a short black beard, in a grey collarless work shirt with rolled sleeves, a black waistcoat and a black knitted sailor's cap.
+Shot 1 (0–5s): Medium wide shot. @char_rakib_v1 and @char_kalu_v1 lock arms around each other's shoulders, low and braced, foreheads close, feet scraping the dirt, straining.
+Shot 2 (5–10s): Medium shot. @char_kalu_v1 lifts Rakib off his feet and swings him round, but @char_rakib_v1 hooks a leg behind Kalu's knee as he comes down.
+Shot 3 (10–15s): Wide shot. Kalu topples backward and slams flat into the dust; @char_rakib_v1 lands on top, pins his shoulders to the ground and holds him, breathing hard.
+Style: Roger Deakins dawn, golden dust, handheld energy, 35mm film grain, realistic weight and motion, keep faces exactly as in the references. No blood.
+Sound: grunts, feet scraping, a huge thud into the dust, men shouting in the background.
+```
+
+### 7H · ★ ACTION: the chase begins (the hook)
+Attach: @char_mizan_v1, @char_fahim_v1, @prop_horse-mizan, @prop_horse-fahim, @prop_journal-udoy
+```
+@char_mizan_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western action, 1899 American frontier, dawn. Three shots, 15 seconds, one action per shot. Only @char_mizan_v1 and @char_fahim_v1 are seen clearly; the brawl behind them is blurred shapes.
+@char_mizan_v1: pale grey frock coat, light grey hat, long black beard, @prop_journal-udoy, the worn brown leather ledger, under his arm. @char_fahim_v1: long brown duster coat, black flat-brim hat.
+Shot 1 (0–5s): Medium shot. In the dust of the brawl, @char_mizan_v1 snatches the leather ledger from a crate, swings onto his white horse @prop_horse-mizan and spurs it hard toward the gate.
+Shot 2 (5–10s): Wide shot. The white horse bursts out through the mission gate at full gallop into the thick dawn mist. Behind it, @char_fahim_v1 vaults onto his very dark horse @prop_horse-fahim and charges after him.
+Shot 3 (10–15s): Tracking shot through the mist. @char_mizan_v1 glances back over his shoulder, the ledger under his arm. Behind him, the dark horse is gaining.
+Style: Roger Deakins dawn, mist lit gold, 35mm film grain, realistic horse motion, keep faces exactly as in the references.
+Sound: the brawl falling away, two sets of hooves pounding, the main theme, whistle into ektara, building to the cut.
+```
+
+### Assembly: 7A → 7B → 7C → 7D → 7E → 7F → 7G → 7H (about 2:00)
+- **Short on credits:** 7C → 7D → 7H tells the scene; Nasreen, Cutter and Kalu wait for the unlimited week.
+- **Fahim's prayer (7A):** have Fahim check the posture; keep it quiet and respectful.
+- **Boli khela (7G):** grips and throws only, no punches; it should look like nothing else in a Western.
+- **Next:** Scene 8, "Red Creek": the church, the strongbox, Fahim vs Mizan, Agnes Beaumont.
