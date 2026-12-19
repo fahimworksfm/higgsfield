@@ -468,3 +468,114 @@ Sound: wind, paper unfolding, near silence under the lines, then one low twangy 
 - **Spoken names:** "Shoomit", "Meezaan" and "Faheem" are spelled the way they sound.
 - **Voices:** no clones yet for Fahim, Rakib or Apurbo, so keep Seedance's voices for now.
 - **Next:** Scene 6, "Rosa": Rosa Delgado, Elijah, Doc and Joseph Two Rivers, and the stampede.
+
+---
+
+## Scene 6: "Rosa" (night to first light), seven 15-second prompts (about 1:45)
+Fahim, Rakib and Apurbo ride to **Rosa Delgado's** horse ranch: the woman Fahim almost married and never wrote to. Her ranch hand **Elijah Stone** has seen the railroad's surveyors staking the river; **Doc Whitlock** stitches Rakib up; and before dawn **Joseph Two Rivers** of the River People rides in to ask whether these are the outlaws the railroad says will clear his people out. At first light the surveyors come to burn Rosa's fences, and Rosa and Elijah answer with forty horses. Hook: Joseph, watching from the ridge, nods once to Fahim.
+
+**Settings for all seven:** Cinema Studio, Seedance 2.5, Reference mode, **15 s**, audio on, **4:3**.
+**Location:** none yet. Prompt 6A builds the ranch; save a clean wide frame of it as **`scene6_ranch`** (or tell me and I'll grab it) and attach it to 6B–6G.
+**New faces:** each new character's face is clear from the first moment of his or her first shot. At most two faces in any dialogue shot.
+**Cost:** about 45 credits each, about 315 for all seven. To save, make 6A first and check it with me; 6D (Doc) is the one to drop if you need to.
+
+### 6A · Cold open: the ranch (15 s)
+Attach: **@char_rosa_v1**, **@char_fahim_v1**, **@prop_horse-fahim**, **@prop_horse-rakib**
+```
+@char_rosa_v1 and @char_fahim_v1 are the people in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, night, the same night. Three shots, 15 seconds. Only @char_rosa_v1 and @char_fahim_v1 are seen clearly; the other two riders are seen only from behind.
+@char_rosa_v1 is a Mexican woman in her early 30s with a long black braid; she wears a faded red cotton blouse with rolled sleeves, a brown leather vest, a long dark split riding skirt, worn boots, a flat-crowned black wide-brim hat with a braided band and a small silver cross at her throat. @char_fahim_v1 wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat.
+Location: a small adobe horse ranch in a moonlit valley, a lamplit front porch with wooden posts, a big wooden barn on the right, a corral full of horses on the left, a river glinting beyond.
+Shot 1 (0–5s): Extreme wide shot. The ranch glows with lamplight in the dark valley. Three riders come down the track toward it, seen from behind: @prop_horse-fahim, the very dark, almost black horse, and @prop_horse-rakib, the black-and-white paint horse, with a small man riding double behind its rider.
+Shot 2 (5–10s): Medium shot. @char_rosa_v1 stands on the porch under the lamp, her face clearly visible, arms folded, watching the riders come in. She does not move.
+Shot 3 (10–15s): Low angle from the porch. @char_fahim_v1 reins in at the foot of the porch steps and looks up at her, hat in his hand. Neither speaks.
+Style: Roger Deakins night look, warm lamplight against deep blue moonlight, 35mm film grain, shallow depth of field on close shots, realistic motion, keep faces exactly as in the references.
+Sound: crickets, horses in the corral snorting, hooves slowing on dirt, then silence.
+```
+**After 6A:** save a clean wide frame of the ranch as `scene6_ranch`, and a clean frame of Rosa as `scene6_rosa`.
+
+### 6B · "You could have written" (15 s)
+Attach: **@char_rosa_v1**, **@char_fahim_v1** · Image 1 = `scene6_ranch`
+```
+Image 1 is the location: Rosa's ranch at night. @char_rosa_v1 and @char_fahim_v1 are the people in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, night. Three shots, 15 seconds, shot and reverse shot. Only @char_rosa_v1 and @char_fahim_v1 are seen. One speaker at a time.
+Costumes as before: @char_rosa_v1 faded red blouse, brown leather vest, black flat-crowned hat, long black braid, small silver cross. @char_fahim_v1 long brown duster coat, black flat-brim hat in his hand.
+Geography: @char_rosa_v1 stands on the porch on the left, looking down toward the right of the frame; @char_fahim_v1 stands at the foot of the steps on the right, looking up toward the left.
+Shot 1 (0–5s): Close-up of @char_rosa_v1 under the porch lamp, looking down at him, unimpressed. She says: "Twelve years, Faheem. You could have written."
+Shot 2 (5–9s): Close-up of @char_fahim_v1, looking up at her, the faintest guilt. He says quietly: "I'm not much for writing."
+Shot 3 (9–15s): Close-up of @char_rosa_v1, a dry half-smile. She says: "No. That's your friend with the glasses." Then she turns and walks inside, leaving the door open.
+Style: Roger Deakins night look, warm lamplight on her face, moonlight on his, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references.
+Sound: crickets, the porch boards creaking, the door swinging open.
+```
+
+### 6C · Elijah, and Rakib's Spanish (15 s)
+Attach: **@char_elijah_v1**, **@char_rakib_v1**, **@char_rosa_v1** · Image 1 = `scene6_ranch`
+```
+Image 1 is the location: Rosa's ranch at night. @char_elijah_v1, @char_rakib_v1 and @char_rosa_v1 are the people in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, night. Three shots, 15 seconds. One face per shot. One speaker at a time.
+@char_elijah_v1 is a tall, lean Black man in his late 40s with short greying hair and a grey-flecked moustache; he wears a faded dark blue wool cavalry jacket with the insignia removed, a pale work shirt, brown suspenders, tan canvas trousers tucked into high cavalry boots and a weathered tan campaign hat. @char_rakib_v1 wears a black wool coat, a maroon shirt and waistcoat, a dark red bandana and a wide-brim grey felt hat. @char_rosa_v1 wears her faded red blouse, brown leather vest and black flat-crowned hat.
+Shot 1 (0–5s): Medium shot. @char_elijah_v1 stands in the open barn door, a lantern hanging beside him, his face clearly visible, a coiled rope over his shoulder. He says in a slow Southern drawl: "Railroad's surveyors been staking the river all week."
+Shot 2 (5–9s): Medium close-up of @char_rakib_v1, trying to be polite, nodding to him. He says, unsure: "Gracias, uh... amigo."
+Shot 3 (9–15s): Close-up of @char_rosa_v1 walking past him with a bucket, not slowing down. She says flatly: "Hermano. And it's de nada."
+Style: Roger Deakins night look, lantern light from the barn, deep blue night, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references.
+Sound: horses shifting in the barn, the lantern creaking, a bucket handle rattling.
+```
+
+### 6D · Doc (15 s)
+Attach: **@char_doc_v1**, **@char_rakib_v1** · Image 1 = `scene6_ranch`
+```
+Image 1 is the location: Rosa's ranch at night. @char_doc_v1 and @char_rakib_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, night, inside Rosa's adobe kitchen. Three shots, 15 seconds. Only @char_doc_v1 and @char_rakib_v1 are seen.
+@char_doc_v1 is a thin white man in his 50s with grey stubble and tired red-rimmed eyes, wire spectacles pushed up on his forehead; he wears a creased black frock coat shiny at the elbows, a once-white shirt open at the collar, a loose black tie and a battered black bowler. @char_rakib_v1 sits with his coat off, his maroon shirt sleeve rolled up, a shallow cut on his forearm, his dark red bandana and grey felt hat on.
+Shot 1 (0–5s): Medium shot at a rough wooden kitchen table under an oil lamp. @char_doc_v1, his face clearly visible, takes a swig from a small flask, puts it down, pulls his spectacles down onto his nose and picks up a needle and thread. @char_rakib_v1 sits across from him, arm on the table.
+Shot 2 (5–10s): Close-up of @char_doc_v1 stitching, squinting, without looking up. He says, educated and rambling: "Hold still. I've done this drunk and sober, and sober's worse."
+Shot 3 (10–15s): Close-up of @char_rakib_v1, wincing hard, staring at the ceiling, jaw clenched. He does not speak.
+Style: warm oil-lamp light, deep shadows, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references. No blood: the cut is a thin clean line.
+Sound: the lamp hissing, the flask cap, thread pulling, Rakib's sharp breath.
+```
+
+### 6E · Joseph Two Rivers (15 s)
+Attach: **@char_joseph_v1**, **@char_fahim_v1** · Image 1 = `scene6_ranch`
+```
+Image 1 is the location: Rosa's ranch, now in the deep blue hour just before dawn. @char_joseph_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, the blue hour before dawn, mist on the river. Three shots, 15 seconds. Only @char_joseph_v1 and @char_fahim_v1 are seen. One speaker at a time.
+@char_joseph_v1 is a Native American man in his 40s with a strong lined face and long black hair in two braids; he wears a plain dark wool coat over a calico shirt, a dark vest, a silk neckerchief, dark wool trousers, beaded moccasins and a black flat-brimmed hat with a plain band, on a spotted grey pony. No feathers, no face paint, no headdress. @char_fahim_v1 wears his long brown duster coat and black flat-brim hat.
+Geography: @char_joseph_v1 sits on his pony at the ranch gate on the left; @char_fahim_v1 stands inside the gate on the right.
+Shot 1 (0–5s): Medium shot. @char_joseph_v1 sits still on his spotted grey pony at the gate, his face clearly visible in the blue light, looking down toward the right of the frame. He says, measured and exact: "The railroad's men say outlaws will clear us out. Are you those outlaws?"
+Shot 2 (5–9s): Close-up of @char_fahim_v1, looking up toward the left of the frame, calm. He says: "We're the other ones."
+Shot 3 (9–15s): Close-up of @char_joseph_v1, a long pause, studying him. He says: "Then prove it by morning." He turns his pony and rides off into the mist.
+Style: Roger Deakins blue hour, soft cold light, mist, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references.
+Sound: a river in the mist, a single bird, the pony's hooves fading.
+```
+
+### 6F · ACTION: "¡Ahora!" (15 s)
+Attach: **@char_rosa_v1**, **@char_elijah_v1** · Image 1 = `scene6_ranch`
+```
+Image 1 is the location: Rosa's ranch at first light. @char_rosa_v1 and @char_elijah_v1 are the people in their reference photos; keep their faces exactly.
+Cinematic western action, 1899 American frontier, first light, low golden sun through dust. Three shots, 15 seconds, one action per shot. Only @char_rosa_v1 and @char_elijah_v1 are seen clearly; the railroad men are seen only from a distance with no visible faces.
+Costumes as before: @char_rosa_v1 faded red blouse, brown leather vest, long dark split riding skirt, black flat-crowned hat, long black braid. @char_elijah_v1 faded dark blue cavalry jacket, brown suspenders, high cavalry boots, tan campaign hat.
+Shot 1 (0–5s): Wide shot from the ranch toward the river. Along the fence line, a dozen railroad men in bowler hats and work clothes walk toward the fences carrying lit torches, survey stakes and a striped measuring pole behind them. No faces visible.
+Shot 2 (5–10s): Medium shot at the corral gate. @char_rosa_v1 lifts the heavy wooden bar off the gate and throws it open, shouting: "¡Ahora!" Forty horses push forward behind her.
+Shot 3 (10–15s): Medium tracking shot. @char_elijah_v1, on foot on top of the corral fence, whistles sharply and waves his tan campaign hat over his head; the whole herd bursts out of the corral past him toward the river, dust exploding into the golden light.
+Style: Roger Deakins first light, long shadows, golden dust, 35mm film grain, realistic horse motion and weight, keep faces exactly as in the references. No weapons.
+Sound: men's voices, crackling torches, the gate bar thudding down, Rosa's shout, a piercing whistle, then thunder of forty horses.
+```
+
+### 6G · ACTION: the stampede, and the hook (15 s)
+Attach: **@char_rosa_v1**, **@char_elijah_v1**, **@char_joseph_v1** · Image 1 = `scene6_ranch`
+```
+Image 1 is the location: Rosa's ranch and the river valley at first light. @char_rosa_v1, @char_elijah_v1 and @char_joseph_v1 are the people in their reference photos; keep their faces exactly.
+Cinematic western action, 1899 American frontier, first light. Three shots, 15 seconds. At most two faces in any shot. One speaker at a time. The railroad men are seen only from a distance with no visible faces.
+Costumes as before: @char_rosa_v1 faded red blouse, brown leather vest, black flat-crowned hat. @char_elijah_v1 faded dark blue cavalry jacket, tan campaign hat. @char_joseph_v1 dark wool coat, two braids, black flat-brimmed hat, on a spotted grey pony.
+Shot 1 (0–5s): Wide aerial shot. The herd of forty horses thunders through the surveyors' camp by the river; canvas tents flatten, torches fall into the wet grass and go out, the striped measuring pole snaps, small distant men scatter and run. No one is trampled.
+Shot 2 (5–10s): Two-shot at the corral fence as the dust settles in the golden light. @char_elijah_v1 puts his hat back on and says slowly: "They'll be back." @char_rosa_v1, beside him, arms folded, answers: "Let them."
+Shot 3 (10–15s): Wide shot of a ridge above the valley against the rising sun. @char_joseph_v1 sits on his spotted grey pony, small against the sky, watching. He nods once, slowly, toward the ranch, then turns and rides away over the ridge.
+Style: Roger Deakins first light, gold and dust, 35mm film grain, realistic horse motion, keep faces exactly as in the references. No weapons, no injuries.
+Sound: hooves thundering, canvas ripping, shouting fading away, then quiet; a whistled melody with twangy guitar begins on Joseph's nod and carries to the cut.
+```
+
+### Assembly: 6A → 6B → 6C → 6D → 6E → 6F → 6G (about 1:45)
+- **Spanish lines:** "¡Ahora!" (Now!), "Gracias, amigo", "Hermano" (brother), "de nada" (you're welcome). Rakib getting the Spanish slightly wrong is the joke; subtitle it in DaVinci.
+- **Joseph Two Rivers:** a fictional band. Keep him dignified and in charge of his own decision; no feathers, paint or sacred items.
+- **Voices:** Rosa, Elijah, Doc and Joseph get ElevenLabs Voice Design voices later (descriptions in `CAST_SUPPORTING.md`); keep Seedance's voices for now.
+- **Udoy** is still Mizan's prisoner, so he isn't in this scene. **Next:** Scene 7, "Dawn".
