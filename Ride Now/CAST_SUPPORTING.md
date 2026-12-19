@@ -77,3 +77,18 @@ These characters have no real-life actor, so we design them. For each: generate 
 
 ## Priority order
 Needed first (Episodes 2–4): **Cutter**, **Mateo** and **Luis Ortega**, **Colonel Pierce**. Then Episode 6: **Rosa**, **Elijah**, **Doc**, **Joseph**. Episode 8: **Agnes**.
+
+---
+
+## Bengali characters (added 19 Dec 2026)
+Historical note: in the 1890s nearly all Bengalis in America were men (silk peddlers based in New Orleans, ship hands who stayed in New York) who often married Creole, Black and Mexican women. Bina is the daughter of such a marriage; Nasreen came over after 1887 on railroad money; Tara stayed on after the 1893 Chicago World's Fair show. Elements: `@char_<name>_v1`. Prompts for Nano Banana: face first (3:4, no reference), then body (9:16, the face as Image 1).
+
+| Character | Side | From / speaks | Role |
+|---|---|---|---|
+| **Nasreen** | Mizan's household | Sylhet / Sylheti | Mizan's wife; knows what he did in 1887; frees Udoy in Ep 7 |
+| **Imran** | Mizan's household | born in America | Mizan and Nasreen's son, about 10; no lines |
+| **Tara** | Ledger Boys | Kolkata Bangla | Trick rider stranded after the 1893 World's Fair; breaks Rosa's horses; Rakib's rival |
+| **Bina Dupree** | Ledger Boys | New Orleans / English, French, a little Bangla | Bengali-Creole forger |
+| **Kalu** | Railroad Riders | Noakhali Bangla | Ex-ship stoker, Mizan's strongman; Rakib's fight |
+| **Rupa** | Railroad Riders | Dhaka Bangla | Saloon singer and Mizan's spy; Apurbo's friend |
+| **Abdul Chacha** | Neither | Hooghly Bangla | Old silk peddler, information broker, knew them all as boys |
