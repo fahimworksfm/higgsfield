@@ -385,43 +385,86 @@ Sound: a page tearing softly; then wind on the ridge and a single low twangy gui
 
 ---
 
-## Scene 5: "The Kid" (night), two 15-second prompts
-Same night, on the ridge above Mizan's mission. Someone climbs up out of the dark: **Apurbo**, the little brother they left behind twelve years ago, now grown. He carries the page Sumit tore out: Mizan's own name, paid by the railroad. Mizan sold them out.
+## From Scene 5 on: the "Two Flags" story
+Scenes 1–4 stay as shot. From Scene 5, the story follows `SEASON_1.md` (Episodes 5–9) with the supporting cast as Elements. Every prompt is **15 seconds, 2–3 shots**, with only the people seen attached as Elements (`@char_<name>_v1`). New characters get their face shown clearly from the start of the shot.
 
-**Settings for both:** Cinema Studio, Seedance 2.5, Reference mode, **15 s**, audio on, same aspect ratio as scenes 1–4.
-**Before you start:** save a clean frame of the dark ridge from scene 4, clip D, as **`scene4_ridge.jpg`**. Both prompts use it, so the ridge matches.
-**Tags:** if a tag turns red in the video model, remove it and attach that person's Ride Now portrait image instead.
+## Scene 5: "The Kid" (night), five 15-second prompts (about 75 s)
+Same night. **Apurbo**, the boy the brothers left with Mizan twelve years ago, slips out of the mission with the page Sumit tore out. **Mateo Ortega** sees him and chases him up the ridge, straight into Fahim and Rakib. The page says *MIZAN — PAID BY RAILROAD*: Mizan sold them out in 1887. And the railroad wants the river valley cleared at dawn. Hook: "Then we need Rosa."
 
-### Prompt 5A: the ridge and the kid (15 s)
-Attach: **@char_rakib_v1**, **@char_apurbo_v1** · Image 1 = `scene4_ridge.jpg`. Fahim is only seen from behind here, so he gets no tag.
-```
-Image 1 is the location: the dark ridge above the mission at night. @char_rakib_v1 and @char_apurbo_v1 are the men in their reference photos; keep their faces exactly.
-Cinematic western, 1899 American frontier, night, the same night as before. Three shots, 15 seconds. Only @char_rakib_v1 and @char_apurbo_v1 are seen clearly; the third man is seen only from behind.
-@char_rakib_v1 wears a black wool coat, a maroon shirt and waistcoat, a dark red bandana and a wide-brim grey felt hat. The man seen from behind wears a long brown duster coat and a black flat-brim hat. @char_apurbo_v1 is short and slight; he wears a faded blue work shirt with rolled sleeves, brown braces, patched brown trousers, a worn flat cap and a small grey scarf.
-Geography: two men crouch at the edge of the rocky ridge among boulders, looking down at the small glowing mission far below. Rakib is on the right. Dark rocks and pines are on the left of the frame. Two horses are tied to a pine behind them: a very dark brown, almost black horse and a black-and-white paint horse.
-Shot 1 (0–4s): Wide shot from behind. The two men crouch at the ridge edge in silver moonlight, looking down at the firelit mission far below. Wind moves the pines.
-Shot 2 (4–8s): Close-up of @char_rakib_v1, moonlight on his face. Loose stones rattle somewhere in the dark. He turns his head sharply toward the rocks on the left of the frame, alert, listening. He does not speak.
-Shot 3 (8–15s): Medium shot. @char_apurbo_v1 climbs over a boulder on the left into the moonlight, his face clearly visible from the first moment, out of breath, a folded yellowed paper clutched in one hand. He looks toward the right of the frame at the men and whispers, breathless: "Faheem bhai." No one else speaks.
-Style: Roger Deakins night look, silver-blue moonlight, the distant warm glow of the mission fire, deep shadows, 35mm film grain, shallow depth of field on close-ups, realistic motion, keep faces exactly as in the references.
-Sound: wind in the pines, a distant coyote, loose stones rattling down the rocks, heavy breathing, then silence on his whisper.
-```
-**After 5A:** save a clean frame of Apurbo in the moonlight as **`scene5_apurbo.jpg`** for prompt 5B.
+**Settings for all five:** Cinema Studio, Seedance 2.5, Reference mode, **15 s**, audio on, same aspect ratio as scenes 1–4.
+**Images you already have:** `scene4_courtyard.jpg` (clip 4A) and a clean frame of the dark ridge from clip 4D, saved as **`scene4_ridge.jpg`**.
+**Tags:** if a tag turns red, remove it and attach that person's Ride Now portrait instead.
 
-### Prompt 5B: the page (15 s)
-Attach: **@char_fahim_v1**, **@char_apurbo_v1** · Image 1 = `scene4_ridge.jpg` · Image 2 = `scene5_apurbo.jpg`.
+### 5A · Cold open: Apurbo slips out (15 s)
+Attach: **@char_apurbo_v1**, **@char_mateo_v1** · Image 1 = `scene4_courtyard.jpg`
 ```
-Image 1 is the location: the dark ridge above the mission at night. Image 2 shows @char_apurbo_v1's face and costume in this light. @char_fahim_v1 and @char_apurbo_v1 are the men in their reference photos; keep their faces exactly.
-Cinematic western, 1899 American frontier, night, on the ridge of Image 1. Three shots, 15 seconds. Only @char_fahim_v1 and @char_apurbo_v1 are seen.
-@char_fahim_v1 is tall; he wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat. @char_apurbo_v1 is short and slight; he wears a faded blue work shirt, brown braces, a worn flat cap and a small grey scarf.
-Geography: @char_apurbo_v1 stands on the left of the frame; @char_fahim_v1 is on the right. The small glowing mission is far below, beyond the ridge edge on the right.
-Shot 1 (0–5s): Two-shot at eye level with @char_apurbo_v1. @char_fahim_v1 kneels on one knee so his face is level with him and puts a hand on his shoulder. Both faces are clearly visible in the moonlight. @char_fahim_v1 says quietly: "Little brother." @char_apurbo_v1 does not speak; he holds out the folded paper.
-Shot 2 (5–8s): Extreme close-up insert, hands only, no faces. Large hands in the sleeves of a long brown duster coat unfold a torn, yellowed ledger page in silver moonlight. One handwritten line in brown ink is underlined: "MIZAN — PAID BY RAILROAD".
-Shot 3 (8–15s): Two-shot in profile against the night sky, the mission glowing far below. @char_apurbo_v1 looks up at @char_fahim_v1 and says, earnest and a little afraid: "Sumit says it's time they knew." Then @char_fahim_v1 looks down toward the distant mission, decided, and answers quietly: "Then we ride in at dawn." One speaker at a time.
-Style: Roger Deakins night look, silver-blue moonlight, the faint warm glow of the mission fire in their eyes, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references.
-Sound: wind on the ridge, paper unfolding, near silence under the lines, then one low twangy guitar note on "dawn".
+Image 1 is the location: the abandoned adobe mission courtyard at night, the bonfire burned down to embers. @char_apurbo_v1 and @char_mateo_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, late night, the same night. Three shots, 15 seconds. Only @char_apurbo_v1 and @char_mateo_v1 are seen clearly; other men are dark sleeping shapes with no faces.
+@char_apurbo_v1 is short and slight; he wears a faded blue work shirt with rolled sleeves, brown braces, patched brown trousers, a worn flat cap and a small grey scarf. @char_mateo_v1 wears a short black charro jacket with silver buttons, a white shirt, a red sash and a wide black sombrero with silver trim.
+Shot 1 (0–5s): Medium shot, low embers glowing. @char_apurbo_v1, his face clearly visible in the ember light, tiptoes between men asleep in blankets on the ground, a folded yellowed paper clutched tight in his fist, glancing back over his shoulder.
+Shot 2 (5–10s): Close-up of @char_mateo_v1 leaning in a dark archway with a lit torch, half asleep. His eyes open. He sees something and straightens up slowly, cold.
+Shot 3 (10–15s): Wide shot. @char_apurbo_v1 slips through a gap in the mission wall and breaks into a run toward the dark ridge rising beyond. Behind him, a torch flares in the archway.
+Style: Roger Deakins night look, ember glow and torchlight against deep blue moonlight, 35mm film grain, shallow depth of field on the close-up, realistic motion, keep faces exactly as in the references.
+Sound: snoring men, embers ticking, careful footsteps, then a sharp whistle from the archway and running feet.
 ```
 
-### Assembly: 5A → 5B (about 30 s)
-- **The page insert:** if the handwriting comes out garbled, freeze the cleanest frame and type the line over it in DaVinci in a brown ink-style font.
-- **Voices:** Apurbo, Fahim and Rakib have no clones yet, so keep Seedance's voices for now. "Faheem" is spelled the way it sounds so Apurbo says it right.
-- **Sumit's name:** if the model says it wrong ("Soo-mit" instead of "Shoo-mit"), regenerate only 5B with the line written as "Shoomit says it's time they knew."
+### 5B · ACTION: up the ridge (15 s)
+Attach: **@char_apurbo_v1**, **@char_fahim_v1** · Image 1 = `scene4_ridge.jpg`
+```
+Image 1 is the location: the dark rocky ridge above the mission at night. @char_apurbo_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western action, 1899 American frontier, night. Three shots, 15 seconds, one action per shot. Only @char_apurbo_v1 and @char_fahim_v1 are seen clearly; the two pursuers are seen only as dark shapes with torches, faces never visible.
+@char_apurbo_v1: faded blue work shirt, brown braces, worn flat cap, small grey scarf, a folded paper in his fist. @char_fahim_v1: weathered long brown duster coat, grey tweed waistcoat, cream henley shirt, black flat-brim hat.
+Shot 1 (0–5s): Wide shot looking down the slope. @char_apurbo_v1 scrambles up the steep rocks in silver moonlight, breathing hard, stones sliding under his boots. Below him, two torches climb after him through the boulders.
+Shot 2 (5–10s): Medium shot from the side. The first pursuer, a dark shape with a torch and his face hidden by his hat, reaches a boulder. @char_fahim_v1 drops off the top of the boulder onto him; both crash down out of frame, the torch rolling across the rocks in sparks.
+Shot 3 (10–15s): Close-up of @char_apurbo_v1 pressed against a rock, wide-eyed, looking toward the sound of the fight on the right of the frame, gasping, the paper still in his fist.
+Style: Roger Deakins night look, moonlight with torchlight flaring, handheld energy, 35mm film grain, realistic motion and weight, keep faces exactly as in the references. No weapons.
+Sound: heavy breathing, stones sliding, a torch whooshing, a heavy thud and a grunt, sparks.
+```
+
+### 5C · ACTION: Rakib and Mateo (15 s)
+Attach: **@char_rakib_v1**, **@char_mateo_v1**, **@char_fahim_v1** · Image 1 = `scene4_ridge.jpg`
+```
+Image 1 is the location: the dark rocky ridge at night. @char_rakib_v1, @char_mateo_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western action, 1899 American frontier, night. Three shots, 15 seconds, one action per shot. No more than two faces clearly visible in any shot.
+@char_rakib_v1: black wool coat, maroon shirt and waistcoat, dark red bandana, wide-brim grey felt hat. @char_mateo_v1: short black charro jacket with silver buttons, red sash, wide black sombrero with silver trim. @char_fahim_v1: long brown duster coat, black flat-brim hat.
+Shot 1 (0–5s): Wide shot among the boulders. @char_rakib_v1 tackles @char_mateo_v1 from the side; they hit the ground and roll over and over down the rocky slope together, a dropped torch spinning away.
+Shot 2 (5–10s): Medium shot. @char_mateo_v1 loses his footing on the edge and tumbles away down the steep slope in a slide of loose stones and dust, his sombrero flying. @char_rakib_v1 stays on his knees at the edge, breathing hard, watching him go.
+Shot 3 (10–15s): Low angle from below a rock ledge. A large hand in a brown duster sleeve reaches down into frame; a smaller hand grabs it. @char_fahim_v1, at the top of the ledge, pulls hard. No dialogue.
+Style: Roger Deakins night look, moonlight and a guttering torch, 35mm film grain, realistic motion and weight, every blow in three beats, keep faces exactly as in the references. No weapons, no blood.
+Sound: impact grunts, bodies on rock, a long rattle of falling stones fading down the slope, then wind.
+```
+
+### 5D · "You said you'd come back for me" (15 s)
+Attach: **@char_rakib_v1**, **@char_apurbo_v1**, **@char_fahim_v1** · Image 1 = `scene4_ridge.jpg`
+```
+Image 1 is the location: the dark ridge at night, the mission glowing far below. @char_rakib_v1, @char_apurbo_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, night. Three shots, 15 seconds. Each shot shows at most two faces. One speaker at a time.
+Costumes as before: @char_rakib_v1 black wool coat, dark red bandana, wide-brim grey felt hat. @char_apurbo_v1 faded blue work shirt, brown braces, worn flat cap, small grey scarf. @char_fahim_v1 long brown duster coat, black flat-brim hat.
+Geography: @char_apurbo_v1 stands on the left of the frame; @char_rakib_v1 and @char_fahim_v1 are on the right. The mission glows far below on the right.
+Shot 1 (0–5s): Two-shot. @char_rakib_v1, still breathing hard, grabs @char_apurbo_v1 by the scarf and looks hard at him: "Ke pathaise tore?" @char_apurbo_v1, shaking, answers: "Nobody. I came by myself."
+Shot 2 (5–9s): Two-shot at eye level with @char_apurbo_v1. @char_fahim_v1 steps in, gently moves Rakib's hand away, kneels so his face is level with @char_apurbo_v1, and puts a hand on his shoulder. He says quietly: "Little brother."
+Shot 3 (9–15s): Close-up of @char_apurbo_v1, moonlight on his face, eyes wet, looking up toward the right of the frame at @char_fahim_v1. He says: "You said you'd come back for me." No one else speaks.
+Style: Roger Deakins night look, silver-blue moonlight, the faint warm glow of the mission below, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references.
+Sound: wind on the ridge, breathing settling, near silence under the lines.
+```
+
+### 5E · The page, and the hook (15 s)
+Attach: **@char_fahim_v1**, **@char_apurbo_v1** · Image 1 = `scene4_ridge.jpg`
+```
+Image 1 is the location: the dark ridge at night. @char_fahim_v1 and @char_apurbo_v1 are the men in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, night. Three shots, 15 seconds. Only @char_fahim_v1 and @char_apurbo_v1 are seen. One speaker at a time.
+Costumes as before: @char_fahim_v1 long brown duster coat, grey tweed waistcoat, black flat-brim hat. @char_apurbo_v1 faded blue work shirt, brown braces, worn flat cap, small grey scarf.
+Shot 1 (0–4s): Close-up of @char_fahim_v1, kneeling, looking at @char_apurbo_v1 on the left of the frame. He says quietly: "I'm here now."
+Shot 2 (4–8s): Extreme close-up insert, hands only. Large hands in brown duster sleeves unfold a torn, yellowed ledger page in moonlight. One handwritten line in brown ink is underlined: "MIZAN — PAID BY RAILROAD".
+Shot 3 (8–15s): Two-shot in profile against the night sky. @char_apurbo_v1 says, urgent: "Shoomit gave it to me. And the railroad wants the river valley cleared. Meezaan rides at dawn." @char_fahim_v1 looks down at the distant mission, decided, and answers: "Then we need Rosa."
+Style: Roger Deakins night look, silver-blue moonlight, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references.
+Sound: wind, paper unfolding, near silence under the lines, then one low twangy guitar note on "Rosa". Cut to black.
+```
+
+### Assembly: 5A → 5B → 5C → 5D → 5E (about 75 s)
+- **Order of shooting:** 5A first, because it introduces Apurbo and Mateo; save a clean frame of each for later scenes.
+- **Rakib's line** "Ke pathaise tore?" (Who sent you?) is Dhaka Bangla: Rakib, check it and re-voice it in your own words if needed. Add the English subtitle in DaVinci.
+- **The page insert:** if the handwriting comes out garbled, freeze a clean frame and type the line over it in DaVinci.
+- **Spoken names:** "Shoomit", "Meezaan" and "Faheem" are spelled the way they sound.
+- **Voices:** no clones yet for Fahim, Rakib or Apurbo, so keep Seedance's voices for now.
+- **Next:** Scene 6, "Rosa": Rosa Delgado, Elijah, Doc and Joseph Two Rivers, and the stampede.
