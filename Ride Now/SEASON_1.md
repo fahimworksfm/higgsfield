@@ -65,6 +65,66 @@ Running joke: Rakib picks up Spanish words wrong; Rosa corrects his Bangla. A fe
 
 ---
 
+## Bengali world (added 19 Dec 2026)
+What makes "Ride Now" different from every other Western. Use these in every episode; never as decoration, always as character or story. Have the cast check every Bangla line, prayer and ritual.
+
+### Locked in (the top five)
+1. **The gamchha is the gang's sign.** Every Ledger Boy wears the checked cotton gamchha somewhere: bandana, sweatband, sling. Rakib's dark red bandana becomes a **red gamchha**. Brothers recognise each other by it at a distance; in Ep 7, Mizan's men who turn tie one on.
+2. **Udoy's ledger is in Bengali script and Bengali numerals (১২৩).** Nobody outside the old crew can read it, which is why everyone needs Udoy, not just the book. The torn page: date and amount in Bengali numerals; only "MIZAN — PAID BY RAILROAD" in English, the railroad's own receipt line, so it jumps out.
+3. **Fahim's dawn prayer.** Ep 7 opens on Fahim praying alone on a cloth in the dirt, the mission in the mist below, before he rides in. No words. The quietest and strongest image of the season.
+4. **Boli khela for the big fights.** Traditional Chittagong wrestling (grips, throws, no punches): Rakib vs Kalu in Ep 7, Fahim vs Mizan in Ep 8. Different from every saloon brawl.
+5. **The theme turns from whistle to ektara.** Morricone whistle and twangy guitar that becomes an ektara or sarod line on the same melody. Suno: "spaghetti western with sitar and ektara". Western first, Bengali underneath.
+
+### Language and writing
+- Address each other as *bhai*, *dada*, *chacha*, *apa*, never bare first names.
+- Proverbs instead of speeches; Udoy translates them dryly for Rosa.
+- Letters home in Bengali script, read as voice-over, to open episodes.
+- Subtitles keep *bhai*, *cha* and the like untranslated.
+
+### Clothes and objects
+- Lungi and vest at camp at night, Western clothes by day.
+- Brass lota, tin tiffin carrier, paan box: "home" without dialogue.
+- Apurbo's **ektara**, the one thing he took from Mizan's camp.
+
+### Food
+- Rice and dal over a campfire, eaten by hand; Rosa trades tortillas for roti (Ep 6 or 9).
+- Running joke: no mustard oil, no hilsa in America.
+- **Cha**, strong and sweet, in a dented pot: what Udoy brews in Ep 1 instead of coffee.
+
+### Faith, shown quietly
+- A brotherhood across faiths, never commented on: Fahim, Mizan, Rakib (Muslim names), Sumit, Apurbo (Hindu names).
+- Ep 9's warm ending: a small Eid meal at Rosa's ranch.
+
+### Music and sound (composers: Ravi Shankar, A.R. Rahman)
+- **Bhatiyali** (river boatmen's song) hummed at the river ford: they were ship hands.
+- Lalon or Baul songs at the campfire.
+- Character sounds: Nasreen's bangles, Apurbo's ektara.
+
+### Action
+- **Kabaddi** among the brothers at Rosa's ranch: play, laughter, B-roll.
+- **Sailors' knots:** they came as ship hands, so the lasso and the rope work come from the sea.
+
+### History to anchor to
+- Hooghly silk peddlers (Abdul Chacha) and Bengali sailors who left their ships are real (source: Vivek Bald, *Bengali Harlem*).
+- **Money sent home** to families in Bengal: why Fahim sending the payroll to the widows (Ep 8) rings true.
+- The 1882 Chinese Exclusion Act is in the air: they know they could be next.
+
+### Titles and look
+- Episode title cards in Bengali and English (রাইড নাউ / RIDE NOW), added in DaVinci; Bengali calligraphy on the main title.
+
+### Bengali characters
+Nasreen (Mizan's wife), Imran (their son), Tara (trick rider), Bina Dupree (forger), Kalu (Mizan's strongman), Rupa (spy), Abdul Chacha (silk peddler). Details and Nano Banana prompts in `CAST_SUPPORTING.md`.
+
+### Where they land in Episodes 6–9
+| Ep | Bengali beats |
+|---|---|
+| 6 "Rosa" | Tara breaking a horse when they arrive; she rides point in the stampede, which opens on Apurbo's ektara. Kabaddi B-roll. Rice and roti traded with Rosa. Abdul Chacha's wagon brings news of Nasreen. |
+| 7 "Dawn" | Opens on Fahim's dawn prayer. Nasreen frees Udoy. Rakib vs Kalu, boli khela, in the courtyard brawl; Rupa warns Mizan. Men who turn tie on a gamchha. |
+| 8 "Red Creek" | Fahim vs Mizan, boli khela, in the church. Nasreen and Imran watch from the doorway. The widows' letters, some in Bengali script, scatter across the floor. |
+| 9 "The Last Ride" | Bina forges the transfer papers. An Eid meal at Rosa's ranch. Udoy's last entry in Bengali script. The theme in full: whistle into ektara. |
+
+---
+
 ## Episodes
 Each episode: cold open, story beats, **ACTION** set-piece, hook. About 1:50, with designed scene joins and B-roll.
 
