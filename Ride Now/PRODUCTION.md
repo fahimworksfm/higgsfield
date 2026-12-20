@@ -586,13 +586,13 @@ Sound: hooves thundering, canvas ripping, shouting fading away, then quiet; a wh
 Dawn after the stampede. Fahim prays alone on the ridge, then rides into Mizan's mission by himself. In a storeroom, **Nasreen**, Mizan's wife, unlocks Udoy's door. In the courtyard: "You came alone." "Never alone." On the ridge behind him: Rosa, Elijah, Tara, Rakib, Apurbo and Joseph's riders. Fahim holds up the torn page; **Sumit** confirms it; **Cutter** walks to Fahim's side, and Luis follows. Udoy walks out free: "I kept the numbers. They never added up." Mizan snatches the ledger and runs; the courtyard erupts (**Rakib vs Kalu**, boli khela); Mizan's white horse bursts through the gate and Fahim rides after him into the mist.
 
 **Settings:** Seedance, Reference mode, **15 s**, audio on, **4:3**. In Cinema Studio use the @tags; in the standard Video page, if the tags don't appear, attach each person's portrait and the location image instead.
-**Elements to make first:** `loc_mission-dawn`, `prop_mizan-s-horse`, `char_nasreen`, `char_kalu`, `prop_gamchha-red`, `prop_torn-page`. Until they exist, leave the tag out; the description in the prompt carries it.
+**Elements to make first:** `loc_misson-dawn`, `prop_mizan-s-horse`, `char_nasreen`, `char_kalu`, `prop_gamchha-red`, `prop_torn-page`. Until they exist, leave the tag out; the description in the prompt carries it.
 **If credits are short:** ★ marks the three that tell the story on their own: 7C, 7D, 7H (135 credits).
 
 ### 7A · Cold open: the dawn prayer
-Attach: @char_fahim_v1, @prop_fahim-s-horse, @loc_mission-dawn
+Attach: @char_fahim_v1, @prop_fahim-s-horse, @loc_misson-dawn
 ```
-@char_fahim_v1 is the man in his reference photos; keep his face exactly. @loc_mission-dawn is the location: the adobe mission at dawn in mist, seen from the ridge above.
+@char_fahim_v1 is the man in his reference photos; keep his face exactly. @loc_misson-dawn is the location: the adobe mission at dawn in mist, seen from the ridge above.
 Cinematic western, 1899 American frontier, first light, cold blue mist with the first gold on the hills. Three shots, 15 seconds. Only @char_fahim_v1 is seen. No dialogue.
 @char_fahim_v1 wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat.
 Shot 1 (0–5s): Extreme wide shot from behind. On the ridge above the misty valley, @char_fahim_v1 kneels alone on a small plain cloth on the dirt, his hat on the ground beside him, facing the rising light; far below, the mission rises out of the mist. His very dark horse @prop_fahim-s-horse stands behind him.
@@ -616,9 +616,9 @@ Sound: the lock, bangles chiming, the cord cut, distant roosters.
 ```
 
 ### 7C · ★ "Never alone"
-Attach: @char_mizan_v1, @char_fahim_v1, @prop_mizan-s-horse, @loc_mission-dawn
+Attach: @char_mizan_v1, @char_fahim_v1, @prop_mizan-s-horse, @loc_misson-dawn
 ```
-@char_mizan_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly. @loc_mission-dawn is the location: the mission courtyard at dawn, mist on the ground.
+@char_mizan_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly. @loc_misson-dawn is the location: the mission courtyard at dawn, mist on the ground.
 Cinematic western, 1899 American frontier, dawn. Three shots, 15 seconds. Only @char_mizan_v1 and @char_fahim_v1 are seen clearly; Mizan's men along the walls and the riders on the ridge are seen only as silhouettes with no faces. One speaker at a time.
 @char_mizan_v1 has a long full black beard and wears a pale grey frock coat, a black waistcoat, a black string tie and a light grey wide-brim hat. @char_fahim_v1 wears his long brown duster coat and black flat-brim hat, on his very dark horse.
 Geography: @char_mizan_v1 stands in the middle of the courtyard on the left, his white horse @prop_mizan-s-horse behind him; @char_fahim_v1 rides in through the gate on the right. The ridge rises behind the gate.
@@ -630,9 +630,9 @@ Sound: hooves in the quiet, a rooster, then the low rumble of many horses on the
 ```
 
 ### 7D · ★ The page
-Attach: @char_fahim_v1, @char_sumit_v1, @prop_torn-page, @loc_mission-dawn
+Attach: @char_fahim_v1, @char_sumit_v1, @prop_torn-page, @loc_misson-dawn
 ```
-@char_fahim_v1 and @char_sumit_v1 are the men in their reference photos; keep their faces exactly. @loc_mission-dawn is the location: the mission courtyard at dawn.
+@char_fahim_v1 and @char_sumit_v1 are the men in their reference photos; keep their faces exactly. @loc_misson-dawn is the location: the mission courtyard at dawn.
 Cinematic western, 1899 American frontier, dawn. Three shots, 15 seconds. Only @char_fahim_v1 and @char_sumit_v1 are seen clearly; the men along the walls are silhouettes. One speaker at a time.
 @char_fahim_v1: long brown duster coat, black flat-brim hat. @char_sumit_v1: black three-piece suit, white wing collar, black silk cravat, gold pocket-watch chain, black bowler hat.
 Shot 1 (0–5s): Medium shot. @char_fahim_v1 dismounts and holds up @prop_torn-page so the men along the walls can see it. He says, loud and steady: "Twelve years ago the law was waiting for us. Somebody told them where."

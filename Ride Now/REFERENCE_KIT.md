@@ -110,7 +110,7 @@ Locations in Cinema Studio **Soul Location** (free, "Ride Now" colour preset, An
 
 | Element | Made from |
 |---|---|
-| `loc_mission-dawn` | Gemini edit of `scene4_frames/scene4_courtyard_take?` and `scene4_ridge_take?` |
+| `loc_misson-dawn` | Gemini edit of `scene4_frames/scene4_courtyard_take?` and `scene4_ridge_take?` |
 | `loc_church-exterior`, `loc_church-interior` | Soul Location |
 | `loc_river-people-camp` | Soul Location |
 | `loc_town-street`, `loc_saloon` | Soul Location |
