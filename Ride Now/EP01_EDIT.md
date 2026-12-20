@@ -70,3 +70,8 @@ Each line was cut from the memo, sped up at most 20% (`atempo`, 0.85–1.2) to m
 Placements: C1 "It's a good enough one" 1.90 s, "I know" 11.12 s · C2 take 2 "lucky" 6.90 s, "Still too sweet" 11.34 s, "Leave the pot." 12.66 s, "Ride now." 13.66 s · creek two-shot 07:50 "I did." 5.63 s, "I said ride." 6.68 s.
 Delivered: `C1_UDOY_FAHIM_v2`, `C2_subs_UDOY_FAHIM_v2`, `EP1_creek_UDOY_FAHIM_v2` and Fahim-only voice WAVs. Recordings are not in the repo.
 Still waiting: Udoy's recording of "বারো বছর, ভাই। বারো বছর কেউ আসেনি।" (the cloned Bangla didn't sound like Bangla, because the voice changer keeps Higgsfield's pronunciation).
+
+## 9. Udoy's own Bangla (20 Dec 2026)
+Udoy's WhatsApp memo (32 s), transcribed with ElevenLabs Scribe (175 credits) to find the lines. Used only the Bangla: the letter (0.82–9.72 s, ends at "কেরানি", no "প্রায় সত্যি"), "বারো বছর ভাই, / বারো বছর কেউ আসেনি।" (20.38–21.94, 22.36–24.00), "আল্লাহরে!" (25.70–26.16). His English is not used; the English stays the ElevenLabs clone.
+He speaks about twice as slowly as Higgsfield's mouth, so the two halves are sped up 15% and run past the lips inside the shot (head bowed, framed for re-voicing). Cleaned with highpass + `afftdn`.
+Delivered v3: `C2_subs_UDOY_FAHIM_v3` (C2 subtitles now 1.8–3.45 / 3.5–5.2), `UdoyCU_subs_UDOY_v3` (11.2–13.0 / 13.1–15.0), `D2_subs_UDOY_v3` ("Oh God!" 4.4–5.7), `Letter_VO_Udoy_own_voice.wav`.

@@ -20,9 +20,9 @@ CREAM = (240, 230, 206)
 
 # source file (without .mp4) -> list of (start, end, text)
 SUBS = {
-    "C2": [(0.2, 2.9, "Twelve years, brother."), (2.9, 5.2, "Twelve years nobody came.")],
-    "D2": [(3.1, 5.4, "Oh God!")],
-    "UdoyCU": [(10.8, 13.3, "Twelve years, brother."), (13.3, 16.0, "Twelve years nobody came.")],
+    "C2": [(1.8, 3.45, "Twelve years, brother."), (3.5, 5.2, "Twelve years nobody came.")],
+    "D2": [(4.4, 5.7, "Oh God!")],
+    "UdoyCU": [(11.2, 13.0, "Twelve years, brother."), (13.1, 15.0, "Twelve years nobody came.")],
 }
 LETTER = {  # Udoy's letter in B0: (appears at, text); each line writes on over 1.4 s and stays to the end
     "src": "B0",
