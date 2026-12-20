@@ -51,3 +51,8 @@ Clips pulled read-only with the CLI (no generations). Takes used:
 - **D2: take 2 (05:44)**: gamchha continuity with C2, rope trails back taut.
 - E-P1 and E-P2 not generated yet: the original E is used (Udoy's thinning hair shows in the creek two-shot).
 Result: 2:56, ford at 1:30. Notes for cut 2: move the "1887" card up (it sits on the envelope); re-time the B0 cross-cut against the real takes; tighten B and C1.
+
+## 6. Separate clips for the user's own DaVinci edit (20 Dec 2026, 09:45)
+The user cuts Episode 1 themselves. They kept: "1887" on A, the RIDE NOW card (no episode line), the history card. They dropped: TWELVE YEARS LATER, name cards, time stamps, the credits card, my cut.
+`edit/clips.py` makes full-length 1080p clips, no grade: `A_1887`, `B0_letter` (Udoy's letter written on in handwriting, upper left, 11.4–20 s), Bangla subtitles only on `UdoyCU_subs` (07:39 take, 10.8–16 s), `C2_subs` (take 2), `D2_subs` (take 2, "Oh God!"), plus `Title_RIDE_NOW` and `History_card`.
+Not subtitled: the 09:12 Udoy take (4 s, all three lines squeezed); F (Mizan's "Amma…" is a voice-over added later).
