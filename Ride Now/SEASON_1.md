@@ -1,6 +1,6 @@
 # RIDE NOW: Season 1, "Two Flags"
 
-**Format:** 9 episodes × **2:00** (locked 20 Dec 2026; never past 2:15), each with one **life scene**, each built from 8–10 Seedance 2.5 story clips of 5–15 seconds plus 10–12 B-roll inserts (see `EP01_BROLL_AND_TRANSITIONS.md`) (30 seconds only for one continuous shot with no dialogue), edited in DaVinci Resolve. **16:9**, 24 fps.
+**Format:** 9 episodes, **about 2:00 as a guide, not a limit**: each runs as long as its story needs, over or under (20 Dec 2026), each with one **life scene**, each built from 8–10 Seedance 2.5 story clips of 5–15 seconds plus 10–12 B-roll inserts (see `EP01_BROLL_AND_TRANSITIONS.md`) (30 seconds only for one continuous shot with no dialogue), edited in DaVinci Resolve. **16:9**, 24 fps.
 
 **Logline:** 1899. Two outlaw gangs, born from one crew of Bengali brothers, go to war over a railroad's money, a valley that isn't theirs, and one torn page that proves who sold them out twelve years ago.
 
@@ -125,7 +125,7 @@ Nasreen (Mizan's wife), Imran (their son), Tara (trick rider), Bina Dupree (forg
 ---
 
 ## Episodes
-Each episode, **2:00**: cold open (10–15 s) · story (40–45 s) · **life scene** (15–20 s) · **ACTION** set-piece (25–30 s) · hook (10 s) · titles (10 s). Built from 4–6 Seedance clips of up to 30 s, cut in DaVinci Resolve.
+Each episode, about 2:00 (flexible): cold open (10–15 s) · story (40–45 s) · **life scene** (15–20 s) · **ACTION** set-piece (25–30 s) · hook (10 s) · titles (10 s). Built from 4–6 Seedance clips of up to 30 s, cut in DaVinci Resolve.
 
 **Life scenes** (one per episode, placed just before the action or the reveal): Ep 1 Udoy's morning (river, cha, a letter home) · Ep 2 Rakib talking to his horse in Dhaka Bangla · Ep 3 Fahim alone with an 1886 photo of six young men on a ship's deck · Ep 4 Apurbo playing the ektara in Mizan's camp, alone · Ep 5 rice and dal by the fire, Rosa's tortillas for roti · Ep 6 kabaddi at Rosa's ranch, Tara refereeing · Ep 7 the Bhatiyali song the night before, everyone humming · Ep 8 Udoy failing at fishing while the others laugh · Ep 9 Eid morning at the ranch.
 

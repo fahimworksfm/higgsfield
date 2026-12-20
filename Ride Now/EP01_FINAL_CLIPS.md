@@ -1,6 +1,6 @@
 # RIDE NOW, Episode 1 "Ride Now": FINAL production clips (Seedance 2.6)
 
-Final generations, not drafts. Six clips (12 + 20 + 4 × 30 s = 2:32 raw), cut in DaVinci Resolve to **2:00** with the cards and titles. Clip B0 is the life scene: Udoy's morning.
+Final generations, not drafts. Six clips (12 + 20 + 4 × 30 s = 2:32 raw), cut in DaVinci Resolve to whatever length plays best, likely 2:00–2:15. Clip B0 is the life scene: Udoy's morning.
 
 ## Director's rules for these clips
 - **Settings:** Seedance 2.6 (full, not Flash), **1080p**, **16:9**, audio **on**, reference mode, Unlimited **on**. Clip A is **12 s**, B0 is **20 s**; B, C, D and E are **30 s**.
@@ -117,7 +117,7 @@ Sound: hooves and splashing, pebbles clicking down the rock, the sharp whistle a
 ---
 
 ## The edit (DaVinci Resolve, by me)
-Order and trims to **2:00**: A 9 s → "1887" / "TWELVE YEARS LATER" 3 s → B0 15 s → B 22 s → C 22 s → D 22 s → E 22 s → drum hit, black, RIDE NOW title and end card 5 s. The history card runs before 0:00.
+Order and starting trims (about 2:00; the final length follows the footage): A 9 s → "1887" / "TWELVE YEARS LATER" 3 s → B0 15 s → B 22 s → C 22 s → D 22 s → E 22 s → drum hit, black, RIDE NOW title and end card 5 s. The history card runs before 0:00.
 - **Joins:** A's lantern flame match-cuts into B0's campfire flame; the train whistle fades into birdsong. B0 ends on Udoy's smile; B opens on the rider on the ridge. C ends on the smoke; D opens on the scouts seeing it. D ends on the floating hat; E opens mid-gallop.
 - **Score:** almost nothing under B0 (birdsong, the river, Udoy's letter); harmonica from the rider in B; silence under C's lines with one cello note under "lucky"; whistle and twangy guitar from D's lasso through E's gallop, cut dead on the whistle in E; one low drum hit on Rakib's line.
 - **Text:** history card, "1887", "TWELVE YEARS LATER", tracker "DAY ONE — 6:40 A.M." (B0), "11:40 A.M." (B), "12:30 P.M." (D), "2:15 P.M." (E); ledger name cards for Udoy (B), Fahim (B), the Ortegas (D), Rakib (E); English subtitles for "bhai".
