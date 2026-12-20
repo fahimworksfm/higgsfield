@@ -480,13 +480,13 @@ Fahim, Rakib and Apurbo ride to **Rosa Delgado's** horse ranch: the woman Fahim 
 **Cost:** about 45 credits each, about 315 for all seven. To save, make 6A first and check it with me; 6D (Doc) is the one to drop if you need to.
 
 ### 6A · Cold open: the ranch (15 s)
-Attach: **@char_rosa_v1**, **@char_fahim_v1**, **@prop_horse-fahim**, **@prop_horse-rakib**
+Attach: **@char_rosa_v1**, **@char_fahim_v1**, **@prop_fahim-s-horse**, **@prop_rakib-s-horse**
 ```
 @char_rosa_v1 and @char_fahim_v1 are the people in their reference photos; keep their faces exactly.
 Cinematic western, 1899 American frontier, night, the same night. Three shots, 15 seconds. Only @char_rosa_v1 and @char_fahim_v1 are seen clearly; the other two riders are seen only from behind.
 @char_rosa_v1 is a Mexican woman in her early 30s with a long black braid; she wears a faded red cotton blouse with rolled sleeves, a brown leather vest, a long dark split riding skirt, worn boots, a flat-crowned black wide-brim hat with a braided band and a small silver cross at her throat. @char_fahim_v1 wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat.
 Location: a small adobe horse ranch in a moonlit valley, a lamplit front porch with wooden posts, a big wooden barn on the right, a corral full of horses on the left, a river glinting beyond.
-Shot 1 (0–5s): Extreme wide shot. The ranch glows with lamplight in the dark valley. Three riders come down the track toward it, seen from behind: @prop_horse-fahim, the very dark, almost black horse, and @prop_horse-rakib, the black-and-white paint horse, with a small man riding double behind its rider.
+Shot 1 (0–5s): Extreme wide shot. The ranch glows with lamplight in the dark valley. Three riders come down the track toward it, seen from behind: @prop_fahim-s-horse, the very dark, almost black horse, and @prop_rakib-s-horse, the black-and-white paint horse, with a small man riding double behind its rider.
 Shot 2 (5–10s): Medium shot. @char_rosa_v1 stands on the porch under the lamp, her face clearly visible, arms folded, watching the riders come in. She does not move.
 Shot 3 (10–15s): Low angle from the porch. @char_fahim_v1 reins in at the foot of the porch steps and looks up at her, hat in his hand. Neither speaks.
 Style: Roger Deakins night look, warm lamplight against deep blue moonlight, 35mm film grain, shallow depth of field on close shots, realistic motion, keep faces exactly as in the references.
@@ -586,16 +586,16 @@ Sound: hooves thundering, canvas ripping, shouting fading away, then quiet; a wh
 Dawn after the stampede. Fahim prays alone on the ridge, then rides into Mizan's mission by himself. In a storeroom, **Nasreen**, Mizan's wife, unlocks Udoy's door. In the courtyard: "You came alone." "Never alone." On the ridge behind him: Rosa, Elijah, Tara, Rakib, Apurbo and Joseph's riders. Fahim holds up the torn page; **Sumit** confirms it; **Cutter** walks to Fahim's side, and Luis follows. Udoy walks out free: "I kept the numbers. They never added up." Mizan snatches the ledger and runs; the courtyard erupts (**Rakib vs Kalu**, boli khela); Mizan's white horse bursts through the gate and Fahim rides after him into the mist.
 
 **Settings:** Seedance, Reference mode, **15 s**, audio on, **4:3**. In Cinema Studio use the @tags; in the standard Video page, if the tags don't appear, attach each person's portrait and the location image instead.
-**Elements to make first:** `loc_mission-dawn`, `prop_horse-mizan`, `char_nasreen`, `char_kalu`, `prop_gamchha-red`, `prop_torn-page`. Until they exist, leave the tag out; the description in the prompt carries it.
+**Elements to make first:** `loc_mission-dawn`, `prop_mizan-s-horse`, `char_nasreen`, `char_kalu`, `prop_gamchha-red`, `prop_torn-page`. Until they exist, leave the tag out; the description in the prompt carries it.
 **If credits are short:** ★ marks the three that tell the story on their own: 7C, 7D, 7H (135 credits).
 
 ### 7A · Cold open: the dawn prayer
-Attach: @char_fahim_v1, @prop_horse-fahim, @loc_mission-dawn
+Attach: @char_fahim_v1, @prop_fahim-s-horse, @loc_mission-dawn
 ```
 @char_fahim_v1 is the man in his reference photos; keep his face exactly. @loc_mission-dawn is the location: the adobe mission at dawn in mist, seen from the ridge above.
 Cinematic western, 1899 American frontier, first light, cold blue mist with the first gold on the hills. Three shots, 15 seconds. Only @char_fahim_v1 is seen. No dialogue.
 @char_fahim_v1 wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat.
-Shot 1 (0–5s): Extreme wide shot from behind. On the ridge above the misty valley, @char_fahim_v1 kneels alone on a small plain cloth on the dirt, his hat on the ground beside him, facing the rising light; far below, the mission rises out of the mist. His very dark horse @prop_horse-fahim stands behind him.
+Shot 1 (0–5s): Extreme wide shot from behind. On the ridge above the misty valley, @char_fahim_v1 kneels alone on a small plain cloth on the dirt, his hat on the ground beside him, facing the rising light; far below, the mission rises out of the mist. His very dark horse @prop_fahim-s-horse stands behind him.
 Shot 2 (5–10s): Medium side shot in profile. @char_fahim_v1 bows forward in prayer, still and calm, the gold light touching his face.
 Shot 3 (10–15s): Wide shot. He stands, folds the cloth into his coat, puts on his hat, swings onto his horse and rides down the slope alone toward the mission in the mist.
 Style: Roger Deakins dawn, soft cold light warming to gold, mist, 35mm film grain, realistic motion, keep his face exactly as in the references. Respectful and quiet.
@@ -616,12 +616,12 @@ Sound: the lock, bangles chiming, the cord cut, distant roosters.
 ```
 
 ### 7C · ★ "Never alone"
-Attach: @char_mizan_v1, @char_fahim_v1, @prop_horse-mizan, @loc_mission-dawn
+Attach: @char_mizan_v1, @char_fahim_v1, @prop_mizan-s-horse, @loc_mission-dawn
 ```
 @char_mizan_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly. @loc_mission-dawn is the location: the mission courtyard at dawn, mist on the ground.
 Cinematic western, 1899 American frontier, dawn. Three shots, 15 seconds. Only @char_mizan_v1 and @char_fahim_v1 are seen clearly; Mizan's men along the walls and the riders on the ridge are seen only as silhouettes with no faces. One speaker at a time.
 @char_mizan_v1 has a long full black beard and wears a pale grey frock coat, a black waistcoat, a black string tie and a light grey wide-brim hat. @char_fahim_v1 wears his long brown duster coat and black flat-brim hat, on his very dark horse.
-Geography: @char_mizan_v1 stands in the middle of the courtyard on the left, his white horse @prop_horse-mizan behind him; @char_fahim_v1 rides in through the gate on the right. The ridge rises behind the gate.
+Geography: @char_mizan_v1 stands in the middle of the courtyard on the left, his white horse @prop_mizan-s-horse behind him; @char_fahim_v1 rides in through the gate on the right. The ridge rises behind the gate.
 Shot 1 (0–5s): Wide shot. @char_fahim_v1 rides slowly in through the open gate alone, mist swirling around the hooves. Thirty men in silhouette line the walls. @char_mizan_v1 waits in the middle, smiling. He says warmly: "You came alone."
 Shot 2 (5–9s): Close-up of @char_fahim_v1 on his horse, calm, looking toward the left of the frame at Mizan. He says: "Never alone."
 Shot 3 (9–15s): Wide shot looking past Mizan's shoulder up to the ridge beyond the gate: one by one, a long line of riders rises into silhouette against the dawn sky. Mizan's smile fades.
@@ -682,13 +682,13 @@ Sound: grunts, feet scraping, a huge thud into the dust, men shouting in the bac
 ```
 
 ### 7H · ★ ACTION: the chase begins (the hook)
-Attach: @char_mizan_v1, @char_fahim_v1, @prop_horse-mizan, @prop_horse-fahim, @prop_journal-udoy
+Attach: @char_mizan_v1, @char_fahim_v1, @prop_mizan-s-horse, @prop_fahim-s-horse, @prop_udoy-s-journal
 ```
 @char_mizan_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly.
 Cinematic western action, 1899 American frontier, dawn. Three shots, 15 seconds, one action per shot. Only @char_mizan_v1 and @char_fahim_v1 are seen clearly; the brawl behind them is blurred shapes.
-@char_mizan_v1: pale grey frock coat, light grey hat, long black beard, @prop_journal-udoy, the worn brown leather ledger, under his arm. @char_fahim_v1: long brown duster coat, black flat-brim hat.
-Shot 1 (0–5s): Medium shot. In the dust of the brawl, @char_mizan_v1 snatches the leather ledger from a crate, swings onto his white horse @prop_horse-mizan and spurs it hard toward the gate.
-Shot 2 (5–10s): Wide shot. The white horse bursts out through the mission gate at full gallop into the thick dawn mist. Behind it, @char_fahim_v1 vaults onto his very dark horse @prop_horse-fahim and charges after him.
+@char_mizan_v1: pale grey frock coat, light grey hat, long black beard, @prop_udoy-s-journal, the worn brown leather ledger, under his arm. @char_fahim_v1: long brown duster coat, black flat-brim hat.
+Shot 1 (0–5s): Medium shot. In the dust of the brawl, @char_mizan_v1 snatches the leather ledger from a crate, swings onto his white horse @prop_mizan-s-horse and spurs it hard toward the gate.
+Shot 2 (5–10s): Wide shot. The white horse bursts out through the mission gate at full gallop into the thick dawn mist. Behind it, @char_fahim_v1 vaults onto his very dark horse @prop_fahim-s-horse and charges after him.
 Shot 3 (10–15s): Tracking shot through the mist. @char_mizan_v1 glances back over his shoulder, the ledger under his arm. Behind him, the dark horse is gaining.
 Style: Roger Deakins dawn, mist lit gold, 35mm film grain, realistic horse motion, keep faces exactly as in the references.
 Sound: the brawl falling away, two sets of hooves pounding, the main theme, whistle into ektara, building to the cut.

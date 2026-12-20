@@ -18,25 +18,25 @@ Sound: heavy rain, the lantern creaking, then a distant train whistle that grows
 Edit: cut to black on the whistle; cards "1887" and "TWELVE YEARS LATER". Match-cut the lantern flame into the campfire flame that opens 1B.
 
 ## 1B · The camp, 1899
-Attach: @char_udoy_v1, @loc_river-camp, @prop_horse-fahim, @prop_journal-udoy
+Attach: @char_udoy_v1, @loc_river-camp, @prop_fahim-s-horse, @prop_udoy-s-journal
 ```
 @char_udoy_v1 is the man in his reference photos; keep his face and glasses exactly. @loc_river-camp is the location.
 Cinematic western, 1899 American frontier, bright late morning. Three shots, 15 seconds. Only @char_udoy_v1 is seen clearly; the rider on the ridge is tiny and seen from behind.
 @char_udoy_v1 wears his glasses, a dark brown tweed three-piece suit and a cream collarless shirt, no hat.
 Shot 1 (0–4s): Extreme close-up of small campfire flames licking around blackened stones, a dented white enamel pot of tea steaming on them.
-Shot 2 (4–9s): Extreme wide shot of the vast sunlit valley, the river glinting, snow-capped peaks; far below, a thin line of smoke from the small camp. On a ridge in the foreground, a single rider on @prop_horse-fahim, the very dark, almost black horse, sits small against the landscape, seen from behind, then starts down the slope.
-Shot 3 (9–15s): Medium shot at the camp. @char_udoy_v1 sits on the fallen log in the dappled shade of a pine, writing with a quill in @prop_journal-udoy, the worn leather ledger, its pages in handwritten Bengali script. He hears hooves, stops writing, and looks up toward the ridge on the right of the frame, squinting.
+Shot 2 (4–9s): Extreme wide shot of the vast sunlit valley, the river glinting, snow-capped peaks; far below, a thin line of smoke from the small camp. On a ridge in the foreground, a single rider on @prop_fahim-s-horse, the very dark, almost black horse, sits small against the landscape, seen from behind, then starts down the slope.
+Shot 3 (9–15s): Medium shot at the camp. @char_udoy_v1 sits on the fallen log in the dappled shade of a pine, writing with a quill in @prop_udoy-s-journal, the worn leather ledger, its pages in handwritten Bengali script. He hears hooves, stops writing, and looks up toward the ridge on the right of the frame, squinting.
 Style: Roger Deakins natural light, 35mm film grain, realistic motion, keep his face exactly as in the references.
 Sound: fire crackle, the river, wind in the pines, distant hooves growing closer, a lone harmonica.
 ```
 
 ## 1C · The poster
-Attach: @char_fahim_v1, @prop_horse-fahim, @prop_wanted-poster, @loc_river-camp
+Attach: @char_fahim_v1, @prop_fahim-s-horse, @prop_wanted-poster, @loc_river-camp
 ```
 @char_fahim_v1 is the man in his reference photos; keep his face exactly. @loc_river-camp is the location.
 Cinematic western, 1899 American frontier, late morning. Three shots, 15 seconds. Only @char_fahim_v1 is seen clearly. No dialogue.
 @char_fahim_v1 wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat.
-Shot 1 (0–3s): Low ground-level shot: the hooves of @prop_horse-fahim step onto wet river stones at the edge of the camp, water dripping.
+Shot 1 (0–3s): Low ground-level shot: the hooves of @prop_fahim-s-horse step onto wet river stones at the edge of the camp, water dripping.
 Shot 2 (3–9s): Low angle against the bright sky. @char_fahim_v1 swings down from the very dark horse, dust rising, a folded yellowed paper in his hand. He walks to the fire without a word and drops the paper into it.
 Shot 3 (9–15s): Close-up insert: @prop_wanted-poster, the wanted poster with Udoy's printed portrait and "$5,000 REWARD", curls and blackens in the flames.
 Style: Roger Deakins natural light, 35mm film grain, realistic motion, keep his face exactly as in the references.
@@ -69,11 +69,11 @@ Sound: the river; a single low cello note under the last line, held over the cut
 ```
 
 ## 1F · Breaking camp, and spotted
-Attach: @char_mateo_v1, @char_luis_v1, @prop_journal-udoy, @prop_horse-udoy, @loc_river-camp
+Attach: @char_mateo_v1, @char_luis_v1, @prop_udoy-s-journal, @prop_udoy-s-horse, @loc_river-camp
 ```
 @char_mateo_v1 and @char_luis_v1 are the men in their reference photos; keep their faces exactly. @loc_river-camp is the camp.
 Cinematic western, 1899 American frontier, late morning. Three shots, 15 seconds. No faces in shots 1 and 2; in shot 3, Mateo and Luis are seen from the side.
-Shot 1 (0–4s): Close-up insert, hands only: a hand in a dark brown tweed sleeve slides @prop_journal-udoy into a saddlebag on @prop_horse-udoy, the red-brown horse, and buckles it.
+Shot 1 (0–4s): Close-up insert, hands only: a hand in a dark brown tweed sleeve slides @prop_udoy-s-journal into a saddlebag on @prop_udoy-s-horse, the red-brown horse, and buckles it.
 Shot 2 (4–8s): Low ground-level shot: a boot below a long brown duster coat kicks dirt over the campfire; the flames die and a thick column of grey smoke rises into the blue sky.
 Shot 3 (8–15s): A high grassy ridge above the valley. @char_mateo_v1, in a short black charro jacket with silver buttons and a wide black sombrero with silver trim, on a dark bay horse, and @char_luis_v1, in a tan shirt, brown waistcoat, red bandana and straw sombrero, on a chestnut horse with white socks, sit still. Far below, the thin column of smoke rises from the camp. Luis points down at it. Mateo spurs his horse forward.
 Style: Roger Deakins natural light, 35mm film grain, realistic motion, keep faces exactly as in the references.
@@ -81,11 +81,11 @@ Sound: a buckle, dirt on embers, the fire hissing out, wind on the ridge, then a
 ```
 
 ## 1G · ACTION: the ford and the lasso
-Attach: @char_fahim_v1, @char_udoy_v1, @char_luis_v1, @prop_horse-fahim, @prop_horse-udoy
+Attach: @char_fahim_v1, @char_udoy_v1, @char_luis_v1, @prop_fahim-s-horse, @prop_udoy-s-horse
 ```
 @char_fahim_v1, @char_udoy_v1 and @char_luis_v1 are the men in their reference photos; keep their faces exactly.
 Cinematic western action, 1899 American frontier, bright midday. Three shots, 15 seconds, one action per shot. At most two faces clearly visible in any shot. No weapons.
-@char_fahim_v1: long brown duster coat, black flat-brim hat, on @prop_horse-fahim, the very dark horse. @char_udoy_v1: glasses, dark brown tweed suit, no hat, on @prop_horse-udoy, the red-brown horse. @char_luis_v1: tan shirt, red bandana, straw sombrero, on a chestnut horse with white socks.
+@char_fahim_v1: long brown duster coat, black flat-brim hat, on @prop_fahim-s-horse, the very dark horse. @char_udoy_v1: glasses, dark brown tweed suit, no hat, on @prop_udoy-s-horse, the red-brown horse. @char_luis_v1: tan shirt, red bandana, straw sombrero, on a chestnut horse with white socks.
 Shot 1 (0–4s): Extreme low shot at water level: galloping hooves crash into a wide shallow river ford toward the camera, spray exploding in the sun.
 Shot 2 (4–9s): Low angle at water level: @char_fahim_v1 and @char_udoy_v1 gallop side by side through the ford, water flying, both leaning forward. Behind them, two riders in sombreros chase them into the river.
 Shot 3 (9–15s): Mid-river. @char_fahim_v1 twists in the saddle and swings a rope lasso over his head, then throws it back over his shoulder; the loop flies through the air toward @char_luis_v1 galloping behind through the spray.
@@ -94,7 +94,7 @@ Sound: pounding hooves in water, spray, a horse snorting, the rope whistling thr
 ```
 
 ## 1H · ACTION: "I said ride"
-Attach: @char_luis_v1, @char_fahim_v1, @char_udoy_v1, @prop_horse-fahim, @prop_horse-udoy, @loc_granite-canyon
+Attach: @char_luis_v1, @char_fahim_v1, @char_udoy_v1, @prop_fahim-s-horse, @prop_udoy-s-horse, @loc_granite-canyon
 ```
 @char_luis_v1, @char_fahim_v1 and @char_udoy_v1 are the men in their reference photos; keep their faces exactly. @loc_granite-canyon is the canyon ahead.
 Cinematic western action, 1899 American frontier, midday. Three shots, 15 seconds. At most two faces in any shot. One speaker at a time. No weapons, no injury.
@@ -106,7 +106,7 @@ Sound: a huge splash, then hooves, and a whistled melody with twangy guitar kick
 ```
 
 ## 1I · The canyon and the whistle
-Attach: @char_fahim_v1, @char_udoy_v1, @prop_horse-fahim, @prop_horse-udoy, @loc_granite-canyon
+Attach: @char_fahim_v1, @char_udoy_v1, @prop_fahim-s-horse, @prop_udoy-s-horse, @loc_granite-canyon
 ```
 @char_fahim_v1 and @char_udoy_v1 are the men in their reference photos; keep their faces exactly. @loc_granite-canyon is the location.
 Cinematic western, 1899 American frontier, bright afternoon. Three shots, 15 seconds. Only @char_fahim_v1 and @char_udoy_v1 are seen. No dialogue.
@@ -118,11 +118,11 @@ Sound: hooves and music, pebbles clicking down the rock, then the whistle and si
 ```
 
 ## 1J · The rim, the hook
-Attach: @char_rakib_v1, @prop_horse-rakib, @loc_granite-canyon
+Attach: @char_rakib_v1, @prop_rakib-s-horse, @loc_granite-canyon
 ```
 @char_rakib_v1 is the man in his reference photos; keep his face exactly. @loc_granite-canyon is the location.
 Cinematic western, 1899 American frontier, afternoon. Three shots, 15 seconds. Only @char_rakib_v1 is seen.
-@char_rakib_v1 wears a black wool coat, a maroon shirt and waistcoat, a red-and-white checked gamchha knotted at his neck and a wide-brim grey felt hat, on @prop_horse-rakib, the black-and-white paint horse.
+@char_rakib_v1 wears a black wool coat, a maroon shirt and waistcoat, a red-and-white checked gamchha knotted at his neck and a wide-brim grey felt hat, on @prop_rakib-s-horse, the black-and-white paint horse.
 Shot 1 (0–4s): Low angle straight up the sheer granite wall to the deep blue sky: a red-tailed hawk circles over the rim and cries.
 Shot 2 (4–8s): The camera follows the hawk down to the rim: high on the edge, @char_rakib_v1 sits still on his paint horse, small against the sky.
 Shot 3 (8–15s): Low-angle close-up of @char_rakib_v1 on the rim, the camera far below, blue sky behind him. He looks down, lets the silence sit, then calls down in a rough, low voice: "You're riding the wrong way, brother."

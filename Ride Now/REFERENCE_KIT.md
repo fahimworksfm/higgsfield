@@ -115,4 +115,4 @@ Locations in Cinema Studio **Soul Location** (free, "Ride Now" colour preset, An
 | `loc_river-people-camp` | Soul Location |
 | `loc_town-street`, `loc_saloon` | Soul Location |
 | `loc_train-plain` | Soul Location |
-| `prop_horse-mizan` white · `prop_horse-rosa` palomino · `prop_horse-elijah` grey · `prop_horse-joseph` spotted grey pony · `prop_horse-tara` liver chestnut with flaxen mane · `prop_horse-cutter` black with white blaze · `prop_horse-mateo` dark bay · `prop_horse-luis` chestnut with white socks | Soul, one full side view each |
+| `prop_mizan-s-horse` white · `prop_rosa-s-horse` palomino · `prop_elijah-s-horse` grey · `prop_joseph-s-horse` spotted grey pony · `prop_tara-s-horse` liver chestnut with flaxen mane · `prop_cutter-s-horse` black with white blaze · `prop_mateo-s-horse` dark bay · `prop_luis-s-horse` chestnut with white socks | Soul, one full side view each |

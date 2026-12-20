@@ -35,8 +35,8 @@ Version 3, after two rounds with four critics (screenwriter, director/DP, Bengal
 - **Bangla lines on camera** are framed three-quarter or with the head slightly bowed: Udoy re-voices them in the edit, so the mouth must not be the centre of the shot.
 
 ## Elements check
-Must exist: `@char_fahim_v1` `@char_udoy_v1` `@char_rakib_v1` · `@loc_railcar-1887` `@loc_river-camp` `@loc_granite-canyon` · `@prop_horse-fahim` `@prop_horse-udoy` `@prop_horse-rakib` · `@prop_journal-udoy` · **`@prop_wanted-poster` remade with the new text (prompt at the end)**.
-Recommended: `@prop_gamchha-red`.
+Must exist: `@char_fahim_v1` `@char_udoy_v1` `@char_rakib_v1` · `@loc_railcar-1887` `@loc_river-camp` `@loc_granite-canyon` · `@prop_fahim-s-horse` `@prop_udoy-s-horse` `@prop_rakib-s-horse` · `@prop_udoy-s-journal` · **`@prop_wanted-poster` remade with the new text (prompt at the end)**.
+Optional (not made yet): a red gamchha Element; the prompts describe it in words, so it is not needed.
 Not needed any more in Episode 1: Mateo, Luis and their horses (faceless now), Mizan's horse.
 
 ---
@@ -53,7 +53,7 @@ Sound: heavy rain, the lantern creaking, a distant train whistle, two long notes
 ```
 
 ## Clip B0 · Udoy's morning (20 s) · the life scene
-Attach: @char_udoy_v1, @loc_river-camp, @prop_journal-udoy
+Attach: @char_udoy_v1, @loc_river-camp, @prop_udoy-s-journal
 ```
 @char_udoy_v1 is the man in his reference photos; keep his face exactly. @loc_river-camp is the location. Only @char_udoy_v1 appears. No dialogue, no music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, early morning just after dawn: cold blue light turning gold on the snowy peaks, mist on the river. Five shots, 20 seconds. Quiet and gentle.
@@ -63,7 +63,7 @@ Shot 1 (0–3s): Extreme close-up of small campfire flames catching around black
 Shot 2 (3–9s): Medium shot at the river's edge. @char_udoy_v1 kneels on the stones, his glasses folded on a flat rock beside him. Slowly and carefully, he washes his hands in the cold river, then his face, then his forearms up to the elbow, then passes his wet hands once back over his hair.
 Shot 3 (9–11s): Close-up of @char_udoy_v1, his face wet, putting his glasses back on and blinking at the morning light, a small smile.
 Shot 4 (11–15s): Close-up: lifting the hot dented WHITE ENAMEL pot with his green-and-white checked gamchha, he pours dark tea into a tin cup; a broken lump of brown gur sits on a small cloth beside the cup; steam rises into the sunlight.
-Shot 5 (15–20s): Medium shot. @char_udoy_v1, wearing his glasses, sits on the fallen log, the tin cup beside him, writing a letter in handwritten Bengali script on a single sheet of paper resting on top of @prop_journal-udoy, with a steel dip pen and a small ink bottle. He pauses, looks out at the misty river and smiles to himself. Hold on him for the last two seconds.
+Shot 5 (15–20s): Medium shot. @char_udoy_v1, wearing his glasses, sits on the fallen log, the tin cup beside him, writing a letter in handwritten Bengali script on a single sheet of paper resting on top of @prop_udoy-s-journal, with a steel dip pen and a small ink bottle. He pauses, looks out at the misty river and smiles to himself. Hold on him for the last two seconds.
 Style: Satyajit Ray stillness, Roger Deakins natural dawn light, 35mm film grain, realistic motion, keep his face exactly as in the references.
 Sound: birdsong, the river, the fire catching, water splashing, tea pouring, a pen scratching on paper.
 ```
@@ -73,14 +73,14 @@ Sound: birdsong, the river, the fire catching, water splashing, tea pouring, a p
 **Voice-over (Udoy records it himself, in Bangla, over shot 5):** "আম্মা, আমার সালাম নিবেন। এখানকার নদীর পানি খুব ঠান্ডা, তবু চা এখনো মিষ্টি। সবাইকে বলবেন, আমি এখন কেরানি। প্রায় সত্যি।" (Amma, my salaam to you. The river water here is very cold, but the tea is still sweet. Tell everyone I'm a clerk now. It's almost true.)
 
 ## Clip B · The poster (26 s)
-Attach: @char_udoy_v1, @char_fahim_v1, @loc_river-camp, @prop_horse-fahim, @prop_wanted-poster, @prop_journal-udoy
+Attach: @char_udoy_v1, @char_fahim_v1, @loc_river-camp, @prop_fahim-s-horse, @prop_wanted-poster, @prop_udoy-s-journal
 ```
 @char_udoy_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly, and keep Udoy's glasses on in every shot. @loc_river-camp is the location.
 Cinematic western, 1899 American frontier, bright late morning. Six shots, 26 seconds. Only @char_udoy_v1 and @char_fahim_v1 appear; the rider on the ridge in shot 1 is tiny and seen from behind. Dialogue in English with a slight 1890s American frontier accent. No music. No on-screen text or subtitles.
 Behind them: a clear river, pine trees and snow-capped peaks (the green mountain valley of @loc_river-camp; never desert). The camp has no tents: only the fire ring, the fallen log and one cream canvas bedroll. Light: hard, bright late-morning sun, crisp short shadows; the campfire pale and small in daylight, never dusk or evening. Gamchhas are short, thin cotton cloths with large bold checks and plain woven ends, never wool scarves. Udoy wears small round steel wire-rimmed spectacles.
 @char_udoy_v1 wears his glasses, a dark brown tweed three-piece suit, a cream collarless shirt and a green-and-white checked gamchha over one shoulder, no hat. @char_fahim_v1 wears a weathered long brown duster coat over a grey tweed waistcoat and cream henley shirt, a gamchha with large bold faded blue-and-white checks knotted at his throat, mostly hidden under the duster collar, and a black flat-brim hat.
-Shot 1 (0–5s): Extreme wide shot of the vast sunlit valley, the river glinting, snow-capped peaks. Far below, a thin line of smoke rises from the small camp. On a ridge in the foreground, a single rider on @prop_horse-fahim, the very dark, almost black horse, sits small against the sky, seen from behind, then starts down the slope.
-Shot 2 (5–10s): Medium close shot from a low angle behind @char_udoy_v1's right shoulder: in the sharp foreground, columns of Bengali numerals in @prop_journal-udoy and the steel dip pen in his hand; he hears hooves, stops and looks up toward the right of the frame, squinting.
+Shot 1 (0–5s): Extreme wide shot of the vast sunlit valley, the river glinting, snow-capped peaks. Far below, a thin line of smoke rises from the small camp. On a ridge in the foreground, a single rider on @prop_fahim-s-horse, the very dark, almost black horse, sits small against the sky, seen from behind, then starts down the slope.
+Shot 2 (5–10s): Medium close shot from a low angle behind @char_udoy_v1's right shoulder: in the sharp foreground, columns of Bengali numerals in @prop_udoy-s-journal and the steel dip pen in his hand; he hears hooves, stops and looks up toward the right of the frame, squinting.
 Shot 3 (10–13s): Camera on the ground looking up: @char_fahim_v1 and the very dark horse against the bright blue sky; he swings down from the saddle and his boots hit the dirt beside the camera, dust rising.
 Shot 4 (13–15s): Close-up, hand only: a hand in a brown duster sleeve reaches in from the RIGHT of the frame and drops a folded yellowed paper into the campfire.
 Shot 5 (15–20s): Close-up insert: @prop_wanted-poster, unchanged from the reference, lies flat and face-up on the embers, its printed portrait of a younger Udoy with a ship's rigging behind him fully visible; flames creep in from its edges and blacken it.
@@ -122,12 +122,12 @@ Sound: the river, near silence under the lines, the cup set down, an ink bottle 
 ```
 
 ## Clip D1 · Spotted (15 s)
-Attach: @char_fahim_v1, @char_udoy_v1, @prop_horse-fahim, @prop_horse-udoy, @loc_river-camp
+Attach: @char_fahim_v1, @char_udoy_v1, @prop_fahim-s-horse, @prop_udoy-s-horse, @loc_river-camp
 ```
 @char_fahim_v1 and @char_udoy_v1 are the men in their reference photos; keep their faces exactly, and keep Udoy's glasses on. The two scouts are never seen from the front: no faces. No weapons. No music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, bright midday. Three shots, 15 seconds. Everyone rides from the left of the frame to the right.
 The land is the green mountain valley of @loc_river-camp: grass, pine forest, a wide river, snow-capped peaks. Never desert or mesa. The distant camp has no tents. Fahim's horse is very dark, almost black; Udoy's is red-brown chestnut, in every shot. Gamchhas are short, thin cotton cloths with large bold checks and plain woven ends, never wool scarves. Udoy wears small round steel wire-rimmed spectacles.
-@char_fahim_v1: long brown duster, bold blue-and-white checked gamchha under the collar, black flat-brim hat, on @prop_horse-fahim, the very dark, almost black horse. @char_udoy_v1: glasses, dark brown tweed suit, bold green-and-white checked gamchha, no hat, the leather ledger buckled in a saddlebag, on @prop_horse-udoy, the red-brown chestnut horse.
+@char_fahim_v1: long brown duster, bold blue-and-white checked gamchha under the collar, black flat-brim hat, on @prop_fahim-s-horse, the very dark, almost black horse. @char_udoy_v1: glasses, dark brown tweed suit, bold green-and-white checked gamchha, no hat, the leather ledger buckled in a saddlebag, on @prop_udoy-s-horse, the red-brown chestnut horse.
 Shot 1 (0–6s): Over-the-shoulder shot from behind two riders on a high grassy ridge, seen strictly from behind, no profile, no beard and no face visible: their dark backs and hat brims frame the left and right edges of the frame, soft and out of focus; on the left a wide black sombrero with silver trim, on the right a straw sombrero. Far below, in sharp focus, in the green valley, a column of smoke rises from the camp by the river and two tiny riders gallop away along the bank toward the right of the frame. Hold, then the rider on the right raises an arm and points.
 Shot 2 (6–9s): Extreme low shot at water level in a wide shallow river ford: the hooves and legs of the very dark horse and the red-brown chestnut crash into the water toward the camera, spray exploding in the sun.
 Shot 3 (9–15s): Low tracking shot at water level, the camera on their left side. @char_fahim_v1 on the very dark horse and @char_udoy_v1 on the red-brown horse gallop side by side through the ford; both horses' heads point to the RIGHT edge of the frame; water flying, both men leaning forward. Small at the LEFT edge of the frame, far behind them, two riders in sombreros plunge into the river, too far away to see their faces.
@@ -136,13 +136,13 @@ Sound: wind on the ridge, a sharp whistle between the scouts, then pounding hoov
 ```
 
 ## Clip D2 · The ledger and the lasso (20 s)
-Attach: @char_udoy_v1, @char_fahim_v1, @prop_horse-udoy, @prop_horse-fahim, @prop_journal-udoy
+Attach: @char_udoy_v1, @char_fahim_v1, @prop_udoy-s-horse, @prop_fahim-s-horse, @prop_udoy-s-journal
 ```
 @char_udoy_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly. The chasing rider is never seen from the front: no face. No weapons, no injury. No music. No on-screen text or subtitles.
 Cinematic western action, 1899 American frontier, bright midday, mid-river in a wide shallow ford. Seven shots, 20 seconds, one action per shot. Everyone moves from the left of the frame to the right.
 Costumes as before: Udoy in glasses, dark brown tweed suit, bold green-and-white checked gamchha, on the red-brown chestnut horse; Fahim in the long brown duster, bold blue-and-white checked gamchha under the collar, black flat-brim hat, on the very dark horse.
 Fahim's horse is very dark, almost black; Udoy's is red-brown chestnut, in every shot. The green valley, pines and river of @loc_river-camp all around. Gamchhas are short, thin cotton cloths with large bold checks and plain woven ends, never wool scarves.
-Shot 1 (0–3s): Close-up, hands only: @prop_journal-udoy, the leather ledger, slides off the saddle toward the rushing water; a hand in a dark brown tweed sleeve grabs it by its strap.
+Shot 1 (0–3s): Close-up, hands only: @prop_udoy-s-journal, the leather ledger, slides off the saddle toward the rushing water; a hand in a dark brown tweed sleeve grabs it by its strap.
 Shot 2 (3–6s): Three-quarter close-up of @char_udoy_v1 at a gallop, soaked, his round wire spectacles visibly tilted, one lens higher than the other, clutching the ledger to his chest. He gasps, in Bangla: "আল্লাহ রে!"
 Shot 3 (6–8s): Close-up of @char_fahim_v1 at full gallop, his head turned back over his right shoulder, looking toward the LEFT of the frame at the riders behind, his jaw set.
 Shot 4 (8–11s): Close-up, hand and rope only: Fahim's hand in a brown duster sleeve throws a rope loop back over his shoulder.
@@ -154,12 +154,12 @@ Sound: a horse stumbling in the current, a strap snapping, Udoy's gasp, pounding
 ```
 
 ## Clip E · The rim (30 s)
-Attach: @char_fahim_v1, @char_udoy_v1, @char_rakib_v1, @prop_horse-fahim, @prop_horse-udoy, @prop_horse-rakib, @loc_granite-canyon, @prop_gamchha-red
+Attach: @char_fahim_v1, @char_udoy_v1, @char_rakib_v1, @prop_fahim-s-horse, @prop_udoy-s-horse, @prop_rakib-s-horse, @loc_granite-canyon
 ```
 @char_fahim_v1, @char_udoy_v1 and @char_rakib_v1 are the men in their reference photos; keep their faces exactly, and keep Udoy's glasses on (sitting crooked). @loc_granite-canyon is the location. No more than two faces clearly visible in any shot. One speaker at a time. Dialogue in English with a slight 1890s American frontier accent. No music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, early afternoon. Seven shots, 30 seconds. Fahim and Udoy ride from the left of the frame to the right.
 Gamchhas are short, thin cotton cloths with large bold checks and plain woven ends, never wool scarves. Udoy wears small round steel wire-rimmed spectacles. Fahim's horse is very dark, almost black; Udoy's is red-brown chestnut.
-@char_fahim_v1: long brown duster, bold blue-and-white checked gamchha under the collar, black flat-brim hat, soaked from the river, on the very dark horse. @char_udoy_v1: glasses sitting crooked, dark brown tweed suit, bold green-and-white checked gamchha, soaked, no hat, clutching the leather ledger, on the red-brown chestnut horse. @char_rakib_v1: black wool coat, maroon shirt and waistcoat, a gamchha with large bold red-and-white checks (@prop_gamchha-red) knotted at his neck, wide-brim grey felt hat, on @prop_horse-rakib, the black-and-white paint horse.
+@char_fahim_v1: long brown duster, bold blue-and-white checked gamchha under the collar, black flat-brim hat, soaked from the river, on the very dark horse. @char_udoy_v1: glasses sitting crooked, dark brown tweed suit, bold green-and-white checked gamchha, soaked, no hat, clutching the leather ledger, on the red-brown chestnut horse. @char_rakib_v1: black wool coat, maroon shirt and waistcoat, a gamchha with large bold red-and-white checks knotted at his neck, wide-brim grey felt hat, on @prop_rakib-s-horse, the black-and-white paint horse.
 Shot 1 (0–5s): High wide shot from behind: the very dark horse and the red-brown horse gallop side by side along the shallow creek down the long granite canyon, water splashing.
 Shot 2 (5–8s): Close on the canyon wall where it meets the creek: a trickle of pebbles and dust falls from above and plinks into the water.
 Shot 3 (8–13s): Medium two-shot at creek level, both horses standing still and blowing. @char_udoy_v1, his round spectacles visibly tilted, one lens higher, the ledger clutched to his chest, says to Fahim: "You could have warned me about the river."
