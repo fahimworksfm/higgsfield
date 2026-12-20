@@ -19,6 +19,12 @@ Speech bubbles for the characters, rectangular caption boxes for the narrator. A
 A comic-style film storyboard page, six panels in a grid of two columns and three rows, each panel a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional storyboard style, no colour. Each panel has the speech bubble or caption box described: speech bubbles are white ovals with a tail pointing to the speaker; caption boxes are small white rectangles in a corner. Write the Bengali text exactly as given, in clear Bengali script. No other text anywhere.
 ```
 
+**Photoreal wrapper** (use instead of the sketch wrapper, with the same panels):
+```
+A photorealistic cinematic storyboard page, six panels in a grid of two columns and three rows, each panel a 16:9 film still with a thin black border and a small number 1 to 6 in the top-left corner. Every panel looks like a frame from a high-budget mystery adventure film: photorealistic, cinematic lighting, 35mm film grain, shallow depth of field. Keep the same faces and clothes in every panel: Kishore is a stocky Bangladeshi-American boy of 16 with a round face and short black hair, in a navy hoodie over a white t-shirt; Musa is a tall athletic African-American boy of 16 with short cropped hair, in a red varsity jacket; Robin is a slim Irish-American boy of 16 with freckles, light brown hair and round glasses, in a tan field jacket; Prince Dimitri is a slim young man of 18 with dark hair, in a dark blue military tunic with silver buttons; Duke Roger is a tall grey-haired man in his 50s with a thin moustache, in a black velvet coat with a silver chain. Each panel has the speech bubble or caption box described: speech bubbles are white ovals with a tail pointing to the speaker; caption boxes are small white rectangles in a corner. Write the Bengali text exactly as given, in clear Bengali script. No other text anywhere.
+```
+Light by scene: page 1 golden daylight; pages 2–4 candlelight, torchlight and deep night shadow; page 5 torchlight then bright golden throne room; page 6 California sunset.
+
 ### Page 1 · রহস্যের শুরু (0:00–0:25)
 ```
 Panel 1: extreme close-up of a palm-sized silver spider brooch with eight fine legs and a small gem on its back, resting on dark velvet, a single beam of light on it. Caption box: "একটি রূপালী মাকড়সা…"
