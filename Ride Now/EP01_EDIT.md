@@ -63,3 +63,10 @@ Recipe (ElevenLabs MCP, run from `claude -p` because the plugin loads only in a 
 Mix: `edit/revoice.py` matches each new line to the original's loudness (LUFS), replaces only the line windows, fills them with the clip's own ambience (`--tone-at` for action shots), keeps the rest of the original audio, and writes a voice-only stem.
 Windows (cut points from scene detection): B take 2 19.71–26.04 · C1 3.63–9.63 · C2 take 2 0–5.25 · D2 take 2 2.79–6.0 (sent as 2.79–7.5, ambience from 6.3 s) · Udoy close-up 07:39 0–10.67 EN, 10.67–16.04 BN · creek two-shot 07:50 0–4.83.
 Letter voice-over: `eleven_v3` text to speech in Udoy BN, two takes (10.1 s tight, 13.3 s with a pause before "প্রায় সত্যি").
+
+## 8. Fahim's own voice (20 Dec 2026)
+Fahim recorded his six lines on a phone (no credits). **Kept: v2** (second memo, 24 s): cleaner, about 3 dB louder.
+Each line was cut from the memo, sped up at most 20% (`atempo`, 0.85–1.2) to match his mouth length, placed at the measured onset of the Higgsfield line, and level-matched to it (then −4 dB on the short lines, where median matching ran hot).
+Placements: C1 "It's a good enough one" 1.90 s, "I know" 11.12 s · C2 take 2 "lucky" 6.90 s, "Still too sweet" 11.34 s, "Leave the pot." 12.66 s, "Ride now." 13.66 s · creek two-shot 07:50 "I did." 5.63 s, "I said ride." 6.68 s.
+Delivered: `C1_UDOY_FAHIM_v2`, `C2_subs_UDOY_FAHIM_v2`, `EP1_creek_UDOY_FAHIM_v2` and Fahim-only voice WAVs. Recordings are not in the repo.
+Still waiting: Udoy's recording of "বারো বছর, ভাই। বারো বছর কেউ আসেনি।" (the cloned Bangla didn't sound like Bangla, because the voice changer keeps Higgsfield's pronunciation).
