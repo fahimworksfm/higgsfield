@@ -175,6 +175,7 @@ Sound: the river, wind, the paper fluttering, a horse shifting its weight nearby
 ---
 
 ## The new wanted poster (Nano Banana, then replace the image in `@prop_wanted-poster`)
+**"THE HINDOO BOOKKEEPER" approved by the user (20 Dec 2026)**, as the critics recommended: the period's own label, wrong twice (they are Muslim, and he is no clerk).
 Upload Udoy's Ride Now portrait as Image 1. Aspect 2:3.
 ```
 Image 1 is this man; use his face and glasses for the printed portrait, but about twelve years younger. A single 1899 American frontier wanted poster, flat and straight-on, filling the whole frame, on thick yellowed paper with torn edges, brown water stains, creases and four small nail holes. Printed in black ink with old wooden letterpress type, centred, in this exact order and with no other words anywhere:
