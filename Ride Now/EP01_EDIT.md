@@ -81,3 +81,7 @@ Delivered v3: `C2_subs_UDOY_FAHIM_v3` (C2 subtitles now 1.8–3.45 / 3.5–5.2),
 - 10:14 take (`hf_20261220_101450…`, 18 s, cuts 4.54 / 11.21): English 0–11.21 converted to Udoy EN (280 credits); Bangla mouth 12.1–13.1 and 14.0–15.4; subtitles 11.9–13.5 / 13.8–15.6 (`UdoyCU1014` in `clips.py`).
 - ElevenLabs spent this session: about 1,650 credits.
 - v4 sounded like two people: the English is the Udoy EN clone, the Bangla went through Udoy BN. **v5** runs the cleaned Bangla through **Udoy EN** too (39 credits); the voice changer keeps his Bangla pronunciation. Rule from here: one clone per character for every language.
+
+## 11. Fahim in his BN clone (alternative to his recording)
+Fahim's Higgsfield lines (C1 0–4.7 and 9.63–14.5, C2 take 2 5.25–14.29, creek 07:50 4.83–9.6) → isolator → voice changer with **Fahim BN** `z2mArQihFmNr8yoVQoVh` (584 credits). Only the spoken spans are cut back in (C1 1.75–2.85, 10.97–11.67; C2 6.75–8.65, 11.19–12.19, 12.51–13.31, 13.51–14.26; creek 5.48–6.08, 6.53–8.03), so the cup and horse sounds stay. Gains by window LUFS; "I know" +6 dB after (that window was mostly wind).
+Files: `C1_UDOY_FAHIMBN`, `C2_subs_UDOY_FAHIMBN` (Udoy v5 Bangla), `EP1_creek_UDOY_FAHIMBN`, voice stems. Exact lip sync (Higgsfield timing) vs the `_FAHIM_v2` files (Fahim's own read).
