@@ -67,3 +67,13 @@ Generate with ElevenLabs Music (cost estimated first) or Suno, instrumental only
 - **Let the letter carry the cut**: Udoy's voice-over reading continues faintly as the stinger hand lifts the letter, and stops mid-word as it is folded away.
 - **The tea as a thread**: the tea pour at dawn, Fahim drinking it ("Still too sweet"), the abandoned cup in the stinger: one insert of the cup at 2:27 ties it.
 - **Rakib's whistle = the train whistle** (same pitch) as a sound rhyme back to 1887.
+
+## Score generated (20 Dec 2026)
+ElevenLabs Music `eleven_music_v2_5`, instrumental, 1,193 credits, flow "Ride Now EP1 score". Prompts are in the session notes; each describes the energy by the second.
+| Cue | Takes | Shape | Placement on E1-V1 (temp score) |
+|---|---|---|---|
+| dawn (esraj → harmonica) | 2 | take 1 dynamic, fades by 30 s; take 2 very quiet | starts 0:17.08 on the fire |
+| chase (whistle, twangy guitar, dhol) | 2 | take 1: whistle intro, drive from 4 s, dead stop at 31 s; take 2 full from the start | starts 1:26.0 so the stop lands on the fall (1:57) and the 19 s accent near "আল্লাহরে"; once "Ride now" is restored, start it on that line |
+| rim | 1 | build 0–7 s, silence, drum hit at 10 s, 20 s long | starts 2:13.0 so the hit lands just after "bhai" (2:23); trim to 16 s |
+| stinger + title | 1 | rises to a peak at 8 s | starts 2:26.4 so the peak lands on RIDE NOW (2:34.4) |
+Not generated: the cold-open drone (sound design) and the history-card note (move the card to the end).
