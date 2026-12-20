@@ -1,14 +1,14 @@
 # RIDE NOW, Episode 1 "Ride Now": FINAL production clips (Seedance 2.6)
 
-Final generations, not drafts. Five clips (12 + 4 × 30 s = 2:12 raw), cut in DaVinci Resolve to about 1:55 with the cards and titles.
+Final generations, not drafts. Six clips (12 + 20 + 4 × 30 s = 2:32 raw), cut in DaVinci Resolve to **2:00** with the cards and titles. Clip B0 is the life scene: Udoy's morning.
 
 ## Director's rules for these clips
-- **Settings:** Seedance 2.6 (full, not Flash), **1080p**, **16:9**, audio **on**, reference mode, Unlimited **on**. Clip A is **12 s**; B, C, D and E are **30 s**.
+- **Settings:** Seedance 2.6 (full, not Flash), **1080p**, **16:9**, audio **on**, reference mode, Unlimited **on**. Clip A is **12 s**, B0 is **20 s**; B, C, D and E are **30 s**.
 - **No music in any clip.** Each prompt says so. The score (whistle, harmonica, twangy guitar) goes in DaVinci, so it carries across the cuts instead of restarting in every clip. The clips keep their dialogue and sound effects.
 - **No text in frame** except the wanted poster: titles, name cards and subtitles go in DaVinci.
 - **Handles for the edit:** every clip starts and ends on a held shot, so I can cut and crossfade cleanly.
 - **Screen direction:** at the camp, Udoy sits on the **left** looking **right**, Fahim stands on the **right** looking **left**. On the run, everyone rides **left to right** of frame, chasers included.
-- **Light:** camp late morning → ford midday → canyon early afternoon.
+- **Light:** dawn at the camp (B0) → camp late morning → ford midday → canyon early afternoon.
 - **Faces:** every person's face appears only in shots where they're tagged; the 1887 hands are faceless by design.
 - **Spoken names** are spelled as they should sound. Udoy's lines get his own voice in the edit (Voice Changer, Udoy EN).
 
@@ -29,21 +29,35 @@ Style: deep blue darkness with one warm light source, Roger Deakins night look, 
 Sound: heavy rain, the lantern creaking, a distant train whistle growing louder to the very end.
 ```
 
+## Clip B0 · Udoy's morning (20 s) · the life scene
+Attach: @char_udoy_v1, @loc_river-camp, @prop_journal-udoy
+```
+@char_udoy_v1 is the man in his reference photos; keep his face exactly. @loc_river-camp is the location. Only @char_udoy_v1 appears. No dialogue, no music. No on-screen text or subtitles.
+Cinematic western, 1899 American frontier, early morning just after dawn: cold blue light turning gold on the snowy peaks, mist on the river. Four shots, 20 seconds. Quiet and gentle.
+@char_udoy_v1 wears a dark brown tweed three-piece suit with the sleeves pushed up, a cream collarless shirt, no hat.
+Shot 1 (0–3s): Extreme close-up of small campfire flames catching around blackened stones, the first smoke curling up.
+Shot 2 (3–8s): Wide shot at the river's edge. @char_udoy_v1 kneels on the stones, cups the cold water in both hands and splashes his face, then takes his glasses from his waistcoat pocket and puts them back on, blinking at the morning.
+Shot 3 (8–12s): Close-up, hands only: his hands drop a pinch of loose black tea and a spoon of sugar into a dented white enamel pot boiling on the stones by the fire; steam rises into the sunlight.
+Shot 4 (12–20s): Medium shot. @char_udoy_v1, wearing his glasses, sits on the fallen log with a tin cup of tea beside him, writing a letter on a single sheet of paper resting on top of @prop_journal-udoy, in handwritten Bengali script. He pauses, looks out at the misty river and smiles to himself. Hold on him for the last two seconds.
+Style: Satyajit Ray stillness, Roger Deakins natural dawn light, 35mm film grain, realistic motion, keep his face exactly as in the references.
+Sound: birdsong, the river, the fire catching, water splashing, the pot bubbling, a pen scratching on paper.
+```
+**Voice-over (recorded by Udoy himself, added in DaVinci over shot 4):** "Ammu, the rivers here are cold, but the tea is still sweet. I keep the numbers. One day I will bring them home." `[Chittagonian: Udoy to say it in his own words]`
+
 ## Clip B · The camp (30 s)
 Attach: @char_udoy_v1, @char_fahim_v1, @loc_river-camp, @prop_horse-fahim, @prop_wanted-poster, @prop_journal-udoy
 ```
 @char_udoy_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly, and keep Udoy's glasses in every shot. @loc_river-camp is the location.
-Cinematic western, 1899 American frontier, bright late morning. Seven shots, 30 seconds. Only @char_udoy_v1 and @char_fahim_v1 appear; the rider on the ridge in shot 2 is tiny and seen from behind. No music. No on-screen text or subtitles.
+Cinematic western, 1899 American frontier, bright late morning. Six shots, 30 seconds. Only @char_udoy_v1 and @char_fahim_v1 appear; the rider on the ridge in shot 1 is tiny and seen from behind. No music. No on-screen text or subtitles.
 @char_udoy_v1 wears his glasses, a dark brown tweed three-piece suit and a cream collarless shirt, no hat. @char_fahim_v1 wears a weathered long brown duster coat, a grey tweed waistcoat, a cream henley shirt and a black flat-brim hat.
-Shot 1 (0–3s): Extreme close-up of small campfire flames licking around blackened stones, a dented white enamel pot of tea steaming on the stones.
-Shot 2 (3–8s): Extreme wide shot of the vast sunlit valley, the river glinting, snow-capped peaks. Far below, a thin line of smoke rises from the small camp. On a ridge in the foreground, a single rider on @prop_horse-fahim, the very dark, almost black horse, sits small against the sky, seen from behind, then starts down the slope.
-Shot 3 (8–13s): Medium shot at the camp. @char_udoy_v1 sits on the fallen log on the left of the frame, in the dappled shade of a pine, writing with a quill in @prop_journal-udoy, its pages filled with handwritten Bengali script. He hears hooves, stops writing and looks up toward the right of the frame, squinting.
-Shot 4 (13–16s): Low ground-level shot: the hooves of the very dark horse step onto wet river stones at the edge of the camp, water dripping from the fetlocks.
-Shot 5 (16–22s): Low angle against the bright blue sky. @char_fahim_v1 swings down from the very dark horse, dust rising, a folded yellowed paper in his hand. He walks to the fire without a word and drops the paper into the flames.
-Shot 6 (22–25s): Close-up insert: @prop_wanted-poster, with Udoy's printed portrait, curls and blackens in the fire.
-Shot 7 (25–30s): Close-up of @char_udoy_v1 sitting on the log, looking up toward the right of the frame at Fahim, a dry half-smile. He says: "That's a poor likeness." Fahim does not speak. Hold on Udoy for the last second.
+Shot 1 (0–6s): Extreme wide shot of the vast sunlit valley, the river glinting, snow-capped peaks. Far below, a thin line of smoke rises from the small camp. On a ridge in the foreground, a single rider on @prop_horse-fahim, the very dark, almost black horse, sits small against the sky, seen from behind, then starts down the slope.
+Shot 2 (6–12s): Medium shot at the camp. @char_udoy_v1 sits on the fallen log on the left of the frame, in the dappled shade of a pine, writing with a quill in @prop_journal-udoy, its pages filled with handwritten Bengali script. He hears hooves, stops writing and looks up toward the right of the frame, squinting.
+Shot 3 (12–15s): Low ground-level shot: the hooves of the very dark horse step onto wet river stones at the edge of the camp, water dripping from the fetlocks.
+Shot 4 (15–21s): Low angle against the bright blue sky. @char_fahim_v1 swings down from the very dark horse, dust rising, a folded yellowed paper in his hand. He walks to the fire without a word and drops the paper into the flames.
+Shot 5 (21–25s): Close-up insert: @prop_wanted-poster, with Udoy's printed portrait, curls and blackens in the fire.
+Shot 6 (25–30s): Close-up of @char_udoy_v1 sitting on the log, looking up toward the right of the frame at Fahim, a dry half-smile. He says: "That's a poor likeness." Fahim does not speak. Hold on Udoy for the last second.
 Style: Roger Deakins natural light, warm sun and soft pine shade, shallow depth of field on close-ups, 35mm film grain, realistic motion, keep faces exactly as in the references.
-Sound: fire crackling, the river, wind in the pines, distant hooves growing closer, hooves on stone, boots on dirt, the paper catching fire.
+Sound: the river, wind in the pines, distant hooves growing closer, hooves on stone, boots on dirt, the paper catching fire.
 ```
 
 ## Clip C · Sundown (30 s)
@@ -99,10 +113,10 @@ Sound: hooves and splashing, pebbles clicking down the rock, the sharp whistle a
 ---
 
 ## The edit (DaVinci Resolve, by me)
-Order: history card → A → "1887" / "TWELVE YEARS LATER" → B → C → D → E → drum hit, black, RIDE NOW title → end card. About 1:55.
-- **Joins:** A's lantern flame match-cuts into B's campfire flame; the train whistle fades under B's opening. C ends on the smoke; D opens on the scouts seeing it. D ends on the floating hat; E opens mid-gallop.
-- **Score:** harmonica under B; silence under C's lines with one cello note under "lucky"; whistle and twangy guitar from D's lasso through E's gallop, cut dead on the whistle in E; one low drum hit on Rakib's line.
-- **Text:** history card, "1887", "TWELVE YEARS LATER", tracker "DAY ONE — 11:40 A.M." (B), "12:30 P.M." (D), "2:15 P.M." (E); ledger name cards for Udoy (B), Fahim (B), the Ortegas (D), Rakib (E); English subtitles for "bhai".
+Order and trims to **2:00**: A 9 s → "1887" / "TWELVE YEARS LATER" 3 s → B0 15 s → B 22 s → C 22 s → D 22 s → E 22 s → drum hit, black, RIDE NOW title and end card 5 s. The history card runs before 0:00.
+- **Joins:** A's lantern flame match-cuts into B0's campfire flame; the train whistle fades into birdsong. B0 ends on Udoy's smile; B opens on the rider on the ridge. C ends on the smoke; D opens on the scouts seeing it. D ends on the floating hat; E opens mid-gallop.
+- **Score:** almost nothing under B0 (birdsong, the river, Udoy's letter); harmonica from the rider in B; silence under C's lines with one cello note under "lucky"; whistle and twangy guitar from D's lasso through E's gallop, cut dead on the whistle in E; one low drum hit on Rakib's line.
+- **Text:** history card, "1887", "TWELVE YEARS LATER", tracker "DAY ONE — 6:40 A.M." (B0), "11:40 A.M." (B), "12:30 P.M." (D), "2:15 P.M." (E); ledger name cards for Udoy (B), Fahim (B), the Ortegas (D), Rakib (E); English subtitles for "bhai".
 - **Voices:** Udoy's lines re-voiced with Udoy EN. Fahim's and Rakib's stay Seedance's until their clones exist.
 - **Grade:** one LUT for the day scenes, one for the 1887 night.
 - **Delivery:** a finished MP4, plus a Resolve timeline (FCPXML) with the clips, music, voice and effects on separate tracks.
