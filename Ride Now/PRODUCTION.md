@@ -586,7 +586,7 @@ Sound: hooves thundering, canvas ripping, shouting fading away, then quiet; a wh
 Dawn after the stampede. Fahim prays alone on the ridge, then rides into Mizan's mission by himself. In a storeroom, **Nasreen**, Mizan's wife, unlocks Udoy's door. In the courtyard: "You came alone." "Never alone." On the ridge behind him: Rosa, Elijah, Tara, Rakib, Apurbo and Joseph's riders. Fahim holds up the torn page; **Sumit** confirms it; **Cutter** walks to Fahim's side, and Luis follows. Udoy walks out free: "I kept the numbers. They never added up." Mizan snatches the ledger and runs; the courtyard erupts (**Rakib vs Kalu**, boli khela); Mizan's white horse bursts through the gate and Fahim rides after him into the mist.
 
 **Settings:** Seedance, Reference mode, **15 s**, audio on, **4:3**. In Cinema Studio use the @tags; in the standard Video page, if the tags don't appear, attach each person's portrait and the location image instead.
-**Elements to make first:** `loc_mission-dawn`, `prop_horse-mizan`, `char_nasreen_v1`, `char_kalu_v1`, `prop_gamchha-red`, `prop_torn-page`. Until they exist, leave the tag out; the description in the prompt carries it.
+**Elements to make first:** `loc_mission-dawn`, `prop_horse-mizan`, `char_nasreen`, `char_kalu`, `prop_gamchha-red`, `prop_torn-page`. Until they exist, leave the tag out; the description in the prompt carries it.
 **If credits are short:** ★ marks the three that tell the story on their own: 7C, 7D, 7H (135 credits).
 
 ### 7A · Cold open: the dawn prayer
@@ -603,14 +603,14 @@ Sound: wind, a distant bird, silence; hooves on stones as he rides down.
 ```
 
 ### 7B · Nasreen opens the door
-Attach: @char_nasreen_v1, @char_udoy_v1
+Attach: @char_nasreen, @char_udoy_v1
 ```
-@char_nasreen_v1 and @char_udoy_v1 are the people in their reference photos; keep their faces exactly.
-Cinematic western, 1899 American frontier, dawn, inside a small adobe storeroom in the mission: sacks, barrels, one high barred window with cold blue light. Three shots, 15 seconds. Only @char_nasreen_v1 and @char_udoy_v1 are seen. One speaker at a time.
-@char_nasreen_v1 is a Bengali woman in her early 30s; she wears a deep green silk sari with a thin gold border, a fitted black buttoned jacket over it, gold bangles and a small gold nose stud, black hair in a low bun. @char_udoy_v1 wears his glasses and a dark brown tweed three-piece suit, rumpled from the night, no hat.
-Shot 1 (0–5s): Medium shot. @char_udoy_v1 sits on a sack, awake, his wrists loosely tied. The door lock clicks; he looks up. @char_nasreen_v1 steps in, her face clearly visible in the blue window light, a key in her hand, her bangles chiming softly. She cuts the cord at his wrists with a small knife and says quietly: "Go. Before he wakes."
+@char_nasreen and @char_udoy_v1 are the people in their reference photos; keep their faces exactly.
+Cinematic western, 1899 American frontier, dawn, inside a small adobe storeroom in the mission: sacks, barrels, one high barred window with cold blue light. Three shots, 15 seconds. Only @char_nasreen and @char_udoy_v1 are seen. One speaker at a time.
+@char_nasreen is a Bengali woman in her early 30s; she wears a deep green silk sari with a thin gold border, a fitted black buttoned jacket over it, gold bangles and a small gold nose stud, black hair in a low bun. @char_udoy_v1 wears his glasses and a dark brown tweed three-piece suit, rumpled from the night, no hat.
+Shot 1 (0–5s): Medium shot. @char_udoy_v1 sits on a sack, awake, his wrists loosely tied. The door lock clicks; he looks up. @char_nasreen steps in, her face clearly visible in the blue window light, a key in her hand, her bangles chiming softly. She cuts the cord at his wrists with a small knife and says quietly: "Go. Before he wakes."
 Shot 2 (5–9s): Close-up of @char_udoy_v1, rubbing his wrists, studying her. He asks: "Why?"
-Shot 3 (9–15s): Close-up of @char_nasreen_v1, calm, tired eyes. She says: "Because I know what he did in eighteen eighty-seven. I married him anyway." She steps aside from the open door.
+Shot 3 (9–15s): Close-up of @char_nasreen, calm, tired eyes. She says: "Because I know what he did in eighteen eighty-seven. I married him anyway." She steps aside from the open door.
 Style: cold blue dawn light through the window, deep shadows, 35mm film grain, shallow depth of field, realistic motion, keep faces exactly as in the references.
 Sound: the lock, bangles chiming, the cord cut, distant roosters.
 ```
@@ -669,13 +669,13 @@ Sound: wind, a rooster, near silence under the lines.
 ```
 
 ### 7G · ACTION: Rakib vs Kalu, boli khela
-Attach: @char_rakib_v1, @char_kalu_v1, @prop_gamchha-red
+Attach: @char_rakib_v1, @char_kalu, @prop_gamchha-red
 ```
-@char_rakib_v1 and @char_kalu_v1 are the men in their reference photos; keep their faces exactly.
-Cinematic western action, 1899 American frontier, dawn, the mission courtyard erupting into a brawl, dust everywhere. Three shots, 15 seconds, one action per shot. Only @char_rakib_v1 and @char_kalu_v1 are seen clearly; other fighters are blurred shapes in the background with no faces. No punches, no weapons: traditional Bengali boli khela wrestling, grips and throws.
-@char_rakib_v1 wears a black wool coat, a maroon shirt and waistcoat, a red-and-white checked gamchha (@prop_gamchha-red) knotted at his neck and a wide-brim grey felt hat. @char_kalu_v1 is a huge, heavy-set Bengali man with a shaved head and a short black beard, in a grey collarless work shirt with rolled sleeves, a black waistcoat and a black knitted sailor's cap.
-Shot 1 (0–5s): Medium wide shot. @char_rakib_v1 and @char_kalu_v1 lock arms around each other's shoulders, low and braced, foreheads close, feet scraping the dirt, straining.
-Shot 2 (5–10s): Medium shot. @char_kalu_v1 lifts Rakib off his feet and swings him round, but @char_rakib_v1 hooks a leg behind Kalu's knee as he comes down.
+@char_rakib_v1 and @char_kalu are the men in their reference photos; keep their faces exactly.
+Cinematic western action, 1899 American frontier, dawn, the mission courtyard erupting into a brawl, dust everywhere. Three shots, 15 seconds, one action per shot. Only @char_rakib_v1 and @char_kalu are seen clearly; other fighters are blurred shapes in the background with no faces. No punches, no weapons: traditional Bengali boli khela wrestling, grips and throws.
+@char_rakib_v1 wears a black wool coat, a maroon shirt and waistcoat, a red-and-white checked gamchha (@prop_gamchha-red) knotted at his neck and a wide-brim grey felt hat. @char_kalu is a huge, heavy-set Bengali man with a shaved head and a short black beard, in a grey collarless work shirt with rolled sleeves, a black waistcoat and a black knitted sailor's cap.
+Shot 1 (0–5s): Medium wide shot. @char_rakib_v1 and @char_kalu lock arms around each other's shoulders, low and braced, foreheads close, feet scraping the dirt, straining.
+Shot 2 (5–10s): Medium shot. @char_kalu lifts Rakib off his feet and swings him round, but @char_rakib_v1 hooks a leg behind Kalu's knee as he comes down.
 Shot 3 (10–15s): Wide shot. Kalu topples backward and slams flat into the dust; @char_rakib_v1 lands on top, pins his shoulders to the ground and holds him, breathing hard.
 Style: Roger Deakins dawn, golden dust, handheld energy, 35mm film grain, realistic weight and motion, keep faces exactly as in the references. No blood.
 Sound: grunts, feet scraping, a huge thud into the dust, men shouting in the background.
