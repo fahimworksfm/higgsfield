@@ -1,0 +1,44 @@
+# RIDE NOW, Episode 1: the edit, and what's left before it
+
+Continues `HANDOFF.md` (20 Dec 2026). The clips are generated; this file covers the last fixes and the cut.
+
+## 1. Fix the letter Element (`@prop_udoy-s-letter`)
+Nano Banana, edit mode. Upload the current letter image as Image 1. Keep the aspect ratio of Image 1.
+```
+Image 1 is a handwritten letter on a single sheet of old paper. Remove every ink spatter, blot and splash that sits over the words or in the margins, and restore the paper underneath them so it matches the paper around it. Keep the handwriting exactly as it is: the same Bengali letters, the same lines, the same position, the same brown-black ink and the same slightly uneven hand. Keep ৭৮৬ at the top. Keep the paper's colour, texture, folds and edges. Change nothing else: no new words, no new marks, no Hindi or Devanagari letters.
+```
+If the edit changes the handwriting, make the letter again from scratch instead (Image 1 left out, aspect 3:4):
+```
+A single sheet of 1899 writing paper, flat and straight-on, filling the frame, cream paper slightly yellowed, one soft fold across the middle. Handwritten in brown-black iron-gall ink with a steel dip pen, in neat but slightly uneven Bengali script (never Hindi or Devanagari), clean, with no ink blots or spatters. At the top centre: "৭৮৬". Below it, these lines, left-aligned:
+"আম্মা,"
+"আমার সালাম নিবেন। এখানকার নদীর পানি খুব ঠান্ডা, তবু চা এখনো মিষ্টি।"
+"সবাইকে বলবেন, আমি এখন কেরানি। প্রায় সত্যি।"
+The last line stops short, as if the writer was interrupted. Nothing else on the page. Even soft daylight, sharp focus, photorealistic.
+```
+Then replace the image in `@prop_udoy-s-letter` and regenerate **Clip F** (prompt unchanged in `EP01_FINAL_CLIPS.md`).
+
+## 2. Still to do (from the handoff)
+- Udoy's Element: round steel spectacles portrait (prompt under "Stop the glasses drifting for good" in `EP01_FINAL_CLIPS.md`).
+- Patches B0-P, E-P1, E-P2, then F (prompts in `EP01_FINAL_CLIPS.md`).
+- Recordings: Udoy's letter voice-over and Mizan's stinger. Keep them out of the repo (it is public).
+
+## 3. The cut is a script: `Ride Now/edit/`
+- `ep01_edl.json`: the cut. Every segment, card, subtitle and voice-over spot, in seconds. Ordered as planned: burning poster → A (+ "1887") → TWELVE YEARS LATER → B0 cross-cut with the rider → B (tracker + name cards for Udoy and Fahim) → C1 → C2 (stone trimmed to 2 s) → D1 (tracker at the ford) → D2 → E with the E-P1 and E-P2 patches (tracker, Rakib's card) → 1 s black → F → RIDE NOW title → history card → end card.
+- `cut.py`: builds everything from the clips. If a patch is missing it falls back to the original shot and says so.
+- `fonts/`: Rye, Playfair Display, Homemade Apple, Special Elite, Source Serif (free Google Fonts, from the style sheet in `TEXT_AND_TITLES.md`).
+
+**How to run it** (on any machine with Python 3, Pillow and ffmpeg):
+1. Download the takes into one folder and rename them `A.mp4 B0.mp4 B0P.mp4 B.mp4 C1.mp4 C2.mp4 D1.mp4 D2.mp4 E.mp4 EP1.mp4 EP2.mp4 F.mp4`.
+2. Put the recordings in the same folder as `VO_udoy_letter.wav` and `VO_mizan_stinger.wav` (optional; the production audio is ducked under them).
+3. `python3 "Ride Now/edit/cut.py" --clips <that folder> --out <output folder>`
+
+**It delivers:** `RIDE_NOW_EP01.mp4` (graded, subtitles burned in), `RIDE_NOW_EP01_clean.mp4`, `RIDE_NOW_EP01.fcpxml` for DaVinci (File → Import → Timeline; relink media if asked), `RIDE_NOW_EP01.srt`, `stems/production.wav` and `stems/voiceover.wav`, `cards/*.png`, `RideNow_Western.cube` (the grade: warm mids, slightly cool deep shadows, soft blacks, −10 % saturation) and `cut_report.txt` (the running time and every fallback).
+
+**Running time of this first pass:** 2:58 with the cards (tested end to end with placeholder clips); the ford lands at 1:30. That's longer than the 2:05 plan: the clips have more story than the plan's timings allowed. After a first viewing, tighten B (the poster), C1 and the head of E, in that order.
+
+**Not in the script, done in Resolve:** the score (harmonica from the rider, silence under C1/C2 with one cello note on "lucky", whistle and guitar from "Ride now" to the whistle in E, one drum hit on the black, hooves rumbling under F), the fire overlay on the flash-forward, the freeze-frame push-in under the name cards, and the pre-lap of the ridge wind under the boot. In/out points are first estimates from each prompt's shot timings: re-time them after watching the real takes.
+
+## 4. Getting the clips to Claude
+The cloud session's Higgsfield CLI isn't signed in, so it couldn't pull the clips. Either:
+- run `cut.py` yourself (step 3 above), or
+- put the twelve clips in a Google Drive folder and share the link in chat; Claude downloads them, cuts, and sends back the MP4 and the timeline.

@@ -1,0 +1,90 @@
+{
+  "_note": "Episode 1 cut, first pass. In/out points (seconds) come from each prompt's shot timings, not from the real takes: re-time them after a first viewing. 'alt' is used when the patch clip is missing. Overlays and subtitles use seconds from the start of their segment.",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "sources": {
+    "POSTER": "../output/Poster_burning_in_flame.mp4",
+    "A": "A", "B0": "B0", "B0P": "B0P", "B": "B", "C1": "C1", "C2": "C2",
+    "D1": "D1", "D2": "D2", "E": "E", "EP1": "EP1", "EP2": "EP2", "F": "F"
+  },
+  "segments": [
+    {"id": "flash", "src": "POSTER", "in": 0.5, "out": 3.0, "note": "flash-forward: the poster burning, full volume"},
+    {"id": "A", "src": "A", "in": 2.0, "out": 9.0, "note": "smash cut on the first whistle note",
+     "overlays": [{"card": "t_1887", "at": 1.0, "dur": 3.0}]},
+    {"id": "later", "card": "t_later", "dur": 2.0},
+
+    {"id": "b0_fire", "src": "B0", "in": 0.5, "out": 2.5, "note": "fire catching"},
+    {"id": "b_rider1", "src": "B", "in": 0.0, "out": 2.5, "note": "cross-cut: the rider on the ridge"},
+    {"id": "b0_wudu", "src": "B0P", "in": 1.0, "out": 5.0, "alt": {"src": "B0", "in": 4.0, "out": 8.0}, "note": "wudu, 4 s"},
+    {"id": "b0_glasses", "src": "B0P", "in": 6.0, "out": 9.0, "alt": {"src": "B0", "in": 9.0, "out": 11.0}, "note": "spectacles on, blinking"},
+    {"id": "b0_tea", "src": "B0", "in": 12.0, "out": 14.0, "note": "tea pour, 2 s; Udoy's voice-over starts"},
+    {"id": "b_rider2", "src": "B", "in": 2.5, "out": 5.0, "note": "the rider starts down"},
+    {"id": "b0_letter", "src": "B0", "in": 15.0, "out": 20.0, "note": "writing the letter"},
+
+    {"id": "b_ledger", "src": "B", "in": 6.0, "out": 9.5, "note": "Udoy hears hooves",
+     "overlays": [{"card": "trk_camp", "at": 0.0, "dur": 2.0}, {"card": "n_udoy", "at": 1.0, "dur": 2.5}]},
+    {"id": "b_dismount", "src": "B", "in": 10.0, "out": 13.0,
+     "overlays": [{"card": "n_fahim", "at": 0.4, "dur": 2.5}]},
+    {"id": "b_poster", "src": "B", "in": 13.0, "out": 19.0, "note": "hand drops the poster; it burns"},
+    {"id": "b_likeness", "src": "B", "in": 20.0, "out": 25.5, "note": "\"That's a poor likeness.\""},
+
+    {"id": "c1", "src": "C1", "in": 0.5, "out": 16.0, "note": "\"good enough\" / \"from the ship\" / \"I know.\" / empty ridge"},
+
+    {"id": "c2_main", "src": "C2", "in": 0.0, "out": 14.0, "note": "Bangla line, \"lucky\", tea, \"Ride now\""},
+    {"id": "c2_stone", "src": "C2", "in": 14.5, "out": 16.5, "note": "stone on the wet letter, trimmed to 2 s"},
+    {"id": "c2_boot", "src": "C2", "in": 18.0, "out": 20.0, "note": "boot on the fire; ridge wind pre-laps in the mix"},
+
+    {"id": "d1", "src": "D1", "in": 0.0, "out": 15.0, "note": "spotted; the ford",
+     "overlays": [{"card": "trk_ford", "at": 6.0, "dur": 2.0}]},
+    {"id": "d2", "src": "D2", "in": 0.0, "out": 19.0, "note": "ledger, lasso, splash, the hat"},
+
+    {"id": "e_gallop", "src": "E", "in": 1.0, "out": 5.0,
+     "overlays": [{"card": "trk_canyon", "at": 0.0, "dur": 2.0}]},
+    {"id": "e_pebbles", "src": "E", "in": 5.5, "out": 7.5},
+    {"id": "e_creek", "src": "EP1", "in": 0.0, "out": 12.0, "alt": {"src": "E", "in": 8.0, "out": 19.0}, "note": "\"warned me about the river\" / \"I said ride\" / the whistle"},
+    {"id": "e_rim", "src": "E", "in": 19.0, "out": 23.0, "note": "hawk, tilt down to Rakib's silhouette"},
+    {"id": "e_rakib", "src": "EP2", "in": 0.0, "out": 8.0, "alt": {"src": "E", "in": 23.0, "out": 30.0}, "note": "\"You're riding the wrong way, bhai.\"",
+     "overlays": [{"card": "n_rakib", "at": 5.6, "dur": 2.4}]},
+
+    {"id": "drum", "card": "black", "dur": 1.0, "note": "hard cut to black on one drum hit"},
+    {"id": "f", "src": "F", "in": 0.0, "out": 15.0, "note": "the stinger: the grey sleeve takes the letter"},
+    {"id": "title", "card": "t_title", "dur": 4.0},
+    {"id": "history", "card": "t_history", "dur": 6.0},
+    {"id": "credits", "card": "t_credits", "dur": 4.0}
+  ],
+  "subtitles": [
+    {"anchor": "b0_tea", "at": 0.2, "dur": 2.2, "text": "<i>[Bangla]</i>\nAmma, my salaam to you."},
+    {"anchor": "b_rider2", "at": 0.2, "dur": 2.6, "text": "The river water here is very cold,\nbut the tea is still sweet."},
+    {"anchor": "b0_letter", "at": 0.6, "dur": 2.4, "text": "Tell everyone I'm a clerk now."},
+    {"anchor": "b0_letter", "at": 3.1, "dur": 1.8, "text": "It's almost true."},
+    {"anchor": "c2_main", "at": 0.4, "dur": 4.4, "text": "Twelve years, brother.\nTwelve years nobody came."},
+    {"anchor": "d2", "at": 3.3, "dur": 2.0, "text": "Oh God!"},
+    {"anchor": "f", "at": 8.5, "dur": 2.5, "text": "Amma…"}
+  ],
+  "voiceover": [
+    {"file": "VO_udoy_letter", "anchor": "b0_tea", "at": 0.2, "gain_db": 0, "note": "Udoy's letter in Bangla (he records it)"},
+    {"file": "VO_mizan_stinger", "anchor": "f", "at": 8.5, "gain_db": 0, "note": "Mizan: \"আম্মা…\" then \"Still sweet.\""}
+  ],
+  "cards": {
+    "t_1887": {"style": "big", "text": "1887"},
+    "t_later": {"style": "black_center", "text": "TWELVE YEARS LATER"},
+    "trk_camp": {"style": "tracker", "text": "DAY ONE — 11:40 A.M."},
+    "trk_ford": {"style": "tracker", "text": "DAY ONE — 12:30 P.M."},
+    "trk_canyon": {"style": "tracker", "text": "DAY ONE — 2:15 P.M."},
+    "n_udoy": {"style": "ledger", "text": "UDOY — Chittagong — Keeper of this book."},
+    "n_fahim": {"style": "ledger", "text": "FAHIM — Chittagong — Share: one sixth. Kept: nothing."},
+    "n_rakib": {"style": "ledger", "text": "RAKIB — Dhaka — Owes: nothing. Owed: twelve years."},
+    "black": {"style": "black"},
+    "t_title": {"style": "title", "text": "RIDE NOW", "sub": "Episode 1: \u201cRide Now\u201d"},
+    "t_history": {"style": "history", "lines": [
+      "In the late 1800s and early 1900s, Bengali peddlers and seamen made their way to America.",
+      "Many settled into Black communities from New Orleans to Harlem.",
+      "Their story was almost forgotten. This one is imagined."]},
+    "t_credits": {"style": "credits", "lines": [
+      "RIDE NOW — Season 1, Episode 1",
+      "Created by Fahim Alam",
+      "Fahim · Udoy · Rakib · Mizan",
+      "Made with AI tools"]}
+  }
+}
