@@ -1,0 +1,37 @@
+# HANDOFF: where Ride Now stands (20 Dec 2026)
+
+Read this first in a new session, then `.claude/skills/film-director/SKILL.md` (it loads automatically) and the files named below.
+
+## The project
+"Ride Now", Season 1 "Two Flags": a Western web series, 1899, about six Bengali Muslim immigrant brothers (the user's real friends: Fahim, Udoy, Rakib, Mizan, Sumit, Apurbo) plus a supporting cast. Season plan: `Ride Now/SEASON_1.md`. Cast: `Ride Now/CAST_SUPPORTING.md`. Claude is director, writer, DOP and editor; the user generates in Higgsfield.
+
+## Rules that matter most (all in the skill)
+- Episodes about 2:00 as a guide, not a limit; one life scene per episode.
+- Final clips up to 30 s in Seedance 2.6 (1080p, 16:9, Unlimited until **Dec 27**); no music in generated clips (score in DaVinci); no text in frame except story props; held shots at both ends.
+- English with a slight 1890s American frontier accent; Bangla standard only, no dialects. **Bangla spoken by a video model is written phonetically in English letters** (e.g. "BAH-roh BAW-chhor, bhy"; Rakib's "bhai" = "bh-eye"). Bengali script only for text on screen and lines the cast records.
+- All six brothers Muslim (also Kalu, Abdul Chacha, Nasreen, Imran); Tara and Rupa Hindu; Bina Catholic.
+- Udoy: small round steel wire-rimmed spectacles, thick black wavy hair (never bald).
+- Use the user's exact Element tags: characters `@char_<name>_v1` (Bengali characters without `_v1`: `@char_nasreen`, `@char_kalu`, `@char_tara`, ...); props `@prop_fahim-s-horse`, `@prop_udoy-s-horse`, `@prop_rakib-s-horse`, `@prop_udoy-s-journal`, `@prop_udoy-s-letter`, `@prop_wanted-poster`, `@prop_torn-page`; locations `@loc_river-camp`, `@loc_granite-canyon`, `@loc_railcar-1887`, `@loc_misson-dawn` (sic).
+- Before big decisions, the user likes four critics (screenwriter, director/DP, Bengali historian, editor) plus a storyboard/continuity supervisor; bar 8.5/10.
+
+## Episode 1: status
+- Script: `Ride Now/EP01_FINAL_CLIPS.md` (version 4.1 + patch clips), page https://claude.ai/artifact/4XyQbqTPDgKurRQezZzBPJ . Storyboard prompts: `Ride Now/EP01_STORYBOARD_V3.md`, page https://claude.ai/artifact/PJHhu7CajKK3HACdnE4ezu .
+- **All clips generated** (A, B0, B, C1, C2, D1, D2, E, F) in Seedance 2.6 on 20 Dec; pull them with `higgsfield generate list --video`.
+- **To do before the edit:**
+  1. Fix the letter Element (`@prop_udoy-s-letter`): remove the ink spatters over the words (prompt in the last chat message), keep the handwriting.
+  2. Update Udoy's Element with a round-spectacles portrait (Nano Banana edit of his portrait).
+  3. Generate the patches: B0-P (spectacles on the rock), E-P1 (Udoy's hair), E-P2 (Rakib's "bh-eye"); regenerate F with the letter Element.
+  4. Recordings: Udoy's letter voice-over (Bangla, in the file), Mizan's stinger ("আম্মা…" / "Still sweet."), optional re-voice of Udoy's two Bangla lines and Rakib's "bhai".
+- **Then the edit (Claude):** pull all clips, cut to the plan in the file (flash-forward poster still with fire overlay → A → B0 cross-cut … → F), score, mix, grade; deliver an MP4 and a DaVinci timeline (FCPXML) with stems and LUT.
+
+## After Episode 1
+Scene 5 "The Kid", Scene 6 "Rosa", Scene 7 "Dawn" prompts exist in `Ride Now/PRODUCTION.md` (written as 15-second clips for the older shoot). Episodes 2–9 need the Episode 1 treatment: final clips at up to 30 s, critics, storyboard, then shoot. The unlimited Seedance window ends Dec 27, so prioritise generating.
+
+## Other projects
+- Tin Goyenda (তিন গোয়েন্দা) motion comic with Bangla voices: made; storyboard prompts in `Projects/Tin Goyenda/STORYBOARD.md`. Kling motion prompts for six panels were given; not yet generated.
+- The Firm 16:9 Soul Cinema look test: `Projects/The Firm/SOUL_CINEMA_16x9.md`.
+- DaVinci: user has free Resolve. Claude delivers timelines (FCPXML), LUTs, Fusion templates and audio stems; cannot drive Resolve directly.
+
+## Practical
+- Higgsfield CLI is logged in; CLI generation always costs credits (the user's unlimited/free gens work only on the website). Ask before spending.
+- Repo `fahimworksfm/higgsfield` is public; never commit voice recordings. Commits to main are made with a temporary index + commit-tree + push (see earlier sessions); give the user 3-step push commands.
