@@ -56,3 +56,10 @@ Result: 2:56, ford at 1:30. Notes for cut 2: move the "1887" card up (it sits on
 The user cuts Episode 1 themselves. They kept: "1887" on A, the RIDE NOW card (no episode line), the history card. They dropped: TWELVE YEARS LATER, name cards, time stamps, the credits card, my cut.
 `edit/clips.py` makes full-length 1080p clips, no grade: `A_1887`, `B0_letter` (Udoy's letter written on in handwriting, upper left, 11.4–20 s), Bangla subtitles only on `UdoyCU_subs` (07:39 take, 10.8–16 s), `C2_subs` (take 2), `D2_subs` (take 2, "Oh God!"), plus `Title_RIDE_NOW` and `History_card`.
 Not subtitled: the 09:12 Udoy take (4 s, all three lines squeezed); F (Mizan's "Amma…" is a voice-over added later).
+
+## 7. Udoy re-voiced with his ElevenLabs clones (20 Dec 2026, 10:15)
+Voices: Udoy EN `CEg5FW7WKTxEMVcmyOwC`, Udoy BN `JkebPv80i506ElpnA8cv`. About 1,080 ElevenLabs credits.
+Recipe (ElevenLabs MCP, run from `claude -p` because the plugin loads only in a new session): upload the line window (WAV) → `voice-isolator` (min 4.6 s input) → `voice-changer` `eleven_multilingual_sts_v2` with the voice_id → download MP3. Hosts needed: `api.us.elevenlabs.io`, `elevenlabsusercontent.com`.
+Mix: `edit/revoice.py` matches each new line to the original's loudness (LUFS), replaces only the line windows, fills them with the clip's own ambience (`--tone-at` for action shots), keeps the rest of the original audio, and writes a voice-only stem.
+Windows (cut points from scene detection): B take 2 19.71–26.04 · C1 3.63–9.63 · C2 take 2 0–5.25 · D2 take 2 2.79–6.0 (sent as 2.79–7.5, ambience from 6.3 s) · Udoy close-up 07:39 0–10.67 EN, 10.67–16.04 BN · creek two-shot 07:50 0–4.83.
+Letter voice-over: `eleven_v3` text to speech in Udoy BN, two takes (10.1 s tight, 13.3 s with a pause before "প্রায় সত্যি").
