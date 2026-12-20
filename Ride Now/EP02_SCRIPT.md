@@ -75,7 +75,7 @@ Early afternoon. The edit opens on the last 2.5 s of Ep 1 E-P2 ("…the wrong wa
 1. **Wide on the rim (0–4 s):** Rakib swings down from Toofan and runs to the boulder perched at the edge.
 2. **Insert, hands only (4–7 s):** he rams the long pine pole under the boulder's base.
 3. **Close-up (7–12 s):** his gritted teeth, the red-and-white gamchha at his throat, looking down at the pole, never at the camera. He heaves: **"Come on…"** The boulder rocks and settles back.
-4. **High angle down into the canyon (12–16 s):** seen from high above, every rider tiny, hats and dust only, no faces, the riders gallop toward the narrows from the LEFT, close now.
+4. **Straight down from the rim (12–16 s):** on the creek floor directly below, Fahim and Udoy, small, gallop out of the narrows toward the RIGHT. Close behind them on the LEFT, the pack of tiny riders closes fast: hats and dust only, no faces. *(This is Rakib's timing look; it puts the brothers in danger.)*
 
 ## Clip D2: The heave (15 s)
 1. **Low angle (0–5 s):** Rakib throws his whole weight onto the pole: **"bis-MIL-lah!"** (বিসমিল্লাহ!) The boulder tips over the edge and falls out of frame.
@@ -88,7 +88,7 @@ Attach only `@loc_granite-canyon`.
 2. **Wide from the canyon floor (4–9 s):** the camera is far back. The boulder strikes the canyon wall on the LEFT, and a whole section of the wall breaks loose and pours into the narrows in a roaring cascade of rock and grey dust.
 3. **(9–12 s):** the dust rolls toward the camera and fills the frame. Hold.
 
-**Edit order:** D1 → D2 shot 1 → D3 → Insert I1 (Udoy glances back as dust billows just behind his horse) → D2 shots 2 and 3.
+**Edit order:** D1 → D2 shot 1 → D3 shot 1 (the boulder falling) → Insert I1 (Udoy glances back) → D3 shots 2–3 (impact) → I3 → D2 shots 2 and 3.
 **Sound:** half a second of nothing but wind as the boulder tips, then a deep bass impact.
 
 ## Clip E: The creek (20 s)

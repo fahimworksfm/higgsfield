@@ -54,7 +54,7 @@ Panel "D1-1": wide on the rim, hard sun: Rakib swinging down from his paint hors
 Panel "D1-2": insert, hands only: two hands ramming a long stripped pine pole under the base of a huge boulder at a cliff edge.
 Panel "D1-3": close-up of Rakib, teeth gritted, red-and-white checked gamchha at his throat, straining on the pole, looking down at it. Speech bubble from Rakib: "Come on..."
 Panel "I2": close-up of the boulder's base on the rim edge: a crack opening, pebbles trickling over the edge into the void.
-Panel "D1-4": high angle straight down into the canyon: tiny riders galloping toward the narrows from the LEFT, close now, hats and dust only.
+Panel "D1-4": looking straight down from the rim into the canyon: on the creek floor directly below, two small riders, one on a very dark horse and one on a chestnut, galloping out of the narrows toward the RIGHT; close behind them on the LEFT, a pack of tiny riders in dust closing fast, hats and dust only, no faces.
 Panel "D2-1": low angle: Rakib throwing his whole weight onto the pole; the boulder tipping over the edge. Speech bubble from Rakib: "বিসমিল্লাহ!"
 Panel "D3-1": from the rim looking straight down: the huge boulder falling away into the canyon, no people.
 ```
@@ -101,3 +101,71 @@ Panel "H": dusk, blue light, in a narrow canyon: two men seen only from behind, 
 - No faces on the pursuers, the white-horse rider or Cutter.
 - Light per page: late morning (page 1 to A4), early afternoon, mid-afternoon, late afternoon, sunset.
 - No extra panels, and no text apart from labels and speech bubbles.
+
+---
+
+## Panel fixes after review (edit the pages you already have)
+
+**Scores:** DP 8, continuity 8, editor 8, against a bar of 8.5. All three critics agreed: the layout and the cut work. The problems are direction, eyelines, where the posse rides, and the letter insert.
+
+**How to fix them:** in Nano Banana, attach the page as **Image 1**, along with the same three portraits as before, and paste that page's edit prompt. Only the listed panels change; everything else stays as it is. Pages 3, 4 and 7 need no redraw.
+
+---
+
+### Page 1: fix A4 and I4
+```
+Image 1 is a finished storyboard page. Keep every panel, label, speech bubble, the layout and the pencil style exactly the same, except redraw only these two panels:
+Panel "A4": the camera behind Rakib, over his LEFT shoulder, Rakib looking toward the LEFT of the frame; far off down the canyon on the LEFT third of the frame, a long column of dust rising into the sky; the right half of the frame is empty canyon. Keep the speech bubble "...So's everybody else."
+Panel "I4": the black-and-white paint horse in profile, its head and ears turned sharply toward the LEFT edge of the frame, alert, not looking at the viewer; the boulder and the long pine pole behind it.
+```
+
+### Page 2: fix B2, B3 and C1
+```
+Image 1 is a finished storyboard page. Keep every panel, label, speech bubble, the layout and the pencil style exactly the same, except redraw only these three panels:
+Panel "B2": low angle from far below: Rakib chest-up against open sky on the canyon rim, looking DOWN toward the RIGHT of the frame, never at the viewer, jerking his head back toward the left. Keep the speech bubble "Says thirty riders. And a white horse."
+Panel "B3": close-up of Fahim, soaked, his body facing the RIGHT of the frame, turning his head back over his LEFT shoulder so he looks toward the LEFT edge of the frame.
+Panel "C1": extreme wide from high on the rim looking down the long canyon: at the far LEFT mouth of the canyon, DOWN ON THE CANYON FLOOR beside the creek, below both rims, a wall of dust and about thirty tiny riders pouring in; nobody on top of any rim.
+```
+
+### Page 3: fix D1-4 (this also restages the shot to add danger)
+```
+Image 1 is a finished storyboard page. Keep every panel, label, speech bubble, the layout and the pencil style exactly the same, except redraw only this panel:
+Panel "D1-4": looking straight down from the rim into the canyon: on the creek floor directly below, two small riders, one on a very dark horse and one on a chestnut, galloping out of the narrows toward the RIGHT; close behind them on the LEFT, a pack of tiny riders in dust closing fast, hats and dust only, no faces.
+```
+
+### Page 4: fix D2-3
+```
+Image 1 is a finished storyboard page. Keep every panel, label, speech bubble, the layout and the pencil style exactly the same, except redraw only this panel:
+Panel "D2-3": Rakib in profile at the very lip of the canyon rim, grey with dust, his red-and-white checked gamchha pulled down from his mouth, coughing, looking DOWN over the edge toward the RIGHT of the frame. Keep the speech bubble "Don't all thank me at once, bhai."
+```
+
+### Page 5: fix E3 and F1
+```
+Image 1 is a finished storyboard page. Keep every panel, label, speech bubble, the layout and the pencil style exactly the same, except redraw only these two panels:
+Panel "E3": close-up of Fahim on his very dark horse, the horse's head pointing to the RIGHT of the frame; Fahim turned in the saddle looking toward the LEFT of the frame. Keep the speech bubble "I left him alive."
+Panel "F1": late afternoon, the canyon in shadow: close-up of Udoy in profile three-quarters to the RIGHT, looking up and ahead toward the RIGHT of the frame at the far rim, going still, never looking at the viewer.
+```
+
+### Page 6: fix F2, F3, G1 and G3
+```
+Image 1 is a finished storyboard page. Keep every panel, label, speech bubble, the layout and the pencil style exactly the same, except redraw only these four panels:
+Panel "F2": on the far rim on the RIGHT, lit gold against the sky, a line of small faceless riders moving to the RIGHT along the skyline; a pure white horse clearly at the RIGHT-hand head of the line. Keep the speech bubble "That's not the law."
+Panel "F3": close-up of Rakib in shadow, his face turned three-quarters toward the RIGHT of the frame, eyes raised up and to the right toward the far rim, never at the viewer. Keep the speech bubble "No. That's family."
+Panel "G1": sunset, wide from behind and above: three small riders bursting out of a dark canyon mouth on the LEFT, all three horses heading to the RIGHT into a wide golden grass valley, pulling up hard, the sun low on the RIGHT.
+Panel "G3": close-up insert: a hand in a pale grey wool frock-coat sleeve enters from the RIGHT edge of the frame, holding up a folded sheet of paper with its written face toward the viewer; the setting sun just off the RIGHT edge behind it, the sleeve rim-lit, the paper glowing with handwritten Bengali lines showing through.
+```
+
+---
+
+### Changes carried into the Seedance prompts (no redraw needed)
+- **Light:** every clip prompt gets its own light line, because the boards all read as flat noon.
+  - B–D: the narrows in deep blue shade, the rims in hard sun.
+  - E: mid-afternoon.
+  - F: only the far rim is lit gold.
+  - G: the sun on the RIGHT, rim light.
+- **D2-2:** the lead horses skid and throw their heads up, haunches down, as the riders rein in hard.
+- **D1-1:** the boulder is perched at the rim edge on the RIGHT of the frame, with Rakib running toward it.
+- **G2:** pure black silhouettes against the sun, no faces, no detail.
+- **E2:** the paint horse's head points RIGHT.
+- **I1:** "on his red-brown chestnut".
+- **New edit order:** I1 (Udoy glances back) cuts between D3-1 (the boulder falling) and D3-2 (impact), so the rock lands while he's still in the shot.
