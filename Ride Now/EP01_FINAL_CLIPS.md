@@ -1,6 +1,6 @@
 # RIDE NOW, Episode 1 "Ride Now": FINAL production clips (Seedance 2.6)
 
-Final generations, not drafts. Six clips (12 + 20 + 4 × 30 s = 2:32 raw), cut in DaVinci Resolve to whatever length plays best, likely 2:00–2:15. Clip B0 is the life scene: Udoy's morning.
+Final generations, not drafts. Seven clips (12 + 20 + 4 × 30 + 8 s = 2:40 raw), cut in DaVinci Resolve to whatever length plays best, likely 2:00–2:15. Clip B0 is the life scene: Udoy's morning.
 
 ## Director's rules for these clips
 - **Settings:** Seedance 2.6 (full, not Flash), **1080p**, **16:9**, audio **on**, reference mode, Unlimited **on**. Clip A is **12 s**, B0 is **20 s**; B, C, D and E are **30 s**.
@@ -15,7 +15,7 @@ Final generations, not drafts. Six clips (12 + 20 + 4 × 30 s = 2:32 raw), cut i
 
 ## Elements check (before generating)
 Must exist: `@char_fahim_v1` `@char_udoy_v1` `@char_rakib_v1` `@char_mateo_v1` `@char_luis_v1` · `@loc_railcar-1887` `@loc_river-camp` `@loc_granite-canyon` · `@prop_horse-fahim` `@prop_horse-udoy` `@prop_horse-rakib` · `@prop_wanted-poster` `@prop_journal-udoy`.
-Recommended, used if they exist (otherwise delete the tag; the written description covers it): `@prop_horse-mateo` (dark bay), `@prop_horse-luis` (chestnut, four white socks), `@prop_gamchha-red`.
+Recommended, used if they exist (otherwise delete the tag; the written description covers it): `@prop_horse-mateo` (dark bay), `@prop_horse-luis` (chestnut, four white socks), `@prop_gamchha-red`, `@prop_horse-mizan` (pure white, for Clip F).
 
 ---
 
@@ -116,8 +116,21 @@ Sound: hooves and splashing, pebbles clicking down the rock, the sharp whistle a
 
 ---
 
+## Clip F · The stinger (8 s) · after the title
+Attach: @loc_granite-canyon, @prop_horse-mizan (if made)
+```
+Cinematic western, 1899 American frontier, bright afternoon, the far end of the granite canyon of @loc_granite-canyon where it opens into a wide golden valley. Two shots, 8 seconds. No faces anywhere. No music. No on-screen text or subtitles.
+Shot 1 (0–5s): Wide shot from behind and slightly above: a lone rider on a tall pure white horse (@prop_horse-mizan) sits completely still at the canyon mouth, facing out into the valley, seen only from behind, wearing a light grey wide-brim hat. Beyond him, a long cloud of dust rises on the horizon as many riders approach.
+Shot 2 (5–8s): Close-up, hand only: a hand in a pale grey wool coat sleeve rests on the saddle horn of the white horse, the fingers tapping once, patiently. Hold on the hand for the last second.
+Style: Roger Deakins natural light, hard sun, long shadows, 35mm film grain, realistic motion.
+Sound: wind, a horse snorting, a distant low rumble of many hooves, then silence.
+```
+**Why:** it pays off the cold open (the same pale grey sleeve that took the envelope in 1887), makes "the wrong way" a visible trap, and keeps Mizan's face for Episode 2. If `@prop_horse-mizan` doesn't exist yet, delete the tag; the description covers it.
+
+---
+
 ## The edit (DaVinci Resolve, by me)
-Order and starting trims (about 2:00; the final length follows the footage): A 9 s → "1887" / "TWELVE YEARS LATER" 3 s → B0 15 s → B 22 s → C 22 s → D 22 s → E 22 s → drum hit, black, RIDE NOW title and end card 5 s. The history card runs before 0:00.
+Order and starting trims (about 2:00; the final length follows the footage): A 9 s → "1887" / "TWELVE YEARS LATER" 3 s → B0 15 s → B 22 s → C 22 s → D 22 s → E 22 s → drum hit, black, RIDE NOW title 3 s → **Clip F stinger 7 s** → end card 2 s. The history card runs before 0:00.
 - **Joins:** A's lantern flame match-cuts into B0's campfire flame; the train whistle fades into birdsong. B0 ends on Udoy's smile; B opens on the rider on the ridge. C ends on the smoke; D opens on the scouts seeing it. D ends on the floating hat; E opens mid-gallop.
 - **Score:** almost nothing under B0 (birdsong, the river, Udoy's letter); harmonica from the rider in B; silence under C's lines with one cello note under "lucky"; whistle and twangy guitar from D's lasso through E's gallop, cut dead on the whistle in E; one low drum hit on Rakib's line.
 - **Text:** history card, "1887", "TWELVE YEARS LATER", tracker "DAY ONE — 6:40 A.M." (B0), "11:40 A.M." (B), "12:30 P.M." (D), "2:15 P.M." (E); ledger name cards for Udoy (B), Fahim (B), the Ortegas (D), Rakib (E); English subtitles for "bhai".
