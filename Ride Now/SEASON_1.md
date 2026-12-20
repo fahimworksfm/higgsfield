@@ -91,7 +91,8 @@ What makes "Ride Now" different from every other Western. Use these in every epi
 - **Cha**, strong and sweet, in a dented pot: what Udoy brews in Ep 1 instead of coffee.
 
 ### Faith, shown quietly
-- A brotherhood across faiths, never commented on: Fahim, Mizan, Rakib (Muslim names), Sumit, Apurbo (Hindu names).
+- **Faith (set by the user 20 Dec 2026):** all six brothers are **Muslim** (Fahim, Udoy, Rakib, Mizan, Sumit, Apurbo), and so are **Kalu, Abdul Chacha, Nasreen and Imran**. The others are mixed: **Tara** Hindu, **Rupa** Hindu, **Bina Dupree** Catholic (Creole New Orleans), Rosa Catholic, Elijah Baptist, Joseph Two Rivers his own people's faith, Doc lapsed.
+- Shown quietly, never explained: ৭৮৬ at the head of a letter, "Ammu", "Allah re", Fahim's dawn prayer, Eid. Outsiders call them all "Hindoo", which is wrong twice: the period's label for any South Asian.
 - Ep 9's warm ending: a small Eid meal at Rosa's ranch.
 
 ### Music and sound (composers: Ravi Shankar, A.R. Rahman)
@@ -127,7 +128,7 @@ Nasreen (Mizan's wife), Imran (their son), Tara (trick rider), Bina Dupree (forg
 ## Episodes
 Each episode, about 2:00 (flexible): cold open (10–15 s) · story (40–45 s) · **life scene** (15–20 s) · **ACTION** set-piece (25–30 s) · hook (10 s) · titles (10 s). Built from 4–6 Seedance clips of up to 30 s, cut in DaVinci Resolve.
 
-**Life scenes** (one per episode, placed just before the action or the reveal): Ep 1 Udoy's morning (river, cha, a letter home) · Ep 2 Rakib talking to his horse in Dhaka Bangla · Ep 3 Fahim alone with an 1886 photo of six young men on a ship's deck · Ep 4 Apurbo playing the ektara in Mizan's camp, alone · Ep 5 rice and dal by the fire, Rosa's tortillas for roti · Ep 6 kabaddi at Rosa's ranch, Tara refereeing · Ep 7 the Bhatiyali song the night before, everyone humming · Ep 8 Udoy failing at fishing while the others laugh · Ep 9 Eid morning at the ranch.
+**Life scenes** (one per episode, placed just before the action or the reveal): Ep 1 Udoy's morning (river, cha, a letter home) · Ep 2 Rakib talking to his horse in Bangla · Ep 3 Fahim alone with an 1886 photo of six young men on a ship's deck · Ep 4 Apurbo playing the ektara in Mizan's camp, alone · Ep 5 rice and dal by the fire, Rosa's tortillas for roti · Ep 6 kabaddi at Rosa's ranch, Tara refereeing · Ep 7 the Bhatiyali song the night before, everyone humming · Ep 8 Udoy failing at fishing while the others laugh · Ep 9 Eid morning at the ranch.
 
 ### Ep 1: "Ride Now"
 - **Cold open, 1887:** rain, a lantern at a railroad car. A hand in a **pale grey sleeve** (Mizan's) takes an envelope from a **white-gloved hand** (Pierce's). Train whistle. Title.

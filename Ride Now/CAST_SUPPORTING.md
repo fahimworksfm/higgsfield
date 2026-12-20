@@ -83,6 +83,8 @@ Needed first (Episodes 2–4): **Cutter**, **Mateo** and **Luis Ortega**, **Colo
 ## Bengali characters (added 19 Dec 2026)
 Historical note: in the 1890s nearly all Bengalis in America were men (silk peddlers based in New Orleans, ship hands who stayed in New York) who often married Creole, Black and Mexican women. Bina is the daughter of such a marriage; Nasreen came over after 1887 on railroad money; Tara stayed on after the 1893 Chicago World's Fair show. Elements (as created in Cinema Studio): `@char_nasreen`, `@char_imran`, `@char_tara`, `@char_bina-dupree`, `@char_kalu`, `@char_rupa`, `@char_abdul-chacha` (no `_v1`). Prompts for Nano Banana: face first (3:4, no reference), then body (9:16, the face as Image 1).
 
+**Faith:** Nasreen, Imran, Kalu and Abdul Chacha are Muslim; Tara and Rupa are Hindu; Bina Dupree is Catholic.
+
 | Character | Side | From / speaks (standard Bangla only) | Role |
 |---|---|---|---|
 | **Nasreen** | Mizan's household | Sylhet / Bangla, English | Mizan's wife; knows what he did in 1887; frees Udoy in Ep 7 |
