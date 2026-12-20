@@ -35,7 +35,7 @@ Version 3, after two rounds with four critics (screenwriter, director/DP, Bengal
 - **Bangla lines on camera** are framed three-quarter or with the head slightly bowed: Udoy re-voices them in the edit, so the mouth must not be the centre of the shot.
 
 ## Elements check
-Must exist: `@char_fahim_v1` `@char_udoy_v1` `@char_rakib_v1` · `@loc_railcar-1887` `@loc_river-camp` `@loc_granite-canyon` · `@prop_fahim-s-horse` `@prop_udoy-s-horse` `@prop_rakib-s-horse` · `@prop_udoy-s-journal` · **`@prop_wanted-poster` remade with the new text (prompt at the end)**.
+Must exist: `@prop_udoy-s-letter` (Udoy's letter, real Bengali text) · `@char_fahim_v1` `@char_udoy_v1` `@char_rakib_v1` · `@loc_railcar-1887` `@loc_river-camp` `@loc_granite-canyon` · `@prop_fahim-s-horse` `@prop_udoy-s-horse` `@prop_rakib-s-horse` · `@prop_udoy-s-journal` · **`@prop_wanted-poster` remade with the new text (prompt at the end)**.
 Optional (not made yet): a red gamchha Element; the prompts describe it in words, so it is not needed.
 Not needed any more in Episode 1: Mateo, Luis and their horses (faceless now), Mizan's horse.
 
@@ -53,7 +53,7 @@ Sound: heavy rain, the lantern creaking, a distant train whistle, two long notes
 ```
 
 ## Clip B0 · Udoy's morning (20 s) · the life scene
-Attach: @char_udoy_v1, @loc_river-camp, @prop_udoy-s-journal
+Attach: @char_udoy_v1, @loc_river-camp, @prop_udoy-s-journal, @prop_udoy-s-letter
 ```
 @char_udoy_v1 is the man in his reference photos; keep his face exactly. @loc_river-camp is the location. Only @char_udoy_v1 appears. No dialogue, no music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, early morning just after dawn: cold blue light turning gold on the snowy peaks, mist on the river. Five shots, 20 seconds. Quiet and gentle.
@@ -63,7 +63,7 @@ Shot 1 (0–3s): Extreme close-up of small campfire flames catching around black
 Shot 2 (3–9s): Medium shot at the river's edge. @char_udoy_v1 kneels on the stones, his small round steel wire-rimmed spectacles folded on a flat rock beside him (thin steel wire, round lenses, never black or rectangular frames). Slowly and carefully, he washes his hands in the cold river, then his face, then his forearms up to the elbow, then passes his wet hands once back over his hair.
 Shot 3 (9–11s): Close-up of @char_udoy_v1, his face wet, putting his glasses back on and blinking at the morning light, a small smile.
 Shot 4 (11–15s): Close-up: lifting the hot dented WHITE ENAMEL pot with his green-and-white checked gamchha, he pours dark tea into a tin cup; a broken lump of brown gur sits on a small cloth beside the cup; steam rises into the sunlight.
-Shot 5 (15–20s): Medium shot. @char_udoy_v1, wearing his glasses, sits on the fallen log, the tin cup beside him, writing a letter in handwritten Bengali script on a single sheet of paper resting on top of @prop_udoy-s-journal, with a steel dip pen and a small ink bottle. He pauses, looks out at the misty river and smiles to himself. Hold on him for the last two seconds.
+Shot 5 (15–20s): Medium shot. @char_udoy_v1, wearing his glasses, sits on the fallen log, the tin cup beside him, writing @prop_udoy-s-letter, his letter in handwritten Bengali script, on a single sheet of paper resting on top of @prop_udoy-s-journal, with a steel dip pen and a small ink bottle. He pauses, looks out at the misty river and smiles to himself. Hold on him for the last two seconds.
 Style: Satyajit Ray stillness, Roger Deakins natural dawn light, 35mm film grain, realistic motion, keep his face exactly as in the references.
 Sound: birdsong, the river, the fire catching, water splashing, tea pouring, a pen scratching on paper.
 ```
@@ -105,7 +105,7 @@ Sound: the river, the fire crackling, near silence under the lines, a gust of wi
 ```
 
 ## Clip C2 · "Ride now" (20 s)
-Attach: @char_udoy_v1, @char_fahim_v1, @loc_river-camp
+Attach: @char_udoy_v1, @char_fahim_v1, @loc_river-camp, @prop_udoy-s-letter
 ```
 @char_udoy_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly, and keep Udoy's glasses on. @loc_river-camp is the location.
 Cinematic western, 1899 American frontier, late morning, continuing the same conversation. Six shots, 20 seconds. Only @char_udoy_v1 and @char_fahim_v1 appear. One speaker at a time. English dialogue with a slight 1890s American frontier accent; the first line is Bangladeshi Bengali, written phonetically. No music. No on-screen text or subtitles.
@@ -115,8 +115,8 @@ Shot 1 (0–5s): Three-quarter close-up of @char_udoy_v1, his head slightly bowe
 Shot 2 (5–9s): Close-up of @char_fahim_v1, standing, looking down toward the left of the frame at Udoy, not at the camera. A beat of silence, then: "Twelve years is a long time to be lucky."
 Shot 3 (9–12s): Medium shot of @char_fahim_v1 alone, STANDING on the right of the frame, facing left. He lifts Udoy's tin cup of tea from the log, drinks it off in one go, lowers the cup and winces. Then he says: "Still too sweet."
 Shot 4 (12–14s): Close-up of @char_fahim_v1, standing, eyes toward the left of the frame, down at Udoy, clipped and certain: "Leave the pot. Ride now."
-Shot 5 (14–18s): Medium shot of @char_udoy_v1, still seated. He sets a small stone on his unfinished letter on the log, its ink still glistening wet, then picks up the leather ledger and stands.
-Shot 6 (18–20s): Low ground-level shot: a worn boot below the hem of a long brown duster coat enters from the RIGHT of the frame and kicks dirt over the campfire; the flames are smothered completely and only a thick column of grey smoke rises into the blue sky. In the foreground, on the fallen log, the unfinished letter lies with the small stone sitting on top of it. Hold on the rising smoke.
+Shot 5 (14–18s): Medium shot of @char_udoy_v1, still seated. He sets a small stone on @prop_udoy-s-letter, his unfinished letter, on the log, its ink still glistening wet, then picks up the leather ledger and stands.
+Shot 6 (18–20s): Low ground-level shot: a worn boot below the hem of a long brown duster coat enters from the RIGHT of the frame and kicks dirt over the campfire; the flames are smothered completely and only a thick column of grey smoke rises into the blue sky. In the foreground, on the fallen log, @prop_udoy-s-letter lies with the small stone sitting on top of it. Hold on the rising smoke.
 Style: Roger Deakins natural light, shallow depth of field on the close-ups, 35mm film grain, realistic motion, keep faces exactly as in the references.
 Sound: the river, near silence under the lines, the cup set down, an ink bottle being capped, dirt on embers, the hiss of the fire going out.
 ```
@@ -172,13 +172,13 @@ Sound: hooves and splashing, pebbles clicking down the rock, the horses blowing,
 ```
 
 ## Clip F · The letter (15 s) · stinger
-Attach: @loc_river-camp
+Attach: @loc_river-camp, @prop_udoy-s-letter
 ```
 Cinematic western, 1899 American frontier, late afternoon, low golden light, the abandoned riverside camp of @loc_river-camp. Four shots, 15 seconds. No faces anywhere: hands only. No dialogue, no music. No on-screen text or subtitles.
 The same pine riverside camp as the morning: the river, pine trees and snow-capped peaks of @loc_river-camp; never desert or canyon. No tents: only the fire ring, the fallen log and one cream canvas bedroll. No people, no riders, no faces: only one hand and sleeve.
 Shot 1 (0–4s): Wide shot of the empty riverside camp: the doused campfire still sending up a thin line of smoke, a dented WHITE ENAMEL pot and a tin cup left behind on the stones, the fallen log, the river and pines beyond.
-Shot 2 (4–8s): Close-up: on the fallen log, a single sheet of paper with handwritten Bengali script and ৭৮৬ at the top, the small stone sitting ON TOP of it, its edge fluttering in the wind.
-Shot 3 (8–12s): Close-up, hand only: a hand in a pale grey wool coat sleeve reaches into frame, lifts the stone and picks up the letter.
+Shot 2 (4–8s): Close-up: on the fallen log, @prop_udoy-s-letter, exactly as in the reference (handwritten Bengali, never Hindi or Devanagari), the small stone sitting ON TOP of it, its edge fluttering in the wind.
+Shot 3 (8–12s): Close-up, hand only: a hand in a pale grey wool coat sleeve reaches into frame, lifts the stone and picks up @prop_udoy-s-letter.
 Shot 4 (12–15s): Close-up, hand only: the hand folds the letter twice, then slides it inside a pale grey wool coat. Hold on the coat.
 Style: Roger Deakins golden hour, long shadows, 35mm film grain, realistic motion.
 Sound: the river, wind, the paper fluttering, a horse shifting its weight nearby.
