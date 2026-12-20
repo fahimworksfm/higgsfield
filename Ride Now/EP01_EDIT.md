@@ -42,3 +42,12 @@ Then replace the image in `@prop_udoy-s-letter` and regenerate **Clip F** (promp
 The cloud session's Higgsfield CLI isn't signed in, so it couldn't pull the clips. Either:
 - run `cut.py` yourself (step 3 above), or
 - put the twelve clips in a Google Drive folder and share the link in chat; Claude downloads them, cuts, and sends back the MP4 and the timeline.
+
+## 5. Cut 1 (20 Dec 2026, 07:35)
+Clips pulled read-only with the CLI (no generations). Takes used:
+- A, B0, B0-P (06:36), C1, D1, E, F: the only Seedance 2.6 takes.
+- **B: take 2 (04:56)**: gamchha on Udoy, the poster-drop shot, the poster flat and readable. Take 1 had no gamchha and no drop.
+- **C2: take 2 (05:16)**: gamchhas on both and Fahim standing; take 1 lost the gamchhas.
+- **D2: take 2 (05:44)**: gamchha continuity with C2, rope trails back taut.
+- E-P1 and E-P2 not generated yet: the original E is used (Udoy's thinning hair shows in the creek two-shot).
+Result: 2:56, ford at 1:30. Notes for cut 2: move the "1887" card up (it sits on the envelope); re-time the B0 cross-cut against the real takes; tighten B and C1.
