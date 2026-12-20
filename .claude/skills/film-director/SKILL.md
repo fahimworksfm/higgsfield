@@ -96,7 +96,7 @@ Never spend Higgsfield credits on audio (its ElevenLabs, music and Seed Audio mo
 ## Language (set by the user 20 Dec 2026; replaces the dialect rule)
 - **Two languages only: standard Bangla and English.** No Chittagonian, Sylheti or other regional dialects in any line.
 - **English** is spoken with a **slight 1890s American frontier accent** (every character, Bengali characters included). Put this in every prompt that has dialogue: "Dialogue in English with a slight 1890s American frontier accent."
-- **Bangla lines** are standard Bangla, written in Bengali script in prompts (more reliable than romanised), short, and checked by the cast before recording. Everyday spoken Bangla is fine (the user kept Rakib's "Ke pathaise tore?"); what is out is regional dialect (Chittagonian, Sylheti). *bhai*, *dada*, *chacha*, *apa* stay as they are.
+- **Bangla lines spoken by a video model** (Seedance etc.) are written **phonetically in English letters**, stressed syllable in capitals, with "spoken in Bangladeshi Bengali, natural Dhaka pronunciation, not Hindi, not Nepali" and the English meaning in brackets (set by the user 20 Dec 2026: Bengali script came out sounding Nepali). Example: "BAH-roh BAW-chhor, bhy." Bengali script is only for text seen on screen and for lines the cast records themselves. Lines are short and checked by the cast. Everyday spoken Bangla is fine (the user kept Rakib's "Ke pathaise tore?"); what is out is regional dialect (Chittagonian, Sylheti). *bhai*, *dada*, *chacha*, *apa* stay as they are.
 - Characters still come from different places (Fahim and Udoy Chittagong, Mizan Sylhet, Rakib, Sumit, Apurbo Dhaka); it shows in name cards and backstory, not in dialect.
 
 ## Voice roster and re-voicing

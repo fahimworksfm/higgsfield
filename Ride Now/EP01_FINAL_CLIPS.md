@@ -108,10 +108,10 @@ Sound: the river, the fire crackling, near silence under the lines, a gust of wi
 Attach: @char_udoy_v1, @char_fahim_v1, @loc_river-camp
 ```
 @char_udoy_v1 and @char_fahim_v1 are the men in their reference photos; keep their faces exactly, and keep Udoy's glasses on. @loc_river-camp is the location.
-Cinematic western, 1899 American frontier, late morning, continuing the same conversation. Six shots, 20 seconds. Only @char_udoy_v1 and @char_fahim_v1 appear. One speaker at a time. English dialogue with a slight 1890s American frontier accent; the first line is in Bangla. No music. No on-screen text or subtitles.
+Cinematic western, 1899 American frontier, late morning, continuing the same conversation. Six shots, 20 seconds. Only @char_udoy_v1 and @char_fahim_v1 appear. One speaker at a time. English dialogue with a slight 1890s American frontier accent; the first line is Bangladeshi Bengali, written phonetically. No music. No on-screen text or subtitles.
 Same geography and costumes as before: Udoy seated on the log on the left, Fahim standing on the right.
 Behind them: a clear river, pine trees and snow-capped peaks (the green mountain valley of @loc_river-camp; never desert). The camp has no tents: only the fire ring, the fallen log and one cream canvas bedroll. Light: hard, bright late-morning sun, crisp short shadows; the campfire pale and small in daylight, never dusk or evening. Fahim never sits down in this clip.
-Shot 1 (0–5s): Three-quarter close-up of @char_udoy_v1, his head slightly bowed, looking at the fire. He says quietly, in Bangla: "বারো বছর, ভাই। বারো বছর কেউ আসেনি।"
+Shot 1 (0–5s): Three-quarter close-up of @char_udoy_v1, his head slightly bowed, looking at the fire. He says quietly, spoken in Bangladeshi Bengali with a soft, natural Dhaka pronunciation, not Hindi, not Nepali: "BAH-roh BAW-chhor, bhy. BAH-roh BAW-chhor KAY-oo AH-shay-nee." (Twelve years, brother. Twelve years nobody came.)
 Shot 2 (5–9s): Close-up of @char_fahim_v1, standing, looking down toward the left of the frame at Udoy, not at the camera. A beat of silence, then: "Twelve years is a long time to be lucky."
 Shot 3 (9–12s): Medium shot of @char_fahim_v1 alone, STANDING on the right of the frame, facing left. He lifts Udoy's tin cup of tea from the log, drinks it off in one go, lowers the cup and winces. Then he says: "Still too sweet."
 Shot 4 (12–14s): Close-up of @char_fahim_v1, standing, eyes toward the left of the frame, down at Udoy, clipped and certain: "Leave the pot. Ride now."
@@ -143,7 +143,7 @@ Cinematic western action, 1899 American frontier, bright midday, mid-river in a 
 Costumes as before: Udoy in glasses, dark brown tweed suit, bold green-and-white checked gamchha, on the red-brown chestnut horse; Fahim in the long brown duster, bold blue-and-white checked gamchha under the collar, black flat-brim hat, on the very dark horse.
 Fahim's horse is very dark, almost black; Udoy's is red-brown chestnut, in every shot. The green valley, pines and river of @loc_river-camp all around. Gamchhas are short, thin cotton cloths with large bold checks and plain woven ends, never wool scarves.
 Shot 1 (0–3s): Close-up, hands only: @prop_udoy-s-journal, the leather ledger, slides off the saddle toward the rushing water; a hand in a dark brown tweed sleeve grabs it by its strap.
-Shot 2 (3–6s): Three-quarter close-up of @char_udoy_v1 at a gallop, soaked, his round wire spectacles visibly tilted, one lens higher than the other, clutching the ledger to his chest. He gasps, in Bangla: "আল্লাহ রে!"
+Shot 2 (3–6s): Three-quarter close-up of @char_udoy_v1 at a gallop, soaked, his round wire spectacles visibly tilted, one lens higher than the other, clutching the ledger to his chest. He gasps, spoken in Bangladeshi Bengali with a soft, natural Dhaka pronunciation, not Hindi, not Nepali: "AHL-lah ray!" (Oh God!)
 Shot 3 (6–8s): Close-up of @char_fahim_v1 at full gallop, his head turned back over his right shoulder, looking toward the LEFT of the frame at the riders behind, his jaw set.
 Shot 4 (8–11s): Close-up, hand and rope only: Fahim's hand in a brown duster sleeve throws a rope loop back over his shoulder.
 Shot 5 (11–13s): Low insert: the rope loop flies through the air against the bright sun, water spray glittering.
