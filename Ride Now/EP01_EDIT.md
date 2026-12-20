@@ -75,3 +75,8 @@ Still waiting: Udoy's recording of "বারো বছর, ভাই। বা�
 Udoy's WhatsApp memo (32 s), transcribed with ElevenLabs Scribe (175 credits) to find the lines. Used only the Bangla: the letter (0.82–9.72 s, ends at "কেরানি", no "প্রায় সত্যি"), "বারো বছর ভাই, / বারো বছর কেউ আসেনি।" (20.38–21.94, 22.36–24.00), "আল্লাহরে!" (25.70–26.16). His English is not used; the English stays the ElevenLabs clone.
 He speaks about twice as slowly as Higgsfield's mouth, so the two halves are sped up 15% and run past the lips inside the shot (head bowed, framed for re-voicing). Cleaned with highpass + `afftdn`.
 Delivered v3: `C2_subs_UDOY_FAHIM_v3` (C2 subtitles now 1.8–3.45 / 3.5–5.2), `UdoyCU_subs_UDOY_v3` (11.2–13.0 / 13.1–15.0), `D2_subs_UDOY_v3` ("Oh God!" 4.4–5.7), `Letter_VO_Udoy_own_voice.wav`.
+
+## 10. The 10:14 Udoy take, and "12 years" matched (20 Dec 2026)
+- Udoy's memo "বারো বছর…" (memo 19.9–24.6 s, padded to 4.7 s for the isolator) went through `voice-isolator` + `voice-changer` with Udoy BN (117 credits), so it matches his other re-voiced lines and keeps his real Bangla. Used in C2 (v4), the 07:39 close-up (v4) and 10:14, sped up 15%.
+- 10:14 take (`hf_20261220_101450…`, 18 s, cuts 4.54 / 11.21): English 0–11.21 converted to Udoy EN (280 credits); Bangla mouth 12.1–13.1 and 14.0–15.4; subtitles 11.9–13.5 / 13.8–15.6 (`UdoyCU1014` in `clips.py`).
+- ElevenLabs spent this session: about 1,650 credits.

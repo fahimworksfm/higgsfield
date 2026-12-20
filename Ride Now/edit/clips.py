@@ -22,6 +22,7 @@ CREAM = (240, 230, 206)
 SUBS = {
     "C2": [(1.8, 3.45, "Twelve years, brother."), (3.5, 5.2, "Twelve years nobody came.")],
     "D2": [(4.4, 5.7, "Oh God!")],
+    "UdoyCU1014": [(11.9, 13.5, "Twelve years, brother."), (13.8, 15.6, "Twelve years nobody came.")],
     "UdoyCU": [(11.2, 13.0, "Twelve years, brother."), (13.1, 15.0, "Twelve years nobody came.")],
 }
 LETTER = {  # Udoy's letter in B0: (appears at, text); each line writes on over 1.4 s and stays to the end
