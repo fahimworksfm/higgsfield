@@ -10,6 +10,7 @@ Final generations, not drafts. Six clips (12 + 20 + 4 × 30 s = 2:32 raw), cut i
 - **Screen direction:** at the camp, Udoy sits on the **left** looking **right**, Fahim stands on the **right** looking **left**. On the run, everyone rides **left to right** of frame, chasers included.
 - **Light:** dawn at the camp (B0) → camp late morning → ford midday → canyon early afternoon.
 - **Faces:** every person's face appears only in shots where they're tagged; the 1887 hands are faceless by design.
+- **Language:** English with a slight 1890s American frontier accent (written into every clip with dialogue); Bangla only as standard Bangla. No regional dialects.
 - **Spoken names** are spelled as they should sound. Udoy's lines get his own voice in the edit (Voice Changer, Udoy EN).
 
 ## Elements check (before generating)
@@ -42,7 +43,7 @@ Shot 4 (12–20s): Medium shot. @char_udoy_v1, wearing his glasses, sits on the 
 Style: Satyajit Ray stillness, Roger Deakins natural dawn light, 35mm film grain, realistic motion, keep his face exactly as in the references.
 Sound: birdsong, the river, the fire catching, water splashing, the pot bubbling, a pen scratching on paper.
 ```
-**Voice-over (recorded by Udoy himself, added in DaVinci over shot 4):** "Ammu, the rivers here are cold, but the tea is still sweet. I keep the numbers. One day I will bring them home." `[Chittagonian: Udoy to say it in his own words]`
+**Voice-over (recorded by Udoy himself, added in DaVinci over shot 4):** "Ammu, the rivers here are cold, but the tea is still sweet. I keep the numbers. One day I will bring them home." In standard Bangla, in Udoy's own words.
 
 ## Clip B · The camp (30 s)
 Attach: @char_udoy_v1, @char_fahim_v1, @loc_river-camp, @prop_horse-fahim, @prop_wanted-poster, @prop_journal-udoy
@@ -56,6 +57,7 @@ Shot 3 (12–15s): Low ground-level shot: the hooves of the very dark horse step
 Shot 4 (15–21s): Low angle against the bright blue sky. @char_fahim_v1 swings down from the very dark horse, dust rising, a folded yellowed paper in his hand. He walks to the fire without a word and drops the paper into the flames.
 Shot 5 (21–25s): Close-up insert: @prop_wanted-poster, with Udoy's printed portrait, curls and blackens in the fire.
 Shot 6 (25–30s): Close-up of @char_udoy_v1 sitting on the log, looking up toward the right of the frame at Fahim, a dry half-smile. He says: "That's a poor likeness." Fahim does not speak. Hold on Udoy for the last second.
+Dialogue in English with a slight 1890s American frontier accent.
 Style: Roger Deakins natural light, warm sun and soft pine shade, shallow depth of field on close-ups, 35mm film grain, realistic motion, keep faces exactly as in the references.
 Sound: the river, wind in the pines, distant hooves growing closer, hooves on stone, boots on dirt, the paper catching fire.
 ```
@@ -73,6 +75,7 @@ Shot 4 (12–18s): Close-up of @char_udoy_v1, looking up at him. He says quietly
 Shot 5 (18–23s): Close-up of @char_fahim_v1. A beat of silence, then: "Twelve years is a long time to be lucky."
 Shot 6 (23–26s): Close-up insert, hands only: a hand in a dark brown tweed sleeve slides @prop_journal-udoy into the saddlebag on @prop_horse-udoy, the red-brown chestnut horse, and buckles the strap.
 Shot 7 (26–30s): Low ground-level shot: a worn boot below the hem of a long brown duster coat kicks dirt over the campfire; the flames die and a thick column of grey smoke rises into the blue sky. Hold on the rising smoke for the last second.
+Dialogue in English with a slight 1890s American frontier accent.
 Style: Roger Deakins natural light, shallow depth of field, 35mm film grain, realistic motion, keep faces exactly as in the references.
 Sound: the river, the fire crackling, near silence under the lines; then a buckle, dirt on embers and the hiss of the fire going out.
 ```
@@ -106,6 +109,7 @@ Shot 4 (12–15s): Close on the canyon wall where it meets the creek: a trickle 
 Shot 5 (15–20s): Medium two-shot at creek level. A sharp two-note whistle echoes off the canyon walls. @char_fahim_v1 and @char_udoy_v1 rein to a stop in the creek and look up at the top of the left canyon wall; Udoy shades his eyes with one hand.
 Shot 6 (20–23s): Low angle straight up the sheer granite wall to the deep blue sky: a red-tailed hawk circles over the rim, and the camera follows it down to @char_rakib_v1, sitting still on his paint horse at the edge of the rim, small against the sky.
 Shot 7 (23–30s): Low-angle close-up of @char_rakib_v1 on the rim, the camera far below him, blue sky behind. He looks down, lets the silence sit, then calls down in a rough, low voice: "You're riding the wrong way, brother." Hold on Rakib for the last two seconds.
+Dialogue in English with a slight 1890s American frontier accent.
 Style: Roger Deakins natural light, 35mm film grain, realistic horse motion, keep faces exactly as in the references.
 Sound: hooves and splashing, pebbles clicking down the rock, the sharp whistle and its echo, the hawk's cry, wind across the rim, then silence.
 ```

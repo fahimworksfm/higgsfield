@@ -463,7 +463,7 @@ Sound: wind, paper unfolding, near silence under the lines, then one low twangy 
 
 ### Assembly: 5A → 5B → 5C → 5D → 5E (about 75 s)
 - **Order of shooting:** 5A first, because it introduces Apurbo and Mateo; save a clean frame of each for later scenes.
-- **Rakib's line** "Ke pathaise tore?" (Who sent you?) is Dhaka Bangla: Rakib, check it and re-voice it in your own words if needed. Add the English subtitle in DaVinci.
+- **Rakib's line** "Ke pathaise tore?" (Who sent you?) is Bangla: check it reads as standard Bangla ("Ke pathiyeche tomake?") and re-voice it if needed. Add the English subtitle in DaVinci.
 - **The page insert:** if the handwriting comes out garbled, freeze a clean frame and type the line over it in DaVinci.
 - **Spoken names:** "Shoomit", "Meezaan" and "Faheem" are spelled the way they sound.
 - **Voices:** no clones yet for Fahim, Rakib or Apurbo, so keep Seedance's voices for now.

@@ -248,4 +248,4 @@ Full style bible: `references/directors.md` in the film-director skill. Cinemato
 
 **Voice clones** (December 18, 2026): Udoy EN, Udoy BN, Sumit EN, Sumit BN made in ElevenLabs. Still to record: Fahim, Mizan, Rakib, Apurbo. To re-voice an AI-generated line: Voice Isolator, then Voice Changer with the clone, then swap the line in CapCut.
 
-**Cast origins and dialects** (December 18, 2026): Mizan is from Sylhet (speaks Sylheti, the only one); Fahim and Udoy are from Chittagong (Chittagonian); Rakib, Sumit and Apurbo are from Dhaka (Dhaka Bangla). The Sylheti phrases in section 9 are for Mizan only.
+**Ride Now language** (December 20, 2026, replaces the dialect rule of December 18): standard Bangla and English only, no Chittagonian or Sylheti; English with a slight 1890s American frontier accent. Cast origins (Chittagong, Sylhet, Dhaka) stay in the backstory only.

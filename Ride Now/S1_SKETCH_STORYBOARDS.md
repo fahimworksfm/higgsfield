@@ -65,7 +65,7 @@ Panel 3: @Udoy on horseback, hand on the journal inside his coat. Bubble from @U
 Panel 4: behind them, riders close the canyon mouth; @Cutter looks at @Rakib. Bubble from @Cutter: "DON'T."
 Panel 5: close-up of @Fahim, jaw set. Bubble from @Fahim: "HE'S NOT GOING ANYWHERE WITH YOU."
 Panel 6: close-up of @Mizan, amused. Bubble from @Mizan: "THEN NOBODY'S GOING ANYWHERE. WE'LL ALL SIT HERE AND GET OLD."
-Panel 7: @Udoy glances at @Fahim. Bubble from @Udoy: "I'LL GO." with "(in Chittagonian)" under it. Bubble from @Fahim: "UDOY."
+Panel 7: @Udoy glances at @Fahim. Bubble from @Udoy: "I'LL GO." with "(in Bangla)" under it. Bubble from @Fahim: "UDOY."
 Panel 8: from behind, @Udoy rides toward @Mizan and the setting sun, holding up the journal; @Fahim's hand reaches after him. Bubble from @Udoy: "SOMEBODY HAS TO CLOSE THE BOOK."
 ```
 ### B. Action: Rakib vs Cutter

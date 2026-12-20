@@ -11,7 +11,7 @@ All text is added in **DaVinci Resolve**, never generated into frames. Five devi
 | Name cards (everyone else) | **Special Elite** (typewriter) | Black type on a small cream card | Lower third, left | 2 s |
 | Day and time tracker | **Special Elite** | Small, cream, 70 % opacity | Top left | 2 s, fade in and out |
 | Subtitles | **Source Serif** or Helvetica | White, soft black shadow, no box | Bottom centre, safe area | Each line while spoken |
-| Dialect tag | Same as subtitles, italic, smaller | e.g. *[Chittagonian]* above the first subtitle | Bottom centre | First line of each dialect only |
+| Language tag | Same as subtitles, italic, smaller | e.g. *[Bangla]* above the first subtitle | Bottom centre | First line of each language only |
 | History card | **Playfair Display** | Cream on black, 3 short lines | Centre | 6 s |
 
 Freeze frame for name cards: hold the character's frame for the card's duration, with a slight push-in (110 %) and a quiet paper-scratch sound.
@@ -60,14 +60,12 @@ The season covers three days. Stamp the first shot of each new scene.
 
 ---
 
-## 3. Subtitles with dialect tags
+## 3. Subtitles with a language tag
 - **Subtitle every non-English line**, plus English lines that are hard to hear. Keep lines short; split long ones.
-- **Tag the first line of each dialect in the season**, once only:
-| Dialect | First line | Episode |
+- **Tag the first line of each language in the season**, once only (standard Bangla only, no dialects, from 20 Dec 2026):
+| Language | First line | Episode |
 |---|---|---|
-| *[Sylheti]* | Mizan: "*Kita khobor,* Udoy?" | 3 |
-| *[Chittagonian]* | Udoy: "I'll go." | 3 |
-| *[Dhaka Bangla]* | Rakib: "*Ke pathaise tore?*" | 5 |
+| *[Bangla]* | Mizan: "*Ki khobor,* Udoy?" | 3 |
 | *[Spanish]* | Rosa: "*Hermano.* And it's *de nada.*" | 6 |
 - Single words everyone knows (*bhai*) need no subtitle.
 

@@ -18,10 +18,9 @@ Both gangs filled out with everyone the frontier threw away, so the war is broth
 **Above both of them: the railroad.** Colonel Harlan Pierce wants a valley where the River People live, a Mexican family runs horses, and the Ledger Boys hide. Mizan is his tool.
 
 ## Language
-English with outsiders; among themselves, Bangla-English mixed, **each in his own dialect**:
-- **Mizan:** Sylheti (the only one, the outsider of the old crew)
-- **Fahim, Udoy:** Chittagonian (a private dialect the others can't follow); written in English and marked for Fahim and Udoy to say in their own words
-- **Rakib, Sumit, Apurbo:** Dhaka Bangla
+English with outsiders; among themselves, English mixed with **standard Bangla** (set 20 Dec 2026: no Chittagonian, Sylheti or other regional dialects).
+- **English** is spoken with a **slight 1890s American frontier accent**, by everyone, Bengali characters included.
+- **Bangla** lines are standard Bangla, short, written in Bengali script in the prompts.
 - **Rosa, the Ortega brothers:** Spanish-English
 - **Joseph Two Rivers:** English, and his own language with his people
 Running joke: Rakib picks up Spanish words wrong; Rosa corrects his Bangla. A few words per line, never whole speeches; every non-English line is checked before recording.
@@ -146,11 +145,11 @@ Each episode, **2:00**: cold open (10–15 s) · story (40–45 s) · **life sce
 
 ### Ep 3: "Sundown"
 - **Cold open:** Mizan on the white horse, smiling as they come.
-- **MIZAN:** "*Kita khobor,* Udoy? You still keep your sums?" **UDOY:** "Somebody had to." **MIZAN:** "You've got something of mine." The Ortegas close the canyon behind them.
+- **MIZAN:** "*Ki khobor,* Udoy? You still keep your sums?" **UDOY:** "Somebody had to." **MIZAN:** "You've got something of mine." The Ortegas close the canyon behind them.
 - **CUTTER** (to Rakib): "Don't."
 - **ACTION: Rakib vs Cutter.** Rakib swings anyway. Cutter blocks, drives a shoulder into him; they crash into the dust. Rakib gets up, swings, misses; Cutter lifts him and slams him down. Cutter's fist rises. **MIZAN:** "Enough." **CUTTER** (stepping back): "Told you. Don't."
 - **FAHIM:** "He's not going anywhere with you." **MIZAN:** "Then nobody's going anywhere. We'll all sit here and get old."
-- **UDOY:** "I'll go." `[Chittagonian: Fahim/Udoy to say it]` **FAHIM:** "Udoy." **UDOY:** "Somebody has to close the book."
+- **UDOY:** "I'll go." **FAHIM:** "Udoy." **UDOY:** "Somebody has to close the book."
 - **Hook:** Udoy rides toward the sunset and Mizan. Fahim's hand reaches after him.
 
 ### Ep 4: "The Bait"
@@ -166,7 +165,7 @@ Each episode, **2:00**: cold open (10–15 s) · story (40–45 s) · **life sce
 - **Cold open:** Apurbo slipping out of the mission past sleeping men, a page in his fist; a guard sees him.
 - **ACTION: the fight on the ridge.** Apurbo scrambles up the rocks in the dark, two of Mizan's men climbing after him with torches. Fahim drops off a boulder onto the first. Rakib and the second roll among the rocks; the man tumbles down the slope in a slide of stones. Fahim pulls Apurbo up by the hand.
 - **RAKIB:** "*Ke pathaise tore?*" (Who sent you?) **APURBO:** "Nobody. I came by myself."
-- **FAHIM:** "Little brother." **APURBO:** "You said you'd come back for me." **FAHIM:** "I'm here now." **APURBO:** "*Onek deri korla, bhai.*" (You took very long.)
+- **FAHIM:** "Little brother." **APURBO:** "You said you'd come back for me." **FAHIM:** "I'm here now." **APURBO:** "*Onek deri korle, bhai.*" (You took very long.)
 - The page: *MIZAN — PAID BY RAILROAD.* **APURBO:** "Sumit gave it to me. He says it's time they knew. And Pierce wants the river valley cleared. Mizan rides at dawn." **RAKIB:** "Rosa's valley." **FAHIM:** "And the River People's."
 - **Hook:** **FAHIM:** "Then we need Rosa."
 
@@ -200,7 +199,7 @@ Each episode, **2:00**: cold open (10–15 s) · story (40–45 s) · **life sce
 - **ACTION: the train.** The crew rides alongside: the brothers, Cutter, Elijah, Rosa. Fahim leaps from his horse to the train's ladder. On the roof, Rakib fights a railroad guard with a club; Cutter throws the guard off into a sandbank. Apurbo pulls the coupling pin; the payroll car slows and stops on the plain while the train runs on. **FAHIM** (on the roof): "For 1887."
 - They hand the payroll to Joseph Two Rivers and the widows' fund. **JOSEPH:** "The railroad will come back." **FAHIM:** "So will we." They shake hands, neither smiling.
 - **RAKIB** (to Apurbo's pony): "That's not a horse." **APURBO:** "He's faster than yours." **RAKIB:** "Everything's faster than mine." **ROSA:** "You'll write this time?" **FAHIM:** "Udoy will."
-- **SUMIT:** "Where to?" **FAHIM:** "Somewhere they've never heard of us." Udoy writes a last line and closes the ledger. **UDOY:** "Last entry." Then: "For all of us." `[Chittagonian: Fahim/Udoy to say it]`
+- **SUMIT:** "Where to?" **FAHIM:** "Somewhere they've never heard of us." Udoy writes a last line and closes the ledger. **UDOY:** "Last entry." Then: "For all of us."
 - Eight riders on the ridge against the afternoon sky. Title: RIDE NOW.
 - **Post-credits (Season 2):** In a frontier town, a white-gloved hand nails up a new poster: eight faces, the railroad's seal, "$25,000". Pierce walks away. The wind lifts the corner.
 

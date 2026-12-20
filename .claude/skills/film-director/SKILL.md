@@ -91,15 +91,13 @@ Never spend Higgsfield credits on audio (its ElevenLabs, music and Seed Audio mo
 
 **Ride Now Elements (Cinema Studio, set up 18 Dec 2026):** write prompts with the user's @tags, never file uploads: characters `@char_<name>_v1` (fahim, udoy, rakib, mizan, sumit, apurbo, mateo, luis, agnes, colonel, cutter, doc, elijah, joseph, rosa), places `@loc_river-camp`, `@loc_granite-canyon`, `@loc_railcar-1887`, horses `@prop_horse-fahim`, `@prop_horse-udoy`, `@prop_horse-rakib`, props `@prop_wanted-poster`, `@prop_journal-udoy`. Bengali characters have **no `_v1`**: `@char_nasreen`, `@char_imran`, `@char_tara`, `@char_bina-dupree`, `@char_kalu`, `@char_rupa`, `@char_abdul-chacha`. Always copy tags exactly as the user's Elements page shows them. Keep wardrobe written in each prompt. New Elements follow the same pattern; record them here. Project folders: 01 Cast, 02 Locations, 03 Horses, 04 Props, 05 Episode N (Start frames, B-roll, Video clips, Tests), 06 Voices. Example sheet: `Ride Now/EP01_SHOOT_ELEMENTS.md`.
 
-**On-screen text (Ride Now):** never generate text into frames except story props. Every episode uses the five devices in `Ride Now/TEXT_AND_TITLES.md`: ledger name cards, the day and time tracker, subtitles with dialect tags, a 5-second "previously", and the history card (Ep 1 and Ep 9). Include a text table in every episode's edit plan.
+**On-screen text (Ride Now):** never generate text into frames except story props. Every episode uses the five devices in `Ride Now/TEXT_AND_TITLES.md`: ledger name cards, the day and time tracker, subtitles (with a [Bangla] tag on the first Bangla line), a 5-second "previously", and the history card (Ep 1 and Ep 9). Include a text table in every episode's edit plan.
 
-## Dialects (cast origins, set by the user 18 Dec 2026)
-| Character | From | Speaks |
-|---|---|---|
-| Mizan | Sylhet | Sylheti (the only Sylheti in the crew) |
-| Fahim, Udoy | Chittagong | Chittagonian (Chatgaiya) |
-| Rakib, Sumit, Apurbo | Dhaka | Dhaka Bangla |
-Each man's Bangla marks where he's from. Write Chittagonian lines **in English and mark them `[Chittagonian: Fahim/Udoy to say it]`**: the real Fahim and Udoy are from Chittagong and will phrase them; don't invent Chittagonian. Dhaka Bangla and Sylheti lines are written out but always flagged for the user to check. The playbook's Sylheti phrase list applies to Mizan only.
+## Language (set by the user 20 Dec 2026; replaces the dialect rule)
+- **Two languages only: standard Bangla and English.** No Chittagonian, Sylheti or other regional dialects in any line.
+- **English** is spoken with a **slight 1890s American frontier accent** (every character, Bengali characters included). Put this in every prompt that has dialogue: "Dialogue in English with a slight 1890s American frontier accent."
+- **Bangla lines** are standard Bangla, written in Bengali script in prompts (more reliable than romanised), short, and checked by the cast before recording. *bhai*, *dada*, *chacha*, *apa* stay as they are.
+- Characters still come from different places (Fahim and Udoy Chittagong, Mizan Sylhet, Rakib, Sumit, Apurbo Dhaka); it shows in name cards and backstory, not in dialect.
 
 ## Voice roster and re-voicing
 ElevenLabs clones made (18 Dec 2026): **Udoy EN, Udoy BN, Sumit EN, Sumit BN** (Instant Voice Clones). Still needed: Fahim, Mizan, Rakib, Apurbo (record with the playbook §9 script). Never store voice recordings in the repository: it is public.
@@ -128,6 +126,6 @@ Action: one or two lines.
 References: Image 1 @Rakib portrait, Image 2 @Rakib full body, Image 3 tea-stall plate (front).
 Still prompt: …
 Motion prompt: …
-Dialogue (@Rakib, Sylheti-English): "…"   (file name: S03_rakib.mp3)
+Dialogue (@Rakib, Bangla-English): "…"   (file name: S03_rakib.mp3)
 Duration: 6 s | Model: Kling 4.0 Flash | Est. credits: 7.5
 ```
