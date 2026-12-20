@@ -80,3 +80,4 @@ Delivered v3: `C2_subs_UDOY_FAHIM_v3` (C2 subtitles now 1.8–3.45 / 3.5–5.2),
 - Udoy's memo "বারো বছর…" (memo 19.9–24.6 s, padded to 4.7 s for the isolator) went through `voice-isolator` + `voice-changer` with Udoy BN (117 credits), so it matches his other re-voiced lines and keeps his real Bangla. Used in C2 (v4), the 07:39 close-up (v4) and 10:14, sped up 15%.
 - 10:14 take (`hf_20261220_101450…`, 18 s, cuts 4.54 / 11.21): English 0–11.21 converted to Udoy EN (280 credits); Bangla mouth 12.1–13.1 and 14.0–15.4; subtitles 11.9–13.5 / 13.8–15.6 (`UdoyCU1014` in `clips.py`).
 - ElevenLabs spent this session: about 1,650 credits.
+- v4 sounded like two people: the English is the Udoy EN clone, the Bangla went through Udoy BN. **v5** runs the cleaned Bangla through **Udoy EN** too (39 credits); the voice changer keeps his Bangla pronunciation. Rule from here: one clone per character for every language.
