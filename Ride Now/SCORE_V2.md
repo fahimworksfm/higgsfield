@@ -17,3 +17,9 @@ Four deliveries: each video with the clone voices and without.
 ## Episode 1 v2 fixes (21 Dec 2026)
 - **"বারো বছর" too loud:** matched to Udoy's line just before it ("That's from the ship…"): EQ toward that line's tone (±6 dB, 1/3-octave), level 1.5 dB under it, a touch of short early reflections for outdoor air. Result: 1.4–1.6 dB under the "ship" line in both versions. (`edit/ep01_fix_12years_and_train_tail.py`)
 - **Sudden pause after the train:** the lantern shot's rain and whistle ring out over the history card (echo taps, 7.4 s fade) with a rain bed from the cold open; the history note moved to 0:12.8 (−9 dB); the dawn's birds and river pre-lap 1.2 s before the fire; the dawn cue starts 0:16.3 with a 1.5 s fade. The quietest moment is now about −44 dB (was digital silence).
+
+## Episode 1 v4 (21 Dec 2026)
+- **Fahim's clone removed** (user: his Seedance voice fits better). Rule from here: **Fahim keeps his Higgsfield/Seedance voice; no clone.** This settles the parked Fahim EN/BN question. Clones stay for Udoy, Rakib, Mizan, Sumit.
+- **Camp ambience under "বারো বছর":** 4.8 s of river and air from the 10:14 close-up (1.6–7.6 s, no speech) laid under 75.4–80.2 s at the "ship" line's background level (−47 dB in the gaps), 0.5 s fades. The pause between the halves now holds at about −36 dB like the lines around it.
+- **Letter-alone shot removed:** E1-V1 145.333–147.542 s (the letter on the log plus the first 6 frames before the hand). Rakib's shot cuts straight to the grey sleeve reaching in. The cut is now 2:36; the stinger moved to 144.19 s so its peak stays on the title.
+- The 4:42 cut is on hold (user: work on Episode 1 only). Its no-Fahim-clone version exists (`OldCut_CLONE_newscore_v2`) but was not sent.

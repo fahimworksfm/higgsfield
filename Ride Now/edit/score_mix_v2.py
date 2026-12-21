@@ -20,14 +20,14 @@ def build(base_video, cues, speech, out_wav, music_wav=None):
     return pk
 S="/tmp/claude-0/s/715059960935/scratchpad/score2/"
 E1=[(S+"s1_hist.mp3",12.8,0,8,-9,0.6,2.5),(S+"s1_dawn.mp3",16.3,0,30.8,-8,1.5,2.5),(S+"s1_poster.mp3",52.1,0,6,2,0.1,1.5),
-    (S+"s1_cello.mp3",81.6,0,6,-6,0.2,1.5),(S+"s1_chase.mp3",87.1,0,35,-10,0.3,0.4),(S+"s1_rim.mp3",133.5,0,17,2,0.5,3.0),(S+"s1_stinger.mp3",146.4,0,12,-6,0.3,1.0)]
+    (S+"s1_cello.mp3",81.6,0,6,-6,0.2,1.5),(S+"s1_chase.mp3",87.1,0,35,-10,0.3,0.4),(S+"s1_rim.mp3",133.5,0,17,2,0.5,3.0),(S+"s1_stinger.mp3",144.19,0,12,-6,0.3,1.0)]
 E1speech=[[57.0,58.6],[60.7,61.9],[63.2,67.6],[69.6,70.4],[75.9,79.6],[82.0,84.0],[86.3,87.4],[108.6,109.3],[122.6,125.7],[127.6,130.2],[140.5,143.2]]
 OLD=[(S+"o1_camp.mp3",0.0,0,18,-7,0.3,2.0),(S+"o2_canyon.mp3",19.6,0,34,-9,0.3,2.0),(S+"o3_mizan.mp3",53.35,0,30,-5,1.0,2.0),
      (S+"o4_mission.mp3",84.9,0,23.5,-1,1.0,1.5),(S+"o5a_ridge.mp3",107.9,0,48,-11,0.5,3.0),(S+"o5b_brother.mp3",156.0,0,42,3,1.0,3.0),
      (S+"o7_stampede.mp3",238.9,0,33.6,-7,0.5,0.3),(S+"o8_end.mp3",272.4,0,10,-6,0.3,1.5)]
 OLDspeech=[[u['start'],u['end']] for u in json.load(open('/tmp/claude-0/s/715059960935/scratchpad/clip2/utterances.json'))]
-J=[("e1v/E1V1_clone_voices_fix.mov",E1,E1speech,"Ep1_E1V1_CLONE_newscore"),("e1v/E1V1_noclone_voices_fix.mov",E1,E1speech,"Ep1_E1V1_NOCLONE_newscore"),
-   ("clip2/out/RideNow_oldcut_clonevoices_v3.mp4",OLD,OLDspeech,"OldCut_CLONE_newscore"),("/mnt/user-data/uploads/002103de-09d3-4e58-b0d2-67b595462c20/lv_0_20261219050434.mp4",OLD,OLDspeech,"OldCut_NOCLONE_newscore")]
+J=[("e1v/E1V1_clone_voices_fix_cut.mov",E1,E1speech,"Ep1_E1V1_CLONE_newscore"),("e1v/E1V1_noclone_voices_fix_cut.mov",E1,E1speech,"Ep1_E1V1_NOCLONE_newscore"),
+   ("clip2/out/RideNow_oldcut_clonevoices_v4.mp4",OLD,OLDspeech,"OldCut_CLONE_newscore"),("/mnt/user-data/uploads/002103de-09d3-4e58-b0d2-67b595462c20/lv_0_20261219050434.mp4",OLD,OLDspeech,"OldCut_NOCLONE_newscore")]
 for v,c,sp,name in [j for j in J if j[3].startswith("Ep1")]:
     pk=build(v,c,sp,f"final4/{name}_AUDIO.wav", f"final4/{name.split('_')[0]}_SCORE_stem.wav" if 'NOCLONE' in name else None)
     print(name,'peak',round(pk,2))

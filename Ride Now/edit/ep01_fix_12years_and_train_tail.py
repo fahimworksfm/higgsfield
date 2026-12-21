@@ -43,6 +43,13 @@ seg*=10**(gain/20)
 d1,d2=int(0.023*SR),int(0.041*SR); air=np.zeros_like(seg); air[d1:]+=0.12*seg[:-d1]; air[d2:]+=0.08*seg[:-d2]; seg=seg+air
 xf=int(0.08*SR); env=np.ones(len(seg),np.float32); env[:xf]=np.linspace(0,1,xf); env[-xf:]=np.linspace(1,0,xf)
 a[T0:T1]=a[T0:T1]*(1-env[:,None])+seg*env[:,None]
+
+# continuous camp ambience under the whole line (river and air from the 10:14 close-up, 1.6-7.6 s, no speech)
+amb=dec("/tmp/claude-0/s/715059960935/scratchpad/clips_raw/UdoyCU_1014.mp4")[int(1.6*SR):int(7.6*SR)]
+A0,A1=int(75.4*SR),int(80.2*SR); amb=amb[:A1-A0]*10**(-6.0/20)
+fz=int(0.5*SR); ae=np.ones(len(amb),np.float32); ae[:fz]=np.linspace(0,1,fz); ae[-fz:]=np.linspace(1,0,fz)
+a[A0:A0+len(amb)]+=amb*ae[:,None]
+print('ambience laid under 75.4-80.2 s')
 print(f'12 years: level gain {gain:+.1f} dB; EQ range {20*np.log10(G.min()):+.1f}..{20*np.log10(G.max()):+.1f} dB')
 # ---- train tail into the history card (0:10.08) and pre-lap of the dawn (0:17.08)
 C0=int(10.08*SR); D0=int(17.08*SR)
