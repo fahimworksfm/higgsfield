@@ -40,7 +40,7 @@ camp ─ ford ─► CANYON MOUTH (posse enters, C)            EXIT ─► GOLDE
   - G: dry and dusty.
 - **Udoy** rides his red-brown chestnut. **Udoy:** thick black wavy hair (never bald), small round steel wire spectacles, the green-and-white gamchha knotted at his neck.
 - **Fahim:** brown duster, black flat-brim hat, a blue-and-white checked cloth at his throat, on his very dark horse.
-- **Rakib:** black wool coat, maroon shirt and waistcoat, wide-brim grey felt hat, red-and-white checked gamchha at his neck, on his black-and-white paint horse, "Toofan".
+- **Rakib:** black wool coat, maroon shirt and waistcoat, NO HAT (his own short black hair, swept back, short on the sides), red-and-white checked gamchha at his neck, on his black-and-white paint horse, "Toofan".
 - **Mizan and Cutter (G only):** backlit silhouettes, no faces. Mizan is in a pale grey frock coat on a pure white horse. Cutter is broad and heavy, on a black horse.
 - **The rules:** no music; no text in frame; hold the first and last shot of every clip; at most 2 clear faces per shot; every dialogue close-up looks off-camera, never at the lens.
 - **Generate one clip at a time.**

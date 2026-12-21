@@ -21,7 +21,7 @@ Paste the character's prompt below as it is for the **front** view. For the othe
 ### Fahim
 Extra reference: `scene1_frames/s1_camp_two_shot_clean.jpg` (costume).
 ```
-Image 1 and image 2 are @Fahim. Image 3 shows his costume. Full-body studio photo of @Fahim standing straight, facing the camera, arms relaxed at his sides, calm composed expression. He wears an 1899 frontier costume: a weathered, knee-length brown canvas duster coat worn open, a grey tweed waistcoat over a cream button-front henley shirt, dark brown wool trousers, worn brown leather boots, a plain brown leather belt, and a black flat-brim hat. Plain light grey seamless studio background, soft even studio lighting, whole body in frame from hat to boots, sharp focus, photorealistic. Only one person in the image.
+Image 1 and image 2 are @Fahim. Image 3 shows his costume. Full-body studio photo of @Fahim standing straight, facing the camera, arms relaxed at his sides, calm composed expression. He wears an 1899 frontier costume: a weathered, knee-length brown canvas duster coat worn open, a grey tweed waistcoat over a cream button-front henley shirt, dark brown wool trousers, worn brown leather boots, a plain brown leather belt, and a black flat-brim hat. Plain light grey seamless studio background, soft even studio lighting, whole body in frame from head to boots, sharp focus, photorealistic. Only one person in the image.
 ```
 
 ### Udoy
@@ -33,13 +33,13 @@ Image 1 and image 2 are @Udoy. Image 3 shows his costume and glasses. Full-body 
 ### Rakib
 Extra reference: `scene2_frames/s2_take1_rakib_line1_clean.jpg` (costume).
 ```
-Image 1 and image 2 are @Rakib. Image 3 shows his costume. Full-body studio photo of @Rakib standing straight, facing the camera, arms relaxed at his sides, tough serious expression. He wears an 1899 frontier costume: a black wool coat worn open over a maroon shirt and a maroon waistcoat, a dark red bandana tied at his neck, dark trousers, scuffed black leather boots, a plain brown leather belt, and a wide-brim grey felt hat. Plain light grey seamless studio background, soft even studio lighting, whole body in frame from hat to boots, sharp focus, photorealistic. Only one person in the image.
+Image 1 and image 2 are @Rakib. Image 3 shows his costume. Full-body studio photo of @Rakib standing straight, facing the camera, arms relaxed at his sides, tough serious expression. He wears an 1899 frontier costume: a black wool coat worn open over a maroon shirt and a maroon waistcoat, a dark red bandana tied at his neck, dark trousers, scuffed black leather boots, a plain brown leather belt; NO HAT (his own short black hair, swept back, short on the sides). Plain light grey seamless studio background, soft even studio lighting, whole body in frame from head to boots, sharp focus, photorealistic. Only one person in the image.
 ```
 
 ### Mizan
 Extra reference (optional): a clean frame of Mizan from your scene 3 result.
 ```
-Image 1 and image 2 are @Mizan. Full-body studio photo of @Mizan standing straight, facing the camera, hands clasped calmly in front of him, composed, faintly smiling. He has a long full black beard. He wears an 1899 frontier costume: a knee-length pale grey frock coat, a black waistcoat, a white shirt with a black string tie, charcoal trousers, polished black boots, and a light grey wide-brim hat. Plain light grey seamless studio background, soft even studio lighting, whole body in frame from hat to boots, sharp focus, photorealistic. Only one person in the image.
+Image 1 and image 2 are @Mizan. Full-body studio photo of @Mizan standing straight, facing the camera, hands clasped calmly in front of him, composed, faintly smiling. He has a long full black beard. He wears an 1899 frontier costume: a knee-length pale grey frock coat, a black waistcoat, a white shirt with a black string tie, charcoal trousers, polished black boots, and a light grey wide-brim hat. Plain light grey seamless studio background, soft even studio lighting, whole body in frame from head to boots, sharp focus, photorealistic. Only one person in the image.
 ```
 
 ### Sumit

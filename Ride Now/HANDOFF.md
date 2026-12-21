@@ -35,3 +35,8 @@ Scene 5 "The Kid", Scene 6 "Rosa", Scene 7 "Dawn" prompts exist in `Ride Now/PRO
 ## Practical
 - Higgsfield CLI is logged in; CLI generation always costs credits (the user's unlimited/free gens work only on the website). Ask before spending.
 - Repo `fahimworksfm/higgsfield` is public; never commit voice recordings. Commits to main are made with a temporary index + commit-tree + push (see earlier sessions); give the user 3-step push commands.
+
+## 21 Dec 2026: Rakib
+- Rakib never wears a hat. His Element `@char_rakib_v1` was rebuilt from three new images (front, three-quarter, full body; no hat).
+- Re-shoot list and prompts: `Ride Now/RAKIB_RESHOOT.md` (Ep 1 E rim and line; Ep 2 A, B line, D1, D2, E and F lines).
+- Ep 2 dailies and the other patches (W1, W2, U1): `Ride Now/EP02_DAILIES.md`.
