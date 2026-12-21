@@ -23,21 +23,21 @@ Times are E1-V1 times; they shift as you cut, so place by the moment, not the nu
 12. **Levels:** pull "বারো বছর" down about 4 dB.
 
 ## 3. Music (WAVs from `RideNow_EP1_*`)
-12. **History card (0:10):** `history_esraj_note` from the card's first frame; its tail overlaps the fire.
-13. **Dawn (0:17, the fire):** `dawn_take1`. Duck it about 6 dB under the letter voice-over.
-14. **Chase:** `chase_take1`, starting right after "Ride now."; its dead stop (31 s into the cue) on the fall (about 1:57). Dip it 4 dB under "আল্লাহরে".
-15. **Rim:** `rim_take1` so its drum hit lands in the 1 s of black after "bhai"; trim to 16 s.
-16. **Stinger:** `stinger_take1` so its peak (8 s into the cue) lands on the RIDE NOW title; let its rising hooves start under the black.
+13. **History card (0:10):** `history_esraj_note` from the card's first frame; its tail overlaps the fire.
+14. **Dawn (0:17, the fire):** `dawn_take1`. Duck it about 6 dB under the letter voice-over.
+15. **Chase:** `chase_take1`, starting right after "Ride now."; its dead stop (31 s into the cue) on the fall (about 1:57). Dip it 4 dB under "আল্লাহরে".
+16. **Rim:** `rim_take1` so its drum hit lands in the 1 s of black after "bhai"; trim to 16 s.
+17. **Stinger:** `stinger_take1` so its peak (8 s into the cue) lands on the RIDE NOW title; let its rising hooves start under the black.
 
 ## 4. Transitions (sound)
-17. Train whistle and rain ring out under the history card.
-18. Birdsong and river 1 s before the fire.
-19. The fire's hiss (boot on the fire) carries into the ridge wind on the scouts.
-20. Optional: one canyon shot (Clip E 1–5 s) between the hat and the creek.
+18. Train whistle and rain ring out under the history card.
+19. Birdsong and river 1 s before the fire.
+20. The fire's hiss (boot on the fire) carries into the ridge wind on the scouts.
+21. Optional: one canyon shot (Clip E 1–5 s) between the hat and the creek.
 
 ## 5. Master and export
-21. **Fairlight:** loudness target **−14 LUFS integrated, true peak −1 dBTP** (Fairlight → Loudness meter; set the main bus limiter to −1 dB).
-22. **Review export** (to send here): MP4, H.264, 1280×720, 24 fps, 2,500 kb/s, AAC 160 kb/s. Save it outside the repo folder.
-23. **Final export:** MP4, H.264, 1920×1080, 24 fps, Quality Automatic (or 20,000 kb/s), AAC 320 kb/s.
+22. **Fairlight:** loudness target **−14 LUFS integrated, true peak −1 dBTP** (Fairlight → Loudness meter; set the main bus limiter to −1 dB).
+23. **Review export** (to send here): MP4, H.264, 1280×720, 24 fps, 2,500 kb/s, AAC 160 kb/s. Save it outside the repo folder.
+24. **Final export:** MP4, H.264, 1920×1080, 24 fps, Quality Automatic (or 20,000 kb/s), AAC 320 kb/s.
 
 Then send the review export: the critics re-score it and your friend watches it again.
