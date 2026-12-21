@@ -29,3 +29,7 @@ New clip `You_Riding_The_Wrong_Way_Bhai.mp4` (12 s: 0–2.9 wide silhouette on a
 Cut (v4 times): shot 35 (look up at the whistle) → eagle only, 134.0–135.2 → new clip 0–11.0 → the grey sleeve (v4 145.333). Total 2:37.
 Clone version: the new line → Rakib EN (150 credits), CU ambience bed. Both versions level-matched to the old Rakib line. Stinger moved to 145.06 (peak on the title).
 **Continuity for Episode 2:** the prompts still give Rakib the grey felt hat; update them to the new look before shooting.
+
+## Episode 1 v6 (21 Dec 2026)
+- **Eagle removed** (user didn't like it): shot 35 (look up) cuts straight to the new Rakib clip at 134.0 s. Total 2:35.8. Stinger at 143.86 s; Rakib's line about 141.1–142.9 s.
+- **"বারো বছর" sounded deep:** measured pitch was not the cause in the clone version (115 Hz vs about 101 Hz on his previous lines); the line carried about 6 dB more at 600–1,000 Hz and 2 dB more at 250–600 Hz than the "ship" line. Fixed with an iterative band match to the ship line (3 passes, 1–3 kHz fixed): now within 0.1–0.6 dB in every band. No-clone version: also +2 semitones (rubberband, formants preserved), 96 → 110 Hz, toward Higgsfield's lighter Udoy voice (a full match would be +4.6).
