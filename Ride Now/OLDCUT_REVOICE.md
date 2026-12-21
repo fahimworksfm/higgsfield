@@ -29,3 +29,7 @@ Music: Seedance baked music into some clips (the sunset riders, the ending); it 
 | c7 stampede (38 s made) | 4:01.0 | −10 | hit on the corral cut (4:12), stop on the aftermath cut (4:32) |
 | c8 end | 4:32.4 | +4 | over the baked Seedance music |
 Music ducks 8 dB under every spoken line. Mix −22 LUFS, peak −0.4 dB (not mastered). Files: full mix, score stem, voices-only audio, clone-voice stem.
+
+## v3: Rakib in his clone (21 Dec 2026)
+Rakib EN `bOGBUX3lkvpT4madHoNf` for 36.14 "wrong way, brother", 42.04 "Thunder begins swelling in volume" (kept, now in his clone), 49.18 "No, that's Mizan", 220.42 "Gracias, uh, amigo" (299 credits). Score re-laid with the same placements. Files `*_v3*`.
+Episode 1 at the same time: Clip E Rakib line → Rakib EN (176 credits, rim wind from E 19.5 s); Mizan's "আম্মা… Still sweet." → Mizan EN (55 credits).

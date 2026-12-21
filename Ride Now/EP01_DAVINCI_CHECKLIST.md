@@ -17,9 +17,10 @@ Times are E1-V1 times; they shift as you cut, so place by the moment, not the nu
    - "ফাহিম ভাই।" as Fahim's boots hit the dirt (shot 11, about 0:48): `udoy_fahim_bhai_take1.wav`
    - "One of the six sold us." over the empty ridge (shot 18, about 1:13): `fahim_one_of_six_take1.wav`
    - "…Rakib." as they look up at the whistle (shot 35, about 2:12): `fahim_rakib_take1/2.wav`
-   - "আম্মা… Still sweet." over the hand folding the letter (about 2:29–2:33): `mizan_amma_take1/2.wav`
+   - "আম্মা… Still sweet." over the hand folding the letter (about 2:29–2:33): `mizan_amma_MIZANEN_take1/2.wav` (Mizan EN clone)
 10. **Udoy's letter voice-over** over the dawn (tea pour → writing): `Letter_VO_Udoy_own_voice.wav`.
-11. **Levels:** pull "বারো বছর" and Rakib's line down about 4 dB.
+11. **Rakib:** replace Clip E with `E_rakib_RAKIBEN.mp4` (his line in the Rakib EN clone, already 3 dB lower), or lay `E_rakib_RAKIBEN_voice.wav` under it.
+12. **Levels:** pull "বারো বছর" down about 4 dB.
 
 ## 3. Music (WAVs from `RideNow_EP1_*`)
 12. **History card (0:10):** `history_esraj_note` from the card's first frame; its tail overlaps the fire.
