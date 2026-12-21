@@ -14,3 +14,18 @@ Unchanged: Rakib, Apurbo, Rosa, Elijah, Doc, Joseph.
 Mixer: `edit/revoice_multi.py` (ambience for each line from the quietest speech-free 1.2 s within 8 s; level matched to the original line, −2 dB).
 Note: Episode 1 (new shoot) uses **Fahim BN** for Fahim; this cut uses **Fahim EN**. Pick one for the season.
 Music: Seedance baked music into some clips (the sunset riders, the ending); it cannot be cleanly removed from the mixed track.
+
+**Update:** the user kept Rakib's "Thunder begins swelling in volume" (not removed).
+
+## Score layered on top (ElevenLabs Music, 1,770 credits)
+| Cue | Starts | Gain | Notes |
+|---|---|---|---|
+| c1 camp (38 s made) | 0:00 | −10 | first 16 s, fades as the chase begins |
+| c2 canyon | 0:19.3 | −10 | drive under the gallop; dead stop before Rakib's line (0:35); swell on the riders at the rim (0:40) |
+| c3 Mizan (48 s made) | 0:53.35 | −8 | first 30 s |
+| c4 mission (42 s made) | 1:23.4 | −6 | first 24.5 s |
+| c5a ridge | 1:47.9 | −12 | full |
+| c5b brother | 2:36.0 | 0 | full, rides into Rosa's close-up |
+| c7 stampede (38 s made) | 4:01.0 | −10 | hit on the corral cut (4:12), stop on the aftermath cut (4:32) |
+| c8 end | 4:32.4 | +4 | over the baked Seedance music |
+Music ducks 8 dB under every spoken line. Mix −22 LUFS, peak −0.4 dB (not mastered). Files: full mix, score stem, voices-only audio, clone-voice stem.
