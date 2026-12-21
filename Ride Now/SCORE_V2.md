@@ -13,3 +13,7 @@ Four deliveries: each video with the clone voices and without.
 - Episode 1 "no clone": Udoy's clone lines back to Higgsfield's voice, but "বারো বছর" and "আল্লাহরে" stay Udoy's own recorded voice (Higgsfield's Bangla didn't sound like Bangla). Fahim and Rakib are Higgsfield's.
 - Episode 1 "clone": Fahim (Fahim BN clone), Udoy (Udoy EN clone), Rakib (Rakib EN clone).
 - 4:42 "no clone": the original audio; "clone": v3 (all clones except Apurbo and the supporting cast).
+
+## Episode 1 v2 fixes (21 Dec 2026)
+- **"বারো বছর" too loud:** matched to Udoy's line just before it ("That's from the ship…"): EQ toward that line's tone (±6 dB, 1/3-octave), level 1.5 dB under it, a touch of short early reflections for outdoor air. Result: 1.4–1.6 dB under the "ship" line in both versions. (`edit/ep01_fix_12years_and_train_tail.py`)
+- **Sudden pause after the train:** the lantern shot's rain and whistle ring out over the history card (echo taps, 7.4 s fade) with a rain bed from the cold open; the history note moved to 0:12.8 (−9 dB); the dawn's birds and river pre-lap 1.2 s before the fire; the dawn cue starts 0:16.3 with a 1.5 s fade. The quietest moment is now about −44 dB (was digital silence).
