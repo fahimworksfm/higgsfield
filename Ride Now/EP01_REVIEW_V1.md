@@ -81,3 +81,15 @@ Not generated: the cold-open drone (sound design) and the history-card note (mov
 ## Decisions after the review (21 Dec 2026)
 - No "Leave the pot. Ride now." close-up. Instead Fahim's line is laid **off-screen** (clone voice, C2 12.40–14.35 s) under Udoy standing (shot 22, about 1:27) so "I did. I said ride." pays off. Files: `Fahim_Leave_the_pot_Ride_now_DRY/WITH_AMBIENCE.wav`, `Fahim_Ride_now_DRY.wav`.
 - History card stays at the front. Its silence is filled with a single esraj note (ElevenLabs Music, 8 s, 52.5 credits) from 0:10.08, its tail overlapping into the dawn cue at 0:17.
+
+## Story fixes after a test viewer felt lost (21 Dec 2026)
+Diagnosis: the episode hides who they are, what they did and what is coming. The hook (the 1887 grey sleeve = the stinger's grey sleeve = a brother who knows Udoy) is buried.
+| # | Fix | Asset | Placement in E1-V1 |
+|---|---|---|---|
+| 1 | Match cut the traitor | `Flash_1887_grey_sleeve_WHISTLE/RAIN.mp4` (A 5.45–5.95 s, whistle from A 9.0 s) | cut in for 0.5 s as the grey sleeve lifts the letter (about 2:28), then back |
+| 2 | Mizan's voice-over | `mizan_amma_take1/2.wav` (Mizan designed voice, eleven_v3) | over the hand folding the letter (2:29–2:33) |
+| 3 | Names | `udoy_fahim_bhai_take1/2.wav` (Udoy EN clone), `fahim_rakib_take1/2.wav` (Fahim BN clone) | "ফাহিম ভাই।" as Fahim's boots hit the dirt (shot 11, about 0:48); "…Rakib." under the look up at the whistle (shot 35, about 2:12) |
+| 4 | The question | `fahim_one_of_six_take1/2.wav` (Fahim BN clone) | off-screen over the empty ridge (shot 18, about 1:13) |
+| 5 | Legible cold open | `A_1887_PAYROLL_TRAIN.mp4` (card 3.0–6.5 s) | replaces A |
+| 6 | Rakib's line lands | stinger cue's hooves | bring the rumble in under the 1 s of black after "bhai" |
+ElevenLabs: 215 credits for the eight line takes.
