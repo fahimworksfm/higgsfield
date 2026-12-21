@@ -7,14 +7,14 @@ These follow the locked script v2.1 and the storyboard panel fixes. Generate on 
 **Order:** A → B → C → D1 → **D3** → D2 (D2 needs a frame from D3) → E → F → I → G → H.
 - **After A:** check one frame of Rakib's face. **After B:** check that Udoy has hair and **round** spectacles.
 
-**Before you start, make two Elements:** `@prop_mizan-s-horse` and `@loc_golden-valley`. Their Nano Banana prompts are in the script page.
+**Elements:** all ready, including `@prop_mizan-s-horse`, `@loc_golden-valley` and `@loc_canyon-rim` (checked 21 Dec). The rim is used in A, D1, D2 and I; the canyon floor stays `@loc_granite-canyon`.
 
 ---
 
 ## Clip A · Toofan (cold open and life scene) · 16 s
-Attach: `@char_rakib_v1`, `@prop_rakib-s-horse`, `@loc_granite-canyon`
+Attach: `@char_rakib_v1`, `@prop_rakib-s-horse`, `@loc_canyon-rim`
 ```
-@char_rakib_v1 is the man in his reference photos; keep his face exactly. @prop_rakib-s-horse is his horse, the black-and-white paint. @loc_granite-canyon is the location, seen from high on its rim. Only @char_rakib_v1 appears. He speaks softly to his horse, never to the camera. No music. No on-screen text or subtitles.
+@char_rakib_v1 is the man in his reference photos; keep his face exactly. @prop_rakib-s-horse is his horse, the black-and-white paint. @loc_canyon-rim is the location: the high canyon rim. Only @char_rakib_v1 appears. He speaks softly to his horse, never to the camera. No music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, late morning, hard white sun on a high rocky canyon rim, pines, wind. Four shots, 16 seconds. In every wide shot, a huge boulder is perched at the very edge of the cliff on the RIGHT of the frame, and a long stripped pine pole lies on the ground beside it.
 @char_rakib_v1 wears a black wool coat over a maroon shirt and waistcoat, a short thin cotton gamchha with bold red-and-white checks knotted at his neck, and a wide-brim grey felt hat.
 Shot 1 (0–3s): Wide shot: @char_rakib_v1 stands alone on the rim beside @prop_rakib-s-horse, both small against the sky, the boulder and the pole on the right. He whistles two soft notes; the horse turns its head to him.
@@ -52,9 +52,9 @@ Sound: a growing rumble of many hooves echoing off the canyon walls, splashing w
 ```
 
 ## Clip D1 · The pole · 16 s
-Attach: `@char_rakib_v1`, `@prop_rakib-s-horse`, `@loc_granite-canyon`
+Attach: `@char_rakib_v1`, `@prop_rakib-s-horse`, `@loc_canyon-rim`
 ```
-@char_rakib_v1 is the man in his reference photos; keep his face exactly. @loc_granite-canyon is the location, seen from its high rim. Only @char_rakib_v1 is seen clearly; everyone in the canyon below is tiny, with no faces. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_rakib_v1 is the man in his reference photos; keep his face exactly. @loc_canyon-rim is the location: the high canyon rim. Only @char_rakib_v1 is seen clearly; everyone in the canyon below is tiny, with no faces. Nobody looks at the camera. No music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, early afternoon: hard sun on the rim, the canyon floor far below in deep blue shade. Four shots, 16 seconds. A huge boulder is perched at the very edge of the rim, and a long stripped pine pole lies beside it.
 @char_rakib_v1: black wool coat, maroon shirt and waistcoat, a gamchha with bold red-and-white checks at his neck, wide-brim grey felt hat. His horse is @prop_rakib-s-horse, the black-and-white paint.
 Shot 1 (0–4s): Wide shot on the rim: the boulder perched at the edge on the RIGHT of the frame; @char_rakib_v1 swings down from his paint horse and runs toward it.
@@ -78,9 +78,9 @@ Sound: a moment of silence, then a deep cracking boom, a roaring rockfall, and s
 ```
 
 ## Clip D2 · The heave · 15 s
-Attach: `@char_rakib_v1`, `@loc_granite-canyon`, and **a frame of D3 at about 8 s** (the wall coming down) as an image reference.
+Attach: `@char_rakib_v1`, `@loc_canyon-rim`, `@loc_granite-canyon`, and **a frame of D3 at about 8 s** (the wall coming down) as an image reference.
 ```
-@char_rakib_v1 is the man in his reference photos; keep his face exactly. @loc_granite-canyon is the location. The riders in the canyon are only black silhouettes in dust: no faces. Nobody is hit or hurt. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_rakib_v1 is the man in his reference photos; keep his face exactly. @loc_canyon-rim is the rim where Rakib stands; @loc_granite-canyon is the canyon floor below. The riders in the canyon are only black silhouettes in dust: no faces. Nobody is hit or hurt. Nobody looks at the camera. No music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, early afternoon: hard sun on the rim, the canyon floor in deep blue shade. Three shots, 15 seconds.
 @char_rakib_v1: black wool coat, maroon shirt and waistcoat, a gamchha with bold red-and-white checks at his neck, wide-brim grey felt hat.
 Shot 1 (0–5s): Low angle on the rim: @char_rakib_v1 throws his whole weight onto the long pine pole jammed under the huge boulder and shouts, in Bangladeshi Bengali, not Hindi: "bis-MIL-lah!" The boulder tips over the edge and drops out of the frame.
@@ -119,9 +119,9 @@ Sound: the creek, wind, distant hooves on stone far above.
 ```
 
 ## Clip I · Inserts (four shots) · 15 s
-Attach: `@char_udoy_v1`, `@prop_udoy-s-horse`, `@prop_rakib-s-horse`, `@loc_granite-canyon`
+Attach: `@char_udoy_v1`, `@prop_udoy-s-horse`, `@prop_rakib-s-horse`, `@loc_granite-canyon`, `@loc_canyon-rim`
 ```
-@char_udoy_v1 is the man in his reference photos; keep his face exactly: thick black wavy hair (never bald), small round steel wire-rimmed spectacles sitting crooked (never black or rectangular frames). @loc_granite-canyon is the location. Only @char_udoy_v1 is seen; any other rider shows only hooves and legs. Nobody looks at the camera. No dialogue, no music. No on-screen text or subtitles.
+@char_udoy_v1 is the man in his reference photos; keep his face exactly: thick black wavy hair (never bald), small round steel wire-rimmed spectacles sitting crooked (never black or rectangular frames). @loc_granite-canyon is the canyon floor (shots 1 and 3); @loc_canyon-rim is the rim (shots 2 and 4). Only @char_udoy_v1 is seen; any other rider shows only hooves and legs. Nobody looks at the camera. No dialogue, no music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier. Four separate insert shots, 15 seconds.
 Shot 1 (0–4s): Early afternoon, the canyon floor in deep blue shade. Medium shot from the side, not a close-up: @char_udoy_v1 in a soaked dark brown tweed suit, a green-and-white checked gamchha at his neck, gallops on @prop_udoy-s-horse, the red-brown chestnut, from LEFT to RIGHT along the creek, a leather ledger clutched under one arm, glancing back over his shoulder as a wall of grey dust and falling rock billows just behind his horse's tail.
 Shot 2 (4–8s): Early afternoon, hard sun on the rim. Close-up of the base of a huge boulder at a cliff edge: a crack opens in the rock beneath it and pebbles trickle over the edge into the void.
