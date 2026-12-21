@@ -23,3 +23,9 @@ Four deliveries: each video with the clone voices and without.
 - **Camp ambience under "বারো বছর":** 4.8 s of river and air from the 10:14 close-up (1.6–7.6 s, no speech) laid under 75.4–80.2 s at the "ship" line's background level (−47 dB in the gaps), 0.5 s fades. The pause between the halves now holds at about −36 dB like the lines around it.
 - **Letter-alone shot removed:** E1-V1 145.333–147.542 s (the letter on the log plus the first 6 frames before the hand). Rakib's shot cuts straight to the grey sleeve reaching in. The cut is now 2:36; the stinger moved to 144.19 s so its peak stays on the title.
 - The 4:42 cut is on hold (user: work on Episode 1 only). Its no-Fahim-clone version exists (`OldCut_CLONE_newscore_v2`) but was not sent.
+
+## Episode 1 v5: Rakib's new look (21 Dec 2026)
+New clip `You_Riding_The_Wrong_Way_Bhai.mp4` (12 s: 0–2.9 wide silhouette on a dark rocky rim, 2.9–12 close-up, line 7.25–8.75 s). Rakib's new look: **bare-headed, swept hair**, red-and-white gamchha, black coat, maroon shirt and waistcoat.
+Cut (v4 times): shot 35 (look up at the whistle) → eagle only, 134.0–135.2 → new clip 0–11.0 → the grey sleeve (v4 145.333). Total 2:37.
+Clone version: the new line → Rakib EN (150 credits), CU ambience bed. Both versions level-matched to the old Rakib line. Stinger moved to 145.06 (peak on the title).
+**Continuity for Episode 2:** the prompts still give Rakib the grey felt hat; update them to the new look before shooting.
