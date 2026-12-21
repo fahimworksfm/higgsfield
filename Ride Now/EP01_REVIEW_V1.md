@@ -77,3 +77,7 @@ ElevenLabs Music `eleven_music_v2_5`, instrumental, 1,193 credits, flow "Ride No
 | rim | 1 | build 0–7 s, silence, drum hit at 10 s, 20 s long | starts 2:13.0 so the hit lands just after "bhai" (2:23); trim to 16 s |
 | stinger + title | 1 | rises to a peak at 8 s | starts 2:26.4 so the peak lands on RIDE NOW (2:34.4) |
 Not generated: the cold-open drone (sound design) and the history-card note (move the card to the end).
+
+## Decisions after the review (21 Dec 2026)
+- No "Leave the pot. Ride now." close-up. Instead Fahim's line is laid **off-screen** (clone voice, C2 12.40–14.35 s) under Udoy standing (shot 22, about 1:27) so "I did. I said ride." pays off. Files: `Fahim_Leave_the_pot_Ride_now_DRY/WITH_AMBIENCE.wav`, `Fahim_Ride_now_DRY.wav`.
+- History card stays at the front. Its silence is filled with a single esraj note (ElevenLabs Music, 8 s, 52.5 credits) from 0:10.08, its tail overlapping into the dawn cue at 0:17.
