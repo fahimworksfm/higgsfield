@@ -6,6 +6,8 @@ No photos are needed here. Real faces come in at the colour stage (`05_REFERENCE
 
 **If a page comes out wrong:** ask for one panel at a time: "Redraw only panel 4: ...". Upside-down panels are the likeliest to fail.
 
+**Approved:** page 1 (Dec 22, 2026). In the sketch the heart patch is on the wrong arm; colour stills follow `C02`, where it's on his left elbow.
+
 ## Page 0: the sketch cast
 ```
 A film character line-up page, eight simple figures standing in two rows of four, loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour. Each figure is full body with a clear, simple silhouette, drawn to scale with each other. Under each figure only a small number 1 to 8, no other text.
