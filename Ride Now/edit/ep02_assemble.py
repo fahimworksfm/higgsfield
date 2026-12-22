@@ -34,14 +34,13 @@ SHOTS = [
     # A: cold open, Rakib and Toofan
     ("A1_rim_whistle", "RA", 0.0, 2.9, {}),
     ("A2_hoof", "RA", 3.4, 6.8, {"subs": [(1.1, 3.1, "Easy, Toofan. Easy.")]}),
-    ("A3_gur", "RA", 6.8, 11.95, {"subs": [(2.35, 3.55, "Eat your gur."), (3.75, 5.1, "The brothers are coming today.")]}),
+    ("A3_gur", "RA", 6.8, 11.70, {"subs": [(2.35, 3.55, "Eat your gur."), (3.75, 4.88, "The brothers are coming today.")]}),  # RA cuts at 11.71
     ("A3b_toofan_ears", "I", 12.0, 14.5, {}),
     ("A4_dust", "RA", 11.95, 16.0, {}),
-    ("TITLE", "card", 0, 3.0, {}),
-    ("B_gallop_in", EP1 + "E", 0.0, 2.5, {}),  # Ep 1: Fahim and Udoy ride into the canyon (back to the present)
+    ("B_gallop_in", "C", 0.5, 3.5, {}),  # the narrows, hooves coming in (Ep 1's take had a bald Udoy)
     # B
     ("B0_wrong_way", "R1", 6.8, 10.0, {}),  # raw already looks down-RIGHT: no flip
-    ("B1_says_who", "B", 0.0, 4.8, {}),
+    ("B1_says_who", "B", 0.8, 4.0, {}),
     ("B2_thirty_riders", "R2", 3.6, 9.0, {}),
     ("B3_fahim_looks_back", "B", 11.1, 15.0, {"flip": True}),
     # C
@@ -50,21 +49,17 @@ SHOTS = [
     ("C2_ride", "C", 5.0, 8.5, {}),
     ("C3_gallop_out", "C", 8.5, 12.0, {}),
     # D
-    ("D1_run_to_boulder", "RD1", 0.5, 3.7, {}),
-    ("D1x_udoy_looks_back", "Y", 7.6, 10.9, {}),  # Clip Y shot 3
-    ("D1_pole", "RD1", 3.7, 7.0, {}),
+    ("D1_run_to_boulder", "RD1", 0.5, 7.0, {}),  # run and pole in one piece (Y's Udoy had a different face)
     ("D1x_fahim_drives", "Y", 11.3, 14.6, {}),  # Clip Y shot 4
     ("D1_come_on", "RD1", 7.0, 11.5, {}),
-    ("D1_crack", "I", 4.0, 6.8, {}),
+    ("D1_crack", "I", 4.25, 6.8, {}),  # I cuts at 4.21
     ("D1b_too_close", "Y", 0.0, 3.9, {}),  # Clip Y shot 1: the posse right behind them
     ("D1_riders_below", "Y", 18.2, 21.4, {}),  # Clip Y shot 6: the high angle, riders clearly visible
-    ("D2_bismillah", "RD2", 0.0, 4.0, {"subs": [(0.1, 1.3, "In God's name!")]}),
-    ("D3_boulder_falls", "D3", 1.5, 4.0, {}),
+    ("D2_bismillah", "RD2", 0.0, 4.6, {"subs": [(0.1, 1.3, "In God's name!")]}),
     ("U1_udoy_escapes", "U1", 0.0, 5.0, {}),
     ("D3x_posse_charges", "Y", 21.8, 24.2, {}),  # Clip Y shot 7: the posse thunders past
-    ("D3_wall_comes_down", "D3", 4.0, 10.0, {}),
+    ("D2_riders_rein_in", "RD2", 5.0, 9.3, {}),  # the rock comes down in front of the posse; the rock falls only once
     ("I3_hooves_skid", "I", 7.8, 10.5, {}),
-    ("D2_riders_rein_in", "RD2", 5.2, 8.7, {}),
     ("D2_thank_me", "RD2", 9.7, 15.0, {}),
     # E
     ("E0_the_way_down", "E0", 0.0, 8.04, {}),  # Rakib comes down; the three together ("OO-doy" at the very end)
@@ -74,16 +69,15 @@ SHOTS = [
     ("E4_you_left_him", "RC", 4.2, 8.0, {}),
     ("E5_udoy_looks", "E", 16.8, 19.5, {}),
     # F
-    ("F0_ride_on", "X", 4.8, 8.9, {}),  # Clip X shot 2: the three ride on under the gold-topped wall (breather, late afternoon)
+    ("F0_ride_on", "F", 4.0, 7.5, {}),  # breather: the empty canyon in late light (X had Rakib in a hat)
     ("F1_udoy_looks_up", "F", 0.0, 3.8, {}),  # raw already looks up-RIGHT: no flip
     ("F2_far_rim", "W2", 1.0, 5.5, {"aud": ("F", 5.0), "zoom": 1.15}),
     ("F3_thats_family", "RC", 8.0, 14.0, {}),
     # G
-    ("G0_the_mouth", "X", 15.8, 18.9, {}),  # Clip X shot 5: gallop toward the gold opening
-    ("G0_into_sun", "X", 20.6, 22.2, {}),  # Clip X shot 6: Fahim rides into the sun
+    ("G0_the_mouth", "X", 22.8, 25.8, {}),  # Clip X: hooves and gold dust (no hats in frame)
     ("G1_valley", "G", 0.0, 5.0, {}),
     ("G2_white_horse", "G", 5.0, 9.8, {}),
-    ("G3_letter", "G", 9.8, 13.6, {}),
+    ("G3_letter", "Gremake", 10.4, 15.4, {"crush": True}),  # the white-horse rider, a silhouette, tucks the letter into his coat
     ("G4_ammar_chithi", "G", 13.6, 16.3, {"subs": [(1.8, 2.85, "Amma's letter.")]}),  # cut to black on the last word
     ("END", "card", 0, 4.0, {}),
     ("H_stinger", "H", 1.5, 8.0, {"crop": True, "aud": ("F", 0.0)}),
@@ -118,6 +112,8 @@ def render(a, tmp, i, shot, out):
     vf = [f"scale={W}:{H}"]
     if o.get("crop"):
         vf.append(f"crop={int(W / 1.5)}:{int(H / 1.5)}:0:{int(H * 0.2)},scale={W}:{H}")
+    if o.get("crush"):
+        vf.append("curves=all='0/0 0.3/0.12 0.6/0.5 1/1'")
     if o.get("zoom"):
         z = o["zoom"]
         vf.append(f"crop=iw/{z}:ih/{z},scale={W}:{H}")
