@@ -77,3 +77,6 @@ Only change: around 0:37–0:45 (the rider shot 0.17 s shorter, Udoy's "hears th
 | Continuity | 8.4 | Glasses fixed; Udoy one voice throughout. Udoy's thinning hair in the Clip E creek is the only flag. |
 | **Average** | **8.3** | |
 Panel 2: the first-time viewer still calls the stinger "a hand takes a letter" without Mizan's voice; the showrunner keeps it to two added lines (names, Mizan) plus the off-screen "Ride now". With those, the trims and the black: about **8.8**.
+
+## Mizan's line added (22 Dec 2026)
+"আম্মা… Still sweet." take 2 (Mizan EN clone; Mizan has no on-screen Seedance voice), split: "আম্মা…" (take 0.05–0.65 s) at V3 2:37.15 as the hand closes on the letter, "Still sweet." (take 1.05–2.15 s) at 2:40.30 as it goes into the coat; −22 dB speech level, highpass 90 Hz, short early reflections; the stinger ducks under both. Delivered `E1-V3_UDOY_clone_MIZAN_score`.
