@@ -10,7 +10,7 @@ No photos are needed here. Real faces come in at the colour stage (`05_REFERENCE
 ```
 A film character line-up page, eight simple figures standing in two rows of four, loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour. Each figure is full body with a clear, simple silhouette, drawn to scale with each other. Under each figure only a small number 1 to 8, no other text.
 1: Ozil, a small 5-year-old boy in a hoodie with a heart patch on the elbow and rain boots.
-2: Ozil as Makorsha Boy, the same small boy, hood up, face covered by a checked cloth mask with two round eye holes.
+2: Ozil as Makorsha Boy, the same small boy, hood up, face covered by a homemade checked dish-towel mask knotted at the back of the head with loose ends hanging, two small wobbly round holes showing his real eyes, no web lines, no big white eye shapes.
 3: Fahim, a very tall, broad man with short curly hair and a full beard, open parka and tool belt.
 4: Suraya, a slim young woman with big round glasses and one long braid, in a cardigan.
 5: Safura, a tiny toddler girl with two pigtails sticking straight up, in a sleepsuit.
@@ -21,7 +21,7 @@ A film character line-up page, eight simple figures standing in two rows of four
 
 ## Page 1: Cold open / Hill street (00-01 to 01-01)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (hillside avenue from the air), fast point of view: Falling fast between tall buildings toward the glowing avenue, wires and awnings rushing up.
 Panel 2 (hillside avenue from the air), wide, travelling: The tiny masked boy swings on a glowing thread right over the roof of a bus, legs tucked, hood flying.
 Panel 3 (hillside avenue), medium, low heroic: The masked boy lands on a shop awning in a perfect crouch, one fist down, city glowing behind him.
@@ -32,7 +32,7 @@ Panel 6 (hill street), extreme wide, high angle: The steep street falls away tow
 
 ## Page 2: Hill street / Breather: Hillside at night / Dinner (01-02 to 02-02)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (hill street), medium, child's eye height: Cardboard boxes, a rolled rug and a small lilac child's lamp left on the curb in front of a dark house.
 Panel 2 (hill street), wide: The peach-cream house with the green door, its lit windows frosted white on the inside, blurred warm shapes behind the glass.
 Panel 3 (hillside avenue), close insert: Orange spirals of jilapi sizzling in a wide black pan behind a steamy shop window.
@@ -43,7 +43,7 @@ Panel 6 (living room), close, child's eye height: Ozil sits cross-legged in a pu
 
 ## Page 3: Dinner (02-03 to 02-07)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (living room), medium close: Suraya kneels at the cloth, a puffy plum coat over her cardigan, glasses fogged white with steam, holding a small glass thermometer up near her face.
 Panel 2 (living room), medium, over the shoulder: Ozil seen from behind, sitting on the floor, calling toward the glowing empty kitchen doorway.
 Panel 3 (living room), close: Ozil turns back to the room, delighted, arms half raised.
@@ -54,7 +54,7 @@ Panel 6 (living room), medium close: Suraya standing now in a puffy plum coat ov
 
 ## Page 4: Dinner / The spider (02-08 to 03-03)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (living room), medium close, slightly low: Mr. Pruitt looks kindly down toward the right of the frame, head tilted.
 Panel 2 (living room), close, child's eye height: Ozil watches the open door, lips just parted, trying out words.
 Panel 3 (living room), medium: On the left Fahim pushes the green door closed with one hand; on the right Nana sits in the armchair with a glass of tea, watching something low and out of frame.
@@ -65,7 +65,7 @@ Panel 6 (living room), medium, slightly high: Suraya in a puffy plum coat over h
 
 ## Page 5: The spider (03-04 to 03-09)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (living room), medium, slow-motion feel: Ozil stands with his back against the wall, arms wrapped round his cupped hands, a grey slipper stopped still in the air at the frame's top edge.
 Panel 2 (living room), extreme close: Two small cupped hands, a soft blue-white light leaking between the fingers.
 Panel 3 (living room), close: Ozil, eyes glistening, mouth pressed tight, hands held to his chest.
@@ -76,7 +76,7 @@ Panel 6 (living room), extreme close: Ozil looks up toward the right of the fram
 
 ## Page 6: The spider / Best night ever (03-10 to 04-03)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (living room), medium close: Nana sits back, thoughtful, a small smile starting under his beard.
 Panel 2 (living room), close insert: The matchbox bed on the stool under the warm lamp, the tiny silver spider curled on the checked cloth.
 Panel 3 (living room), close, child's eye height: Ozil's chin rests on the stool beside the lamp, face gold in the light, looking at the matchbox.
@@ -87,7 +87,7 @@ Panel 6 (living room), close, overhead: On the left Fahim and on the right Nana,
 
 ## Page 7: Upside down / One bathroom (05-01 to 05A-01)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (living room), extreme close: The matchbox bed, empty, one shining white thread rising out of it.
 Panel 2 (living room), medium, upside-down composition: Ozil fast asleep lying flat on the white plaster ceiling as if it were a bed, arms and legs spread, mouth open. The boy is upside down, as if gravity were reversed for him.
 Panel 3 (living room), close, overhead: Fahim lying on the floor under a blanket, one eye open, staring straight up into camera, pale dawn light.
@@ -98,7 +98,7 @@ Panel 6 (hallway), wide, tracking: The narrow hallway in the morning: Nana with 
 
 ## Page 8: One bathroom / Three tests (05A-02 to 06-01)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (hallway), medium: Suraya knocks on the white door with Safura the toddler on her hip.
 Panel 2 (bathroom), medium, upside-down composition: Ozil stands on the bathroom ceiling calmly brushing his teeth, foam on his chin. The boy is upside down, as if gravity were reversed for him.
 Panel 3 (hallway), close insert, floor level: Safura the toddler lies flat on the floor, one big eye at the gap under the white door.
@@ -109,7 +109,7 @@ Panel 6 (rooftop), wide: On the left Ozil clings flat to the brown brick chimney
 
 ## Page 9: Three tests (06-02 to 06-07)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (rooftop), close: Ozil's scrunched face, nose twitching, about to sneeze, a wooden pepper mill at the frame edge.
 Panel 2 (rooftop), medium: Fahim stands stuck upright against the brown brick chimney, wrapped to the shoulders in glowing white thread, a pepper mill in one trapped hand, face completely calm.
 Panel 3 (rooftop), medium, low from child height: Fahim crouches, counting on his fingers, serious, looking down toward the left of the frame.
@@ -120,7 +120,7 @@ Panel 6 (rooftop), wide, low heroic angle: Ozil stands on the roof edge wall's s
 
 ## Page 10: First flight (06A-01 to 06A-06)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (rooftops at sunset), wide: On the left Ozil stands on a low garage roof one storey up; below on the right Fahim waits with arms open beside a mountain of old mattresses.
 Panel 2 (rooftops at sunset), extreme close: Two small hands, fingers wiggling, a bead of white light growing on one fingertip.
 Panel 3 (rooftops at sunset), medium: The masked boy stares at his own hand, then at a glowing thread stuck to a satellite dish.
@@ -131,7 +131,7 @@ Panel 6 (rooftops at sunset), close: A fat grey pigeon on a chimney looks him up
 
 ## Page 11: First flight / Lunch with June (06A-07 to 07-00)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (rooftops at sunset), close, travelling with him: Ozil flying straight toward camera, cloth mask rippling, eyes huge, sunset exploding behind him.
 Panel 2 (rooftops at sunset), extreme wide, silhouette: A tiny figure at the top of a perfect swing in front of an enormous orange sun.
 Panel 3 (rooftops at sunset), over the shoulder, behind him: Close behind Ozil's red hood as he swoops low between washing lines, sheets billowing open like curtains.
@@ -142,7 +142,7 @@ Panel 6 (hallway), medium close, child's eye height: Suraya crouches at the left
 
 ## Page 12: Lunch with June (07-01 to 07-06)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (classroom), medium, child's eye height: At a tiny table Ozil on the left opens the steel tiffin; June on the right leans in to look.
 Panel 2 (classroom), close: Ozil proudly holds up a spoon of yellow khichuri, looking toward the right of the frame.
 Panel 3 (classroom), close insert, overhead: Two small hands trade across a tiny table: half a cracker one way, a spoon of yellow rice the other.
@@ -153,7 +153,7 @@ Panel 6 (classroom), close: Ozil looks up toward the top left of the frame, matt
 
 ## Page 13: Lunch with June / Breather: dusk / The choice (07-07 to 08-02)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (classroom), wide, very low: Fahim bends almost double to fit through the tiny classroom door, filling it entirely.
 Panel 2 (classroom), medium: Teddy waits just outside the tiny doorway, tired, holding out one hand toward someone small out of frame.
 Panel 3 (hillside avenue), close insert: A tailor's sewing machine running red cloth under its needle in a shop window.
@@ -164,7 +164,7 @@ Panel 6 (van interior), close insert: A blank cream envelope on the van dashboar
 
 ## Page 14: The choice (08-03 to 08-08)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (front steps), medium, low: Ozil hangs by one hand from the underside of the porch railing, beaming, looking off to the right of the frame.
 Panel 2 (front steps), medium, from child height: Fahim from the chest up against dusk sky, phone at his ear, not looking down.
 Panel 3 (front steps), close: Ozil's smile thinning, looking up toward the right of the frame.
@@ -175,7 +175,7 @@ Panel 6 (front steps), close: Ozil's head turns toward the avenue at the left of
 
 ## Page 15: The choice / The cast (08-09 to 09-01)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (front steps), medium wide, panning feel: A man seen from behind and to the side hurries past the steps hugging a small white paper bag, face turned away, big yellow pom-pom hat bright in the dusk.
 Panel 2 (front steps), close insert: Ozil's small open hand lifted in front of his red hoodie, fingers spread, a bead of white light glowing on one fingertip.
 Panel 3 (front steps), medium, over the shoulder: Over Ozil's small shoulder in the foreground left, Fahim's distant back up the block at right, still on the phone.
@@ -186,7 +186,7 @@ Panel 6 (living room), wide: The green door open on night, Fahim standing in it,
 
 ## Page 16: The cast (09-02 to 09-07)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (living room), medium close: Fahim looks toward the right of the frame, reassuring, exhausted.
 Panel 2 (living room), close: Suraya, both hands over the notebook, looking up toward the left of the frame.
 Panel 3 (living room), close: Fahim looks down and gives a small shake of the head.
@@ -197,7 +197,7 @@ Panel 6 (living room), wide: The kitchen doorway glowing, empty, the steam thinn
 
 ## Page 17: The toolbox / The black line (09A-01 to 10-02)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (living room), medium: By the window Fahim tries to turn a small screw in a broken toy train with one hand; it rolls away from him.
 Panel 2 (living room), medium close: Fahim on the phone, warm voice, tired eyes, looking toward the right of the frame.
 Panel 3 (hallway), close insert: The leather tool belt hanging alone on a coat hook, slowly swinging to a stop.
@@ -208,7 +208,7 @@ Panel 6 (bedroom), close, low: Ozil lies on his tummy under the bed, chin on fis
 
 ## Page 18: Making up for it (11-01 to 11-06)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (hillside avenue), medium wide: Baba at his silver cart reaches up as the green-and-white umbrella tears loose in the wind above him.
 Panel 2 (hillside avenue), close: The green-and-white umbrella held tight in the air by one taut glowing white thread.
 Panel 3 (hillside avenue), medium, high angle: Mr. Baptiste on a stoop looks round, puzzled, as two paper shopping bags hang in mid-air behind him on thin glowing threads.
@@ -219,7 +219,7 @@ Panel 6 (bedroom), close insert: The pale wall: one black line surrounded by man
 
 ## Page 19: Making up for it / The snowman (11-07 to 11A-05)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (bedroom), close: Ozil rubs the black line hard with his sleeve, face close to the wall.
 Panel 2 (hillside avenue), wide, low: The gigantic inflatable snowman sways above a shop roof, one rope snapping loose in the wind.
 Panel 3 (hillside avenue from the air), extreme wide: The snowman bounces softly down the middle of the glowing avenue, taller than the shops, smiling.
@@ -230,7 +230,7 @@ Panel 6 (hillside avenue from the air), wide: The snowman drags the tiny red fig
 
 ## Page 20: The snowman (11A-06 to 11A-11)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (hillside avenue from the air), close, travelling: Ozil skips across the top of a moving bus on his boots, water spraying, holding a thread.
 Panel 2 (hillside avenue from the air), medium: Ozil bounces off the snowman's huge soft belly, arms and legs spread.
 Panel 3 (hillside avenue from the air), extreme wide: The snowman drifts toward the elevated tracks as the lights of a train round the bend.
@@ -241,7 +241,7 @@ Panel 6 (hillside avenue from the air), close: Ozil clings to the snowman's back
 
 ## Page 21: The snowman / Right above you (11A-12 to 11B-02)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (hillside avenue from the air), extreme wide: The snowman zooms in crazy loops over the rooftops like a let-go balloon, a tiny red figure riding its nose.
 Panel 2 (hillside avenue), medium: Fahim on the pavement looks up from his phone just as an enormous white sheet of snowman settles over him completely.
 Panel 3 (living room), medium close: Nana at his window, tea in hand, having seen all of it.
@@ -252,7 +252,7 @@ Panel 6 (living room), wide, low: Ozil flat against the plaster ceiling in full 
 
 ## Page 22: Right above you (11B-03 to 11B-06)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (living room), medium: Suraya on the left with her hands on her hips; Safura the toddler on the right pointing straight up.
 Panel 2 (living room), medium close: Suraya lifts Safura the toddler high in the air toward the ceiling, smiling only at her.
 Panel 3 (living room), close, upside-down composition: Safura the toddler's beaming face nose to nose with the masked boy flat on the plaster ceiling, her tiny hand reaching for his mask. The boy is upside down, as if gravity were reversed for him.
@@ -263,7 +263,7 @@ Panel 6 (living room), close insert: The empty amber kitchen doorway, a plate of
 
 ## Page 23: Right above you / Boot prints (11B-07 to 12-04)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (living room), medium: Suraya turns back; on the sofa sits Ozil, hood down, mask gone, eating mango, legs crossed.
 Panel 2 (living room), medium, low: Mr. Pruitt strolls through the room with gloved hands behind his back, looking slowly upward.
 Panel 3 (living room), medium, child's eye height: Safura the toddler on the floor with a wooden spoon, proudly pointing straight up at the ceiling.
@@ -274,7 +274,7 @@ Panel 6 (living room), medium: On the left Fahim looks from the ceiling down to 
 
 ## Page 24: Boot prints / The van in the rain (12-05 to 12A-05)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (living room), medium, upside-down composition: At night, Ozil on hands and knees on the white plaster ceiling scrubbing a grey boot print with a pale blue sponge, eyes glistening. The boy is upside down, as if gravity were reversed for him.
 Panel 2 (hillside avenue from the air), extreme wide: Rain. A tiny red figure stands on the edge of a roof sign above the avenue.
 Panel 3 (hillside avenue from the air), medium, high: Far below in traffic, one bright yellow van turns a corner among grey cars.
@@ -285,7 +285,7 @@ Panel 6 (hillside avenue from the air), point of view: A child's two hands fire 
 
 ## Page 25: The van in the rain / The same choice (12A-06 to 13-03)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (hillside avenue from the air), medium, tracking: Ozil runs sideways along a wall of dark windows, his reflection running with him.
 Panel 2 (under the railway bridge), wide: He misses the last swing and slides across the wet ground on his belly to the mouth of the dark viaduct.
 Panel 3 (under the railway bridge), close: The masked face lifts out of a puddle, breathing hard; a small bent boy getting up on his own.
@@ -296,7 +296,7 @@ Panel 6 (under the railway bridge), close insert: The same small hand lifted, fi
 
 ## Page 26: The same choice / Breather: one gap in the shoes (13-04 to B3-01)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (van interior), close, through glass: Seen through fogged glass: June asleep on folded moving blankets in the back of the van under a brown canvas jacket, small yellow hat on, a white paper bag beside her.
 Panel 2 (under the railway bridge), extreme close: Dark brown eyes through the round holes of the checked mask, rain on the cloth, the van's yellow reflected in them.
 Panel 3 (under the railway bridge), close insert: The small hand lowering, fingers opening, the light fading softly.
@@ -307,7 +307,7 @@ Panel 6 (hillside avenue), close insert: Rain filling a tiny paper boat until it
 
 ## Page 27: Breather: one gap in the shoes / Suraya in the rain (B3-02 to 14-05)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (hallway), close insert: A row of family shoes by the green door with one small gap in the line.
 Panel 2 (hillside avenue), medium wide, handheld feel: Suraya in the rain among blurred umbrellas, turning, searching, one slipper missing its shape in the wet.
 Panel 3 (hillside avenue), wide, low: On the left the tiny masked boy has just landed in a crouch; on the right Suraya, tall over him, hands to her mouth.
@@ -318,7 +318,7 @@ Panel 6 (hillside avenue), close: A woman's hands tuck the edges of the red hood
 
 ## Page 28: Suraya in the rain / Koi chhili?! (14-06 to 15-05)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (hillside avenue), wide: The tiny masked boy alone in the middle of the shining pavement, watching someone go.
 Panel 2 (living room), wide: The green door open, Ozil in the doorway in pajamas and rain boots, a puddle spreading round him.
 Panel 3 (living room), medium: Suraya, soaked, turns from the telephone, fury and relief together.
@@ -329,7 +329,7 @@ Panel 6 (living room), close, 85mm: Ozil's face over a teal shoulder, looking pa
 
 ## Page 29: Koi chhili?! / No more up (15-06 to 15A-04)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (living room), close, 85mm: Suraya's face pressed to a red hood, eyes closed.
 Panel 2 (hallway), close insert: The checked cloth mask lying in a small metal bin on crumpled paper, amber light from one side.
 Panel 3 (bedroom), wide: Morning. Ozil sits on his bed with both feet flat on the floor, looking at them.
@@ -340,7 +340,7 @@ Panel 6 (bedroom), medium: Safura the toddler stands in front of Ozil wearing hi
 
 ## Page 30: No more up / Give me half (15A-05 to 16-03)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (bedroom), close: Ozil looks at her, tries to smile, can't.
 Panel 2 (bedroom), medium: Safura the toddler sits down beside him and leans her head on his arm.
 Panel 3 (bedroom), close: Night. A siren's blue light crosses the ceiling; Ozil pulls the blanket over his ears.
@@ -351,7 +351,7 @@ Panel 6 (front steps ice night), medium close, 85mm: Ozil looks at his own hands
 
 ## Page 31: Give me half (16-04 to 16-09)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (front steps), medium close, 85mm: Fahim, tea glass halfway to his mouth, looks down toward the left of the frame.
 Panel 2 (front steps ice night), close, 85mm: Ozil's face, porch light on one side, unable to look up.
 Panel 3 (front steps), close, 85mm: Fahim's face, something hitting him; his eyes go to the white cast.
@@ -362,7 +362,7 @@ Panel 6 (front steps), close, 85mm: Fahim at the boy's eye level, looking toward
 
 ## Page 32: Give me half / Breather: ice (16-10 to B4-01)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (front steps), extreme close, 85mm: Fahim closer now, ashamed and steady, looking toward the left of the frame.
 Panel 2 (front steps ice night), close, 85mm: Ozil finally looks up toward the right of the frame, lip unsteady.
 Panel 3 (front steps), close, 85mm: Fahim holds out his open right palm between them.
@@ -373,7 +373,7 @@ Panel 6 (hill street), extreme close: One bare twig sealed in clear ice, a warm 
 
 ## Page 33: Top of the hill / The mask on the door (17-01 to 18-01)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (hill street), extreme wide: The yellow van noses over the crest at the top of the icy street, headlights soft in the freezing rain.
 Panel 2 (van interior), medium close: Teddy at the wheel looks at a clean steel tiffin and a blank cream envelope on the seat beside him.
 Panel 3 (hill street), medium wide: Teddy has stepped out and stands beside the van, one hand on the open door, looking down the hill.
@@ -384,7 +384,7 @@ Panel 6 (hill street), close insert, ground level: A black tire on clear ice beg
 
 ## Page 34: The mask on the door / The catch (18-02 to 19-02)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (hill street), medium: The rear window of the yellow van, a small yellow pom-pom rising into view behind the fogged glass, no face visible.
 Panel 2 (front steps ice night), close, 85mm: Ozil's head comes up out of the camel parka, eyes wide, looking toward the left of the frame.
 Panel 3 (hallway), close insert: The checked cloth mask hanging on the round brass doorknob, clean, dry, neatly folded over.
@@ -395,7 +395,7 @@ Panel 6 (hill street), medium, low heroic: Ozil in the middle of the dark icy st
 
 ## Page 35: The catch (19-03 to 19-04)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (hill street), close: The masked face tips back, the cloth puffing, eyes squeezed shut.
 Panel 2 (hill street), wide, tracking: Ozil sprints straight up the side of a tall black steel street lamp, ice shattering under his boots.
 Panel 3 (hill street), medium, dynamic: At the top he throws himself backward into the air, threads streaming from both hands.
@@ -406,7 +406,7 @@ Panel 6 (hill street), extreme wide: A great shining web of thick white threads 
 
 ## Page 36: The catch (19-05 to 19-10)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (hill street), medium wide: The yellow van slides slowly down the ice toward the right of the frame, headlights sweeping.
 Panel 2 (hill street), close insert: Thick glowing threads pressed tight against a yellow bumper, stretching.
 Panel 3 (hill street), medium, low: A tall black steel street lamp bowing slowly under the pull of the shining threads, ice falling off it.
@@ -417,7 +417,7 @@ Panel 6 (hill street), close insert: A big man's right hand closes on the glowin
 
 ## Page 37: The catch (19-11 to 19-16)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (hill street), close: Suraya, glasses iced solid white, both hands on the strand, teeth set.
 Panel 2 (hill street), close insert, tracking: Hand after hand along one glowing strand: an old man's brown shawl sleeve, a white pharmacist's sleeve, a charcoal overcoat sleeve, a green padded sleeve, a brown canvas sleeve.
 Panel 3 (hill street), wide, from behind: Nine people seen only from behind on the sidewalk, pulling one shining line together, the smallest one in a red hood at the front.
@@ -428,7 +428,7 @@ Panel 6 (front steps), medium wide: A dark upstairs-and-downstairs house front, 
 
 ## Page 38: The catch (19-17 to 19-22)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (hill street), medium, high angle: Ozil sits on the ice, mask fallen in his lap, bare-faced, blinking up at people out of frame.
 Panel 2 (hill street), medium, from child height: Mrs. Chen on the left and Mr. Baptiste on the right look down at him, astonished, then at each other.
 Panel 3 (hill street), wide: A half circle of neighbours in winter coats seen from inside the circle, all with their backs turned, shoulder to shoulder, making a wall.
@@ -439,7 +439,7 @@ Panel 6 (hill street), medium: Suraya on her knees hugs a small bundle completel
 
 ## Page 39: The catch / Room for two more (19-23 to 20-05)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (hill street), close: The parka bundle: a dark gap in the collar with two shining eyes deep inside.
 Panel 2 (front steps), medium: Teddy stands at the foot of the steps carrying June wrapped in his jacket, holding out keys and a cream envelope in one hand, the steel tiffin hanging from his wrist.
 Panel 3 (front steps ice night), close, 85mm: Teddy looks up toward the right of the frame, eyes red-rimmed, hat in his hand.
@@ -450,7 +450,7 @@ Panel 6 (living room), medium close, through glass: Nana behind the window glass
 
 ## Page 40: Room for two more / Breather: the morning after / I know a guy (20-06 to 21-03)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (front steps), wide: Fahim shifts along the step toward the right, Ozil squeezed against him, a wide empty space now open on the step at left.
 Panel 2 (hillside avenue from the air), extreme wide: Dawn over the frozen rooftops, chimneys smoking, not one light on.
 Panel 3 (front steps), close insert: Four pairs of boots drying in a row on the porch: huge, medium, small and very small.
@@ -461,7 +461,7 @@ Panel 6 (front steps), medium: On the top step Suraya on the left holds the teal
 
 ## Page 41: I know a guy (21-04 to 21-08)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (front steps), close: Suraya, glasses clear for once, looking down toward the right of the frame, perfectly polite.
 Panel 2 (front steps), wide, low: Neighbours in winter coats fill the icy steps behind the railing, a big yellow hat and a small yellow hat among them, faces soft and small.
 Panel 3 (front steps morning), medium close: Mr. Pruitt, smile slipping for the first time.
@@ -472,7 +472,7 @@ Panel 6 (front steps), wide: Mr. Pruitt alone at the bottom of the empty glitter
 
 ## Page 42: I know a guy / The boiler room / Warm (21-09 to 22-01)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (front steps), medium, child's eye height: Ozil on the left holds up a glass of tea in both hands; on the right Mr. Pruitt's beige coat from the waist down.
 Panel 2 (front steps morning), close, 85mm: Mr. Pruitt without a smile, looking down toward the left of the frame, suddenly old.
 Panel 3 (boiler room), wide: The heavy metal door stands open; the inspector on the left holds it with one hand, Mr. Pruitt on the right holds a ring of keys, looking at his shoes.
@@ -483,7 +483,7 @@ Panel 6 (living room), close insert: The cast-iron radiator, a drop of water dan
 
 ## Page 43: Warm (22-02 to 22-02e)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (living room), medium: Winter coats landing one after another on the wall hooks.
 Panel 2 (living room), overhead, looking straight down: The living room floor covered end to end with a feast on a cream cloth with a blue border: khichuri, fried fish, dumplings, rice and beans, jilapi; more than a dozen pairs of hands of many skin tones reaching in, framed exactly like the cold dinner.
 Panel 3 (living room), medium: Fahim dances with one arm in a cast, Safura the toddler standing on his feet.
@@ -494,7 +494,7 @@ Panel 6 (living room), close insert: The kitchen doorway, a tall stack of empty 
 
 ## Page 44: Warm (22-03 to 22-07)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (living room), wide, overhead: Ozil alone under one small blanket in the middle of the big empty amber floor.
 Panel 2 (living room), medium, low: Fahim in the bedroom doorway, a pillow under his good arm, pretending it is an accident.
 Panel 3 (living room), medium, low: Safura the toddler in the doorway dragging a blanket three times her size.
@@ -505,7 +505,7 @@ Panel 6 (living room), close, overhead: Ozil on his back, eyes shining, smiling 
 
 ## Page 45: Eight minutes / The last swing (23-01 to 23A-01)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (bedroom), close insert: On the pale wall under the bed the thick black line has become the body of a drawn spider with eight red crayon legs and two dot eyes.
 Panel 2 (hallway), close insert: The checked mask on the brass doorknob, a long tear mended in neat bright red stitches.
 Panel 3 (living room), medium close: Ozil sitting up among blankets, head cocked, looking toward a wall clock out of frame.
@@ -516,7 +516,7 @@ Panel 6 (hillside avenue from the air), extreme wide: The whole glittering icy c
 
 ## Page 46: The last swing (23A-02 to 23A-07)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops. The masked boy wears a homemade checked dish-towel mask knotted at the back with loose ends, two small round holes showing his real eyes: no web lines, no big white eye shapes. The small heart patch is on his LEFT elbow.
 Panel 1 (hillside avenue from the air), close, travelling: The mask with its red-stitched scar rushing toward camera, eyes shining.
 Panel 2 (hillside avenue from the air), wide, travelling: He swings beneath the elevated tracks as a lit train thunders overhead, sparks and snow falling.
 Panel 3 (hillside avenue from the air), medium: Inside the lit train window a small child in a woolly hat presses both hands to the glass, amazed.
@@ -527,7 +527,7 @@ Panel 6 (hillside avenue from the air), extreme wide, slow motion: At the very t
 
 ## Page 47: The last swing / Credits scenes (23A-08 to 24-02)
 ```
-Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
+Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting is Queens, New York: low buildings, a flat skyline, no hills or mountains in the distance; residential streets have detached two-storey houses, not shops.
 Panel 1 (hillside avenue from the air), fast point of view: Diving toward one peach-cream house with a green door and an open window.
 Panel 2 (bedroom), close insert: A round wall clock on a pale wall, its minute hand clicking to the top.
 Panel 3 (living room), medium: Ozil flat under his blanket in the row of sleepers, eyes shut far too tightly, one rain boot sticking out.
