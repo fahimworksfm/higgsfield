@@ -3,21 +3,32 @@
 Make these **before any shot still**. 16:9 for everything except character sheets (3:2). Save with the exact file name: every shot prompt refers to it.
 
 ## Order
+0. `C00` Ozil's cartoon face, once, from his photo.
 1. `C01` Ozil until he is perfect. He sets the style for the whole film.
 2. Every other character, with `C01` attached as the **style** reference.
 3. The height chart, then locations, then props.
 
 ## Characters
 
-### `C01_ozil_home`: Ozil
-
+### `C00_ozil_face`: from the real Ozil to the cartoon Ozil
+**Before you start:** get a clear yes from his parents, for the photo upload and for the film.
+- Use one sharp, front-facing photo in daylight, relaxed face, **cropped to just his face and hair**.
+- This is the **only** step that uses his photo. Everything after it uses the cartoon, so his real photo isn't uploaded hundreds of times.
+- **Keep the photo out of this repository. It is public.**
 ```
-Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Stylised 3D animated feature film design, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
+Image 1 shows a real boy's face. Design an original animated film character inspired by him: a hand-painted 3D cartoon head, front view and three-quarter view side by side, clearly stylised and not photorealistic, but recognisable from his own hair, eyebrows, eye shape, nose, smile and skin tone. Large expressive eyes, soft rounded shapes, visible brush strokes, friendly calm expression. Head and neck only, plain light grey background, soft even light. No text, no letters, no logos.
+```
+**Check:** would his mother say *that's him* straight away? If not, change one thing at a time: *rounder cheeks*, *thicker eyebrows*.
+
+### `C01_ozil_home`: Ozil
+Attach `C00_ozil_face`. **Don't attach his photo.**
+```
+Image 1 is the approved cartoon head of this character; keep his face and hair identical. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. OZIL, exactly as designed in his character sheet, a small 5-year-old boy, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Stylised 3D animated feature film design, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C02_ozil_hero`: Ozil (masked)
 Attach `C01_ozil_home` and `P02_mask`.
 ```
-Image 1 is the character to keep identical. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Stylised 3D animated feature film design, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
+Image 1 is the character to keep identical. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, his own eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Stylised 3D animated feature film design, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C03_fahim`: Fahim
 Attach `references/prepared/Fahim_Prepared_Reference.jpg` (repo root) for his likeness and `C01_ozil_home` for the style. The prompt never describes his face: the photo carries it.
