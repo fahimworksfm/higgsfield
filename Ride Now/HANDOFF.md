@@ -40,3 +40,5 @@ Scene 5 "The Kid", Scene 6 "Rosa", Scene 7 "Dawn" prompts exist in `Ride Now/PRO
 - **Fahim's voice: settled 21 Dec 2026.** Fahim keeps his Higgsfield/Seedance voice in every episode; do not clone him.
 - **Niloy** (clones Niloy EN `WPgudTbQHa0LYxsVvMyZ`, Niloy BN `hZP1qbxXZ5XN39Nr6lIW`): not in the cast yet. Discuss his role **when work starts on Episode 3**. Ignore until then.
 - Clones now: Fahim, Udoy, Mizan, Sumit, Rakib (EN `bOGBUX3lkvpT4madHoNf`, BN `GhydCbWqpTH0VdcmfZ6k`). Apurbo has none. Rule: one clone per character for every language.
+
+- **Voices, settled 22 Dec 2026:** only Udoy is re-voiced (voice changer, Udoy EN clone, from the Higgsfield take or his own recording). Fahim and Rakib keep their Seedance voices. No text-to-speech for Udoy's lines. Udoy's "আল্লাহরে" stays the cut's own audio (lip sync).

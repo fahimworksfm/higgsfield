@@ -63,3 +63,6 @@ Only change: around 0:37–0:45 (the rider shot 0.17 s shorter, Udoy's "hears th
 - **"আল্লাহরে": rule changed.** Leave the gasp shot's audio exactly as in the user's cut (Higgsfield's gasp, in sync with the lips); no swaps. The score runs under it without ducking. (Udoy's own recording came in ahead of his lips.)
 - **Two versions:** clone (Udoy and Rakib clones) and no clone. No clone: Udoy's "poor likeness" and "ship" are Higgsfield's 07:39 voice at the clone version's level; "বারো বছর" is Udoy's own recording (not a clone) with the tone match, camp ambience and +2 semitones; the river line Higgsfield's; Rakib the new clip's Seedance voice.
 - **"বারো বছর" test clips** (for the user): his recording through the Udoy EN clone (in the cut), and text-to-speech with the Udoy EN and Udoy BN clones (eleven_v3, 68 credits).
+
+## Voice decision (22 Dec 2026)
+**Only Udoy is cloned**, with his regular voice-changer clone (his performance → Udoy EN). The text-to-speech clone takes were rejected. **Fahim and Rakib keep their Seedance voices.** Delivered `E1-V3_UDOY_clone_score` (Rakib's two shots, 144.17–156.21 s, back to the cut's audio).
