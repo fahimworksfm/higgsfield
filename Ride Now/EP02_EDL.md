@@ -87,7 +87,7 @@ About 2:38 as listed. The boulder goes over at about 1:12. To bring it to about 
 - **W1:** cool the grade slightly so it reads as early afternoon.
 - **RA sugar cone:** darken it a touch in the grade so it reads as piloncillo (optional).
 - **Audio on all canyon clips:** notch a 110–120 Hz hum. Normalise dialogue to −3 dBFS peak; R2 runs hot.
-- **U1** (Udoy on the chestnut) is still rendering. If it fails, the fallback is I_1 0–3, graded dark, held at 3 s.
+- **U1** (Udoy on the chestnut, n_U1_1): **KEEP, use 0–5.** Chestnut, left to right, ledger, dust right behind the horse, the look back at 2–2.5 s. It replaces I 0–4 and goes between D3 shot 1 (the boulder falling) and the impact.
 - **Re-records to collect:**
   - **Rakib:** "bis-MIL-lah!", plus "bhai" (R1) and the RA Bangla if any sounds off.
   - **Udoy:** "AHM-maar CHEE-tee" (G), if "Ammar" came out as "amar".
