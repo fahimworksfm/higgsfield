@@ -34,3 +34,16 @@ Times are seconds in each source file, measured by Crew 2 on 22 Dec 2026. Every 
 | private moment, silent | 26.8 – 30.0 | | same framing as the line before: never cut straight from one to the other, go through Udoy or Fahim. Punch in to 115 % |
 
 Lift his face slightly in the grade in every shot.
+
+## Setup 2 · The brothers (30 s, 22 Dec 20:29)
+
+| Script shot | In – out | Speech | Verdict |
+|---|---|---|---|
+| Fahim and Udoy watch the fight | 0.0 – 4.0 | | keep. A bonus two-shot. Split at 2.0 around the ridge and gun inserts |
+| E2-2 Udoy hears his letter, silent | 4.2 – 7.5 | | keep. Lay Mizan's reading (Setup 1, 19.2 – 21.1) over it |
+| E1-1 "He's not going anywhere with you, Mizan." | 8.9 – 11.7 | 9.5 – 11.2 | keep |
+| F1 "I'll go." | 13.4 – 15.6 | 14.5 – 15.0 | keep; the silent head is good |
+| F2 "Udoy. Jash na." | 16.2 – 19.1 | 17.0, 18.0 – 18.6 | **eyes look right, away from Udoy.** Retake is Setup 7 shot 1. Until then use 16.2 – 18.8 |
+| F3 "Somebody has to close the book." | 20.2 – 23.3 | 21.0 – 22.2 | keep |
+| Saddlebag | 23.8 – 25.8 | | cutaway over Clip B 4.3 – 5.4 |
+| F4 the chestnut leaves | 26.4 – 27.8 | | keep; out before the frame is only rump |

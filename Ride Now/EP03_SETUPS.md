@@ -19,7 +19,7 @@ This replaces clips C to I in `EP03_SEEDANCE.md`. Episode 3 clips A, A-P and B a
 | 4 | Fight one | B5 retake, C1 to C6 |
 | 5 | Fight two | D1-1 to D1-3, I2, D2-1, D2-3, Cutter's respect |
 | 6 | Hook and bridges | G1, G2, G3, bridge from fight to letter, ridge threat (during the fight), I5, I4 |
-| 7 | Dusk | H1 to H4 and the ride out; needs `@prop_ship-photo-1886` |
+| 7 | Dusk | retake of F2 (Fahim's plea, looking at Udoy), H1 to H4 and the ride out; needs `@prop_ship-photo-1886` |
 | 8 | Canyon pick-ups | **Ep 2:** C2 "Ride!", Fahim after "You left him.", creek breathers |
 | 9 | The guns | Cutter's belt off (before C2), Fahim's hand and the ridge (during D1), the blocked canyon mouth, Cutter's belt on (after the fight, before he mounts) |
 
@@ -70,7 +70,7 @@ Shot 1 (0–4s): Close-up from above of @char_rakib_v1 lying on his back in the 
 Shot 2 (4–9s): Medium side-on: @char_rakib_v1, on his feet, sore, leans his forehead against the paint horse's neck, his hand in its mane.
 Shot 3 (9–13s): Medium side-on: he pulls himself up into the saddle, wincing, and looks at nobody.
 Shot 4 (13–18s): Close-up at eye level of @char_rakib_v1 on horseback, jaw tight, eyes down, ashamed. A hand in a dark brown tweed sleeve reaches in from the RIGHT and gently sets his crooked red-and-white gamchha straight. He lets it happen.
-Shot 5 (18–22s): Medium shot at eye level of @char_udoy_v1 on horseback, looking toward the LEFT at him, a small private smile.
+Shot 5 (18–22s): Medium shot at eye level of @char_udoy_v1 on horseback, his head turned to the LEFT and his eyes looking LEFT at him, a small private smile.
 Shot 6 (22–26s): Extreme close-up in side profile of @char_udoy_v1: his round steel spectacles stay on; he shuts his eyes and slowly breathes out.
 Shot 7 (26–30s): Close-up at eye level of @char_udoy_v1, stricken, staring toward the RIGHT at something far away. He whispers, barely audible, in Bangladeshi Bengali, not Hindi, not Nepali: "AHM-mahr CHIT-tee." (hold the double M) Hold.
 Style: Roger Deakins golden-hour light, 35mm film grain, realistic motion, keep faces exactly as in the references.
@@ -128,14 +128,15 @@ Sound (natural sound only, no music, no score, no musical tones): wind, slow hoo
 ## Setup 7 · Dusk: the photograph (30 s)
 Attach: `@char_fahim_v1`, `@prop_fahim-s-horse`, `@prop_ship-photo-1886`, `@prop_rakib-s-horse`
 ```
-@char_fahim_v1 is the man in his reference photos; keep his face EXACTLY as in the references in every shot. He wears a long brown duster, a gamchha with bold blue-and-white checks at his throat and a black flat-brim hat, and rides @prop_fahim-s-horse, the very dark horse. @prop_ship-photo-1886 is a small old photograph on a card; it stays sharp, flat and still, and its picture never changes from the reference; only the thumb moves. Nobody looks at the camera. No dialogue, no music. No on-screen text or subtitles.
-Cinematic western, 1899 American frontier, dusk, deep blue light, one last orange glow on the RIGHT horizon, a wide grass valley gone grey-blue and empty. Six separate shots with clean cuts, 30 seconds.
-Shot 1 (0–5s): Wide: the empty dusk valley, no one on the ridge. @char_fahim_v1 sits his very dark horse, looking toward the RIGHT where his brother rode away. A little behind him on the LEFT, a man with a full head of short black hair, NO HAT, not bald, in a black wool coat with a red-and-white checked gamchha, sits still on @prop_rakib-s-horse, the black-and-white paint.
-Shot 2 (5–10s): Insert, hands only: bare fingers draw the small photograph from inside the brown duster and hold it still.
-Shot 3 (10–17s): Extreme close-up of the photograph: a thumb rests beside the young man in round spectacles, then slides slowly across to the boy at the edge.
-Shot 4 (17–21s): Close-up of @char_fahim_v1 at eye level, looking down at his hands, the blue light on his face. He breathes out once.
-Shot 5 (21–25s): Medium: his hands on the reins, he lifts his head and turns the very dark horse toward the RIGHT and rides out of frame.
-Shot 6 (25–30s): Very wide: two small riders, one on the very dark horse, one on the black-and-white paint, ride away toward the RIGHT along the dark valley, toward the last glow. Hold.
+@char_fahim_v1 is the man in his reference photos; keep his face EXACTLY as in the references in every shot. He wears a long brown duster, a gamchha with bold blue-and-white checks at his throat and a black flat-brim hat, and rides @prop_fahim-s-horse, the very dark horse. @prop_ship-photo-1886 is a small old photograph on a card; it stays sharp, flat and still, and its picture never changes from the reference; only the thumb moves. Nobody looks at the camera. No dialogue except in shot 1, no music. No on-screen text or subtitles.
+Cinematic western, 1899 American frontier, dusk in every shot after the first: deep blue light, one last orange glow on the RIGHT horizon, a wide grass valley gone grey-blue and empty. Seven separate shots with clean cuts, 30 seconds.
+Shot 1 (0–4s): A separate, earlier moment at sunset, deep orange light on his face from the RIGHT, warm sky behind. Tight close-up of @char_fahim_v1 alone, his head turned to the LEFT and his eyes looking to the LEFT, at his brother just outside the left edge of the frame. A plea, not loud, in Bangladeshi Bengali, not Hindi, not Nepali: "OO-doy. JAHSH nah."
+Shot 2 (4–8s): Wide: the empty dusk valley, no one on the ridge. @char_fahim_v1 sits his very dark horse, looking toward the RIGHT where his brother rode away. A little behind him on the LEFT, a man with a full head of short black hair, NO HAT, not bald, in a black wool coat with a red-and-white checked gamchha, sits still on @prop_rakib-s-horse, the black-and-white paint.
+Shot 3 (8–12s): Insert, hands only: bare fingers draw the small photograph from inside the brown duster and hold it still.
+Shot 4 (12–18s): Extreme close-up of the photograph: a thumb rests beside the young man in round spectacles, then slides slowly across to the boy at the edge.
+Shot 5 (18–22s): Close-up of @char_fahim_v1 at eye level, looking down at his hands, the blue light on his face. He breathes out once.
+Shot 6 (22–26s): Medium: his hands on the reins, he lifts his head and turns the very dark horse toward the RIGHT and rides out of frame.
+Shot 7 (26–30s): Very wide: two small riders, one on the very dark horse, one on the black-and-white paint, ride away toward the RIGHT along the dark valley, toward the last glow. Hold.
 Style: Roger Deakins natural dusk light, 35mm film grain, realistic motion, keep his face exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): wind, crickets beginning, leather creaking, slow hooves.
 ```
