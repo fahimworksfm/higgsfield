@@ -1,0 +1,22 @@
+# Ride Now, Episode 3: cut notes so far (for the edit)
+
+Times are seconds in each source file, measured by Crew 2 on 22 Dec 2026. Every shot below is a keep.
+
+| Script shot | Source | In – out | Edit fix |
+|---|---|---|---|
+| A1 wide | A-P (7 s, 22 Dec 15:18) | 1.5 – 6.9 | lift, warm and add colour; it is darker and greener than A |
+| A2 silhouette | A (30 s, 22 Dec 05:48) | 10.3 – 14.3 | crush the shadows on his face so the reveal is saved for A3 |
+| A3 greeting | A | 17.3 – 22.6 | lift his face slightly |
+| Udoy silent, does not answer | B (22 s, 22 Dec 16:06) | 0.0 – 2.0 | covers Mizan's long pause |
+| A3 "You still keep your sums?" | A | 25.6 – 29.5 | |
+| B1 "Somebody had to." | B | 2.2 – 3.4 | |
+| B2 "something of mine / of yours" | B | 3.6 – 9.7 | scale 108 % anchored top right (hides a shoulder at the left edge); warm toward A3; saddlebag cutaway from Setup 2 shot 7 over 4.3 – 5.4 |
+| B3 canyon mouth blocked | B | 10.9 – 13.7 | |
+| B4 "Don't." | B | 14.5 – 16.8 | |
+| B5 Rakib gathers the reins | B | 17.0 – 19.0 | scale 106 % anchored top; keep it short, his eyes are near the lens |
+
+**Do not use** A 0 – 9.5: Rakib looks bald and Udoy wears a hat.
+
+**Listen (nobody but Fahim can hear):** possible music in A 0 – 17 and A-P 0 – 3.5 and 5.2 – 6.9. If it is music, mute it and lay wind and hooves.
+
+**Story order for the rest:** fight (Setup 4, with ridge threat, Fahim starting forward and the fist insert) → "Enough." → "Told you. Don't." → Rakib on his back, forehead on his horse, remounts (Setup 3) → bridge wide (Setup 5 shot 4) → "Bring me the book, Udoy. You come with it." → "He's not going anywhere with you, Mizan." → "Then nobody's going anywhere, Fahim." → letter → Udoy silent → "Same Amma." → "I'll go." → Mizan's nod → "Udoy. Jash na." → "Somebody has to close the book." → gamchha goodbye → rides away (Setup 5) → black, title → dusk (Setup 6).
