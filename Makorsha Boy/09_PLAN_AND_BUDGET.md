@@ -34,7 +34,7 @@ No two heavy scenes touch.
 | 1 | **Sketches** | 47 pages + cast page (`07_STORYBOARDS.md`) | Story reads with no words |
 | 2 | **Voices** | 95 lines (`08_SOUND.md`) | Scene 16 works with eyes closed |
 | 3 | **Animatic** | Sketches + voices + rough music | Watch with a child. Lock the length |
-| 4 | **Kit** | 20 character, 27 location, 12 prop images | Ozil looks like Ozil in every one |
+| 4 | **Kit** | 20 character, 29 location, 12 prop images | Ozil looks like Ozil in every one |
 | 5 | **Model test** | One shot, three models (`11_HIGGSFIELD_MODELS.md`) | Pick by eye |
 | 6 | **Pilot** | 13 shots: 06A-02, 04, 07, 08, 10 (flying) and 16-05 to 16-12 (the confession) | It moves you, and he flies |
 | 7 | **Stills** | 282 start frames | The rhyme pairs match |

@@ -34,7 +34,7 @@ Panel 6 (hill street), extreme wide, high angle: The steep street falls away tow
 ```
 Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
 Panel 1 (hill street), medium, child's eye height: Cardboard boxes, a rolled rug and a small lilac child's lamp left on the curb in front of a dark house.
-Panel 2 (hill street), wide: The narrow house with the green door, its lit windows frosted white on the inside, blurred warm shapes behind the glass.
+Panel 2 (hill street), wide: The peach-cream house with the green door, its lit windows frosted white on the inside, blurred warm shapes behind the glass.
 Panel 3 (hillside avenue), close insert: Orange spirals of jilapi sizzling in a wide black pan behind a steamy shop window.
 Panel 4 (hillside avenue from the air), wide: A silver elevated train slides across the night, a string of warm windows.
 Panel 5 (living room), overhead, looking straight down: Seven pairs of hands in winter coat sleeves, one pair very tiny, reach for food around a cream cotton cloth with a blue border spread on the floor, steel bowls of yellow khichuri, eight plates laid, one plate untouched, steam rising, no faces visible.
@@ -397,11 +397,11 @@ Panel 6 (hill street), medium, low heroic: Ozil in the middle of the dark icy st
 ```
 Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
 Panel 1 (hill street), close: The masked face tips back, the cloth puffing, eyes squeezed shut.
-Panel 2 (hill street), wide, tracking: Ozil sprints straight up the side of a tall black lamp post, ice shattering under his boots.
+Panel 2 (hill street), wide, tracking: Ozil sprints straight up the side of a tall black steel street lamp, ice shattering under his boots.
 Panel 3 (hill street), medium, dynamic: At the top he throws himself backward into the air, threads streaming from both hands.
 Panel 4 (hill street), extreme wide, low: The tiny red figure swings across the street against the moon, trailing light.
 Panel 5 (hill street), close: In mid-air the masked face scrunches, cloth puffing out.
-Panel 6 (hill street), extreme wide: A great shining web of thick white threads stands stretched across the street between the two black lamp posts, one tiny red figure in front of it, moonlight in every strand.
+Panel 6 (hill street), extreme wide: A great shining web of thick white threads stands stretched across the street between the two black steel street lamps, one tiny red figure in front of it, moonlight in every strand.
 ```
 
 ## Page 36: The catch (19-05 to 19-10)
@@ -409,7 +409,7 @@ Panel 6 (hill street), extreme wide: A great shining web of thick white threads 
 Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
 Panel 1 (hill street), medium wide: The yellow van slides slowly down the ice toward the right of the frame, headlights sweeping.
 Panel 2 (hill street), close insert: Thick glowing threads pressed tight against a yellow bumper, stretching.
-Panel 3 (hill street), medium, low: A tall black lamp post bowing slowly under the pull of the shining threads, ice falling off it.
+Panel 3 (hill street), medium, low: A tall black steel street lamp bowing slowly under the pull of the shining threads, ice falling off it.
 Panel 4 (hill street), medium: Ozil leans back with all his weight on one loose glowing strand, boots skidding, on the sidewalk side of the post.
 Panel 5 (hill street), close: The checked mask with a tear opening across one cheek, eyes desperate.
 Panel 6 (hill street), close insert: A big man's right hand closes on the glowing strand just behind two tiny hands.
@@ -528,7 +528,7 @@ Panel 6 (hillside avenue from the air), extreme wide, slow motion: At the very t
 ## Page 47: The last swing / Credits scenes (23A-08 to 24-02)
 ```
 Image 1 is the cast: use these exact designs. A film storyboard page, exactly 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text.
-Panel 1 (hillside avenue from the air), fast point of view: Diving toward one narrow house with a green door and an open window.
+Panel 1 (hillside avenue from the air), fast point of view: Diving toward one peach-cream house with a green door and an open window.
 Panel 2 (bedroom), close insert: A round wall clock on a pale wall, its minute hand clicking to the top.
 Panel 3 (living room), medium: Ozil flat under his blanket in the row of sleepers, eyes shut far too tightly, one rain boot sticking out.
 Panel 4 (living room), close, child's eye height: Safura the toddler, satisfied, lies down and pulls up her blanket.

@@ -8,10 +8,8 @@ For **Anime Studio → Style → Custom style** (up to 10 reference images; seen
 - Different subjects and light, so it learns the *painting*, not one picture.
 - 16:9, made in Nano Banana.
 
-### `ST1` street, blue night (makes the style)
-```
-Stylised 3D animated feature film frame, smooth rendered forms with real volume and a subtle hand-painted brush texture, soft rounded shapes, slightly wobbly hand-made edges, no outlines, real-world cinematic lighting. A narrow brick house on a steep street on a cold winter night, frosted windows glowing warm from inside, one black lamp post, deep blue shadows with small pools of amber light. No people. No text, no letters, no logos. 16:9.
-```
+### `ST1` Ozil's house at night (makes the style)
+Use `H01_night` from `05_REFERENCE_KIT.md`. Get the house right first.
 ### `ST2` kitchen, amber
 ```
 Image 1 is the art style: match its rendering, shapes and materials exactly. A small old kitchen glowing deep amber, a steel pot steaming on the stove, a wooden spoon, brass and steel dishes, peeling pale blue paint. No people. No text, no letters. 16:9.
@@ -39,13 +37,10 @@ Image 1 is the art style: match its rendering, shapes and materials exactly. A b
 1. Upload `ST1` to `ST6`, name it **Makorsha Painted 3D**, press **Create style**.
 2. Pick that style for every character, place and scene. Leave **Base, Face and Hair on Auto**: presets would fight the real likeness.
 3. Count **1/4**, one change at a time.
-4. **Test before trusting it:** make Fahim with the prompt below. If it comes out as flat 2D anime, the style didn't take: add two more close-ups like `ST3` and rebuild it.
+4. **Test before trusting it:** make Fahim's full body. If it comes out as flat 2D anime, the style didn't take: add two more close-ups like `ST3` and rebuild it.
 
-### Fahim, first test
-```
-@Fahim redesigned as a character in a hand-painted 3D animated film, clearly recognisable as himself: same hair, beard, build and proportions, but stylised, with proportions only slightly exaggerated, natural eyes and soft smooth 3D shapes. Full body, facing camera, relaxed, a small warm smile. Very tall and broad, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Plain light grey background, soft even light. Only one person. No text.
-```
-Save the winner as a **new look** on Fahim and use that look in scenes, never the photo.
+### Fahim
+Create his character from the finished cartoon `F00_fahim_face`, then use the `C03` prompt from `05_REFERENCE_KIT.md`. Test the style on him first.
 
 ### Ozil
 Create his character from the finished cartoon `C00_ozil_face`, **not his photo**, then use the `C01` prompt from `05_REFERENCE_KIT.md`.

@@ -22,7 +22,7 @@
 |---|---|---|---|---|---|---|---|
 | 01-01 | Extreme wide, high angle | – | The steep street falls away toward the glowing avenue, a big pale moon above, breath-cold air |  | Wind, far traffic, a distant subway rumble. Music: solo flute, one phrase | 8 | A |
 | 01-02 | Medium, child's eye height | – | Cardboard boxes, a rolled rug and a small lilac child's lamp left on the curb in front of a dark house |  | Wind, cardboard tapping | 6 | B |
-| 01-03 | Wide | – | The narrow house with the green door, its lit windows frosted white on the inside, blurred warm shapes behind the glass |  | Muffled family voices, a spoon on a pot | 5 | B |
+| 01-03 | Wide | – | The peach-cream house with the green door, its lit windows frosted white on the inside, blurred warm shapes behind the glass |  | Muffled family voices, a spoon on a pot | 5 | B |
 
 ### Scene B1: Breather: Hillside at night (0:08, starts 0:48)
 
@@ -374,14 +374,14 @@
 | 19-01 | Close insert, ground level | Ozil (masked) | Navy rain boots land on the ice, a ring of cracks around them |  | STOMP. Tabla and drums enter | 3 | B |
 | 19-02 | Medium, low heroic | Ozil (masked) | Ozil in the middle of the dark icy street, mask on, arms wide like claws, roaring, moon behind him | **OZIL:** RAAAR! |  | 4 | A |
 | 19-03 | Close | Ozil (masked) | The masked face tips back, the cloth puffing, eyes squeezed shut |  | AH... AH... | 3 | B |
-| 19-03a | Wide, tracking | Ozil (masked) | Ozil sprints straight up the side of a tall black lamp post, ice shattering under his boots |  | Tink tink tink tink | 4 | S |
+| 19-03a | Wide, tracking | Ozil (masked) | Ozil sprints straight up the side of a tall black steel street lamp, ice shattering under his boots |  | Tink tink tink tink | 4 | S |
 | 19-03b | Medium, dynamic | Ozil (masked) | At the top he throws himself backward into the air, threads streaming from both hands |  | Fft fft fft | 5 | S |
 | 19-03c | Extreme wide, low | Ozil (masked) | The tiny red figure swings across the street against the moon, trailing light |  | Whoosh. A choir breath | 5 | S |
 | 19-03d | Close | Ozil (masked) | In mid-air the masked face scrunches, cloth puffing out |  | AAAAH... | 3 | A |
-| 19-04 | Extreme wide | Ozil (masked) | A great shining web of thick white threads stands stretched across the street between the two black lamp posts, one tiny red figure in front of it, moonlight in every strand |  | CHOO on the cut. A chord like a harp | 6 | A |
+| 19-04 | Extreme wide | Ozil (masked) | A great shining web of thick white threads stands stretched across the street between the two black steel street lamps, one tiny red figure in front of it, moonlight in every strand |  | CHOO on the cut. A chord like a harp | 6 | A |
 | 19-05 | Medium wide | – | The yellow van slides slowly down the ice toward the right of the frame, headlights sweeping |  | Ice groaning | 4 | B |
 | 19-06 | Close insert | – | Thick glowing threads pressed tight against a yellow bumper, stretching |  | A deep string note bending upward | 4 | B |
-| 19-07 | Medium, low | – | A tall black lamp post bowing slowly under the pull of the shining threads, ice falling off it |  | Metal groan | 3 | B |
+| 19-07 | Medium, low | – | A tall black steel street lamp bowing slowly under the pull of the shining threads, ice falling off it |  | Metal groan | 3 | B |
 | 19-08 | Medium | Ozil (masked) | Ozil leans back with all his weight on one loose glowing strand, boots skidding, on the sidewalk side of the post |  | Boots scraping | 5 | A |
 | 19-09 | Close | Ozil (masked) | The checked mask with a tear opening across one cheek, eyes desperate |  | Cloth rip. His breath, very close | 4 | B |
 | 19-10 | Close insert | Fahim | A big man's right hand closes on the glowing strand just behind two tiny hands | **FAHIM (off):** Give me half. | Drums cut to a heartbeat | 5 | A |
@@ -483,7 +483,7 @@
 | 23A-05 | Medium, travelling | Ozil (masked) | The fat grey pigeon flies neck and neck with Ozil |  | Flap flap flap | 5 | S |
 | 23A-06 | Wide, high | Teddy, Fahim | Below at the corner Teddy on the left and Fahim on the right load a ladder on the yellow van; Fahim glances up at the sky |  | A whoosh passes over | 6 | B |
 | 23A-07 | Extreme wide, slow motion | Ozil (masked) | At the very top of the highest swing he lets go and floats, arms out, in front of the full moon |  | Everything drops but the flute | 8 | S |
-| 23A-08 | Fast point of view | – | Diving toward one narrow house with a green door and an open window |  | Rising wind | 4 | S |
+| 23A-08 | Fast point of view | – | Diving toward one peach-cream house with a green door and an open window |  | Rising wind | 4 | S |
 | 23A-09 | Close insert | – | A round wall clock on a pale wall, its minute hand clicking to the top |  | Click | 3 | B |
 | 23A-10 | Medium | Ozil | Ozil flat under his blanket in the row of sleepers, eyes shut far too tightly, one rain boot sticking out |  | Thump. Feathers of snow | 5 | B |
 | 23A-11 | Close, child's eye height | Safura | Safura the toddler, satisfied, lies down and pulls up her blanket | **SAFURA:** Bhai...ya. | ONE spoon tap. CUT TO BLACK. Drums | 6 | A LS |
