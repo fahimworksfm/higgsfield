@@ -14,13 +14,13 @@ This replaces clips C to I in `EP03_SEEDANCE.md`. Episode 3 clips A, A-P and B a
 | # | Setup | Episode | Why |
 |---|---|---|---|
 | 1 | Mizan | 3 | all his lines |
-| 2 | Canyon pick-ups | 2 | the bridges and breathers the edit asked for, plus "Ride." |
-| 3 | The brothers | 3 | all Fahim's and Udoy's lines |
-| 4 | Rakib and Udoy | 3 | breather after the fight, plus Udoy's whisper for Ep 2 |
-| 5 | Fight one | 3 | |
-| 6 | Fight two | 3 | |
-| 7 | Hook and inserts | 3 | |
-| 8 | Dusk: the photograph | 3 | needs `@prop_ship-photo-1886` |
+| 2 | The brothers | 3 | all Fahim's and Udoy's lines |
+| 3 | Rakib and Udoy | 3 | breather after the fight, plus Udoy's whisper for Ep 2 |
+| 4 | Fight one | 3 | |
+| 5 | Fight two | 3 | |
+| 6 | Hook and inserts | 3 | |
+| 7 | Dusk: the photograph | 3 | needs `@prop_ship-photo-1886` |
+| 8 | Canyon pick-ups | 2 | "Ride!", the posse close behind, Fahim's moment, breathers |
 
 **Settings:** Seedance 2.6, 16:9, 1080p, **30 s**, audio on. One at a time.
 
@@ -39,25 +39,7 @@ Style: Roger Deakins golden-hour light, 35mm film grain, realistic motion, keep 
 Sound: wind in the grass, a horse blowing, paper unfolding, near silence under the lines.
 ```
 
-## Setup 2 · Episode 2 canyon pick-ups (30 s)
-Attach: `@char_fahim_v1`, `@prop_fahim-s-horse`, `@prop_udoy-s-horse`, `@prop_rakib-s-horse`. **No location Element.**
-
-Covers: D1b (the posse too close), Fahim's "Ride." (it came out as "Run!"), F0 (ride on), G0 (the canyon mouth), and three breathers.
-```
-@char_fahim_v1 is the man in his reference photos; keep his face EXACTLY as in the references. His face is seen ONLY in shot 2; every other shot shows riders small, from the side or in silhouette, or only hands, with no faces visible. @prop_fahim-s-horse is the very dark horse, @prop_udoy-s-horse the red-brown chestnut, @prop_rakib-s-horse the black-and-white paint. The rider of the very dark horse wears a long brown duster and a black flat-brim hat. The rider of the chestnut has thick black wavy hair, NO HAT, a dark brown tweed suit and a green-and-white checked gamchha at his neck. The rider of the paint has a full head of short black hair, NO HAT, not bald, a black wool coat and a red-and-white checked gamchha at his neck. Nobody looks at the camera. No music. No on-screen text or subtitles.
-Cinematic western, 1899 American frontier, a deep narrow canyon of sheer grey columnar rock with a shallow creek on a gravel floor. Seven separate shots with clean cuts, 30 seconds. All riders move from LEFT to RIGHT.
-Shot 1 (0–4s): Early afternoon, the canyon floor in deep blue shade. Low wide at creek level, long lens: the rider on the very dark horse and the rider on the chestnut gallop through the water, spray flying; about thirty yards behind them on the LEFT, a churning wall of pale dust, and the first dark riders of a large posse burst out of it, gaining.
-Shot 2 (4–8s): Same light. Medium shot at eye level of @char_fahim_v1, soaked, on the very dark horse, a blue-and-white checked cloth at his throat, looking toward the RIGHT. He shouts one word, in English with a slight 1890s American frontier accent: "Ride!" He kicks the horse on.
-Shot 3 (8–13s): Late afternoon, the canyon floor in cool shadow, only the top of the far wall lit gold. Wide side-on: the three riders in single file at a tired walk along the creek, the very dark horse in front, then the chestnut, then the paint.
-Shot 4 (13–17s): Same light. Low close shot: three horses, very dark, chestnut and paint, drink side by side from the creek, rings spreading on the water.
-Shot 5 (17–21s): Same light. Close-up, hands only: two wet hands in dark brown tweed sleeves wring water out of a green-and-white checked gamchha over the creek.
-Shot 6 (21–25s): Same light. Close-up, hands only: a hand in a black wool sleeve breaks a dark brown cone of sugar in two and holds out half; a hand in a brown tweed sleeve takes it.
-Shot 7 (25–30s): Just before sunset. Side-on tracking shot: the three riders at full gallop, black silhouettes, racing out of the dark canyon toward a blazing gold gap on the RIGHT, dust lit gold behind them. Hold.
-Style: Roger Deakins natural light, 35mm film grain, realistic horse motion and weight.
-Sound: pounding hooves and a roar of riders behind, one shout, then quiet water, horses drinking, then thundering hooves opening out into wind.
-```
-
-## Setup 3 · The brothers (30 s)
+## Setup 2 · The brothers (30 s)
 Attach: `@char_fahim_v1`, `@char_udoy_v1`, `@prop_udoy-s-horse`
 ```
 @char_fahim_v1 and @char_udoy_v1 are the men in their reference photos; keep both faces EXACTLY as in the references in every shot, no younger, no thinner. One face per shot. @char_fahim_v1 wears a long brown duster, a blue-and-white checked cloth at his throat and a black flat-brim hat, on a very dark horse. @char_udoy_v1 wears NO HAT: thick black wavy hair, small round steel wire-rimmed spectacles (never black or rectangular frames), a dark brown tweed suit, a gamchha with bold green-and-white checks knotted at his neck, on @prop_udoy-s-horse, the red-brown chestnut. Nobody looks at the camera. Dialogue in English with a slight 1890s American frontier accent. No music. No on-screen text or subtitles.
@@ -73,7 +55,7 @@ Style: Roger Deakins golden-hour light, 35mm film grain, realistic motion, keep 
 Sound: wind in the grass, leather creaking, a horse stepping off, near silence under the lines.
 ```
 
-## Setup 4 · Rakib and Udoy (30 s)
+## Setup 3 · Rakib and Udoy (30 s)
 Attach: `@char_rakib_v1`, `@char_udoy_v1`, `@prop_rakib-s-horse`
 
 Why: Rakib ends the fight on his back in the grass, but he is on his horse when Udoy rides away. This shows him getting up. It is also the breather after the fight, and it answers Episode 2, where Rakib set Udoy's spectacles straight. Shot 7 is a replacement whisper for Episode 2.
@@ -91,7 +73,7 @@ Style: Roger Deakins golden-hour light, 35mm film grain, realistic motion, keep 
 Sound: wind in the grass, a horse breathing, leather creaking, cloth on glass.
 ```
 
-## Setup 5 · Fight one (30 s)
+## Setup 4 · Fight one (30 s)
 Attach: `@char_rakib_v1`, `@char_cutter_v1`, `@prop_rakib-s-horse`
 ```
 @char_rakib_v1 and @char_cutter_v1 are the men in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_rakib_v1 wears NO HAT: a full head of short black hair swept back, never bald; black wool sack coat, maroon shirt and waistcoat, a gamchha with bold red-and-white checks at his neck. @char_cutter_v1 is a broad Black man with a shaved head, a short thick beard and a scar through one eyebrow, in a long dark brown oilskin coat and a black low-crowned hat. EVERY SHOT IS SIDE-ON AT CHEST HEIGHT: Rakib always on the LEFT of the frame, Cutter always on the RIGHT. Guns stay holstered. No blood. Nobody looks at the camera. No dialogue, no music. No on-screen text or subtitles.
@@ -107,7 +89,7 @@ Style: Roger Deakins golden light, 35mm film grain, realistic weight and impact,
 Sound: grass thrashing, a hard knuckle impact, a hat thudding into the grass, heavy breathing, a body hitting the ground.
 ```
 
-## Setup 6 · Fight two (30 s)
+## Setup 5 · Fight two (30 s)
 Attach: `@char_rakib_v1`, `@char_cutter_v1`
 ```
 @char_rakib_v1 and @char_cutter_v1 are the men in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_rakib_v1 wears NO HAT: a full head of short black hair, never bald; black wool sack coat, maroon shirt and waistcoat, a red-and-white checked gamchha askew at his neck, dust and grass seed on his coat. @char_cutter_v1 is a broad Black man, a black low-crowned hat on his shaved head in every shot, a short thick beard, a scar through one eyebrow, a long dark brown oilskin coat dusted with grass seed. When both are in frame it is SIDE-ON AT CHEST HEIGHT: Rakib on the LEFT, Cutter on the RIGHT. Guns stay holstered. No blood. Nobody looks at the camera. No music. No on-screen text or subtitles.
@@ -123,7 +105,7 @@ Style: Roger Deakins golden light, 35mm film grain, realistic weight, keep faces
 Sound: a missed punch through air, grunts, a heavy thud into the ground, hard breathing, then only wind.
 ```
 
-## Setup 7 · The hook and the inserts (30 s)
+## Setup 6 · The hook and the inserts (30 s)
 Attach: `@prop_udoy-s-horse`, `@prop_mizan-s-horse`, `@prop_fahim-s-horse`, `@prop_rakib-s-horse`. **No characters.**
 ```
 No faces seen clearly anywhere: every rider is small, from behind, or in silhouette, or only a hand is seen. @prop_udoy-s-horse is the red-brown chestnut, @prop_mizan-s-horse the pure white horse, @prop_fahim-s-horse the very dark horse, @prop_rakib-s-horse the black-and-white paint. No dialogue, no music. No on-screen text or subtitles.
@@ -139,7 +121,7 @@ Style: Roger Deakins golden-hour light, 35mm film grain, realistic horse motion.
 Sound: wind, slow hooves fading away, a fist through air, grass.
 ```
 
-## Setup 8 · Dusk: the photograph (30 s)
+## Setup 7 · Dusk: the photograph (30 s)
 Attach: `@char_fahim_v1`, `@prop_fahim-s-horse`, `@prop_ship-photo-1886`
 ```
 @char_fahim_v1 is the man in his reference photos; keep his face EXACTLY as in the references in every shot. He wears a long brown duster, a blue-and-white checked cloth at his throat and a black flat-brim hat, and rides @prop_fahim-s-horse, the very dark horse. @prop_ship-photo-1886 is a small old photograph on a card; it stays sharp, flat and still, and its picture never changes from the reference; only the thumb moves. Nobody looks at the camera. No dialogue, no music. No on-screen text or subtitles.
@@ -152,4 +134,22 @@ Shot 5 (21–26s): Medium: he puts the photograph away inside his coat, lifts hi
 Shot 6 (26–30s): Very wide: two small riders, one on a very dark horse, one on a black-and-white paint, ride away toward the RIGHT along the dark valley, toward the last glow. Hold.
 Style: Roger Deakins natural dusk light, 35mm film grain, realistic motion, keep his face exactly as in the references.
 Sound: wind, crickets beginning, leather creaking, slow hooves.
+```
+
+## Setup 8 · Episode 2 canyon pick-ups (30 s)
+Attach: `@char_fahim_v1`, `@prop_fahim-s-horse`, `@prop_udoy-s-horse`, `@prop_rakib-s-horse`. **No location Element.**
+
+Covers: D1b (the posse too close), Fahim's "Ride." (it came out as "Run!"), Fahim's private moment after "You left him.", and four quiet breathers for the creek scene. (The ride-on and canyon-mouth shots are already in the editing session's own 30 s clip.)
+```
+@char_fahim_v1 is the man in his reference photos; keep his face EXACTLY as in the references. His face is seen ONLY in shots 2 and 3; every other shot shows riders small, from the side or in silhouette, or only hands, with no faces visible. @prop_fahim-s-horse is the very dark horse, @prop_udoy-s-horse the red-brown chestnut, @prop_rakib-s-horse the black-and-white paint. The rider of the very dark horse wears a long brown duster and a black flat-brim hat. The rider of the chestnut has thick black wavy hair, NO HAT, a dark brown tweed suit and a green-and-white checked gamchha at his neck. The rider of the paint has a full head of short black hair, NO HAT, not bald, a black wool coat and a red-and-white checked gamchha at his neck. Nobody looks at the camera. No music. No on-screen text or subtitles.
+Cinematic western, 1899 American frontier, a deep narrow canyon of sheer grey columnar rock with a shallow creek on a gravel floor. Seven separate shots with clean cuts, 30 seconds. All riders move from LEFT to RIGHT.
+Shot 1 (0–4s): Early afternoon, the canyon floor in deep blue shade. Low wide at creek level, long lens: the rider on the very dark horse and the rider on the chestnut gallop through the water, spray flying; about thirty yards behind them on the LEFT, a churning wall of pale dust, and the first dark riders of a large posse burst out of it, gaining.
+Shot 2 (4–8s): Same light. Medium shot at eye level of @char_fahim_v1, soaked, on the very dark horse, a blue-and-white checked cloth at his throat, looking toward the RIGHT. He shouts one word, in English with a slight 1890s American frontier accent: "Ride!" He kicks the horse on.
+Shot 3 (8–13s): Mid-afternoon, soft shade. Medium close-up at eye level of @char_fahim_v1, dusty, sitting his horse a little apart from the others, looking down and away to the RIGHT. Silent. He has just been told a hard truth. He shuts his eyes for a moment, then opens them.
+Shot 4 (13–17s): Same light. Low close shot: three horses, very dark, chestnut and paint, drink side by side from the creek, rings spreading on the water.
+Shot 5 (17–21s): Same light. Close-up, hands only: two wet hands in dark brown tweed sleeves wring water out of a green-and-white checked gamchha over the creek.
+Shot 6 (21–25s): Same light. Close-up, hands only: a hand in a black wool sleeve breaks a dark brown cone of sugar in two and holds out half; a hand in a brown tweed sleeve takes it.
+Shot 7 (25–30s): Same light. Close-up, hands only: a hand in a brown duster sleeve holds out a dented tin canteen; for a long beat nobody takes it; then a hand in a black wool sleeve takes it. Hold.
+Style: Roger Deakins natural light, 35mm film grain, realistic horse motion and weight.
+Sound: pounding hooves and a roar of riders behind, one shout, then quiet water, horses drinking, sugar snapping, a canteen lid.
 ```
