@@ -74,3 +74,23 @@
   - Udoy's two lines: about 120.
   - **Total: about 2,300.**
 - **Higgsfield:** 0.
+
+## Rough cut v3 (22 Dec, evening): 3:19
+New footage, all of it from 30-second coverage clips, cut in post:
+
+| Shot | From | Where it goes |
+|---|---|---|
+| E0 The way down | E0 0–8.04 | after "Don't all thank me…" |
+| F0 Ride on | X 4.8–8.9 | between the creek quarrel and Udoy looking up; replaces the empty-canyon breather |
+| G0 The mouth, into the sun | X 15.8–18.9 and 20.6–22.2 | between "That's family" and the valley |
+| C1b The white horse in the posse | Y 4.2–7.3 | after the posse pours in |
+| Udoy looks back / Fahim drives on | Y 7.6–10.9 and 11.3–14.6 | intercut with Rakib at the boulder |
+| D1b Too close | Y 0–3.9 | after the crack |
+| High angle | Y 18.2–21.4 | replaces the old D1 high angle, where the riders were too small |
+| Posse charges | Y 21.8–24.2 | between Udoy's escape and the wall coming down |
+
+**Spares:**
+- **X:** 0–4.6 (side-on ride; Udoy wears a hat in it), 9.1–11.9 (hooves), 12–14.8 (hand on satchel), 23–26 (hooves) and 26.2–30 (empty canyon mouth).
+- **Y:** 14.8–18 (hooves) and 25.8–30 (empty narrows).
+
+**Lesson:** riders without a character Element get hats, so write "NO HAT" for every hatless brother.

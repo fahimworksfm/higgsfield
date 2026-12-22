@@ -46,17 +46,22 @@ SHOTS = [
     ("B3_fahim_looks_back", "B", 11.1, 15.0, {"flip": True}),
     # C
     ("C1_posse_pours_in", "W1", 1.5, 6.0, {}),
+    ("C1b_white_horse", "Y", 4.2, 7.3, {}),  # Clip Y shot 2: the white horse rides with the posse
     ("C2_ride", "C", 5.0, 8.5, {}),
     ("C3_gallop_out", "C", 8.5, 12.0, {}),
     # D
     ("D1_run_to_boulder", "RD1", 0.5, 3.7, {}),
+    ("D1x_udoy_looks_back", "Y", 7.6, 10.9, {}),  # Clip Y shot 3
     ("D1_pole", "RD1", 3.7, 7.0, {}),
+    ("D1x_fahim_drives", "Y", 11.3, 14.6, {}),  # Clip Y shot 4
     ("D1_come_on", "RD1", 7.0, 11.5, {}),
     ("D1_crack", "I", 4.0, 6.8, {}),
-    ("D1_riders_below", "D1old", 12.8, 15.3, {"zoom": 1.25}),
+    ("D1b_too_close", "Y", 0.0, 3.9, {}),  # Clip Y shot 1: the posse right behind them
+    ("D1_riders_below", "Y", 18.2, 21.4, {}),  # Clip Y shot 6: the high angle, riders clearly visible
     ("D2_bismillah", "RD2", 0.0, 4.0, {"subs": [(0.1, 1.3, "In God's name!")]}),
     ("D3_boulder_falls", "D3", 1.5, 4.0, {}),
     ("U1_udoy_escapes", "U1", 0.0, 5.0, {}),
+    ("D3x_posse_charges", "Y", 21.8, 24.2, {}),  # Clip Y shot 7: the posse thunders past
     ("D3_wall_comes_down", "D3", 4.0, 10.0, {}),
     ("I3_hooves_skid", "I", 7.8, 10.5, {}),
     ("D2_riders_rein_in", "RD2", 5.2, 8.7, {}),

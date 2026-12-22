@@ -20,8 +20,8 @@ CUES = [
     ("e2_coldopen", "A1_rim_whistle", 0.0, 0.0, "A4_dust", 0.8, 0.6, -3),
     ("e2_title", "TITLE", 0.0, 0.0, 5.0, 0.0, 1.5, 0),
     ("e2_sayswho", "B0_wrong_way", 0.0, 0.0, "B3_fahim_looks_back", 1.0, 0.5, -4),
-    ("e2_chase", "C1_posse_pours_in", 0.0, 0.0, "C3_gallop_out", 0.3, 0.5, -2),
-    ("e2_pole", "D1_run_to_boulder", 0.0, 0.0, "D2_bismillah", 0.5, 0.25, -2),
+    ("e2_chase", "C1_posse_pours_in", 0.0, 0.0, "D1x_udoy_looks_back", 0.3, 0.5, -2),
+    ("e2_pole", "D1_pole", 0.0, 0.0, "D2_bismillah", 0.5, 0.25, -2),
     # D3_boulder_falls: wind only for the first 0.6 s, then the escape gallop
     ("e2_escape", "D3_boulder_falls", 0.6, 0.0, "U1_udoy_escapes", 0.2, 0.3, -3),
     ("e2_impact", "D3_wall_comes_down", 0.5, 0.0, "D2_thank_me", 0.0, 1.0, 0),
