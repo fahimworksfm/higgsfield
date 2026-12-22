@@ -62,6 +62,7 @@ SHOTS = [
     ("D2_riders_rein_in", "RD2", 5.2, 8.7, {}),
     ("D2_thank_me", "RD2", 9.7, 15.0, {}),
     # E
+    ("E0_the_way_down", "E0", 0.0, 8.04, {}),  # Rakib comes down; the three together ("OO-doy" at the very end)
     ("E1_spectacles", "E", 0.0, 3.9, {}),
     ("E2_you_left_apurbo", "RC", 0.0, 4.2, {}),
     ("E3_left_him_alive", "E", 9.2, 13.3, {}),
