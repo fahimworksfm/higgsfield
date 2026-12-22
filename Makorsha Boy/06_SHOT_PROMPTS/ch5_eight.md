@@ -257,6 +257,76 @@ Coats fly on to hooks. No one speaks. One continuous shot, 5 seconds. Keep chara
 ```
 **Sound:** Laughter, goodnights, doors
 
+## 22-02a · Warm · Overhead, looking straight down · 6 s in the edit · Kling 4.0
+
+**References:** `L16`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Overhead, looking straight down shot. The living room floor covered end to end with a feast on a cream cloth with a blue border: khichuri, fried fish, dumplings, rice and beans, jilapi; more than a dozen pairs of hands of many skin tones reaching in, framed exactly like the cold dinner.  Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. About fourteen pairs of hands, no faces. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Locked-off. Hands pass, tear, serve, share. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Everyone talking at once. Bangles
+
+## 22-02b · Warm · Medium · 6 s in the edit · Kling 4.0
+
+**References:** `C04_fahim_cast`, `C16_safura`, `L16`
+
+**Still**
+```
+Image 1 is the design of Fahim; image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Fahim dances with one arm in a cast, Safura the toddler standing on his feet. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an untucked navy blue button-up shirt, charcoal trousers and thick socks, his LEFT forearm in a plain white plaster cast held in a pale blue sling. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+They sway side to side, very seriously. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Dhol, clapping in time
+
+## 22-02c · Warm · Medium, child's eye height · 6 s in the edit · Happy Wan
+
+**References:** `C01_ozil_home`, `C10_june`, `L16`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the design of June; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, child's eye height shot. Ozil and June under the window with orange jilapi syrup all over their faces, laughing. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. JUNE, a small 5-year-old girl with light skin and curly sandy-brown hair, wearing a lilac winter coat and a small bright yellow knitted hat with a yellow pom-pom. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+June stops, waits for a cough. No cough comes. They laugh harder. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Laughter. No cough
+
+## 22-02d · Warm · Medium close · 5 s in the edit · Kling 4.0
+
+**References:** `C05_suraya`, `L16`
+
+**Still**
+```
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Suraya in the middle of the noise, glasses clear, watching the children, one hand on her heart. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+She breathes out, and for the first time in the film her shoulders drop. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Noise softens to the flute theme
+
+## 22-02e · Warm · Close insert · 5 s in the edit · Happy Wan
+
+**References:** `L16`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. The kitchen doorway, a tall stack of empty plates sliding out of the amber light, then a fresh full tray of sweets sliding after it.  Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. No people; several hands. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+The tray slides into the room; many hands reach for it. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** ONE proud spoon tap. A cheer
+
 ## 22-03 · Warm · Wide, overhead · 7 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L16`
@@ -415,7 +485,7 @@ The curtain settles. The spider lifts one leg. No one speaks. One continuous sho
 ```
 **Sound:** A tiny far-off RAAAR
 
-## 23A-01 · The last swing · Extreme wide · 7 s in the edit · Seedance 2.5
+## 23A-01 · The last swing · Extreme wide · 9 s in the edit · Seedance 2.5
 
 **References:** `C02_ozil_hero`, `L21`, `P05_web`
 
@@ -427,6 +497,7 @@ Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the 
 ```
 He drops out of sight behind a building. One beat. He soars up. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
+**OZIL (off screen):** "Hi. I'm Makorsha Boy. I'm still five. But now? I know a guy." → `S23A-01_ozil.mp3`  
 **Sound:** Silence... then full orchestra and dhol
 
 ## 23A-02 · The last swing · Close, travelling · 5 s in the edit · Seedance 2.5

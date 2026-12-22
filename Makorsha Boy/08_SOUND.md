@@ -1,7 +1,7 @@
 # Sound: voices, music, effects
 
 ## Voices (ElevenLabs, recorded before any video)
-90 lines. **Only 76 shots need lip-sync, about 7½ minutes**, because the hero's mask hides his mouth. That fits the ~742 s Starter allowance in the playbook, with room for about two-thirds of them to be redone once. Check the current limit first.
+95 lines. **Only 76 shots need lip-sync, about 7½ minutes**, because the hero's mask hides his mouth. That fits the ~742 s Starter allowance in the playbook, with room for about two-thirds of them to be redone once. Check the current limit first.
 
 | Character | Voice | Direction |
 |---|---|---|
@@ -22,6 +22,10 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 ### All lines
 | File | Speaker | Line | Shot length | Lip-sync |
 |---|---|---|---|---|
+| `S00-01_ozil.mp3` | Ozil | Hi! I'm Makorsha Boy. | 5 s | no, off screen |
+| `S00-02_ozil.mp3` | Ozil | I'm five. | 5 s | no, off screen |
+| `S00-03_ozil.mp3` | Ozil | I have two boots, one baby sister, and a very big secret. | 7 s | no, off screen |
+| `S00-05_ozil.mp3` | Ozil | That was on purpose. Okay. So. It all started with a slipper. | 8 s | no, off screen |
 | `S02-03_suraya.mp3` | Suraya | Fifty-one degrees. Day nine. | 6 s | yes |
 | `S02-04_ozil.mp3` | Ozil | Nini! Is there more? | 5 s | yes |
 | `S02-05_ozil.mp3` | Ozil | Nini says yes! | 4 s | yes |
@@ -111,6 +115,7 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S22-07_all_2.mp3` | All | Yes. Best one. Go to sleep, Ozilla. | 9 s | no, off screen |
 | `S23-03_ozil.mp3` | Ozil | Eight minutes. | 6 s | yes |
 | `S23-03a_safura.mp3` | Safura | Bye-bye. | 4 s | yes |
+| `S23A-01_ozil.mp3` | Ozil | Hi. I'm Makorsha Boy. I'm still five. But now? I know a guy. | 9 s | no, off screen |
 | `S23A-11_safura.mp3` | Safura | Bhai...ya. | 6 s | yes |
 
 ## Music (Suno; describe the sound, never name an artist)
@@ -118,6 +123,7 @@ One tune, **Aat's theme**: five notes on a bamboo flute. It is incomplete until 
 
 | Cue | Where | Suno prompt |
 |---|---|---|
+| **M0 Cold open** | 00 | `huge heroic superhero brass fanfare with dhol drums, very confident, 128 BPM, stumbles and falls apart at the end with a wobbling tuba, 25 seconds, instrumental` |
 | **M1 Aat's theme** | 01-01, 03-12 | `solo bansuri bamboo flute, simple tender five-note lullaby melody, soft tanpura drone, sparse, winter night, 60 BPM, instrumental` |
 | **M2 Three rules** | 05-04 to 07-07 | `playful tabla and dholak groove, pizzicato strings, cheeky clarinet, handclaps, bouncy, comedic, 112 BPM, instrumental` |
 | **M2b First flight** | 06A | `soaring orchestral with bansuri flute lead, tabla and dhol, wordless children's choir, wind-swept, joyful lift halfway through, 120 BPM, instrumental` |
@@ -128,6 +134,7 @@ One tune, **Aat's theme**: five notes on a bamboo flute. It is incomplete until 
 | **M4 In the dark** | 15-06, 16-01 | `solo cello, long low notes, very sparse, wide silence between phrases, intimate, 50 BPM, instrumental` |
 | **M5 Give me half** | 16-12 to 16-14 | `bamboo flute lullaby melody over cello and tanpura, gentle, forgiving, slowly blooming, 60 BPM, instrumental` |
 | **M6 The catch** | 19-01 to 19-19 | `epic orchestral build with huge dhol drums and tabla, low brass, wordless choir, one held string note stretching to breaking point, then a triumphant release, 130 BPM, instrumental` |
+| **M6a The feast** | 22-02a to 22-02d | `warm acoustic folk celebration, dotara, dhol, handclaps, accordion, family party in a small room, 108 BPM, instrumental` |
 | **M6b The last swing** | 23A | `triumphant full orchestra playing a simple five-note lullaby melody, dhol and tabla, soaring strings, wordless choir, drops to solo flute for eight seconds, then a fast joyful finish, 126 BPM, instrumental` |
 | **M7 Credits** | 24 | `joyful Bengali folk fusion, dotara, dhol, handclaps, children's wordless la-la chorus, warm brass, 118 BPM` |
 

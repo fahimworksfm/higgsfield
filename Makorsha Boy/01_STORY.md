@@ -4,12 +4,24 @@
 
 **Theme:** *Scared things bite.* And: *Give me half.*
 
+## The shape: a normal superhero movie
+| Part | Minutes | What happens | How it feels |
+|---|---|---|---|
+| **Opening** | 0–3½ | He swings in as a hero, falls off an awning, freezes: "It all started with a slipper." Then the cold house and the bite | Fun, then cosy |
+| **Buildup** | 3½–12 | Powers, first flight, June, the mistake, good deeds, the snowman | Joy, guilt, bigger joy |
+| **Trouble** | 12–17½ | Eviction, the rain chase, Suraya in the rain, "No more up," the confession | The lowest point, then the turn |
+| **Big action** | 17½–20 | The runaway van. One small boy. One whole street | The climax |
+| **Resolution** | 20½–22½ | Teddy says sorry. The landlord loses. The boiler is lit | Everything put right |
+| **Happy ending** | 22½–25½ | The feast, everyone asleep together, one last swing, and Safura says *Bhaiya* | Pure joy |
+
+**Bookends:** he introduces himself twice. First: "I have a very big secret." Last: "But now? I know a guy." He starts the film alone and ends it with a neighborhood.
+
 ## In five chapters
 1. **The Bite.** Seven people rent a small three-bedroom house. The heat has been off nine days. The landlord, Mr. Pruitt, says kindly, "Not my problem," and Ozil learns the phrase. Ozil saves a shivering spider from his khala's slipper. It bites him, and he doesn't let go: "He's just scared." By morning he is asleep on the ceiling.
 2. **Not My Problem.** Fahim Mama trains him: nobody knows, home by eight, never in front of Khala. At school his friend June, coughing, says Mr. Pruitt changed their key. That evening Fahim is too busy to look at him. A man in a yellow hat runs past and someone shouts to stop him. Ozil could. "Not my problem." The man takes Fahim's work van, with the rent in it. Fahim runs after it, slips on the ice, and breaks his arm.
 3. **Koi Chhili?!** One black line on the wall, and red ones for every good deed, but the black one won't rub out. His own boot prints on the ceiling help get the family thrown out. He wrestles a giant runaway snowman, hides on the ceiling above Suraya, and is called a menace on the radio. He hunts down the stolen van, hand raised, and finds June asleep inside. The same choice again: this time he lowers his hand out of mercy, and leaves his dinner. Suraya, searching for him in the rain, begs the masked hero to find her boy. He quits.
 4. **Give Me Half.** In an ice storm he tells Fahim everything. Fahim walks away, then comes back with his own half: he left the keys in, and he said "later." June's father brings the van back, the brake slips, and it slides downhill with June inside. Ozil catches it, and it is too heavy. Then the whole street takes hold of one thread. His mask falls; the neighbors turn their backs to protect him.
-5. **Eight.** Pruitt meets the notebook, the inspector and the block, and has to unlock the boiler room. Teddy becomes Fahim's other arm and they fix it together. Ozil brings him tea: "Are you cold too?" The heat comes back. Everyone goes to a proper bed, and then, one by one, they all come back to the living room floor. Even Suraya, who was on her way home. Then one last, joyful swing across Queens, and home by eight.
+5. **Eight.** Pruitt meets the notebook, the inspector and the block, and has to unlock the boiler room. Teddy becomes Fahim's other arm and they fix it together. Ozil brings him tea: "Are you cold too?" The heat comes back and the whole block comes to eat. Then everyone goes to a proper bed, and then, one by one, they all come back to the living room floor. Even Suraya, who was on her way home. Then one last, joyful swing across Queens, and home by eight.
 
 ## The Spider-Man blueprint, kept
 | Blueprint | Here |

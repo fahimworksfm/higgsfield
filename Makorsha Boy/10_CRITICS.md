@@ -41,13 +41,13 @@ Three panels, three AI critics each, read **draft 1** (`build/screenplay_draft1.
 | The catch will break as one shot | Built from 23 small shots |
 | Seven faces will drift | Overheads, hands and backs; never more than two designed characters in a shot |
 | Webs will vary | One design; never seen forming |
-| It'll look like clips, not cinema | Colour rules, lens rules, six rhyming pairs |
+| It'll look like clips, not cinema | Colour rules, lens rules, eight rhyming pairs |
 | Text will garble | All paper blank; text added in the edit |
 | A child near a moving car may be refused | June's face is never in a moving-vehicle shot |
-| **Aim for 14–15 minutes** | **Not fully taken.** The full version is now about 25, by the director's choice. The animatic decides |
+| **Aim for 14–15 minutes** | **Not fully taken.** The full version is now about 26½, by the director's choice. The animatic decides |
 
 ## Changed after the critics
-The director confirmed that **Safura is Ozil's 2½-year-old sister**. The aunt is Suraya Khala again: a cousin to Maa and Fahim, living nearby. Safura gained three short lines and Suraya gained the moment where she puts her keys down and stays. The critics have not seen these, nor the full-length expansion: first flight, the snowman, the ceiling comedy, the rain chase, "No more up", the boiler room, the last swing and the breathers. Fahim also became a handyman, which answers the culture panel's note about stacked cab-and-cart clichés.
+The director confirmed that **Safura is Ozil's 2½-year-old sister**. The aunt is Suraya Khala again: a cousin to Maa and Fahim, living nearby. Safura gained three short lines and Suraya gained the moment where she puts her keys down and stays. The critics have not seen these, nor the full-length expansion: first flight, the snowman, the ceiling comedy, the rain chase, "No more up", the boiler room, the last swing, the breathers, the cold open and the feast. Fahim also became a handyman, which answers the culture panel's note about stacked cab-and-cart clichés.
 
 ## Where I overruled them
 - **Length**, as above.

@@ -3,6 +3,80 @@
 **Still:** Nano Banana, 16:9, attach the references in the order listed. **Motion:** image-to-video, the approved still is the start frame, audio off, prompt enhancement off.
 
 
+## 00-01 · Cold open · Fast point of view · 5 s in the edit · Seedance 2.5
+
+**References:** `L21`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Fast point of view shot. Falling fast between tall buildings toward the glowing avenue, wires and awnings rushing up.  Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Fast dive toward the street; at the last second the view swoops level. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL (off screen):** "Hi! I'm Makorsha Boy." → `S00-01_ozil.mp3`  
+**Sound:** Wind roar out of black, then drums
+
+## 00-02 · Cold open · Wide, travelling · 5 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L21`, `P05_web`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, travelling shot. The tiny masked boy swings on a glowing thread right over the roof of a bus, legs tucked, hood flying. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+He swings through left to right, huge and fast past camera. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL (off screen):** "I'm five." → `S00-02_ozil.mp3`  
+**Sound:** Whoosh. Full hero music
+
+## 00-03 · Cold open · Medium, low heroic · 7 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L10`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, low heroic shot. The masked boy lands on a shop awning in a perfect crouch, one fist down, city glowing behind him. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+He lands, holds the pose, slowly raises his head. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL (off screen):** "I have two boots, one baby sister, and a very big secret." → `S00-03_ozil.mp3`  
+**Sound:** Boom. Cape-movie silence
+
+## 00-04 · Cold open · Medium, side view · 4 s in the edit · Happy Wan
+
+**References:** `C02_ozil_hero`, `L10`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, side view shot. The awning sags in the middle and the masked boy slides down it on his bottom, arms out, still trying to look heroic. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+He slides out of the bottom of the frame. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Squeeeak. Music stumbles
+
+## 00-05 · Cold open · Medium, upside-down composition · 8 s in the edit · Kling 4.0
+
+**References:** `C02_ozil_hero`, `L10`, `P05_web`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, upside-down composition shot. The masked boy hangs upside down by one boot from a glowing thread, arms dangling, spinning very slowly, a steel tray of jilapi beside his head. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+He spins slowly to a stop facing camera. FREEZE FRAME in the edit. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL (off screen):** "That was on purpose. Okay. So. It all started with a slipper." → `S00-05_ozil.mp3`  
+**Sound:** Record of tabla stops. Freeze
+
 ## 01-01 · Hill street · Extreme wide, high angle · 8 s in the edit · Kling 4.0
 
 **References:** `L01`

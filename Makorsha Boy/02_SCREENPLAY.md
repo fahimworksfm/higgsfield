@@ -13,6 +13,31 @@ Animated short film. December, Jamaica, Queens.
 
 ---
 
+## THE OPENING
+
+**0. EXT. QUEENS – NIGHT. COLD OPEN**
+Out of black: wind. We are **falling** toward Hillside Avenue. At the last second, we swoop.
+
+> **OZIL** *(voiceover)*: Hi! I'm Makorsha Boy.
+
+A tiny masked hero swings over the roof of a bus.
+
+> **OZIL** *(voiceover)*: I'm five.
+
+He lands on an awning. Perfect pose. One fist down.
+
+> **OZIL** *(voiceover)*: I have two boots, one baby sister, and a very big secret.
+
+The awning sags. He slides off it on his bottom, and ends up hanging upside down by one boot in front of a tray of jilapi.
+
+> **OZIL** *(voiceover)*: That was on purpose.
+
+**FREEZE.**
+
+> **OZIL** *(voiceover)*: Okay. So. It all started with a slipper.
+
+---
+
 ## CHAPTER ONE: THE BITE
 
 **1. EXT. HILL STREET – NIGHT**
@@ -425,7 +450,11 @@ The inspector holds the metal door open. Teddy kneels at the old boiler, **weari
 *Whoomp.* A gold flame.
 
 **22. INT. LIVING ROOM – NIGHT**
-A radiator hisses. Cheers. Coats come off. Everyone says goodnight and goes to a real bed. Ozil lies alone in the big warm room.
+A radiator hisses. Cheers. Coats fly on to hooks.
+
+**The feast.** The whole block is on the living room floor. The same overhead frame as the first cold dinner, but now with fourteen pairs of hands and everybody's food. Fahim dances, one arm in a cast, Safura standing on his feet. June stops laughing to cough, and no cough comes. Suraya watches them all, and her shoulders finally come down. An empty stack of plates slides out of the kitchen; a full tray of sweets slides out after it. *One proud tap.*
+
+Later, the neighbors go home. The family says goodnight and goes to a real bed. Ozil lies alone in the big warm room.
 
 A door. Fahim, with his pillow. A door. Safura, dragging a blanket three times her size. At the front door Suraya has her coat on, keys in hand, going home. She looks back. She puts the keys down. Then all of them, down on the floor, because they want to be. Same frame as before, now amber, with one more person in it.
 
@@ -449,7 +478,11 @@ Among the sleepers, one small person is wide awake.
 The window is open. The curtain moves. On the sill, Aat lifts one leg.
 
 **23A. EXT. QUEENS – NIGHT. THE LAST SWING**
-A tiny red dot leaps off a roof, drops out of sight, and soars. Everything he has learned, in one run: under the tracks with a train overhead, a child at the lit window pressing both hands to the glass, neck and neck with the pigeon, over Fahim and Teddy loading the van. Fahim taps his wrist: *eight o'clock.*
+A tiny red dot leaps off a roof, drops out of sight, and soars.
+
+> **OZIL** *(voiceover)*: Hi. I'm Makorsha Boy. I'm still five. But now? I know a guy.
+
+Everything he has learned, in one run: under the tracks with a train overhead, a child at the lit window pressing both hands to the glass, neck and neck with the pigeon, over Fahim and Teddy loading the van. Fahim taps his wrist: *eight o'clock.*
 
 At the very top he lets go, and floats in front of the moon.
 

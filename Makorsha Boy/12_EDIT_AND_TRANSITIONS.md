@@ -5,6 +5,7 @@
 ## Transitions
 | From → to | How | It says |
 |---|---|---|
+| 00-05 → 01-01 | **Freeze frame**, rewind sound, cut to the quiet moon | "Let me explain" |
 | B1-02 → 02-01 | The train crosses and **wipes** to the dinner cloth | The city, then this one room |
 | 04-03 → 05-01 | Lamp clicks off; one glowing thread is the first light | Something changed overnight |
 | 05-05 → 05A-01 | Keys in the door, title card, water running | Ordinary life carries on |
@@ -40,7 +41,7 @@ Make 6 extra faceless shots, 4 seconds each, tier B, for covering cuts: steam fr
 
 ## Running gags: three times each, then stop
 - **"Up!":** 5, 5A, 11B, 12, 15A. Funny, funny, funniest (she gets lifted right to him), then it costs them the house, then it breaks your heart. The payoff is her first real *Bhaiya* at the very end.
-- **"I know a guy":** 6A, 21.
+- **"I know a guy":** Fahim in 6A and 21, then **Ozil** in 23A. It becomes his line.
 - **The pigeon:** 6A, 15A, 23A. Rude, worried, racing.
 - **Nana the landing judge:** 11A.
 - **Home by eight:** 6, 23, 23A.

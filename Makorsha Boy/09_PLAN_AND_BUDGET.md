@@ -1,15 +1,15 @@
 # Plan and budget
 
-## Length: about 25 minutes
-24:35 of picture plus titles and credits. 272 shots, average 5.4 seconds.
+## Length: about 26½ minutes
+25:34 of picture plus titles and credits. 282 shots, average 5.4 seconds.
 
 This is TV-special length: long enough for four flying sequences, two big set pieces and quiet scenes, and still under the Academy's 40-minute short-film limit. Beyond about 30 minutes it would need subplots, not more action.
 
 **There are two films in this folder:**
 | Version | What | Length |
 |---|---|---|
-| **Full** | Everything | ~25 min |
-| **Short** | Drop 05A, 09A, 11B, 12A, 15A and B1–B5; keep first flight, snowman, last swing | ~22 min |
+| **Full** | Everything | ~26½ min |
+| **Short** | Drop 05A, 09A, 11B, 12A, 15A and B1–B5; keep first flight, snowman, last swing | ~23 min |
 
 Every dropped scene lifts out cleanly except 12A: without it, open scene 13 with him already walking.
 
@@ -18,26 +18,26 @@ No two heavy scenes touch.
 
 | Minutes | Feeling |
 |---|---|
-| 0–3 | Cosy, cold, funny, magical |
-| 3–5½ | **Comedy, then first flight** |
-| 5½–8½ | Sweet, then the mistake. Sad |
-| 8½–11 | **Good deeds, snowman, ceiling comedy** |
-| 11–13½ | Trouble, **angry chase**, mercy |
-| 13½–15½ | Suraya. The hug. "No more up." The lowest point |
-| 15½–17 | Two people on a step. Nothing moves |
-| 17–20½ | **The catch**, then forgiveness |
-| 20½–24½ | Warm, funny, together, **last swing** |
+| 0–3½ | **Bang:** cold open. Then cosy, cold, magical |
+| 3½–6 | **Comedy, then first flight** |
+| 6–9 | Sweet, then the mistake. Sad |
+| 9–12 | **Good deeds, snowman, ceiling comedy** |
+| 12–14 | Trouble, **angry chase**, mercy |
+| 14–16 | Suraya. The hug. "No more up." The lowest point |
+| 16–17½ | Two people on a step. Nothing moves |
+| 17½–21 | **The catch**, then forgiveness |
+| 21–25½ | The landlord loses, **the feast**, everyone together, **last swing** |
 
 ## The production line
 | # | Stage | Make | Gate |
 |---|---|---|---|
-| 1 | **Sketches** | 51 pages (`07_STORYBOARDS.md`) | Story reads with no words |
-| 2 | **Voices** | 90 lines (`08_SOUND.md`) | Scene 16 works with eyes closed |
+| 1 | **Sketches** | 53 pages (`07_STORYBOARDS.md`) | Story reads with no words |
+| 2 | **Voices** | 95 lines (`08_SOUND.md`) | Scene 16 works with eyes closed |
 | 3 | **Animatic** | Sketches + voices + rough music | Watch with a child. Lock the length |
 | 4 | **Kit** | 19 character, 27 location, 12 prop images | Ozil looks like Ozil in every one |
 | 5 | **Model test** | One shot, three models (`11_HIGGSFIELD_MODELS.md`) | Pick by eye |
 | 6 | **Pilot** | 13 shots: 06A-02, 04, 07, 08, 10 (flying) and 16-05 to 16-12 (the confession) | It moves you, and he flies |
-| 7 | **Stills** | 272 start frames | The rhyme pairs match |
+| 7 | **Stills** | 282 start frames | The rhyme pairs match |
 | 8 | **Draft video** | Everything cheap | Only shots that survive the cut get finals |
 | 9 | **Final video** | By tier, below | |
 | 10 | **Lip-sync** | 76 shots | |
@@ -48,11 +48,11 @@ Prices per 5 seconds at 720p, recorded Dec 17–18, 2026. **Check the Generate b
 
 | Tier | Model | Shots | Credits, one pass |
 |---|---|---|---|
-| S: flying and web action | Seedance 2.5 (35) | 24 | 1,225 |
-| A: hero emotion | Kling 4.0 (18.75) | 60 | 1,894 |
-| B: everything else | Happy Wan (10) | 188 | 2,460 |
-| **Total** | | **272** | **5,579** |
-| **With 40% retakes** | | | **about 7,800** |
+| S: flying and web action | Seedance 2.5 (35) | 27 | 1,365 |
+| A: hero emotion | Kling 4.0 (18.75) | 64 | 2,025 |
+| B: everything else | Happy Wan (10) | 191 | 2,500 |
+| **Total** | | **282** | **5,890** |
+| **With 40% retakes** | | | **about 8,200** |
 | Pilot | | 13 | 449, about 630 with retakes |
 
 - Last recorded balance: **714 credits** (Dec 18). Enough for the pilot, not the film.

@@ -3,7 +3,7 @@
 **In one line:** a hand-painted storybook lit like a real film.
 
 ## Format
-16:9, 24 fps, stylised 3D animation with visible brush strokes. This replaces the usual photoreal 9:16: it is a cinema film, it's about a child, and an invented design holds together across 272 shots better than a realistic child would.
+16:9, 24 fps, stylised 3D animation with visible brush strokes. This replaces the usual photoreal 9:16: it is a cinema film, it's about a child, and an invented design holds together across 282 shots better than a realistic child would.
 
 ## Colour is the plot
 | Colour | Belongs to | Rule |
@@ -29,6 +29,8 @@
 | First | Again | What changed |
 |---|---|---|
 | 04-01 sleepers, blue | 22-06 sleepers, amber | From need to choice, and one more person: Suraya stayed |
+| 02-01 cold dinner, seven pairs of hands | 22-02a the feast, fourteen | A family, then a neighborhood |
+| 00-01 "a very big secret" | 23A-01 "I know a guy" | Alone, then not |
 | 08-10 / 08-12 the hand | 13-03 / 13-06 the hand | From spite to mercy |
 | 07-00 hood, zip, pat, pat | 14-05 in the rain, 19-22 round the bundle | Her hands know. Her eyes don't |
 | 10-01 the black line | 23-01 the drawn spider | Not erased, turned into something |

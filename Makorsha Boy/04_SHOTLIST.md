@@ -1,12 +1,22 @@
 # Shot list
 
-272 shots, 24:35 of picture, average 5.4 s. Titles and credits add about 1 minute. Model tier: **S** = action, Seedance 2.5. **A** = hero, Kling 4.0. **B** = Happy Wan. **LS** = needs lip-sync. *Generated from `build/`; edit there, then run `generate.py`.*
+282 shots, 25:34 of picture, average 5.4 s. Titles and credits add about 1 minute. Model tier: **S** = action, Seedance 2.5. **A** = hero, Kling 4.0. **B** = Happy Wan. **LS** = needs lip-sync. *Generated from `build/`; edit there, then run `generate.py`.*
 
 
 ## CHAPTER ONE: THE BITE
 
 
-### Scene 01: Hill street (0:19, starts 0:00)
+### Scene 00: Cold open (0:29, starts 0:00)
+
+| # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
+|---|---|---|---|---|---|---|---|
+| 00-01 | Fast point of view | – | Falling fast between tall buildings toward the glowing avenue, wires and awnings rushing up | **OZIL (off):** Hi! I'm Makorsha Boy. | Wind roar out of black, then drums | 5 | S |
+| 00-02 | Wide, travelling | Ozil (masked) | The tiny masked boy swings on a glowing thread right over the roof of a bus, legs tucked, hood flying | **OZIL (off):** I'm five. | Whoosh. Full hero music | 5 | S |
+| 00-03 | Medium, low heroic | Ozil (masked) | The masked boy lands on a shop awning in a perfect crouch, one fist down, city glowing behind him | **OZIL (off):** I have two boots, one baby sister, and a very big secret. | Boom. Cape-movie silence | 7 | S |
+| 00-04 | Medium, side view | Ozil (masked) | The awning sags in the middle and the masked boy slides down it on his bottom, arms out, still trying to look heroic |  | Squeeeak. Music stumbles | 4 | B |
+| 00-05 | Medium, upside-down composition | Ozil (masked) | The masked boy hangs upside down by one boot from a glowing thread, arms dangling, spinning very slowly, a steel tray of jilapi beside his head | **OZIL (off):** That was on purpose. Okay. So. It all started with a slipper. | Record of tabla stops. Freeze | 8 | A |
+
+### Scene 01: Hill street (0:19, starts 0:29)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -14,14 +24,14 @@
 | 01-02 | Medium, child's eye height | – | Cardboard boxes, a rolled rug and a small lilac child's lamp left on the curb in front of a dark house |  | Wind, cardboard tapping | 6 | B |
 | 01-03 | Wide | – | The narrow house with the green door, its lit windows frosted white on the inside, blurred warm shapes behind the glass |  | Muffled family voices, a spoon on a pot | 5 | B |
 
-### Scene B1: Breather: Hillside at night (0:08, starts 0:19)
+### Scene B1: Breather: Hillside at night (0:08, starts 0:48)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
 | B1-01 | Close insert | – | Orange spirals of jilapi sizzling in a wide black pan behind a steamy shop window |  | Sizzle | 4 | B |
 | B1-02 | Wide | – | A silver elevated train slides across the night, a string of warm windows |  | Train roar. TRANSITION: the train wipes to dinner | 4 | B |
 
-### Scene 02: Dinner (1:02, starts 0:27)
+### Scene 02: Dinner (1:02, starts 0:56)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -37,7 +47,7 @@
 | 02-09 | Close, child's eye height | Ozil | Ozil watches the open door, lips just parted, trying out words | **OZIL:** Not my problem. | Wind through the open door | 5 | B LS |
 | 02-10 | Medium | Fahim, Nana | On the left Fahim pushes the green door closed with one hand; on the right Nana sits in the armchair with a glass of tea, watching something low and out of frame |  | Door shuts. Silence, then the spoon starts again | 6 | B |
 
-### Scene 03: The spider (1:02, starts 1:29)
+### Scene 03: The spider (1:02, starts 1:58)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -54,7 +64,7 @@
 | 03-11 | Close insert | Aat | The matchbox bed on the stool under the warm lamp, the tiny silver spider curled on the checked cloth |  | Lamp hum | 5 | B |
 | 03-12 | Close, child's eye height | Ozil | Ozil's chin rests on the stool beside the lamp, face gold in the light, looking at the matchbox | **OZIL:** We're seven. You can be eight. Your name is Aat. | Music: flute theme, first time complete | 7 | B LS |
 
-### Scene 04: Best night ever (0:20, starts 2:31)
+### Scene 04: Best night ever (0:20, starts 3:00)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -62,7 +72,7 @@
 | 04-02 | Close, overhead | Ozil | Ozil on his back between two blanket shapes, eyes shining, smiling at the ceiling | **OZIL:** This is the best night ever. |  | 6 | B LS |
 | 04-03 | Close, overhead | Fahim, Nana | On the left Fahim and on the right Nana, lying down, looking at each other over a gap, not smiling |  | Nobody answers. The lamp clicks off | 7 | B |
 
-### Scene 05: Upside down (0:28, starts 2:51)
+### Scene 05: Upside down (0:28, starts 3:20)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -75,7 +85,7 @@
 ## CHAPTER TWO: NOT MY PROBLEM
 
 
-### Scene 05A: One bathroom (0:28, starts 3:19)
+### Scene 05A: One bathroom (0:28, starts 3:48)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -86,7 +96,7 @@
 | 05A-05 | Close | Suraya | Suraya nods, not looking down, checking her watch | **SURAYA:** Yes, baby. Everybody's up. |  | 4 | B LS |
 | 05A-06 | Medium | Ozil | The white door opens and Ozil strolls out with perfect hair, except one white toothpaste footprint on the ceiling behind him |  | Everyone rushes for the door at once | 4 | B |
 
-### Scene 06: Three tests (0:39, starts 3:47)
+### Scene 06: Three tests (0:39, starts 4:16)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -98,7 +108,7 @@
 | 06-06 | Close, reflection | Ozil (masked) | The puddle reflects the masked boy looking down at himself against bright sky |  | Music holds its breath | 5 | B |
 | 06-07 | Wide, low heroic angle | Ozil (masked) | Ozil stands on the roof edge wall's safe inner side, arms up like tiny claws, belt round his waist, the city huge behind him | **OZIL:** RAAAR! | A very small roar. City birds take off | 5 | A |
 
-### Scene 06A: First flight (1:01, starts 4:26)
+### Scene 06A: First flight (1:01, starts 4:55)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -114,7 +124,7 @@
 | 06A-10 | Medium | Fahim, Ozil (masked) | Ozil lands flat on Fahim's chest and they fall backward together into the mattresses, laughing | **OZIL (off):** AGAIN! | Whump. Feathers | 6 | A |
 | 06A-11 | Close, overhead | Fahim, Ozil (masked) | Fahim on the left and masked Ozil on the right on their backs in the mattresses, feathers settling, sky going purple | **FAHIM:** Small ones, hands. Big ones, sneeze. Got it. | Far train | 7 | B LS |
 
-### Scene 07: Lunch with June (0:47, starts 5:27)
+### Scene 07: Lunch with June (0:47, starts 5:56)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -128,14 +138,14 @@
 | 07-07 | Wide, very low | Fahim | Fahim bends almost double to fit through the tiny classroom door, filling it entirely |  | Door creak. Tabla button | 5 | A |
 | 07-08 | Medium | Teddy | Teddy waits just outside the tiny doorway, tired, holding out one hand toward someone small out of frame |  | June's cough | 5 | B |
 
-### Scene B2: Breather: dusk (0:08, starts 6:14)
+### Scene B2: Breather: dusk (0:08, starts 6:43)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
 | B2-01 | Close insert | – | A tailor's sewing machine running red cloth under its needle in a shop window |  | Machine rhythm joins the tabla | 4 | B |
 | B2-02 | Wide | – | The first streetlights blink on along the block in blue dusk |  | Buzz, buzz, buzz | 4 | B |
 
-### Scene 08: The choice (1:07, starts 6:22)
+### Scene 08: The choice (1:07, starts 6:51)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -153,7 +163,7 @@
 | 08-12 | Close insert | Ozil | The same small hand lowering, fingers closing, the light going out |  | The tone stops | 4 | B |
 | 08-13 | Close, 85mm | Ozil | Ozil's face, jaw stuck out, eyes hurt, porch lamp on one cheek | **OZIL:** Not my problem. | Off screen, in order: car door. Tires. FAHIM: 'Hey! HEY!' Running feet. A slip. Nothing | 10 | A LS |
 
-### Scene 09: The cast (0:42, starts 7:29)
+### Scene 09: The cast (0:42, starts 7:58)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -168,7 +178,7 @@
 ## CHAPTER THREE: KOI CHHILI?!
 
 
-### Scene 09A: The toolbox (0:25, starts 8:11)
+### Scene 09A: The toolbox (0:25, starts 8:40)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -177,14 +187,14 @@
 | 09A-03 | Close insert | – | The leather tool belt hanging alone on a coat hook, slowly swinging to a stop |  | Leather creak | 5 | B |
 | 09A-04 | Close | Ozil | Ozil holds the toy train against his chest in the dark hallway, watching |  | A wheel on the toy train clicks round | 6 | B |
 
-### Scene 10: The black line (0:12, starts 8:36)
+### Scene 10: The black line (0:12, starts 9:05)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
 | 10-01 | Close insert, low | Ozil | Under a bed, a small hand presses a stick of charcoal to a pale cream wall beside one thick black line |  | Charcoal scrape | 6 | B |
 | 10-02 | Close, low | Ozil | Ozil lies on his tummy under the bed, chin on fists, a red crayon waiting in his fingers, looking at the wall |  | Little Safura breathing asleep in the cot above. Music: sitar, low | 6 | B |
 
-### Scene 11: Making up for it (0:33, starts 8:48)
+### Scene 11: Making up for it (0:33, starts 9:17)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -196,7 +206,7 @@
 | 11-06 | Close insert | – | The pale wall: one black line surrounded by many short red crayon strokes |  | Crayon ticks in rhythm | 4 | B |
 | 11-07 | Close | Ozil | Ozil rubs the black line hard with his sleeve, face close to the wall |  | Music drops out | 6 | B |
 
-### Scene 11A: The snowman (1:16, starts 9:21)
+### Scene 11A: The snowman (1:16, starts 9:50)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -216,7 +226,7 @@
 | 11A-14 | Medium close | Nana | Nana at his window, tea in hand, having seen all of it | **NANA:** Very bad landing. |  | 5 | B LS |
 | 11A-15 | Medium | Suraya | Suraya folds tiny laundry beside an old radio, disapproving | **RADIO (off):** A masked child destroyed a snowman!<br>**SURAYA:** That boy needs a bedtime. | Radio crackle | 7 | B LS |
 
-### Scene 11B: Right above you (0:42, starts 10:37)
+### Scene 11B: Right above you (0:42, starts 11:06)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -230,7 +240,7 @@
 | 11B-06 | Close insert | – | The empty amber kitchen doorway, a plate of cut mango sliding out along the floor |  | TWO spoon taps, sharp | 4 | B |
 | 11B-07 | Medium | Suraya, Ozil | Suraya turns back; on the sofa sits Ozil, hood down, mask gone, eating mango, legs crossed | **OZIL:** Hi, Khala. | Tabla button | 6 | B LS |
 
-### Scene 12: Boot prints (0:40, starts 11:19)
+### Scene 12: Boot prints (0:40, starts 11:48)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -241,7 +251,7 @@
 | 12-04 | Medium | Fahim, Ozil | On the left Fahim looks from the ceiling down to Ozil on the right, who stares at his own socks |  | Bangles, once, then still | 7 | B |
 | 12-05 | Medium, upside-down composition | Ozil | At night, Ozil on hands and knees on the white plaster ceiling scrubbing a grey boot print with a pale blue sponge, eyes glistening. Staged upright; flip the frame in the edit |  | Sponge. Through the wall: coins, low adult voices counting | 10 | A |
 
-### Scene 12A: The van in the rain (0:41, starts 11:59)
+### Scene 12A: The van in the rain (0:41, starts 12:28)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -254,7 +264,7 @@
 | 12A-07 | Wide | Ozil (masked) | He misses the last swing and slides across the wet ground on his belly to the mouth of the dark viaduct |  | Splash. Music gone. Rain | 6 | A |
 | 12A-08 | Close | Ozil (masked) | The masked face lifts out of a puddle, breathing hard; a small bent boy getting up on his own |  | His breath | 6 | A |
 
-### Scene 13: The same choice (0:46, starts 12:40)
+### Scene 13: The same choice (0:46, starts 13:09)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -267,14 +277,14 @@
 | 13-07 | Medium | Ozil (masked) | Ozil on tiptoe sets the steaming steel tiffin on the yellow hood and pats its lid |  | Steel on steel, soft | 6 | B |
 | 13-08 | Wide | Teddy | Teddy stands in the rain at the edge of the viaduct with an armful of blankets, staring at a steaming tiffin on the hood of the yellow van, nobody else there |  | Rain. Suraya's voice, very far: 'Ozil!' | 5 | B |
 
-### Scene B3: Breather: one gap in the shoes (0:10, starts 13:26)
+### Scene B3: Breather: one gap in the shoes (0:10, starts 13:55)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
 | B3-01 | Close insert | – | Rain filling a tiny paper boat until it tips in the gutter |  | Rain, one flute note | 5 | B |
 | B3-02 | Close insert | – | A row of family shoes by the green door with one small gap in the line |  | Clock | 5 | B |
 
-### Scene 14: Suraya in the rain (0:38, starts 13:36)
+### Scene 14: Suraya in the rain (0:38, starts 14:05)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -285,7 +295,7 @@
 | 14-05 | Close | Ozil (masked), Suraya | A woman's hands tuck the edges of the red hood snugly round the masked face |  | Rain softens. Two soft pats | 6 | A |
 | 14-06 | Wide | Ozil (masked) | The tiny masked boy alone in the middle of the shining pavement, watching someone go |  | Slippers running away in water | 5 | B |
 
-### Scene 15: Koi chhili?! (0:40, starts 14:14)
+### Scene 15: Koi chhili?! (0:40, starts 14:43)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -297,7 +307,7 @@
 | 15-06 | Close, 85mm | Suraya | Suraya's face pressed to a red hood, eyes closed | **SURAYA:** I am. When you're in it. | One low cello note | 7 | A LS |
 | 15-07 | Close insert | – | The checked cloth mask lying in a small metal bin on crumpled paper, amber light from one side |  | Socks walking away | 5 | B |
 
-### Scene 15A: No more up (0:41, starts 14:54)
+### Scene 15A: No more up (0:41, starts 15:23)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -312,7 +322,7 @@
 ## CHAPTER FOUR: GIVE ME HALF
 
 
-### Scene 16: Give me half (1:31, starts 15:35)
+### Scene 16: Give me half (1:31, starts 16:04)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -331,13 +341,13 @@
 | 16-13 | Medium | Ozil, Fahim | Ozil leans into Fahim's good right side, the camel parka wrapped round him | **OZIL:** It's June's dad. They live in your van. |  | 8 | B LS |
 | 16-14 | Close | Fahim | Fahim's eyes close over the top of a messy black tuft of hair |  | A long breath out | 5 | B |
 
-### Scene B4: Breather: ice (0:06, starts 17:06)
+### Scene B4: Breather: ice (0:06, starts 17:35)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
 | B4-01 | Extreme close | – | One bare twig sealed in clear ice, a warm porch lamp glowing upside down inside the drop at its tip |  | Ice ticking. Two people breathing | 6 | B |
 
-### Scene 17: Top of the hill (0:25, starts 17:12)
+### Scene 17: Top of the hill (0:25, starts 17:41)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -347,7 +357,7 @@
 | 17-04 | Close insert | – | A worn black handbrake lever between the seats |  | A small tired CLICK | 3 | B |
 | 17-05 | Extreme wide, high | – | The whole icy street from above, streetlights going dark one after another toward the avenue |  | Clunk. Clunk. Clunk. The city hum dies | 6 | A |
 
-### Scene 18: The mask on the door (0:20, starts 17:37)
+### Scene 18: The mask on the door (0:20, starts 18:06)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -357,7 +367,7 @@
 | 18-04 | Close insert | – | The checked cloth mask hanging on the round brass doorknob, clean, dry, neatly folded over |  | ONE spoon tap | 5 | A |
 | 18-05 | Close, low | Fahim | Fahim looks down toward the lower left of the frame and gives one nod | **FAHIM:** Go. | Music stops dead | 3 | B LS |
 
-### Scene 19: The catch (2:07, starts 17:57)
+### Scene 19: The catch (2:07, starts 18:26)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -389,7 +399,7 @@
 | 19-22 | Medium | Suraya | Suraya on her knees hugs a small bundle completely wrapped in a camel-brown parka, then leans back, scolding it | **SURAYA:** Does your mother know you're out this late?! |  | 8 | B LS |
 | 19-23 | Close | – | The parka bundle: a dark gap in the collar with two shining eyes deep inside | **OZIL (off):** ...Yes, ma'am. | Deepest voice he has | 5 | B |
 
-### Scene 20: Room for two more (0:35, starts 20:04)
+### Scene 20: Room for two more (0:35, starts 20:33)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -403,14 +413,14 @@
 ## CHAPTER FIVE: EIGHT
 
 
-### Scene B5: Breather: the morning after (0:12, starts 20:39)
+### Scene B5: Breather: the morning after (0:12, starts 21:08)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
 | B5-01 | Extreme wide | – | Dawn over the frozen rooftops, chimneys smoking, not one light on |  | Nothing. Then one bird | 7 | A |
 | B5-02 | Close insert | – | Four pairs of boots drying in a row on the porch: huge, medium, small and very small |  | Drip. Drip | 5 | B |
 
-### Scene 21: I know a guy (0:59, starts 20:51)
+### Scene 21: I know a guy (0:59, starts 21:20)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -426,7 +436,7 @@
 | 21-09 | Medium, child's eye height | Ozil, Mr. Pruitt | Ozil on the left holds up a glass of tea in both hands; on the right Mr. Pruitt's beige coat from the waist down | **OZIL:** Are you cold too? |  | 5 | A LS |
 | 21-10 | Close, 85mm | Mr. Pruitt | Mr. Pruitt without a smile, looking down toward the left of the frame, suddenly old |  | Flute, three notes | 7 | A |
 
-### Scene 21A: The boiler room (0:16, starts 21:50)
+### Scene 21A: The boiler room (0:16, starts 22:19)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -434,12 +444,17 @@
 | 21A-02 | Medium | Fahim, Teddy | Fahim on the left holds a torch in his good hand; Teddy on the right kneels at the boiler wearing Fahim's leather tool belt | **FAHIM:** Quarter turn. Now wait. She likes to be asked nicely. |  | 7 | A LS |
 | 21A-03 | Close insert | – | A small blue flame catches behind the boiler's glass and turns gold |  | Click. Whoomp. A breath | 4 | A |
 
-### Scene 22: Warm (0:46, starts 22:06)
+### Scene 22: Warm (1:14, starts 22:35)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
 | 22-01 | Close insert | – | The cast-iron radiator, a drop of water dancing on it |  | Clank. HISS. A cheer | 4 | B |
 | 22-02 | Medium | – | Winter coats landing one after another on the wall hooks |  | Laughter, goodnights, doors | 4 | B |
+| 22-02a | Overhead, looking straight down | – | The living room floor covered end to end with a feast on a cream cloth with a blue border: khichuri, fried fish, dumplings, rice and beans, jilapi; more than a dozen pairs of hands of many skin tones reaching in, framed exactly like the cold dinner |  | Everyone talking at once. Bangles | 6 | A |
+| 22-02b | Medium | Fahim, Safura | Fahim dances with one arm in a cast, Safura the toddler standing on his feet |  | Dhol, clapping in time | 6 | A |
+| 22-02c | Medium, child's eye height | Ozil, June | Ozil and June under the window with orange jilapi syrup all over their faces, laughing |  | Laughter. No cough | 6 | B |
+| 22-02d | Medium close | Suraya | Suraya in the middle of the noise, glasses clear, watching the children, one hand on her heart |  | Noise softens to the flute theme | 5 | A |
+| 22-02e | Close insert | – | The kitchen doorway, a tall stack of empty plates sliding out of the amber light, then a fresh full tray of sweets sliding after it |  | ONE proud spoon tap. A cheer | 5 | B |
 | 22-03 | Wide, overhead | Ozil | Ozil alone under one small blanket in the middle of the big empty amber floor |  | Radiator ticking. Too quiet | 7 | B |
 | 22-04 | Medium, low | Fahim | Fahim in the bedroom doorway, a pillow under his good arm, pretending it is an accident |  | A door creak | 5 | B |
 | 22-05 | Medium, low | Safura | Safura the toddler in the doorway dragging a blanket three times her size |  | Tiny feet, dragging cloth | 4 | B |
@@ -447,7 +462,7 @@
 | 22-06 | Overhead, looking straight down | – | Seven sleepers together on the floor under light blankets, a small red-hooded boy in the middle with a tiny toddler tucked against him, one empty pillow at the edge, framed exactly like the cold night but glowing amber |  | Breathing, bangles in the kitchen | 7 | A |
 | 22-07 | Close, overhead | Ozil | Ozil on his back, eyes shining, smiling at the ceiling | **OZIL:** This is the best night ever.<br>**ALL (off):** Yes. Best one. Go to sleep, Ozilla. | Then ONE spoon tap | 9 | A LS |
 
-### Scene 23: Eight minutes (0:28, starts 22:52)
+### Scene 23: Eight minutes (0:28, starts 23:49)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
@@ -457,11 +472,11 @@
 | 23-03a | Close, child's eye height | Safura | Safura the toddler wide awake among sleeping blanket shapes, waving one tiny hand | **SAFURA:** Bye-bye. | Suraya stirs, and settles | 4 | B LS |
 | 23-04 | Wide | Aat | The open window, curtain breathing in moonlight, the tiny glowing silver spider on the sill lifting one leg |  | A tiny far-off RAAAR | 7 | A |
 
-### Scene 23A: The last swing (0:59, starts 23:20)
+### Scene 23A: The last swing (1:01, starts 24:17)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
-| 23A-01 | Extreme wide | Ozil (masked) | The whole glittering icy city under a giant moon; one tiny red dot leaps off a roof |  | Silence... then full orchestra and dhol | 7 | S |
+| 23A-01 | Extreme wide | Ozil (masked) | The whole glittering icy city under a giant moon; one tiny red dot leaps off a roof | **OZIL (off):** Hi. I'm Makorsha Boy. I'm still five. But now? I know a guy. | Silence... then full orchestra and dhol | 9 | S |
 | 23A-02 | Close, travelling | Ozil (masked) | The mask with its red-stitched scar rushing toward camera, eyes shining |  | Wind, laughter | 5 | S |
 | 23A-03 | Wide, travelling | Ozil (masked) | He swings beneath the elevated tracks as a lit train thunders overhead, sparks and snow falling |  | Train in rhythm with the drums | 6 | S |
 | 23A-04 | Medium | – | Inside the lit train window a small child in a woolly hat presses both hands to the glass, amazed |  | Muffled train | 4 | B |
@@ -476,7 +491,7 @@
 ## CREDITS
 
 
-### Scene 24: Credits scenes (0:16, starts 24:19)
+### Scene 24: Credits scenes (0:16, starts 25:18)
 
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
