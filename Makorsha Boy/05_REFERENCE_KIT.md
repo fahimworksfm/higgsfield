@@ -18,6 +18,8 @@ Make these **before any shot still**. 16:9 for everything except character sheet
 ```
 Image 1 shows a real boy's face. Design an original animated film character inspired by him: a hand-painted 3D cartoon head, front view and three-quarter view side by side, clearly stylised and not photorealistic, but recognisable from his own hair, eyebrows, eye shape, nose, smile and skin tone. Large expressive eyes, soft rounded shapes, visible brush strokes, friendly calm expression. Head and neck only, plain light grey background, soft even light. No text, no letters, no logos.
 ```
+**If the likeness is generic,** correct proportions, not details: head shape first, then eyes, then hair. Ask for a rendered 3D model, because *painted* alone drifts to a flat 2D illustration.
+
 **Check:** would his mother say *that's him* straight away? If not, change one thing at a time: *rounder cheeks*, *thicker eyebrows*.
 
 ### `C01_ozil_home`: Ozil
