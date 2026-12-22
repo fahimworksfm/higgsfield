@@ -1,7 +1,7 @@
 # Sound: voices, music, effects
 
 ## Voices (ElevenLabs, recorded before any video)
-89 lines. **Only 75 shots need lip-sync, about 7½ minutes**, because the hero's mask hides his mouth. That fits the ~742 s Starter allowance in the playbook, with room for about two-thirds of them to be redone once. Check the current limit first.
+90 lines. **Only 76 shots need lip-sync, about 7½ minutes**, because the hero's mask hides his mouth. That fits the ~742 s Starter allowance in the playbook, with room for about two-thirds of them to be redone once. Check the current limit first.
 
 | Character | Voice | Direction |
 |---|---|---|
@@ -48,6 +48,7 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S06A-03_ozil.mp3` | Ozil | Mama! It comes out of my HANDS! | 5 s | no, masked |
 | `S06A-10_ozil.mp3` | Ozil | AGAIN! | 6 s | no, off screen |
 | `S06A-11_fahim.mp3` | Fahim | Small ones, hands. Big ones, sneeze. Got it. | 7 s | yes |
+| `S07-00_suraya.mp3` | Suraya | Hood. Zip. Pat, pat. Perfect. | 6 s | yes |
 | `S07-01_june.mp3` | June | What's that? | 5 s | yes |
 | `S07-02_ozil.mp3` | Ozil | Khichuri. My Nini made it. | 5 s | yes |
 | `S07-04_june.mp3` | June | We sleep in different places now. Mr. Pruitt changed our key. | 7 s | yes |
@@ -74,7 +75,7 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S11B-07_ozil.mp3` | Ozil | Hi, Khala. | 6 s | yes |
 | `S12-01a_safura.mp3` | Safura | Aiya! Up! | 4 s | yes |
 | `S12-03_pruitt.mp3` | Pruitt | Damage. Late rent. Seven people. Out by the first. | 9 s | yes |
-| `S14-03_suraya.mp3` | Suraya | Makorsha Boy! Please. My boy. He's this small. He's afraid of the dark, and he won't tell anyone. | 10 s | yes |
+| `S14-03_suraya.mp3` | Suraya | Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of the dark. | 10 s | yes |
 | `S14-04_ozil.mp3` | Ozil | Go home, ma'am. He's coming. | 7 s | no, masked |
 | `S15-02_suraya.mp3` | Suraya | KOI CHHILI?! | 5 s | yes |
 | `S15-03_suraya.mp3` | Suraya | Where were you?! I looked everywhere, I... | 7 s | yes |
@@ -96,7 +97,7 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S19-10_fahim.mp3` | Fahim | Give me half. | 5 s | no, off screen |
 | `S19-11_suraya.mp3` | Suraya | PULL! | 4 s | yes |
 | `S19-20_suraya.mp3` | Suraya | Where is he? Is the little one all right? | 5 s | yes |
-| `S19-22_suraya.mp3` | Suraya | Does your mother know you're out this late?! | 7 s | yes |
+| `S19-22_suraya.mp3` | Suraya | Does your mother know you're out this late?! | 8 s | yes |
 | `S19-23_ozil.mp3` | Ozil | ...Yes, ma'am. | 5 s | no, off screen |
 | `S20-02_teddy.mp3` | Teddy | I hurt you. I'm sorry. She was sick, and I got scared. | 8 s | yes |
 | `S20-04_ozil.mp3` | Ozil | Scared things bite. | 5 s | yes |

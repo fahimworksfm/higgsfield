@@ -9,10 +9,10 @@ Pre-production is written. **No images, voices or video have been made yet.**
 | [01_STORY.md](01_STORY.md) | The story, and what to confirm |
 | [02_SCREENPLAY.md](02_SCREENPLAY.md) | The full script |
 | [03_LOOK_BIBLE.md](03_LOOK_BIBLE.md) | Colour, camera, continuity, traps |
-| [04_SHOTLIST.md](04_SHOTLIST.md) | All 271 shots |
+| [04_SHOTLIST.md](04_SHOTLIST.md) | All 272 shots |
 | [05_REFERENCE_KIT.md](05_REFERENCE_KIT.md) | Character, location and prop prompts |
 | [06_SHOT_PROMPTS/](06_SHOT_PROMPTS/) | Still + motion prompt for every shot |
-| [07_STORYBOARDS.md](07_STORYBOARDS.md) | 50 pencil storyboard pages. **Start here** |
+| [07_STORYBOARDS.md](07_STORYBOARDS.md) | 51 pencil storyboard pages. **Start here** |
 | [08_SOUND.md](08_SOUND.md) | Voices, every line, music, effects |
 | [09_PLAN_AND_BUDGET.md](09_PLAN_AND_BUDGET.md) | Length, stages, credits, risks |
 | [11_HIGGSFIELD_MODELS.md](11_HIGGSFIELD_MODELS.md) | Which model for which shot, and how to test |

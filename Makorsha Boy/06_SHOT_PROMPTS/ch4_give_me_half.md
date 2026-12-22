@@ -707,7 +707,7 @@ The parka falls and settles. No one speaks. One continuous shot, 5 seconds. Keep
 ```
 **Sound:** Whump
 
-## 19-22 · The catch · Medium · 7 s in the edit · Happy Wan
+## 19-22 · The catch · Medium · 8 s in the edit · Happy Wan
 
 **References:** `C05_suraya`, `L13`
 
@@ -717,7 +717,7 @@ Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated f
 ```
 **Motion** (generate 10 s)
 ```
-She hugs it hard, then holds it at arm's length. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+She hugs it hard, pats it twice without thinking, her hands stop for one second, then she holds it at arm's length. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
 **SURAYA:** "Does your mother know you're out this late?!" → `S19-22_suraya.mp3` · lip-sync  
 

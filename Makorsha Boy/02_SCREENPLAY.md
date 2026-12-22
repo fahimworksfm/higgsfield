@@ -3,7 +3,8 @@
 Animated short film. December, Jamaica, Queens.
 
 **Nini's rule:** Ozil's grandmother is never seen and never speaks. She answers from the kitchen: **one spoon tap = yes, two = no**. Bangles jingle. Things she wants you to have simply appear.
-**The household (seven):** Baba, Maa, Nana, Nini, Fahim Mama, Ozil (5) and his little sister SAFURA (2½). **Suraya Khala**, sister to Maa and Fahim, lives around the corner and looks after the children while their parents work.
+**The household (seven):** Baba, Maa, Nana, Nini, Fahim Mama, Ozil (5) and his little sister SAFURA (2½). **Suraya Khala**, cousin to Maa and Fahim, lives around the corner. She is a second mother to both children; Ozil grew up in her hands.
+**The hands:** Suraya has a ritual with Ozil: *hood, zip, pat, pat.* Her hands know him, even when her eyes don't.
 **The running joke:** Safura sees everything and knows everything, but she is only just learning to talk. She has about six words. **"Up!"** means *my brother is on the ceiling*. Every adult thinks it means *pick me up*.
 **Her small journey:** she can't say *Bhaiya* (big brother). It comes out *"Aiya."* The last word of the film is the first time she gets it right.
 **Fahim Mama** is the neighborhood handyman: yellow van, ladder on the roof, tool belt. He has fixed something in every house, so he knows everyone.
@@ -132,7 +133,12 @@ Try one: he swings like a dropped spoon and ends up in a washing line, wearing N
 >
 > **FAHIM:** *(on his back, getting his breath)* Small ones, hands. Big ones, sneeze. Got it.
 
-**7. INT. CLASSROOM – DAY**
+**7. INT. HALLWAY – MORNING, THEN CLASSROOM**
+Suraya gets him ready for school, the way she has every morning of his life.
+
+> **SURAYA:** Hood. Zip. Pat, pat. Perfect.
+
+**The classroom.**
 JUNE, 5, small yellow pom-pom hat, a cough. She looks at Ozil's lunch.
 
 > **JUNE:** What's that?
@@ -275,11 +281,11 @@ On his back is a warm tiffin that Nini left by the door. He sets it on the hood,
 **14. EXT. HILLSIDE AVENUE – RAIN**
 Suraya, in house slippers, glasses streaming, stopping strangers. She was the one minding him tonight. A tiny masked shape lands in front of her.
 
-> **SURAYA:** Makorsha Boy! Please. My boy. He's this small. He's afraid of the dark, and he won't tell anyone.
+> **SURAYA:** Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of the dark.
 >
 > **OZIL** *(deep voice, cracking)*: Go home, ma'am. He's coming.
 
-Without thinking, she tucks his hood in against the rain. Then she runs.
+Without thinking, her hands do what they always do. They tuck in his hood. *Pat, pat.* For half a second they stop. Then she runs.
 
 **15. INT. LIVING ROOM – NIGHT**
 Ozil in the doorway, dripping, pajamas and rain boots.
@@ -369,7 +375,7 @@ The torn mask slips off. Mrs. Chen sees a small boy. So does Mr. Baptiste. They 
 
 > **SURAYA:** *(groping, white glasses)* Where is he? Is the little one all right?
 
-Fahim's coat drops over him, head to boots. Suraya finds the bundle, hugs it hard, and then:
+Fahim's coat drops over him, head to boots. Suraya finds the bundle and hugs it hard. *Pat, pat.* Her hands go still, as if they know something. And then:
 
 > **SURAYA:** Does your mother know you're out this late?!
 >

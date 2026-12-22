@@ -123,27 +123,33 @@ Panel 2: medium; Ozil lands flat on Fahim's chest and they fall backward togethe
 Panel 3: close, overhead; Fahim on the left and masked Ozil on the right on their backs in the mattresses, feathers settling, sky going purple; Fahim is a very tall man in a parka, Ozil (masked) is a tiny boy in a hood and checked cloth mask.
 ```
 
-## Page 13: scene 07, Lunch with June (07-01 to 07-08)
+## Page 13: scene 07, Lunch with June (07-00 to 07-07)
 ```
-A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a kindergarten classroom with very small tables and chairs, paper snowflakes in the window, a tiny low wooden door.
-Panel 1: medium, child's eye height; At a tiny table Ozil on the left opens the steel tiffin; June on the right leans in to look; Ozil is a small boy in a hoodie, June is a small girl in a pom-pom hat.
-Panel 2: close; Ozil proudly holds up a spoon of yellow khichuri, looking toward the right of the frame; Ozil is a small boy in a hoodie.
-Panel 3: close insert, overhead; Two small hands trade across a tiny table: half a cracker one way, a spoon of yellow rice the other.
-Panel 4: close; June looks down at the spoon, quiet, then up toward the left of the frame; June is a small girl in a pom-pom hat.
-Panel 5: medium; Ozil on the left slides the whole tiffin across the table to June on the right, not looking at her; Ozil is a small boy in a hoodie, June is a small girl in a pom-pom hat.
-Panel 6: close; Ozil looks up toward the top left of the frame, matter-of-fact; Ozil is a small boy in a hoodie.
-Panel 7: wide, very low; Fahim bends almost double to fit through the tiny classroom door, filling it entirely; Fahim is a very tall man in a parka.
-Panel 8: medium; Teddy waits just outside the tiny doorway, tired, holding out one hand toward someone small out of frame; Teddy is a tired man in a big pom-pom hat.
+A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a narrow hallway with a long mirror, a row of shoes, a small metal bin, the inside of the green front door with a round brass doorknob.
+Panel 1: medium close, child's eye height; Suraya crouches at the left, tucking the edges of Ozil's red hood snugly round his face with both hands; he puts up with it; Ozil is a small boy in a hoodie, Suraya is a young woman with round glasses and a long braid.
+Panel 2: medium, child's eye height; At a tiny table Ozil on the left opens the steel tiffin; June on the right leans in to look; Ozil is a small boy in a hoodie, June is a small girl in a pom-pom hat.
+Panel 3: close; Ozil proudly holds up a spoon of yellow khichuri, looking toward the right of the frame; Ozil is a small boy in a hoodie.
+Panel 4: close insert, overhead; Two small hands trade across a tiny table: half a cracker one way, a spoon of yellow rice the other.
+Panel 5: close; June looks down at the spoon, quiet, then up toward the left of the frame; June is a small girl in a pom-pom hat.
+Panel 6: medium; Ozil on the left slides the whole tiffin across the table to June on the right, not looking at her; Ozil is a small boy in a hoodie, June is a small girl in a pom-pom hat.
+Panel 7: close; Ozil looks up toward the top left of the frame, matter-of-fact; Ozil is a small boy in a hoodie.
+Panel 8: wide, very low; Fahim bends almost double to fit through the tiny classroom door, filling it entirely; Fahim is a very tall man in a parka.
 ```
 
-## Page 14: scene B2, Breather: dusk (B2-01 to B2-02)
+## Page 14: scene 07, Lunch with June (07-08 to 07-08)
+```
+A film storyboard page, 1 panel in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 1 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a kindergarten classroom with very small tables and chairs, paper snowflakes in the window, a tiny low wooden door.
+Panel 1: medium; Teddy waits just outside the tiny doorway, tired, holding out one hand toward someone small out of frame; Teddy is a tired man in a big pom-pom hat.
+```
+
+## Page 15: scene B2, Breather: dusk (B2-01 to B2-02)
 ```
 A film storyboard page, 2 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 2 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement.
 Panel 1: close insert; A tailor's sewing machine running red cloth under its needle in a shop window.
 Panel 2: wide; The first streetlights blink on along the block in blue dusk.
 ```
 
-## Page 15: scene 08, The choice (08-01 to 08-08)
+## Page 16: scene 08, The choice (08-01 to 08-08)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: four stone steps with a black iron railing leading up to the green front door of the narrow rented house, the steep street beside it.
 Panel 1: wide; The yellow van at the curb, exhaust smoking, driver's door open; Fahim beside it on his phone, back half turned; Fahim is a very tall man in a parka.
@@ -156,7 +162,7 @@ Panel 7: wide; Ozil small and alone on the bottom step, knees together, dusk aro
 Panel 8: close; Ozil's head turns toward the avenue at the left of the frame; Ozil is a small boy in a hoodie.
 ```
 
-## Page 16: scene 08, The choice (08-09 to 08-13)
+## Page 17: scene 08, The choice (08-09 to 08-13)
 ```
 A film storyboard page, 5 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 5 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: four stone steps with a black iron railing leading up to the green front door of the narrow rented house, the steep street beside it.
 Panel 1: medium wide, panning feel; A man seen from behind and to the side hurries past the steps hugging a small white paper bag, face turned away, big yellow pom-pom hat bright in the dusk; Teddy is a tired man in a big pom-pom hat.
@@ -166,7 +172,7 @@ Panel 4: close insert; The same small hand lowering, fingers closing, the light 
 Panel 5: close, 85mm; Ozil's face, jaw stuck out, eyes hurt, porch lamp on one cheek; Ozil is a small boy in a hoodie.
 ```
 
-## Page 17: scene 09, The cast (09-01 to 09-07)
+## Page 18: scene 09, The cast (09-01 to 09-07)
 ```
 A film storyboard page, 7 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 7 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a small crowded living room in an old rented house, seen toward the front.
 Panel 1: wide; The green door open on night, Fahim standing in it, one arm in a white cast and sling, trying to smile; Fahim is a very tall man with one arm in a cast.
@@ -178,7 +184,7 @@ Panel 6: close, 85mm; Ozil half hidden behind the hanging coats, completely stil
 Panel 7: wide; The kitchen doorway glowing, empty, the steam thinning to nothing.
 ```
 
-## Page 18: scene 09A, The toolbox (09A-01 to 09A-04)
+## Page 19: scene 09A, The toolbox (09A-01 to 09A-04)
 ```
 A film storyboard page, 4 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 4 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a small crowded living room in an old rented house, seen toward the front.
 Panel 1: medium; By the window Fahim tries to turn a small screw in a broken toy train with one hand; it rolls away from him; Fahim is a very tall man with one arm in a cast.
@@ -187,14 +193,14 @@ Panel 3: close insert; The leather tool belt hanging alone on a coat hook, slowl
 Panel 4: close; Ozil holds the toy train against his chest in the dark hallway, watching; Ozil is a small boy in a hoodie.
 ```
 
-## Page 19: scene 10, The black line (10-01 to 10-02)
+## Page 20: scene 10, The black line (10-01 to 10-02)
 ```
 A film storyboard page, 2 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 2 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a tiny bedroom shared by two small children.
 Panel 1: close insert, low; Under a bed, a small hand presses a stick of charcoal to a pale cream wall beside one thick black line; Ozil is a small boy in a hoodie.
 Panel 2: close, low; Ozil lies on his tummy under the bed, chin on fists, a red crayon waiting in his fingers, looking at the wall; Ozil is a small boy in a hoodie.
 ```
 
-## Page 20: scene 11, Making up for it (11-01 to 11-07)
+## Page 21: scene 11, Making up for it (11-01 to 11-07)
 ```
 A film storyboard page, 7 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 7 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement.
 Panel 1: medium wide; Baba at his silver cart reaches up as the green-and-white umbrella tears loose in the wind above him; Baba is a moustached man in an apron.
@@ -206,7 +212,7 @@ Panel 6: close insert; The pale wall: one black line surrounded by many short re
 Panel 7: close; Ozil rubs the black line hard with his sleeve, face close to the wall; Ozil is a small boy in a hoodie.
 ```
 
-## Page 21: scene 11A, The snowman (11A-01 to 11A-08)
+## Page 22: scene 11A, The snowman (11A-01 to 11A-08)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement.
 Panel 1: wide, low; The gigantic inflatable snowman sways above a shop roof, one rope snapping loose in the wind.
@@ -219,7 +225,7 @@ Panel 7: medium; Ozil bounces off the snowman's huge soft belly, arms and legs s
 Panel 8: extreme wide; The snowman drifts toward the elevated tracks as the lights of a train round the bend.
 ```
 
-## Page 22: scene 11A, The snowman (11A-09 to 11A-15)
+## Page 23: scene 11A, The snowman (11A-09 to 11A-15)
 ```
 A film storyboard page, 7 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 7 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a high view along the glowing avenue at night.
 Panel 1: extreme close; Eyes in the mask holes narrow with a plan; Ozil (masked) is a tiny boy in a hood and checked cloth mask.
@@ -231,7 +237,7 @@ Panel 6: medium close; Nana at his window, tea in hand, having seen all of it; N
 Panel 7: medium; Suraya folds tiny laundry beside an old radio, disapproving; Suraya is a young woman with round glasses and a long braid.
 ```
 
-## Page 23: scene 11B, Right above you (11B-01 to 11B-06)
+## Page 24: scene 11B, Right above you (11B-01 to 11B-06)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same small living room seen the other way.
 Panel 1: medium; Suraya walks through the living room with one small sock, searching; Suraya is a young woman with round glasses and a long braid.
@@ -244,13 +250,13 @@ Panel 7: close; Suraya starts to look up; Suraya is a young woman with round gla
 Panel 8: close insert; The empty amber kitchen doorway, a plate of cut mango sliding out along the floor.
 ```
 
-## Page 24: scene 11B, Right above you (11B-07 to 11B-07)
+## Page 25: scene 11B, Right above you (11B-07 to 11B-07)
 ```
 A film storyboard page, 1 panel in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 1 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same small living room seen the other way.
 Panel 1: medium; Suraya turns back; on the sofa sits Ozil, hood down, mask gone, eating mango, legs crossed; Suraya is a young woman with round glasses and a long braid, Ozil is a small boy in a hoodie.
 ```
 
-## Page 25: scene 12, Boot prints (12-01 to 12-05)
+## Page 26: scene 12, Boot prints (12-01 to 12-05)
 ```
 A film storyboard page, 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same small living room seen the other way.
 Panel 1: medium, low; Mr. Pruitt strolls through the room with gloved hands behind his back, looking slowly upward; Mr. Pruitt is a neat smiling man in an overcoat.
@@ -261,7 +267,7 @@ Panel 5: medium; On the left Fahim looks from the ceiling down to Ozil on the ri
 Panel 6: medium, upside-down composition; At night, Ozil on hands and knees on the white plaster ceiling scrubbing a grey boot print with a pale blue sponge, eyes glistening. Staged upright; flip the frame in the edit; Ozil is a small boy in a hoodie.
 ```
 
-## Page 26: scene 12A, The van in the rain (12A-01 to 12A-08)
+## Page 27: scene 12A, The van in the rain (12A-01 to 12A-08)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a high view along the glowing avenue at night.
 Panel 1: extreme wide; Rain. A tiny red figure stands on the edge of a roof sign above the avenue; Ozil (masked) is a tiny boy in a hood and checked cloth mask.
@@ -274,7 +280,7 @@ Panel 7: wide; He misses the last swing and slides across the wet ground on his 
 Panel 8: close; The masked face lifts out of a puddle, breathing hard; a small bent boy getting up on his own; Ozil (masked) is a tiny boy in a hood and checked cloth mask.
 ```
 
-## Page 27: scene 13, The same choice (13-01 to 13-08)
+## Page 28: scene 13, The same choice (13-01 to 13-08)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a dark street beneath a heavy steel railway viaduct, dripping girders, one buzzing white light on a pillar.
 Panel 1: wide; A tiny masked figure walks in under the huge dark viaduct, a steel tiffin strapped to his back with checked cloth, rain behind him; Ozil (masked) is a tiny boy in a hood and checked cloth mask.
@@ -287,14 +293,14 @@ Panel 7: medium; Ozil on tiptoe sets the steaming steel tiffin on the yellow hoo
 Panel 8: wide; Teddy stands in the rain at the edge of the viaduct with an armful of blankets, staring at a steaming tiffin on the hood of the yellow van, nobody else there; Teddy is a tired man in a big pom-pom hat.
 ```
 
-## Page 28: scene B3, Breather: one gap in the shoes (B3-01 to B3-02)
+## Page 29: scene B3, Breather: one gap in the shoes (B3-01 to B3-02)
 ```
 A film storyboard page, 2 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 2 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement.
 Panel 1: close insert; Rain filling a tiny paper boat until it tips in the gutter.
 Panel 2: close insert; A row of family shoes by the green door with one small gap in the line.
 ```
 
-## Page 29: scene 14, Suraya in the rain (14-01 to 14-06)
+## Page 30: scene 14, Suraya in the rain (14-01 to 14-06)
 ```
 A film storyboard page, 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement.
 Panel 1: medium wide, handheld feel; Suraya in the rain among blurred umbrellas, turning, searching, one slipper missing its shape in the wet; Suraya is a young woman with round glasses and a long braid.
@@ -305,7 +311,7 @@ Panel 5: close; A woman's hands tuck the edges of the red hood snugly round the 
 Panel 6: wide; The tiny masked boy alone in the middle of the shining pavement, watching someone go; Ozil (masked) is a tiny boy in a hood and checked cloth mask.
 ```
 
-## Page 30: scene 15, Koi chhili?! (15-01 to 15-07)
+## Page 31: scene 15, Koi chhili?! (15-01 to 15-07)
 ```
 A film storyboard page, 7 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 7 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a small crowded living room in an old rented house, seen toward the front.
 Panel 1: wide; The green door open, Ozil in the doorway in pajamas and rain boots, a puddle spreading round him; Ozil is a small boy in a hoodie.
@@ -317,7 +323,7 @@ Panel 6: close, 85mm; Suraya's face pressed to a red hood, eyes closed; Suraya i
 Panel 7: close insert; The checked cloth mask lying in a small metal bin on crumpled paper, amber light from one side.
 ```
 
-## Page 31: scene 15A, No more up (15A-01 to 15A-07)
+## Page 32: scene 15A, No more up (15A-01 to 15A-07)
 ```
 A film storyboard page, 7 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 7 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a tiny bedroom shared by two small children.
 Panel 1: wide; Morning. Ozil sits on his bed with both feet flat on the floor, looking at them; Ozil is a small boy in a hoodie.
@@ -329,7 +335,7 @@ Panel 6: medium; Safura the toddler sits down beside him and leans her head on h
 Panel 7: close; Night. A siren's blue light crosses the ceiling; Ozil pulls the blanket over his ears; Ozil is a small boy in a hoodie.
 ```
 
-## Page 32: scene 16, Give me half (16-01 to 16-08)
+## Page 33: scene 16, Give me half (16-01 to 16-08)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the four stone steps with black iron railing and the green front door, everything coated in clear ice, freezing rain falling.
 Panel 1: extreme wide; Two small figures side by side on the icy steps under one porch lamp, the whole street turning to glass around them; Ozil is a small boy in a hoodie, Fahim is a very tall man with one arm in a cast.
@@ -342,7 +348,7 @@ Panel 7: wide; Fahim has walked two steps away with his back turned at right; Oz
 Panel 8: medium, child's eye height; Fahim kneels on the ice so his face is level with Ozil's, both in profile, Ozil at left, Fahim at right; Ozil is a small boy in a hoodie, Fahim is a very tall man with one arm in a cast.
 ```
 
-## Page 33: scene 16, Give me half (16-09 to 16-14)
+## Page 34: scene 16, Give me half (16-09 to 16-14)
 ```
 A film storyboard page, 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the four stone steps with black iron railing and the green front door, everything coated in clear ice, freezing rain falling.
 Panel 1: close, 85mm; Fahim at the boy's eye level, looking toward the left of the frame, gentle; Fahim is a very tall man with one arm in a cast.
@@ -353,13 +359,13 @@ Panel 5: medium; Ozil leans into Fahim's good right side, the camel parka wrappe
 Panel 6: close; Fahim's eyes close over the top of a messy black tuft of hair; Fahim is a very tall man with one arm in a cast.
 ```
 
-## Page 34: scene B4, Breather: ice (B4-01 to B4-01)
+## Page 35: scene B4, Breather: ice (B4-01 to B4-01)
 ```
 A film storyboard page, 1 panel in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 1 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice.
 Panel 1: extreme close; One bare twig sealed in clear ice, a warm porch lamp glowing upside down inside the drop at its tip.
 ```
 
-## Page 35: scene 17, Top of the hill (17-01 to 17-05)
+## Page 36: scene 17, Top of the hill (17-01 to 17-05)
 ```
 A film storyboard page, 5 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 5 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice.
 Panel 1: extreme wide; The yellow van noses over the crest at the top of the icy street, headlights soft in the freezing rain.
@@ -369,7 +375,7 @@ Panel 4: close insert; A worn black handbrake lever between the seats.
 Panel 5: extreme wide, high; The whole icy street from above, streetlights going dark one after another toward the avenue.
 ```
 
-## Page 36: scene 18, The mask on the door (18-01 to 18-05)
+## Page 37: scene 18, The mask on the door (18-01 to 18-05)
 ```
 A film storyboard page, 5 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 5 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice.
 Panel 1: close insert, ground level; A black tire on clear ice beginning to turn slowly.
@@ -379,7 +385,7 @@ Panel 4: close insert; The checked cloth mask hanging on the round brass doorkno
 Panel 5: close, low; Fahim looks down toward the lower left of the frame and gives one nod; Fahim is a very tall man with one arm in a cast.
 ```
 
-## Page 37: scene 19, The catch (19-01 to 19-04)
+## Page 38: scene 19, The catch (19-01 to 19-04)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice.
 Panel 1: close insert, ground level; Navy rain boots land on the ice, a ring of cracks around them; Ozil (masked) is a tiny boy in a hood and checked cloth mask.
@@ -392,7 +398,7 @@ Panel 7: close; In mid-air the masked face scrunches, cloth puffing out; Ozil (m
 Panel 8: extreme wide; A great shining web of thick white threads stands stretched across the street between the two black lamp posts, one tiny red figure in front of it, moonlight in every strand; Ozil (masked) is a tiny boy in a hood and checked cloth mask.
 ```
 
-## Page 38: scene 19, The catch (19-05 to 19-12)
+## Page 39: scene 19, The catch (19-05 to 19-12)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice.
 Panel 1: medium wide; The yellow van slides slowly down the ice toward the right of the frame, headlights sweeping.
@@ -405,7 +411,7 @@ Panel 7: close; Suraya, glasses iced solid white, both hands on the strand, teet
 Panel 8: close insert, tracking; Hand after hand along one glowing strand: an old man's brown shawl sleeve, a white pharmacist's sleeve, a charcoal overcoat sleeve, a green padded sleeve, a brown canvas sleeve.
 ```
 
-## Page 39: scene 19, The catch (19-13 to 19-20)
+## Page 40: scene 19, The catch (19-13 to 19-20)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice.
 Panel 1: wide, from behind; Nine people seen only from behind on the sidewalk, pulling one shining line together, the smallest one in a red hood at the front.
@@ -418,7 +424,7 @@ Panel 7: wide; A half circle of neighbours in winter coats seen from inside the 
 Panel 8: medium; Suraya feels her way forward with both hands out, glasses solid white; Suraya is a young woman with round glasses and a long braid.
 ```
 
-## Page 40: scene 19, The catch (19-21 to 19-23)
+## Page 41: scene 19, The catch (19-21 to 19-23)
 ```
 A film storyboard page, 3 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 3 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice.
 Panel 1: close; A camel-brown parka drops over a tiny figure, covering him head to boots; Fahim's arm above; Fahim is a very tall man with one arm in a cast.
@@ -426,7 +432,7 @@ Panel 2: medium; Suraya on her knees hugs a small bundle completely wrapped in a
 Panel 3: close; The parka bundle: a dark gap in the collar with two shining eyes deep inside.
 ```
 
-## Page 41: scene 20, Room for two more (20-01 to 20-06)
+## Page 42: scene 20, Room for two more (20-01 to 20-06)
 ```
 A film storyboard page, 6 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 6 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the four stone steps with black iron railing and the green front door, everything coated in clear ice, freezing rain falling.
 Panel 1: medium; Teddy stands at the foot of the steps carrying June wrapped in his jacket, holding out keys and a cream envelope in one hand, the steel tiffin hanging from his wrist; Teddy is a tired man in a big pom-pom hat, June is a small girl in a pom-pom hat.
@@ -437,14 +443,14 @@ Panel 5: medium close, through glass; Nana behind the window glass, tea glass in
 Panel 6: wide; Fahim shifts along the step toward the right, Ozil squeezed against him, a wide empty space now open on the step at left; Fahim is a very tall man with one arm in a cast, Ozil is a small boy in a hoodie.
 ```
 
-## Page 42: scene B5, Breather: the morning after (B5-01 to B5-02)
+## Page 43: scene B5, Breather: the morning after (B5-01 to B5-02)
 ```
 A film storyboard page, 2 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 2 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a high view along the glowing avenue at night.
 Panel 1: extreme wide; Dawn over the frozen rooftops, chimneys smoking, not one light on.
 Panel 2: close insert; Four pairs of boots drying in a row on the porch: huge, medium, small and very small.
 ```
 
-## Page 43: scene 21, I know a guy (21-01 to 21-07)
+## Page 44: scene 21, I know a guy (21-01 to 21-07)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the four stone steps with black iron railing and the green front door, everything coated in glittering ice.
 Panel 1: wide; The street in blazing sunrise, every branch and wire a prism.
@@ -457,7 +463,7 @@ Panel 7: close; Nana on the left holds Safura the toddler on his arm; she stares
 Panel 8: medium close; Fahim leaning on the railing with his good arm, sun on his face; Fahim is a very tall man with one arm in a cast.
 ```
 
-## Page 44: scene 21, I know a guy (21-08 to 21-10)
+## Page 45: scene 21, I know a guy (21-08 to 21-10)
 ```
 A film storyboard page, 3 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 3 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the four stone steps with black iron railing and the green front door, everything coated in glittering ice.
 Panel 1: wide; Mr. Pruitt alone at the bottom of the empty glittering steps, coat collar up; Mr. Pruitt is a neat smiling man in an overcoat.
@@ -465,7 +471,7 @@ Panel 2: medium, child's eye height; Ozil on the left holds up a glass of tea in
 Panel 3: close, 85mm; Mr. Pruitt without a smile, looking down toward the left of the frame, suddenly old; Mr. Pruitt is a neat smiling man in an overcoat.
 ```
 
-## Page 45: scene 21A, The boiler room (21A-01 to 21A-03)
+## Page 46: scene 21A, The boiler room (21A-01 to 21A-03)
 ```
 A film storyboard page, 3 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 3 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a low brick basement with an old round iron boiler, copper pipes and a heavy metal door standing open.
 Panel 1: wide; The heavy metal door stands open; the inspector on the left holds it with one hand, Mr. Pruitt on the right holds a ring of keys, looking at his shoes; Inspector is a woman with a clipboard, Mr. Pruitt is a neat smiling man in an overcoat.
@@ -473,7 +479,7 @@ Panel 2: medium; Fahim on the left holds a torch in his good hand; Teddy on the 
 Panel 3: close insert; A small blue flame catches behind the boiler's glass and turns gold.
 ```
 
-## Page 46: scene 22, Warm (22-01 to 22-07)
+## Page 47: scene 22, Warm (22-01 to 22-07)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same small living room, now warm.
 Panel 1: close insert; The cast-iron radiator, a drop of water dancing on it.
@@ -486,7 +492,7 @@ Panel 7: overhead, looking straight down; Seven sleepers together on the floor u
 Panel 8: close, overhead; Ozil on his back, eyes shining, smiling at the ceiling; Ozil is a small boy in a hoodie.
 ```
 
-## Page 47: scene 23, Eight minutes (23-01 to 23-04)
+## Page 48: scene 23, Eight minutes (23-01 to 23-04)
 ```
 A film storyboard page, 5 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 5 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a tiny bedroom shared by two small children.
 Panel 1: close insert; On the pale wall under the bed the thick black line has become the body of a drawn spider with eight red crayon legs and two dot eyes.
@@ -496,7 +502,7 @@ Panel 4: close, child's eye height; Safura the toddler wide awake among sleeping
 Panel 5: wide; The open window, curtain breathing in moonlight, the tiny glowing silver spider on the sill lifting one leg; Aat is a tiny round spider.
 ```
 
-## Page 48: scene 23A, The last swing (23A-01 to 23A-08)
+## Page 49: scene 23A, The last swing (23A-01 to 23A-08)
 ```
 A film storyboard page, 8 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 8 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a high view along the glowing avenue at night.
 Panel 1: extreme wide; The whole glittering icy city under a giant moon; one tiny red dot leaps off a roof; Ozil (masked) is a tiny boy in a hood and checked cloth mask.
@@ -509,7 +515,7 @@ Panel 7: extreme wide, slow motion; At the very top of the highest swing he lets
 Panel 8: fast point of view; Diving toward one narrow house with a green door and an open window.
 ```
 
-## Page 49: scene 23A, The last swing (23A-09 to 23A-11)
+## Page 50: scene 23A, The last swing (23A-09 to 23A-11)
 ```
 A film storyboard page, 3 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 3 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: a tiny bedroom shared by two small children.
 Panel 1: close insert; A round wall clock on a pale wall, its minute hand clicking to the top.
@@ -517,7 +523,7 @@ Panel 2: medium; Ozil flat under his blanket in the row of sleepers, eyes shut f
 Panel 3: close, child's eye height; Safura the toddler, satisfied, lies down and pulls up her blanket; Safura is a tiny toddler with two pigtails.
 ```
 
-## Page 50: scene 24, Credits scenes (24-01 to 24-02)
+## Page 51: scene 24, Credits scenes (24-01 to 24-02)
 ```
 A film storyboard page, 2 panels in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to 2 in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: the same avenue of small South Asian sweet shops, grocers and a pharmacy with blurred awnings.
 Panel 1: medium; Teddy in the leather tool belt finishes mending the pharmacy door while Mrs. Chen supervises with folded arms; Teddy is a tired man in a big pom-pom hat, Mrs. Chen is a short older woman in a white coat.

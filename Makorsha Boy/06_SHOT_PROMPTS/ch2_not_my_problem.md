@@ -344,6 +344,21 @@ Locked-off. They breathe. Fahim smiles at the sky. Fahim speaks, mouth moving na
 **FAHIM:** "Small ones, hands. Big ones, sneeze. Got it." → `S06A-11_fahim.mp3` · lip-sync  
 **Sound:** Far train
 
+## 07-00 · Lunch with June · Medium close, child's eye height · 6 s in the edit · Happy Wan
+
+**References:** `C01_ozil_home`, `C05_suraya`, `L12`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the design of Suraya; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close, child's eye height shot. Suraya crouches at the left, tucking the edges of Ozil's red hood snugly round his face with both hands; he puts up with it. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow and dark blue jeans. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: a narrow hallway with a long mirror, a row of shoes, a small metal bin, the inside of the green front door with a round brass doorknob. Light: dim blue, amber glow from the kitchen end. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Her hands tuck the hood, zip the zip, then pat his cheeks twice. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SURAYA:** "Hood. Zip. Pat, pat. Perfect." → `S07-00_suraya.mp3` · lip-sync  
+**Sound:** Zip. Two soft pats
+
 ## 07-01 · Lunch with June · Medium, child's eye height · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `C10_june`, `L08`, `P03_tiffin`

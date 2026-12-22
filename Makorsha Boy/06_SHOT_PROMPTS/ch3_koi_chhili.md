@@ -901,7 +901,7 @@ Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated f
 ```
 Slow push-in, minimal head movement. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SURAYA:** "Makorsha Boy! Please. My boy. He's this small. He's afraid of the dark, and he won't tell anyone." → `S14-03_suraya.mp3` · lip-sync  
+**SURAYA:** "Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of the dark." → `S14-03_suraya.mp3` · lip-sync  
 
 ## 14-04 · Suraya in the rain · Extreme close · 7 s in the edit · Happy Wan
 
@@ -918,7 +918,7 @@ Locked-off. The eyes blink slowly. No one speaks. One continuous shot, 10 second
 **OZIL:** "Go home, ma'am. He's coming." → `S14-04_ozil.mp3`  
 **Sound:** His voice cracks on 'coming'
 
-## 14-05 · Suraya in the rain · Close · 5 s in the edit · Kling 4.0
+## 14-05 · Suraya in the rain · Close · 6 s in the edit · Kling 4.0
 
 **References:** `C02_ozil_hero`, `C05_suraya`, `L10`
 
@@ -926,11 +926,11 @@ Locked-off. The eyes blink slowly. No one speaks. One continuous shot, 10 second
 ```
 Image 1 is the design of Ozil (masked); image 2 is the design of Suraya; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. A woman's hands tuck the edges of the red hood snugly round the masked face. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Only one boy; a woman's hands and teal sleeves. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
-**Motion** (generate 5 s)
+**Motion** (generate 10 s)
 ```
-The hands tuck, pause half a second, then leave the frame. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+The hands tuck the hood and pat his cheeks twice, exactly as in the morning ritual, pause half a second, then leave the frame. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**Sound:** Rain softens
+**Sound:** Rain softens. Two soft pats
 
 ## 14-06 · Suraya in the rain · Wide · 5 s in the edit · Happy Wan
 
