@@ -1,5 +1,7 @@
 # Ride Now, Episode 3 "Sundown": Seedance 2.6 prompts
 
+> **22 Dec 2026:** clips A, A-P and B are done. For everything after them use `EP03_SETUPS.md` (six 30-second setups). Clips C to I below are kept for reference only.
+
 These follow the locked script v2.1 and the storyboard fixes. Generate on **higgsfield.ai**: Seedance 2.6, 16:9, 1080p, audio on.
 
 **Generate ONE clip at a time.** Wait for each to finish before starting the next.
