@@ -57,6 +57,7 @@ Prices per 5 seconds at 720p, recorded Dec 17–18, 2026. **Check the Generate b
 
 - Last recorded balance: **714 credits** (Dec 18). Enough for the pilot, not the film.
 - If Happy Wan is still free usage in the web app on your plan, tier B costs nothing and the total falls by nearly half. **Check this first.**
+- **Possible big saving:** Anime Studio could do the whole film for about 5,400 credits with retakes, at 1080p, if it passes the test in `11_HIGGSFIELD_MODELS.md`.
 - Drafting an action shot at 480p before the 720p final saves more than any other habit.
 
 ## Tracking

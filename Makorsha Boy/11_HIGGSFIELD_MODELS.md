@@ -16,10 +16,30 @@ Checked December 22, 2026: this repo's Higgsfield model catalog, `credits.md`, a
 
 **Not for this film:** Soul 2.0 / Soul Cinema (built for a photographic look, and would fight the painted style), Higgsfield audio (costs credits; you have ElevenLabs and Suno).
 
+## Anime Studio, Isekai and Genjutsu
+Added December 22, 2026. Anime Studio is days old, so treat its details as provisional.
+
+| Tool | Verdict | Why |
+|---|---|---|
+| **Anime Studio** | **Test it. It could make most of the film** | 1 credit/s at 480p, 2.5 at 1080p. 3–45 s scenes, start and end frames, script upload, characters and places kept in one project, 31 styles |
+| **Genjutsu** | **Useful for scene 16** | Video to video: act the confession on a phone and it becomes animation. Price not checked |
+| **Isekai** | **Skip** | Puts photos of real people into cartoon scenes, for personal gifts. 27.5 credits for 10 s, slightly dearer than Anime Studio at 1080p, and we don't want photos of real children in the film |
+
+**Whole film (1534 s) in Anime Studio:** 1,534 credits at 480p; 3,835 at 1080p, about 5,400 with 40% retakes. The mixed plan is about 8,200, at 720p.
+
+**Not confirmed in Higgsfield's guides:**
+- Whether any of the 31 styles gives our hand-painted 3D look, or whether you can bring your own style. If not, the film becomes 2D anime.
+- Which video model runs underneath, and how well it handles fast swinging.
+- Lip-sync quality. Audio can't be turned off (mute it in the edit). Languages listed: Auto, English, Japanese. Bangla isn't named, so keep recording voices in ElevenLabs.
+
+**Don't mix looks.** If Anime Studio wins, use it for every shot, and change the style line in `build/bible.py` so all the start frames match.
+
 ## Test before you spend
 Make the start frame for **06A-07** (he flies at camera, fear into joy). Run the same frame and prompt on **Seedance 2.5, Kling 4.0 and MAGI-2**, 5 seconds each: about 66 credits at the recorded prices.
 
 Score each out of 5: does he have **weight**, does the **mask** stay the same, does the **web** stay one clean thread, are there **five fingers**. The winner takes tier S. On one blind-vote leaderboard the three are close: MAGI-2 1163, Seedance 2.5 1158, Kling 4.0 1139.
+
+**Then run Anime Studio** on the same frame, plus **16-10** (Fahim: "That's my half"): 16 seconds at 1080p, 40 credits. Flying and a quiet face are the two things this film can't fake. Check that it keeps **our** designs instead of redrawing them.
 
 ## Settings
 - Reference mode, start frame = approved still. Add the character sheet, the location and `P05_web`.
@@ -39,4 +59,7 @@ Score each out of 5: does he have **weight**, does the **mask** stay the same, d
 - [Higgsfield: best AI video models 2026](https://higgsfield.ai/blog/5-Best-AI-Video-Models-2026-Tested-Compared)
 - [AI Stack: Higgsfield video models, Dec 2026](https://ai-stack.org/guides/higgsfield-ai-video-models/)
 - [Aliteq: Cinema Studio 4.0 cost](https://aliteq.com/higgsfield-cinema-studio)
+- [Higgsfield: how to make anime videos (Anime Studio)](https://higgsfield.ai/blog/how-to-make-anime-videos)
+- [Higgsfield: Isekai](https://higgsfield.ai/blog/meet-higgsfield-isekai)
+- [Higgsfield: anime series guide (Genjutsu)](https://higgsfield.ai/blog/how-to-make-anime-series-with-ai)
 - This repo: `.agents/skills/higgsfield-generate/references/model-catalog.md`, `.claude/skills/film-director/references/credits.md`
