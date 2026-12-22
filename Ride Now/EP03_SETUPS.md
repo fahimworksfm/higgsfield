@@ -103,9 +103,9 @@ Shot 3 (9–12s): Low at grass level: the back of a man with a full head of shor
 Shot 4 (12–15s): Close-up, no face: a hand in a black wool sleeve claws at the grass and dirt.
 Shot 5 (15–19s): Low angle from the ground: @char_cutter_v1 stands looking down past the camera, never into it, a near-black silhouette against the gold sky, one fist drawn back. He stops.
 Shot 6 (19–25s): Close-up of @char_cutter_v1 at eye level: he lowers his fist, looking down toward the LEFT, never at the camera. Very low, in English with a slight 1890s American frontier accent: "Told you. Don't."
-Shot 7 (25–30s): Medium of @char_cutter_v1 alone, his back half turned, walking away toward the RIGHT through the grass. He rubs his jaw once and gives a small nod to himself: respect. Hold.
+Shot 7 (25–30s): Medium of @char_cutter_v1 alone, his back half turned, walking away toward the RIGHT through the grass. He rubs his jaw once, with respect. Hold.
 Style: Roger Deakins golden light, 35mm film grain, realistic weight and impact, keep faces exactly as in the references.
-Sound (natural sound only, no music, no score, no musical tones): grass thrashing, a hard knuckle impact, a hat thudding into the grass, heavy breathing, a body hitting the ground.
+Sound (natural sound only, no music, no score, no musical tones): a fist through empty air, grass thrashing, grunts, a body hitting the ground, heavy breathing, then only wind.
 ```
 
 ## Setup 6 · The hook and the inserts (30 s)
