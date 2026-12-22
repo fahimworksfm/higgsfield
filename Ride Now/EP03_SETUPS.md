@@ -21,6 +21,7 @@ This replaces clips C to I in `EP03_SEEDANCE.md`. Episode 3 clips A, A-P and B a
 | 6 | Hook and bridges | G1, G2, G3, bridge from fight to letter, ridge threat (during the fight), I5, I4 |
 | 7 | Dusk | H1 to H4 and the ride out; needs `@prop_ship-photo-1886` |
 | 8 | Canyon pick-ups | **Ep 2:** D1b, C2 "Ride!", Fahim after "You left him.", creek breathers |
+| 9 | The guns | Cutter's belt off (before C2), Fahim's hand and the ridge (during D1), the blocked canyon mouth, Cutter's belt on (before G) |
 
 **Quality first (set by the creator, 22 Dec 2026):** no render budget. If a scene is better with another setup, add it.
 
@@ -79,7 +80,7 @@ Sound (natural sound only, no music, no score, no musical tones): wind in the gr
 ## Setup 4 · Fight one (30 s)
 Attach: `@char_rakib_v1`, `@char_cutter_v1`, `@prop_rakib-s-horse`
 ```
-@char_rakib_v1 and @char_cutter_v1 are the men in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_rakib_v1 wears NO HAT: a full head of short black hair swept back, never bald; black wool sack coat, maroon shirt and waistcoat, a gamchha with bold red-and-white checks at his neck. @char_cutter_v1 is a broad Black man with a shaved head, a short thick beard and a scar through one eyebrow, in a long dark brown oilskin coat and a black low-crowned hat. Whenever both men are in frame the camera is SIDE-ON AT CHEST HEIGHT: Rakib always on the LEFT of the frame, Cutter always on the RIGHT. Guns stay holstered. No blood. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_rakib_v1 and @char_cutter_v1 are the men in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_rakib_v1 wears NO HAT: a full head of short black hair swept back, never bald; black wool sack coat, maroon shirt and waistcoat, a gamchha with bold red-and-white checks at his neck. @char_cutter_v1 is a broad Black man with a shaved head, a short thick beard and a scar through one eyebrow, in a long dark brown oilskin coat and a black low-crowned hat. Whenever both men are in frame the camera is SIDE-ON AT CHEST HEIGHT: Rakib always on the LEFT of the frame, Cutter always on the RIGHT. Nobody wears a gun or a gun belt in this clip. No blood. Nobody looks at the camera. No music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, sunset, deep orange low light from the RIGHT, the sun disc never in frame, tall golden grass. Seven separate shots with clean cuts, 30 seconds, one action per shot.
 Shot 1 (0–4s): Close-up at eye level of @char_rakib_v1 on horseback, coat clean, gamchha neat, gathering his reins, jaw set, looking toward the RIGHT edge of the frame, never at the camera.
 Shot 2 (4–8s): @char_rakib_v1, on foot, charges through the grass past the shoulder of @prop_rakib-s-horse toward the RIGHT, where Cutter stands on foot waiting, arms loose, in front of his black horse with a broad white blaze and four white socks.
@@ -95,7 +96,7 @@ Sound (natural sound only, no music, no score, no musical tones): grass thrashin
 ## Setup 5 · Fight two (30 s)
 Attach: `@char_rakib_v1`, `@char_cutter_v1`
 ```
-@char_rakib_v1 and @char_cutter_v1 are the men in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_rakib_v1 wears NO HAT: a full head of short black hair swept back, never bald; black wool sack coat, maroon shirt and waistcoat, a red-and-white checked gamchha askew at his neck, dust and grass seed on his coat. @char_cutter_v1 is a broad Black man with a shaved head, a short thick beard and a scar through one eyebrow, in a long dark brown oilskin coat and a black low-crowned hat that stays on in every shot, grass seed on his coat. Whenever both men are in frame the camera is SIDE-ON AT CHEST HEIGHT: Rakib always on the LEFT of the frame, Cutter always on the RIGHT. Guns stay holstered. No blood. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_rakib_v1 and @char_cutter_v1 are the men in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_rakib_v1 wears NO HAT: a full head of short black hair swept back, never bald; black wool sack coat, maroon shirt and waistcoat, a red-and-white checked gamchha askew at his neck, dust and grass seed on his coat. @char_cutter_v1 is a broad Black man with a shaved head, a short thick beard and a scar through one eyebrow, in a long dark brown oilskin coat and a black low-crowned hat that stays on in every shot, grass seed on his coat. Whenever both men are in frame the camera is SIDE-ON AT CHEST HEIGHT: Rakib always on the LEFT of the frame, Cutter always on the RIGHT. Nobody wears a gun or a gun belt in this clip. No blood. Nobody looks at the camera. No music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, sunset, deep orange low light from the RIGHT, the sun disc never in frame, tall golden grass. Seven separate shots with clean cuts, 30 seconds, one action per shot.
 Shot 1 (0–4s): Rakib swings a wide right hook; Cutter leans back and the fist passes clearly short of his face. A miss.
 Shot 2 (4–9s): Cutter wraps both arms round Rakib's waist and lifts him clean off the ground.
@@ -155,4 +156,22 @@ Shot 6 (21–25s): Same light. Close-up, hands only: a hand in a black wool slee
 Shot 7 (25–30s): Same light. Close-up, hands only: a hand in a brown duster sleeve holds out a dented tin canteen; for a long beat nobody takes it; then a hand in a black wool sleeve takes it. Hold.
 Style: Roger Deakins natural light, 35mm film grain, realistic horse motion and weight.
 Sound (natural sound only, no music, no score, no musical tones): pounding hooves and a roar of riders behind, one shout, then quiet water, horses drinking, sugar snapping, a canteen lid.
+```
+
+## Setup 9 · The guns (30 s)
+Attach: `@prop_fahim-s-horse`, `@prop_mizan-s-horse`. **No characters, no location Element.**
+
+Every gun moment of the episode is here, so if the site blocks one clip nothing else is lost. No gun is drawn, aimed or fired. **Cut order in the fight:** Rakib slammed down, hand clawing (Setup 5) → shot 2 → Fahim's face, starting forward (Setup 2 shot 1, first half) → shot 3 → shot 4 → Fahim's face, stopping (second half) → shot 5 → Cutter's fist (Setup 5) → "Enough." Shot 1 goes after Cutter's "Don't." in Clip B. Shot 6 goes after Mizan's "You come with it." Shot 7 goes before Udoy rides away.
+```
+No faces anywhere: only hands, horses, and riders from behind or in black silhouette. Every gun stays fully inside its holster or scabbard from start to finish; nobody grips, draws, lifts, aims or fires one. @prop_fahim-s-horse is the very dark horse. @prop_mizan-s-horse is the pure white horse. No dialogue, no music. No on-screen text or subtitles.
+Cinematic western, 1899 American frontier, sunset in a wide golden grass valley, deep orange low light from the RIGHT, the sun disc never in frame. Seven separate shots with clean cuts, 30 seconds. Very still and tense.
+Shot 1 (0–4s): Close-up, hands only: two broad dark-skinned hands in long dark brown oilskin sleeves hang a leather cartridge belt with bullet loops, its holster closed, over the saddle horn of a black horse, and let go.
+Shot 2 (4–9s): Close-up at waist height, a rider on the very dark horse: a bare hand pushes back the edge of a long brown duster and rests flat and open on an old plain leather holster worn high on the hip. The fingers never close. The hand stays there, completely still.
+Shot 3 (9–12s): Close-up: a hand in a pale grey wool sleeve resting on the saddle horn of the pure white horse raises one finger, then lays it down again.
+Shot 4 (12–16s): Low close shot from behind at hip height: the flanks of four dark horses side by side, a wooden rifle butt sticking up out of the leather scabbard on each saddle, sharp in the foreground; the horses walk one step forward and stop.
+Shot 5 (16–20s): Same framing as shot 2: the open hand lifts slowly off the holster and comes to rest on the rider's own thigh; the brown duster falls closed over the holster.
+Shot 6 (20–25s): Long lens: four riders sit their horses in a line across the dark mouth of a canyon, black silhouettes, dust drifting behind them, nobody moving.
+Shot 7 (25–30s): Medium from behind: a very broad man in a long dark oilskin coat and a black low-crowned hat, standing beside a black horse, buckles his gun belt back on. Hold.
+Style: Roger Deakins golden-hour light, 35mm film grain, realistic horse motion.
+Sound (natural sound only, no music, no score, no musical tones): wind in the grass, leather creaking, a buckle, horses shifting, hooves taking one step together.
 ```
