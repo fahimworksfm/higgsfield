@@ -17,4 +17,5 @@ Pre-production is written. **No images, voices or video have been made yet.**
 | [09_PLAN_AND_BUDGET.md](09_PLAN_AND_BUDGET.md) | Length, stages, credits, risks |
 | [11_HIGGSFIELD_MODELS.md](11_HIGGSFIELD_MODELS.md) | Which model for which shot, and how to test |
 | [12_EDIT_AND_TRANSITIONS.md](12_EDIT_AND_TRANSITIONS.md) | Transitions, breathers, running gags |
+| [13_STYLE_PACK.md](13_STYLE_PACK.md) | Six images that teach Anime Studio our painted look |
 | [10_CRITICS.md](10_CRITICS.md) | Nine critics' notes and what changed |

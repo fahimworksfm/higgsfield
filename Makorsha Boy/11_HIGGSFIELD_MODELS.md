@@ -27,10 +27,10 @@ Added December 22, 2026. Anime Studio is days old, so treat its details as provi
 
 **Whole film (1534 s) in Anime Studio:** 1,534 credits at 480p; 3,835 at 1080p, about 5,400 with 40% retakes. The mixed plan is about 8,200, at 720p.
 
-**Decision: the film is hand-painted 3D.** Anime Studio is in only if it can hold that look.
+**Decision: the film is hand-painted 3D.** Anime Studio is now the front-runner, because it accepts a custom style. It wins if that style holds in the two test shots.
 
 **Not confirmed in Higgsfield's guides:**
-- Whether any of the 31 styles gives our hand-painted 3D look, or whether you can bring your own style. If not, the film becomes 2D anime.
+- **Answered:** you can build a custom style from up to 10 images (seen in the app). See `13_STYLE_PACK.md`. How faithfully it holds in **motion** is still untested.
 - Which video model runs underneath, and how well it handles fast swinging.
 - Lip-sync quality. Audio can't be turned off (mute it in the edit). Languages listed: Auto, English, Japanese. Bangla isn't named, so keep recording voices in ElevenLabs.
 
