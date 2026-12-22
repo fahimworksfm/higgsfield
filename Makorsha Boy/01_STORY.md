@@ -69,5 +69,6 @@
 - **Suraya Khala lives nearby**, not in the house. That keeps the household at exactly seven.
 - Safura is learning to say **Bhaiya** (big brother). Swap in her real word for him if it is different.
 - The family's **religion is not stated**.
-- If Ozil or the others are real people, only Fahim's likeness is used. Everyone else is an original design. Get Ozil's parents' OK before the film is public.
+- **Ozil and Fahim use their real likenesses, as cartoons.** Everyone else is an original design. Ozil's parents need to say yes before his photo is uploaded and again before the film is shared. His photo stays out of this public repository.
+- **Look:** hand-painted 3D, confirmed.
 - The hero is **Makorsha Boy**. "Spider-Man" is Marvel's, so the name and suit don't appear in the film or the prompts.

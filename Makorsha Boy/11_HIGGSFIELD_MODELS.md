@@ -23,9 +23,11 @@ Added December 22, 2026. Anime Studio is days old, so treat its details as provi
 |---|---|---|
 | **Anime Studio** | **Test it. It could make most of the film** | 1 credit/s at 480p, 2.5 at 1080p. 3–45 s scenes, start and end frames, script upload, characters and places kept in one project, 31 styles |
 | **Genjutsu** | **Useful for scene 16** | Video to video: act the confession on a phone and it becomes animation. Price not checked |
-| **Isekai** | **Skip** | Puts photos of real people into cartoon scenes, for personal gifts. 27.5 credits for 10 s, slightly dearer than Anime Studio at 1080p, and we don't want photos of real children in the film |
+| **Isekai** | **Skip** | Puts photos of real people into cartoon scenes, for personal gifts. 27.5 credits for 10 s, slightly dearer than Anime Studio at 1080p, and it would need Ozil's real photo for every clip |
 
 **Whole film (1534 s) in Anime Studio:** 1,534 credits at 480p; 3,835 at 1080p, about 5,400 with 40% retakes. The mixed plan is about 8,200, at 720p.
+
+**Decision: the film is hand-painted 3D.** Anime Studio is in only if it can hold that look.
 
 **Not confirmed in Higgsfield's guides:**
 - Whether any of the 31 styles gives our hand-painted 3D look, or whether you can bring your own style. If not, the film becomes 2D anime.
