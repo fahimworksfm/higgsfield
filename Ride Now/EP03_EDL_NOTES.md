@@ -20,3 +20,17 @@ Times are seconds in each source file, measured by Crew 2 on 22 Dec 2026. Every 
 **Listen (nobody but Fahim can hear):** possible music in A 0 – 17 and A-P 0 – 3.5 and 5.2 – 6.9. If it is music, mute it and lay wind and hooves.
 
 **Story order for the rest:** fight (Setups 4 and 5, with ridge threat, Fahim starting forward and the fist insert) → "Enough." → "Told you. Don't." → Rakib on his back, forehead on his horse, remounts (Setup 3) → bridge wide (Setup 6 shot 4) → "Bring me the book, Udoy. You come with it." → "He's not going anywhere with you, Mizan." → "Then nobody's going anywhere, Fahim." → letter → Udoy silent → "Same Amma." → "I'll go." → Mizan's nod → "Udoy. Jash na." → "Somebody has to close the book." → gamchha goodbye → rides away (Setup 6) → black, title → dusk (Setup 7).
+
+## Setup 1 · Mizan (30 s, 22 Dec 19:19): all keep
+
+| Script shot | In – out | Speech | Note |
+|---|---|---|---|
+| D2-2 "Enough." | 0.9 – 2.8 | 1.5 – 2.0 | |
+| "Bring me the book, Udoy. You come with it." | 4.7 – 7.8 | 5.5 – 7.4 | cut the long silent head |
+| E1-2 "Then nobody's going anywhere, Fahim…" | 9.2 – 13.6 | 9.7 – 11.3, 12.0 – 13.2 | 7.9 – 9.2 is a spare silent smile |
+| E1-3 letter comes out | 13.8 – 16.4 | | |
+| E2-1 reads aloud | 17.2 – 21.4 | 19.2 – 21.1 | the Bangla shows through the paper, mirrored: right for a sheet seen from behind |
+| E2-3 "Twelve years. Same door. Same Amma." | 22.2 – 26.4 | 22.4 – 23.1, 24.0 – 24.6, 25.5 – 26.1 | keep the pauses |
+| private moment, silent | 26.8 – 30.0 | | same framing as the line before: never cut straight from one to the other, go through Udoy or Fahim. Punch in to 115 % |
+
+Lift his face slightly in the grade in every shot.
