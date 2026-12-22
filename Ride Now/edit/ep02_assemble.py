@@ -37,10 +37,10 @@ SHOTS = [
     ("A3_gur", "RA", 6.8, 11.70, {"subs": [(2.35, 3.55, "Eat your gur."), (3.75, 4.88, "The brothers are coming today.")]}),  # RA cuts at 11.71
     ("A3b_toofan_ears", "I", 12.0, 14.5, {}),
     ("A4_dust", "RA", 11.95, 16.0, {}),
-    ("B_gallop_in", "C", 0.5, 3.5, {}),  # the narrows, hooves coming in (Ep 1's take had a bald Udoy)
+    ("B_gallop_in", "S", 0.6, 3.6, {}),  # the narrows, hooves coming in (Ep 1's take had a bald Udoy)
     # B
     ("B0_wrong_way", "R1", 6.8, 10.0, {}),  # raw already looks down-RIGHT: no flip
-    ("B1_says_who", "B", 0.8, 4.0, {}),
+    ("B1_says_who", "S", 3.7, 8.0, {}),  # Clip S shot 2: high angle past the boulder, "Says who?"
     ("B2_thirty_riders", "R2", 3.6, 9.0, {}),
     ("B3_fahim_looks_back", "B", 11.1, 15.0, {"flip": True}),
     # C
@@ -50,16 +50,19 @@ SHOTS = [
     ("C3_gallop_out", "C", 8.5, 12.0, {}),
     # D
     ("D1_run_to_boulder", "RD1", 0.5, 7.0, {}),  # run and pole in one piece (Y's Udoy had a different face)
+    ("D1x_udoy_looks_back", "S", 8.2, 11.9, {}),  # Clip S shot 3: Udoy glances back
     ("D1x_fahim_drives", "Y", 11.3, 14.6, {}),  # Clip Y shot 4
     ("D1_come_on", "RD1", 7.0, 11.5, {}),
     ("D1_crack", "I", 4.25, 6.8, {}),  # I cuts at 4.21
     ("D1b_too_close", "Y", 0.0, 3.9, {}),  # Clip Y shot 1: the posse right behind them
     ("D1_riders_below", "Y", 18.2, 21.4, {}),  # Clip Y shot 6: the high angle, riders clearly visible
     ("D2_bismillah", "RD2", 0.0, 4.6, {"subs": [(0.1, 1.3, "In God's name!")]}),
+    ("S4_boulder_falls", "S", 12.1, 15.5, {}),  # over Rakib's shoulder: the boulder goes, the posse below
     ("U1_udoy_escapes", "U1", 0.0, 5.0, {}),
-    ("D3x_posse_charges", "Y", 21.8, 24.2, {}),  # Clip Y shot 7: the posse thunders past
-    ("D2_riders_rein_in", "RD2", 5.0, 9.3, {}),  # the rock comes down in front of the posse; the rock falls only once
+    ("S5_wall_falls", "S", 15.7, 20.7, {}),  # the wall comes down BETWEEN the brothers and the posse
     ("I3_hooves_skid", "I", 7.8, 10.5, {}),
+    ("S6_posse_reins_in", "S", 20.9, 25.7, {}),  # the posse reins in in the dust
+    ("S7_brothers_look_back", "S", 25.9, 30.0, {}),  # beyond the rubble, the two look back
     ("D2_thank_me", "RD2", 9.7, 15.0, {}),
     # E
     ("E0_the_way_down", "E0", 0.0, 8.04, {}),  # Rakib comes down; the three together ("OO-doy" at the very end)

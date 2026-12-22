@@ -24,7 +24,7 @@ CUES = [
     ("e2_pole", "D1_run_to_boulder", 0.0, 0.0, "D2_bismillah", 0.5, 0.25, -2),
     # the boulder now falls once, in RD2 (D2_riders_rein_in); the boom lands there
     ("e2_escape", "U1_udoy_escapes", 0.4, 0.0, "U1_udoy_escapes", 0.2, 0.3, -3),
-    ("e2_impact", "D2_riders_rein_in", 0.6, 0.0, "D2_thank_me", 0.0, 1.0, 0),
+    ("e2_impact", "S5_wall_falls", 1.0, 0.0, "D2_thank_me", 0.0, 1.0, 0),
     ("e2_creek", "E1_spectacles", 0.0, 0.0, "E5_udoy_looks", 1.0, 1.0, -7),
     ("e2_farrim", "F0_ride_on", 0.0, 0.0, "F3_thats_family", 0.8, 1.0, -3),
     ("e2_valley", "G0_the_mouth", 0.0, 0.0, "G4_ammar_chithi", 0.2, 0.03, -4),
