@@ -55,3 +55,6 @@ Reviewed from a frame of every shot, a speech and loudness map, and audio matchi
 ## Update after the user's notes (22 Dec 2026)
 - **Udoy too loud:** his camp lines measured about 6 dB over Fahim's in the same scene. Lowered 4 dB across his three camp shots (56.38–59.54, 62.17–68.00, 75.25–80.21; gain changes on the picture cuts): poor likeness and ship now −18 dB, "বারো বছর" −21 dB (Fahim −22 to −24). The river line (already 3.5 dB under Fahim's "I said ride") unchanged.
 - **"আল্লাহরে":** the clone-over-gasp sounded wrong and the score dipped around it. Restored the older edit: the D2 shot's audio with Udoy's **own recorded gasp** (D2 v3), and the score no longer ducks there. Rule: Udoy's "আল্লাহরে" stays his own recording.
+
+## E1-V3 (22 Dec 2026): Udoy's glasses fixed
+Only change: around 0:37–0:45 (the rider shot 0.17 s shorter, Udoy's "hears the hooves" shot 0.67 s shorter), so everything after 0:45.375 is 0.833 s earlier than V2. Audio rebuilt from the V2 voice track (0–36.79 s and, shifted, after 45.375 s) with V3's own audio in between; score cues moved −0.833 s after 0:45 (poster 50.94, cello 80.47, chase 89.13, rim 141.17, stinger 155.29). Checked against V3: Fahim's lines and the ford hooves line up at 0 ms.
