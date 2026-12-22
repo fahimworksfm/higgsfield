@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Makorsha Boy prompts</title>
+<meta name="claude:search" content="A film production prompt book. Copy ready-made image and video prompts for storyboard pages, characters, places, props and every shot of the animated film Makorsha Boy, tick off what is finished, and read the script and plan. Storyboard frames on white paper with a red checked cloth header. Also: shot list, prompt library, storyboard binder.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@700;800&family=Hind+Siliguri:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191a1c);--ink:light-dark(#1d1e21,#eeeef0);--dim:light-dark(#5b5d63,#a9abb2);--line:light-dark(#1d1e21,#73757c);--soft:light-dark(#efeff0,#26282b);--red:light-dark(#c4161c,#ff6a66);--btn:#c4161c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo Da 2","Hind Siliguri",system-ui,sans-serif;line-height:1.1;margin:0}
+header{background-color:#fff;background-image:linear-gradient(90deg,#c4161c99 50%,#0000 50%),linear-gradient(#c4161c99 50%,#0000 50%);background-size:44px 44px;padding:22px max(4vw,16px)}
+header div{max-width:1240px;margin:auto}
+h1{display:inline-block;background:#fff;color:#1d1e21;font-size:clamp(32px,6vw,50px);padding:10px 18px 4px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:2px solid var(--line);overflow-x:auto}
+nav div{display:flex;max-width:1240px;margin:auto;padding:0 max(4vw,8px)}
+nav a{flex:none;padding:12px 14px;color:var(--dim);text-decoration:none;font-weight:600}
+nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -5px var(--red)}
+main{max-width:1240px;margin:auto;padding:24px max(4vw,16px) 80px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:22px}
+.top p{margin:0;flex:1 1 300px;max-width:70ch}
+article{scroll-margin-top:52px;padding:26px 0;border-top:2px solid var(--line)}
+article:first-child{border-top:0;padding-top:0}
+article h2{font-size:26px}article h2 small{font:500 15px "Hind Siliguri",sans-serif;color:var(--dim)}
+.meta{margin:4px 0 12px;color:var(--dim);max-width:80ch;overflow-wrap:anywhere}.meta b{color:var(--ink)}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px;margin:0 0 14px;padding:0;list-style:none}
+.frames li{border:2px solid var(--line);padding:10px 12px 14px;font-size:15px;line-height:1.4;background:var(--soft)}
+.frames b::first-letter{text-transform:uppercase}.frames b{display:block;color:var(--red)}
+img{display:block;width:100%;height:auto;margin-bottom:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button,select,input[type=search]{font:600 16px "Hind Siliguri",sans-serif;min-height:46px;border-radius:4px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 16px;max-width:100%}
+button{cursor:pointer}button.copy{background:var(--btn);border-color:var(--btn);color:#fff}
+input[type=search]{flex:1 1 200px;font-weight:400}
+label{display:inline-flex;align-items:center;gap:8px;min-height:46px;font-weight:600;cursor:pointer}
+label input{width:24px;height:24px;accent-color:var(--btn)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.done h2{color:var(--dim)}.done .frames{display:none}
+details{margin-top:8px}summary{cursor:pointer;padding:8px 0;color:var(--dim);font-weight:600}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);padding:14px;margin:0 0 10px;font:15px/1.5 "Hind Siliguri",sans-serif}
+.doc{max-width:860px}.doc h1{display:block;background:none;color:inherit;padding:0;font-size:36px;margin-bottom:12px}.doc h2{font-size:25px;margin:30px 0 8px}.doc h3{font-size:19px;margin:22px 0 6px}
+.doc blockquote{margin:0 0 12px;padding-left:22px}.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:15px}th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--dim);min-width:90px}.doc a{color:var(--red)}
+</style></head><body>
+<header><div><h1>Makorsha Boy prompts</h1></div></header>
+<nav aria-label="Sections"><div id="nav"></div></nav>
+<main id="main"><p>Loading the prompts…</p></main>
+<script>
+{
+const T=[["boards","Storyboards"],["cast","Characters"],["places","Places"],["props","Props"],["shots","Shots"],["read","Script and plan"]];
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
+const main=$("#main");let D,texts=[];
+const pre={p0:0,p1:1,C00_ozil_face:1,F00_fahim_face:1,H01_photo:1,H01_sketch:1};
+let mem={};try{mem=JSON.parse(localStorage.getItem("mb-done"))||{}}catch(e){}
+let pick={};try{pick=JSON.parse(localStorage.getItem("mb-pick"))||{}}catch(e){}
+const isDone=i=>i in mem?mem[i]:!!pre[i];
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const cp=(t,l)=>`<button class="copy" data-c="${texts.push(t)-1}">${l}</button>`;
+const tick=i=>`<label><input type="checkbox" id="d-${esc(i)}" data-d="${esc(i)}" ${isDone(i)?"checked":""}>Done</label>`;
+const show=(l,t)=>`<details><summary>${l}</summary><pre>${esc(t)}</pre></details>`;
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/`(.+?)`/g,"<b>$1</b>");
+const art=(i,h)=>`<article id="a-${esc(i)}" class="${isDone(i)?"done":""}">${h}</article>`;
+const board=b=>art(b.id,`<h2>${b.n?"Page "+b.n+": ":""}${esc(b.title)} <small>${esc(b.range)}</small></h2>
+<p class="meta">${b.attach.length?"<b>Attach in this order:</b> "+b.attach.map((a,i)=>"<br>"+(i+1)+". "+esc(a)).join(""):"Nothing to attach. Make this first; every page copies it."}</p>
+${b.n==1?'<img src="page1.jpg" alt="Approved pencil storyboard: the masked boy swings over a bus, lands on an awning, slides off and hangs upside down beside a tray of sweets">':b.frames.length?`<ol class="frames">${b.frames.map((f,i)=>`<li><b>${esc(f[0])} (${i+1})</b>${esc(f[1])}</li>`).join("")}</ol>`:""}
+<div class="row">${cp(b.prompt,b.n?"Copy page "+b.n+" prompt":"Copy cast prompt")}${tick(b.id)}</div>${show("See the prompt",b.prompt)}`);
+const kit=k=>art(k.id,`<h2>${esc(k.title)} <small>${esc(k.id)}</small></h2>${k.note?`<p class="meta">${md(k.note)}</p>`:""}<div class="row">${cp(k.prompt,"Copy prompt")}${tick(k.id)}</div>${show("See the prompt",k.prompt)}`);
+const shot=s=>art(s.id,`<h2>${esc(s.id)} <small>${esc(s.size)}, ${esc(s.dur)}, ${esc(s.model)}</small></h2><p class="meta"><b>Attach in this order:</b> ${esc(s.refs)}</p><div class="row">${cp(s.still,"Copy still prompt")}${cp(s.motion,"Copy motion prompt")}${tick(s.id)}</div><p class="meta" style="white-space:pre-line;margin-top:10px">${esc(s.tail)}</p>${show("See both prompts","STILL\n"+s.still+"\n\nMOTION ("+s.gen+")\n"+s.motion)}`);
+const count=(l,n)=>`${l.filter(x=>isDone(x.id)).length} of ${l.length} ${n} done`;
+const hint={cast:"Work down the list. Attach the pictures each note names, in the same order.",places:"No people in any of these. The house comes first, because the street and front steps copy it.",props:"Each one is a single object on a plain background."};
+let list=[],label="";
+function draw(){
+ const v=T.some(t=>t[0]==location.hash.slice(1))?location.hash.slice(1):"boards";texts=[];
+ $("#nav").innerHTML=T.map(t=>`<a href="#${t[0]}" ${t[0]==v?'aria-current="page"':""}>${t[1]}</a>`).join("");
+ if(v=="boards"){list=D.boards;label="pages";const nx=list.find(b=>!isDone(b.id));
+  main.innerHTML=`<div class="top"><p><b id="cnt"></b>. Start a new Nano Banana chat for each page, attach the pictures, paste the prompt. Ticks are saved on this device only.</p>${nx?`<button id="next">Go to the next page</button>`:""}</div><div id="list">${list.map(board).join("")}</div>`}
+ else if(v=="shots"){const sc=[...new Set(D.shots.map(s=>s.scene))];if(!sc.includes(pick.scene))pick.scene=sc[0];label="shots";
+  main.innerHTML=`<div class="top"><p><b id="cnt"></b>. Use these after the storyboards, characters and places are approved.</p></div><div class="top"><select id="scene" aria-label="Scene">${sc.map(s=>`<option ${s==pick.scene?"selected":""}>${esc(s)}</option>`).join("")}</select><input type="search" id="q" aria-label="Search all shots" placeholder="Search all shots, such as 16-05 or bus"></div><div id="list"></div>`;shots()}
+ else if(v=="read"){let i=Math.min(pick.doc|0,D.docs.length-1);
+  main.innerHTML=`<div class="top"><select id="doc" aria-label="Document">${D.docs.map((d,j)=>`<option value="${j}" ${i==j?"selected":""}>${esc(d.t)}</option>`).join("")}</select></div><div class="doc">${D.docs[i].h}</div>`;list=[];
+  main.querySelectorAll("table").forEach(t=>{const w=document.createElement("div");w.className="scroll";t.replaceWith(w);w.append(t)});
+  main.querySelectorAll(".doc pre").forEach(p=>{p.insertAdjacentHTML("afterend",cp(p.textContent.trim(),"Copy prompt"))})}
+ else{list=D.kit.filter(k=>k.group==v);label=v=="cast"?"pictures":v;main.innerHTML=`<div class="top"><p><b id="cnt"></b>. ${hint[v]}</p></div><div id="list">${list.map(kit).join("")}</div>`}
+ upd()}
+function shots(){const q=($("#q")?.value||"").trim().toLowerCase();list=D.shots.filter(s=>q?(s.id+" "+s.scene+" "+s.still+" "+s.tail).toLowerCase().includes(q):s.scene==pick.scene);texts=[];
+ $("#list").innerHTML=list.slice(0,60).map(shot).join("")||"<p>No shots match that. Try a shot number or one word.</p>";
+ if(list.length>60)$("#list").insertAdjacentHTML("beforeend",`<p>Showing the first 60 of ${list.length}. Add another word to narrow it.</p>`);upd()}
+function upd(){const c=$("#cnt");if(c)c.textContent=count(list,label)}
+document.addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;
+ if(b.id=="next"){const n=D.boards.find(x=>!isDone(x.id));if(n)$("#a-"+n.id).scrollIntoView();return}
+ if(b.dataset.c==null)return;const old=b.dataset.l||(b.dataset.l=b.textContent);
+ try{await navigator.clipboard.writeText(texts[b.dataset.c]);b.textContent="Copied"}
+ catch(x){const d=b.closest("article")?.querySelector("details");if(d)d.open=true;const p=d?.querySelector("pre")||b.previousElementSibling;if(p)getSelection().selectAllChildren(p);b.textContent="Selected, now copy it"}
+ setTimeout(()=>b.textContent=old,1800)});
+document.addEventListener("change",e=>{const t=e.target;
+ if(t.dataset.d){mem[t.dataset.d]=t.checked;save("mb-done",mem);t.closest("article").classList.toggle("done",t.checked);upd()}
+ if(t.id=="scene"){pick.scene=t.value;save("mb-pick",pick);$("#q").value="";shots()}
+ if(t.id=="doc"){pick.doc=+t.value;save("mb-pick",pick);draw()}});
+document.addEventListener("input",e=>{if(e.target.id=="q")shots()});
+addEventListener("hashchange",()=>{draw();scrollTo(0,0)});
+addEventListener("claude:export",e=>{if(location.hash=="#shots")e.detail.setRows("#list",D.shots.map(s=>({Shot:s.id,Scene:s.scene,Attach:s.refs,Still:s.still,Motion:s.motion,Notes:s.tail})))});
+fetch("data.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;draw()}).catch(()=>{main.innerHTML="<p>The prompts didn't load. Check your connection and reload the page.</p>"});
+}
+</script></body></html>
