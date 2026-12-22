@@ -51,3 +51,7 @@ Reviewed from a frame of every shot, a speech and loudness map, and audio matchi
 - Rakib EN clone: his new line (V2 151.95–154.2).
 - Fahim, Mizan (not in the cut yet) and everyone else untouched.
 - Score v2 on V2: history note 0:12.8, dawn 0:16.3, poster 0:51.77, cello 1:21.3, chase 1:29.96 (dead stop on the cut to the empty creek, 2:04.96), rim 2:22.0, stinger 2:36.12 (peak on the title). The train's rain and whistle ring into the history card.
+
+## Update after the user's notes (22 Dec 2026)
+- **Udoy too loud:** his camp lines measured about 6 dB over Fahim's in the same scene. Lowered 4 dB across his three camp shots (56.38–59.54, 62.17–68.00, 75.25–80.21; gain changes on the picture cuts): poor likeness and ship now −18 dB, "বারো বছর" −21 dB (Fahim −22 to −24). The river line (already 3.5 dB under Fahim's "I said ride") unchanged.
+- **"আল্লাহরে":** the clone-over-gasp sounded wrong and the score dipped around it. Restored the older edit: the D2 shot's audio with Udoy's **own recorded gasp** (D2 v3), and the score no longer ducks there. Rule: Udoy's "আল্লাহরে" stays his own recording.
