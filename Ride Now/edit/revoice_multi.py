@@ -10,6 +10,7 @@ plan.json:
      {"start": s, "end": e, "file": "conv.mp3", "file_start": fs, "line": [a, b]},
      ...],
   "remove": [[start, end], ...]                # spans to silence (filled with local ambience, no voice)
+  (optional per replace entry: "tone_at": seconds, to take the ambience from a chosen spot)
 }
 Each replaced window s..e is faded out (60 ms), filled with a loop of the quietest 1.2 s of
 speech-free audio within 8 s of it (level-matched to the window's quiet moments), and the
@@ -53,7 +54,17 @@ def main():
     voice = np.zeros_like(orig)
     blen, hop, fade = int(1.2 * SR), SR // 10, int(0.06 * SR)
 
-    def bed_for(s, e):
+    def bed_for(s, e, at=None):
+        if at is not None:
+            st = int(at * SR); tone = orig[st:st + blen]
+            L = int((e - s) * SR) + 2 * fade; reps = int(np.ceil(L / (blen - fade))) + 1
+            ramp = np.linspace(0, 1, fade, dtype=np.float32)[:, None]; bed = np.zeros((reps * blen, 2), np.float32); p = 0
+            for _ in range(reps):
+                seg = tone.copy()
+                if p:
+                    seg[:fade] *= ramp; bed[p:p + fade] *= 1 - ramp
+                bed[p:p + blen] += seg; p += blen - fade
+            return bed[:L], at
         lo, hi = max(0, int((s - 8) * SR)), min(n, int((e + 8) * SR))
         best, be = None, np.inf
         for st in range(lo, hi - blen, hop):
@@ -82,9 +93,9 @@ def main():
             p += blen - fade
         return bed[:L], best / SR
 
-    def swap(s, e):
+    def swap(s, e, at=None):
         i0, i1 = int(s * SR), min(n, int(e * SR))
-        bed, src = bed_for(s, e)
+        bed, src = bed_for(s, e, at)
         win = orig[i0:i1]
         h = SR // 10
         q = np.percentile([np.sqrt(np.mean(win[k:k + h] ** 2)) for k in range(0, max(1, len(win) - h), h)], 20)
@@ -105,7 +116,7 @@ def main():
         print(f"removed {r[0]:.2f}-{r[1]:.2f}  (ambience from {src:.1f} s)")
     for r in P["replace"]:
         s, e = r["start"], r["end"]
-        src = swap(s, e)
+        src = swap(s, e, r.get("tone_at"))
         conv = decode(r["file"], 1, r["file_start"], e - s)[:, 0]
         la, lb = r["line"]
         g = act_db(orig[int(la * SR):int(lb * SR)]) - act_db(conv[int((la - s) * SR):int((lb - s) * SR)]) + a.trim_db
