@@ -3,7 +3,35 @@
 **Still:** Nano Banana, 16:9, attach the references in the order listed. **Motion:** image-to-video, the approved still is the start frame, audio off, prompt enhancement off.
 
 
-## 21-01 · I know a guy · Wide · 6 s in the edit · Tier A
+## B5-01 · Breather: the morning after · Extreme wide · 7 s in the edit · Kling 4.0
+
+**References:** `L21`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme wide shot. Dawn over the frozen rooftops, chimneys smoking, not one light on.  Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Slow drift. Sun touches the first roof. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Nothing. Then one bird
+
+## B5-02 · Breather: the morning after · Close insert · 5 s in the edit · Happy Wan
+
+**References:** `L15`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. Four pairs of boots drying in a row on the porch: huge, medium, small and very small.  Location: the four stone steps with black iron railing and the green front door, everything coated in glittering ice. Light: low golden winter sunrise, long shadows, blue shade. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Locked-off. Meltwater drips. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Drip. Drip
+
+## 21-01 · I know a guy · Wide · 6 s in the edit · Kling 4.0
 
 **References:** `L15`
 
@@ -17,7 +45,7 @@ Slow pan down from the glittering tree to the steps. No one speaks. One continuo
 ```
 **Sound:** Dripping, birds
 
-## 21-02 · I know a guy · Medium · 4 s in the edit · Tier B
+## 21-02 · I know a guy · Medium · 4 s in the edit · Happy Wan
 
 **References:** `C08_pruitt`, `L15R`
 
@@ -31,7 +59,7 @@ He tips his head pleasantly. No one speaks. One continuous shot, 5 seconds. Keep
 ```
 **Sound:** Shoes on salt
 
-## 21-03 · I know a guy · Medium · 5 s in the edit · Tier B
+## 21-03 · I know a guy · Medium · 5 s in the edit · Happy Wan
 
 **References:** `C05_suraya`, `C13_inspector`, `L15`, `P07_notebook`
 
@@ -45,7 +73,7 @@ Suraya turns a page. The inspector writes. No one speaks. One continuous shot, 5
 ```
 **Sound:** Page turning
 
-## 21-04 · I know a guy · Close · 9 s in the edit · Tier B
+## 21-04 · I know a guy · Close · 9 s in the edit · Happy Wan
 
 **References:** `C05_suraya`, `L15`
 
@@ -59,7 +87,7 @@ Slow push-in. Suraya speaks, mouth moving naturally, minimal head movement; no o
 ```
 **SURAYA:** "Only a judge can put this family out, Mr. Pruitt. We would love to meet one." → `S21-04_suraya.mp3` · lip-sync  
 
-## 21-05 · I know a guy · Wide, low · 5 s in the edit · Tier B
+## 21-05 · I know a guy · Wide, low · 5 s in the edit · Happy Wan
 
 **References:** `L15`
 
@@ -73,7 +101,7 @@ Three more people step into place. No one speaks. One continuous shot, 5 seconds
 ```
 **Sound:** Boots, one after another
 
-## 21-06 · I know a guy · Medium close · 5 s in the edit · Tier B
+## 21-06 · I know a guy · Medium close · 5 s in the edit · Happy Wan
 
 **References:** `C08_pruitt`, `L15R`
 
@@ -87,7 +115,22 @@ The smile holds a second too long. Pruitt speaks, mouth moving naturally, minima
 ```
 **PRUITT:** "And who are all these people?" → `S21-06_pruitt.mp3` · lip-sync  
 
-## 21-07 · I know a guy · Medium close · 4 s in the edit · Tier B
+## 21-06a · I know a guy · Close · 4 s in the edit · Happy Wan
+
+**References:** `C06_nana`, `C16_safura`, `L15`
+
+**Still**
+```
+Image 1 is the design of Nana; image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Nana on the left holds Safura the toddler on his arm; she stares straight at someone out of frame, very serious. NANA, a thin gentle man in his seventies with a short white beard and a grey knitted cap, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: the four stone steps with black iron railing and the green front door, everything coated in glittering ice. Light: low golden winter sunrise, long shadows, blue shade. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+She shakes her head once, firmly. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SAFURA:** "No." → `S21-06a_safura.mp3` · lip-sync  
+**Sound:** Nana hides a smile in his tea
+
+## 21-07 · I know a guy · Medium close · 4 s in the edit · Happy Wan
 
 **References:** `C04_fahim_cast`, `L15`
 
@@ -102,7 +145,7 @@ Locked-off. Fahim speaks, mouth moving naturally, minimal head movement; no one 
 **FAHIM:** "I know a guy." → `S21-07_fahim.mp3` · lip-sync  
 **Sound:** Tabla button
 
-## 21-08 · I know a guy · Wide · 5 s in the edit · Tier B
+## 21-08 · I know a guy · Wide · 5 s in the edit · Happy Wan
 
 **References:** `C08_pruitt`, `L15`
 
@@ -116,7 +159,7 @@ Slow pull-back. His breath clouds. No one speaks. One continuous shot, 5 seconds
 ```
 **Sound:** A door closing, laughter inside
 
-## 21-09 · I know a guy · Medium, child's eye height · 5 s in the edit · Tier A
+## 21-09 · I know a guy · Medium, child's eye height · 5 s in the edit · Kling 4.0
 
 **References:** `C01_ozil_home`, `C08_pruitt`, `L15`
 
@@ -130,7 +173,7 @@ Steam rises between them. Ozil speaks, mouth moving naturally, minimal head move
 ```
 **OZIL:** "Are you cold too?" → `S21-09_ozil.mp3` · lip-sync  
 
-## 21-10 · I know a guy · Close, 85mm · 7 s in the edit · Tier A
+## 21-10 · I know a guy · Close, 85mm · 7 s in the edit · Kling 4.0
 
 **References:** `C08_pruitt`, `L15R`
 
@@ -144,7 +187,49 @@ Slow push-in. A gloved hand comes up holding the tea glass. No one speaks. One c
 ```
 **Sound:** Flute, three notes
 
-## 22-01 · Warm · Close insert · 4 s in the edit · Tier B
+## 21A-01 · The boiler room · Wide · 5 s in the edit · Happy Wan
+
+**References:** `C13_inspector`, `C08_pruitt`, `L22`
+
+**Still**
+```
+Image 1 is the design of Inspector; image 2 is the design of Mr. Pruitt; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide shot. The heavy metal door stands open; the inspector on the left holds it with one hand, Mr. Pruitt on the right holds a ring of keys, looking at his shoes. THE CITY INSPECTOR, a calm middle-aged Black woman with short natural hair, wearing a navy blue work jacket and holding a plain clipboard. MR. PRUITT, a slim man of about sixty with neat silver hair, pale skin and a permanent pleasant smile, wearing a spotless beige overcoat, a pale grey scarf and black leather gloves. Location: a low brick basement with an old round iron boiler, copper pipes and a heavy metal door standing open. Light: one hanging bulb, warm dust in the light. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+The door swings to rest against the wall. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** A long rusty creak
+
+## 21A-02 · The boiler room · Medium · 7 s in the edit · Kling 4.0
+
+**References:** `C04_fahim_cast`, `C09_teddy`, `L22`
+
+**Still**
+```
+Image 1 is the design of Fahim; image 2 is the design of Teddy; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Fahim on the left holds a torch in his good hand; Teddy on the right kneels at the boiler wearing Fahim's leather tool belt. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers, his LEFT forearm in a plain white plaster cast held in a pale blue sling. TEDDY, a tired man in his early thirties with light skin, sandy stubble and hollow eyes, wearing a worn brown canvas work jacket and a big bright yellow knitted hat with a large yellow pom-pom. Location: a low brick basement with an old round iron boiler, copper pipes and a heavy metal door standing open. Light: one hanging bulb, warm dust in the light. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Teddy turns a wrench. Fahim leans the light closer. Fahim speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**FAHIM:** "Quarter turn. Now wait. She likes to be asked nicely." → `S21A-02_fahim.mp3` · lip-sync  
+
+## 21A-03 · The boiler room · Close insert · 4 s in the edit · Kling 4.0
+
+**References:** `L22`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. A small blue flame catches behind the boiler's glass and turns gold.  Location: a low brick basement with an old round iron boiler, copper pipes and a heavy metal door standing open. Light: one hanging bulb, warm dust in the light. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Whoomp. The flame steadies. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Click. Whoomp. A breath
+
+## 22-01 · Warm · Close insert · 4 s in the edit · Happy Wan
 
 **References:** `L16`
 
@@ -158,7 +243,7 @@ The radiator shudders and breathes steam. No one speaks. One continuous shot, 5 
 ```
 **Sound:** Clank. HISS. A cheer
 
-## 22-02 · Warm · Medium · 4 s in the edit · Tier B
+## 22-02 · Warm · Medium · 4 s in the edit · Happy Wan
 
 **References:** `L16`
 
@@ -172,7 +257,7 @@ Coats fly on to hooks. No one speaks. One continuous shot, 5 seconds. Keep chara
 ```
 **Sound:** Laughter, goodnights, doors
 
-## 22-03 · Warm · Wide, overhead · 7 s in the edit · Tier B
+## 22-03 · Warm · Wide, overhead · 7 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L16`
 
@@ -186,7 +271,7 @@ Slow descending camera. He looks left, looks right. No one speaks. One continuou
 ```
 **Sound:** Radiator ticking. Too quiet
 
-## 22-04 · Warm · Medium, low · 5 s in the edit · Tier B
+## 22-04 · Warm · Medium, low · 5 s in the edit · Happy Wan
 
 **References:** `C04_fahim_cast`, `L16`
 
@@ -200,7 +285,7 @@ He shuffles in. No one speaks. One continuous shot, 5 seconds. Keep character de
 ```
 **Sound:** A door creak
 
-## 22-05 · Warm · Medium, low · 4 s in the edit · Tier B
+## 22-05 · Warm · Medium, low · 4 s in the edit · Happy Wan
 
 **References:** `C16_safura`, `L16`
 
@@ -214,7 +299,7 @@ She marches in, dragging it, and flops down. No one speaks. One continuous shot,
 ```
 **Sound:** Tiny feet, dragging cloth
 
-## 22-05a · Warm · Medium · 6 s in the edit · Tier A
+## 22-05a · Warm · Medium · 6 s in the edit · Kling 4.0
 
 **References:** `C05_suraya`, `L16`
 
@@ -228,7 +313,7 @@ She looks at the keys, sets them down, and takes her coat off. No one speaks. On
 ```
 **Sound:** Keys on wood
 
-## 22-06 · Warm · Overhead, looking straight down · 7 s in the edit · Tier A
+## 22-06 · Warm · Overhead, looking straight down · 7 s in the edit · Kling 4.0
 
 **References:** `L16`
 
@@ -242,7 +327,7 @@ Very slow descending camera, identical to the first night. No one speaks. One co
 ```
 **Sound:** Breathing, bangles in the kitchen
 
-## 22-07 · Warm · Close, overhead · 9 s in the edit · Tier A
+## 22-07 · Warm · Close, overhead · 9 s in the edit · Kling 4.0
 
 **References:** `C01_ozil_home`, `L16`
 
@@ -258,7 +343,7 @@ Locked-off. He whispers. Ozil speaks, mouth moving naturally, minimal head movem
 **ALL (off screen):** "Yes. Best one. Go to sleep, Ozilla." → `S22-07_all_2.mp3`  
 **Sound:** Then ONE spoon tap
 
-## 23-01 · Eight minutes · Close insert · 6 s in the edit · Tier A
+## 23-01 · Eight minutes · Close insert · 6 s in the edit · Kling 4.0
 
 **References:** `L06`, `P08_marks`
 
@@ -272,7 +357,7 @@ Slow push-in. No one speaks. One continuous shot, 10 seconds. Keep character des
 ```
 **Sound:** Flute theme, whole
 
-## 23-02 · Eight minutes · Close insert · 5 s in the edit · Tier B
+## 23-02 · Eight minutes · Close insert · 5 s in the edit · Happy Wan
 
 **References:** `L12`, `P02_mask`
 
@@ -286,7 +371,7 @@ Slow push-in on the stitches. No one speaks. One continuous shot, 5 seconds. Kee
 ```
 **Sound:** Bangles
 
-## 23-03 · Eight minutes · Medium close · 6 s in the edit · Tier B
+## 23-03 · Eight minutes · Medium close · 6 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L16`
 
@@ -301,7 +386,7 @@ He listens, then looks up at the clock. Ozil speaks, mouth moving naturally, min
 **OZIL:** "Eight minutes." → `S23-03_ozil.mp3` · lip-sync  
 **Sound:** A siren, far off
 
-## 23-03a · Eight minutes · Close, child's eye height · 4 s in the edit · Tier B
+## 23-03a · Eight minutes · Close, child's eye height · 4 s in the edit · Happy Wan
 
 **References:** `C16_safura`, `L16`
 
@@ -313,10 +398,10 @@ Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated f
 ```
 She waves and whispers. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "Bye-bye, Bhaiya." → `S23-03a_safura.mp3` · lip-sync  
+**SAFURA:** "Bye-bye." → `S23-03a_safura.mp3` · lip-sync  
 **Sound:** Suraya stirs, and settles
 
-## 23-04 · Eight minutes · Wide · 7 s in the edit · Tier A
+## 23-04 · Eight minutes · Wide · 7 s in the edit · Kling 4.0
 
 **References:** `C14_aat`, `L16`
 
@@ -328,4 +413,159 @@ Image 1 is the design of Aat; image 2 is the location. Stylised 3D animated feat
 ```
 The curtain settles. The spider lifts one leg. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**Sound:** A tiny far-off RAAAR. Cut to black. Drums
+**Sound:** A tiny far-off RAAAR
+
+## 23A-01 · The last swing · Extreme wide · 7 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L21`, `P05_web`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme wide shot. The whole glittering icy city under a giant moon; one tiny red dot leaps off a roof. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+He drops out of sight behind a building. One beat. He soars up. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Silence... then full orchestra and dhol
+
+## 23A-02 · The last swing · Close, travelling · 5 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L21`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, travelling shot. The mask with its red-stitched scar rushing toward camera, eyes shining. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+The camera flies backward ahead of him. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Wind, laughter
+
+## 23A-03 · The last swing · Wide, travelling · 6 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L21`, `P05_web`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, travelling shot. He swings beneath the elevated tracks as a lit train thunders overhead, sparks and snow falling. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+He flies along under the train, keeping pace. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Train in rhythm with the drums
+
+## 23A-04 · The last swing · Medium · 4 s in the edit · Happy Wan
+
+**References:** `L21`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Inside the lit train window a small child in a woolly hat presses both hands to the glass, amazed.  Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one child, seen through glass. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+The child waves; red cloth flashes past. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Muffled train
+
+## 23A-05 · The last swing · Medium, travelling · 5 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L21`, `P12_pigeon`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, travelling shot. The fat grey pigeon flies neck and neck with Ozil. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a fat grey pigeon with one feather sticking up and a permanently offended expression. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+They look at each other. The pigeon pulls ahead. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Flap flap flap
+
+## 23A-06 · The last swing · Wide, high · 6 s in the edit · Happy Wan
+
+**References:** `C09_teddy`, `C04_fahim_cast`, `L10`, `P01_van`
+
+**Still**
+```
+Image 1 is the design of Teddy; image 2 is the design of Fahim; image 3 is the location; image 4 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, high shot. Below at the corner Teddy on the left and Fahim on the right load a ladder on the yellow van; Fahim glances up at the sky. TEDDY, a tired man in his early thirties with light skin, sandy stubble and hollow eyes, wearing a worn brown canvas work jacket and a big bright yellow knitted hat with a large yellow pom-pom. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers, his LEFT forearm in a plain white plaster cast held in a pale blue sling. Prop: an unbranded bright yellow boxy work van with two square rear windows, a wooden ladder strapped to the roof and a small dent in the rear left door. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Fahim looks up, hides a smile, taps his wrist where a watch would be. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** A whoosh passes over
+
+## 23A-07 · The last swing · Extreme wide, slow motion · 8 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L21`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme wide, slow motion shot. At the very top of the highest swing he lets go and floats, arms out, in front of the full moon. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Time almost stops. He turns over slowly in the air. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Everything drops but the flute
+
+## 23A-08 · The last swing · Fast point of view · 4 s in the edit · Seedance 2.5
+
+**References:** `L21`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Fast point of view shot. Diving toward one narrow house with a green door and an open window.  Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Fast dive straight at the window. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Rising wind
+
+## 23A-09 · The last swing · Close insert · 3 s in the edit · Happy Wan
+
+**References:** `L06`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. A round wall clock on a pale wall, its minute hand clicking to the top.  Location: a tiny bedroom shared by two small children: one narrow bed and one wooden toddler cot, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+The hand clicks to the hour. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Click
+
+## 23A-10 · The last swing · Medium · 5 s in the edit · Happy Wan
+
+**References:** `C01_ozil_home`, `L16`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Ozil flat under his blanket in the row of sleepers, eyes shut far too tightly, one rain boot sticking out. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+The blanket settles. The boot is slowly pulled in. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Thump. Feathers of snow
+
+## 23A-11 · The last swing · Close, child's eye height · 6 s in the edit · Kling 4.0
+
+**References:** `C16_safura`, `L16`
+
+**Still**
+```
+Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, child's eye height shot. Safura the toddler, satisfied, lies down and pulls up her blanket. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+She thinks hard, says it carefully, and closes her eyes. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SAFURA:** "Bhai...ya." → `S23A-11_safura.mp3` · lip-sync  
+**Sound:** ONE spoon tap. CUT TO BLACK. Drums

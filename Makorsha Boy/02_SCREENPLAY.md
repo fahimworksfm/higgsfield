@@ -1,10 +1,13 @@
-# MAKORSHA BOY: screenplay (final, after the critics)
+# MAKORSHA BOY: screenplay (full version)
 
 Animated short film. December, Jamaica, Queens.
 
 **Nini's rule:** Ozil's grandmother is never seen and never speaks. She answers from the kitchen: **one spoon tap = yes, two = no**. Bangles jingle. Things she wants you to have simply appear.
 **The household (seven):** Baba, Maa, Nana, Nini, Fahim Mama, Ozil (5) and his little sister SAFURA (2½). **Suraya Khala**, sister to Maa and Fahim, lives around the corner and looks after the children while their parents work.
-**The running joke:** Safura knows everything. She tells everyone. Nobody believes her. She calls Ozil *Bhaiya*, big brother.
+**The running joke:** Safura sees everything and knows everything, but she is only just learning to talk. She has about six words. **"Up!"** means *my brother is on the ceiling*. Every adult thinks it means *pick me up*.
+**Her small journey:** she can't say *Bhaiya* (big brother). It comes out *"Aiya."* The last word of the film is the first time she gets it right.
+**Fahim Mama** is the neighborhood handyman: yellow van, ladder on the roof, tool belt. He has fixed something in every house, so he knows everyone.
+**How the webs work:** small ones come from his hands. Big ones still need a sneeze.
 **Names:** Ozil at school. Ozilla at home. Pushpee only from Fahim. Makorsha (spider) Boy to the neighborhood.
 
 ---
@@ -13,6 +16,8 @@ Animated short film. December, Jamaica, Queens.
 
 **1. EXT. HILL STREET – NIGHT**
 Bitter cold. A steep street runs down to the lights of Hillside Avenue. Halfway along, cardboard boxes and a child's lamp sit on the curb outside a dark house: somebody has just been put out. Next door, a narrow house, windows frosted **on the inside**.
+
+**BREATHER.** Jilapi spitting in hot oil. An elevated train slides across the night and **wipes** us into dinner.
 
 **2. INT. LIVING ROOM – NIGHT**
 Dinner in winter coats around a cloth on the floor. From above: hands, plates, khichuri steaming. Seven people, eight plates; one is for Nini. OZIL, 5, pulls off one mitten, eats with his fingers, puts the mitten back on.
@@ -31,13 +36,15 @@ The front door opens without a knock. MR. PRUITT, the landlord, always smiling.
 
 > **SURAYA:** Mr. Pruitt. There are two children here.
 >
+> **FAHIM:** *(standing)* I fix every heater on this street. You locked the boiler room.
+>
 > **PRUITT:** *(kindly)* Not my problem.
 
 He goes, and leaves the door open. Ozil tries the words on, quietly, like a new hat.
 
 > **OZIL:** Not my problem.
 
-FAHIM MAMA, six foot two, gets up and shuts the door. NANA, in the window with his tea, has heard the boy.
+Fahim, six foot two, shuts the door. NANA, in the window with his tea, has heard the boy.
 
 **3. LATER**
 A tiny silver spider on the wall, glowing faintly, shivering.
@@ -76,7 +83,7 @@ The matchbox is empty except for one bright thread. We follow it up the wall, ac
 
 SAFURA sits bolt upright, hair wild, and points at the ceiling.
 
-> **SAFURA:** Bhaiya up!
+> **SAFURA:** Up!
 
 Fahim puts a finger to his lips. She copies him, delighted. Keys in the front door.
 
@@ -88,12 +95,42 @@ Fahim puts a finger to his lips. She copies him, delighted. Keys in the front do
 
 ## CHAPTER TWO: NOT MY PROBLEM
 
+**5A. INT. HALLWAY / BATHROOM – MORNING**
+Seven people. One bathroom. Baba is asleep standing up in the queue.
+
+> **SURAYA:** *(knocking)* Ozilla! How long?
+>
+> **OZIL** *(off)*: Almost done!
+
+Inside, he is on the ceiling, calmly brushing his teeth. The foam falls the wrong way. Safura lies on the hall floor, one eye under the door.
+
+> **SAFURA:** Up! Up!
+>
+> **SURAYA:** *(not looking)* Yes, baby. Everybody's up.
+
+He strolls out with perfect hair and one white footprint on the ceiling behind him.
+
 **6. EXT. ROOFTOP – DAY**
 Three tests. Ozil sticks to a wall, a bathrobe belt tied round his waist, the other end round Fahim's fist. Fahim grinds pepper. A sneeze. **Cut:** Fahim is stuck to a chimney.
 
 > **FAHIM:** Three rules. Nobody knows. Home by eight. And never, *ever*, in front of Khala.
 
 Fahim ties a red gamcha over the boy's face; two eye holes. Ozil considers himself in a puddle. He roars like a very small Godzilla.
+
+**6A. EXT. ROOFTOPS – SUNSET. FIRST FLIGHT**
+A low garage roof. Below, Fahim, arms open, beside a mountain of old mattresses.
+
+> **FAHIM:** I know a guy. He had mattresses.
+
+Ozil wiggles his fingers. A bead of light. *Fft.*
+
+> **OZIL:** Mama! It comes out of my HANDS!
+
+Try one: he swings like a dropped spoon and ends up in a washing line, wearing Nana's lungi as a cape. A PIGEON looks him over and turns its back. Try two: he flies. Fear turns into joy on his face. A tiny shape hangs in front of an enormous sun. Bedsheets part like curtains. He lands on Fahim, flat, and they go down together in feathers.
+
+> **OZIL:** AGAIN!
+>
+> **FAHIM:** *(on his back, getting his breath)* Small ones, hands. Big ones, sneeze. Got it.
 
 **7. INT. CLASSROOM – DAY**
 JUNE, 5, small yellow pom-pom hat, a cough. She looks at Ozil's lunch.
@@ -114,8 +151,10 @@ Ozil doesn't know what to say, so he gives her the rest.
 
 Fahim ducks through the tiny door, filling it. Behind him, waiting for June, a tired man in a big yellow pom-pom hat: TEDDY, her dad.
 
+**BREATHER.** A sewing machine runs red cloth. Streetlights blink on.
+
 **8. EXT. FRONT STEPS – DUSK**
-Fahim's yellow cab, engine running, driver's door open, an envelope on the dash. He's on the phone.
+Fahim's yellow van, engine running, driver's door open, an envelope on the dash. He's on the phone.
 
 > **OZIL:** Mama! Watch this!
 >
@@ -129,7 +168,7 @@ He turns away, up the block. Ozil shrinks. Then, from the avenue:
 
 > **MRS. CHEN** *(off)*: Stop! Somebody stop him!
 
-A man runs past, face hidden, a white pharmacy bag in his arms, **a yellow pom-pom hat**. Ozil's hand lifts. He could. He looks at Fahim's back.
+A man runs past, face hidden, a white pharmacy bag in his arms, **a yellow pom-pom hat**. Ozil's hand lifts, a bead of light on one fingertip. He could. He looks at Fahim's back.
 
 He lowers his hand.
 
@@ -148,7 +187,7 @@ Fahim shakes his head.
 
 > **SURAYA:** What do the police say?
 >
-> **FAHIM:** They say maybe. Maybe is not a cab. *(beat)* Some guy. Yellow hat.
+> **FAHIM:** They say maybe. Maybe is not a van. *(beat)* Some guy. Yellow hat.
 
 Ozil goes still. In the kitchen, the spoon stops. For the first time in the film the house is silent.
 
@@ -156,18 +195,60 @@ Ozil goes still. In the kitchen, the spoon stops. For the first time in the film
 
 ## CHAPTER THREE: KOI CHHILI?!
 
+**9A. INT. LIVING ROOM – DAY. THE TOOLBOX**
+Fahim tries to mend Ozil's toy train with one hand. The screw rolls away. The phone rings: somebody else's heater.
+
+> **FAHIM:** No, no. I can't this week. Maybe next week. *(beat)* Maybe spring.
+
+His tool belt hangs on a hook, swinging slower and slower. In the hallway, Ozil has heard.
+
 **10. INT. BEDROOM – NIGHT**
 Under his bed, on the pale wall, Ozil draws one thick **black** charcoal line. He picks up a red crayon, and waits for something good to put next to it.
 
 **11. MONTAGE – MAKING UP FOR IT**
 An umbrella flies off BABA's halal cart; a thread catches it. Heavy shopping bags float up a stoop behind old MR. BAPTISTE. A string of lights, broken, is tied together across the street. Always, a block behind: a tall man with one arm in a cast, pretending to look at his phone. Red marks. More red marks. Ozil rubs at the black one with his sleeve. It stays.
 
+**11A. EXT. HILLSIDE AVENUE – NIGHT. THE SNOWMAN**
+A three-storey inflatable snowman breaks its rope and bounces down the avenue, smiling.
+
+> **OZIL:** ...Whoa.
+
+Webs from both hands. It drags him behind it like a kite. He skips along the roof of a bus. He bounces off its belly. It drifts toward the elevated tracks; a train is coming. His eyes narrow. He swings round and round, wrapping it like a parcel, lands on its back, finds the plug, looks at us, and **pulls**.
+
+*PFFFFFFFFT.* The snowman corkscrews over Queens with a small boy riding its nose. The train passes safely. The skin settles gently over Fahim, who was pretending to read his phone.
+
+Nana, at his window, saw it all.
+
+> **NANA:** Very bad landing.
+
+At home the radio crackles while Suraya folds tiny socks.
+
+> **RADIO:** A masked child destroyed a snowman!
+>
+> **SURAYA:** That boy needs a bedtime.
+
+**11B. INT. LIVING ROOM – NIGHT. RIGHT ABOVE YOU**
+
+> **SURAYA:** Ozilla? *(one small sock in her hand)* Where is he?
+
+He is directly above her, in costume, flat on the ceiling. Safura points.
+
+> **SAFURA:** Aiya! Up! Up!
+>
+> **SURAYA:** Up? Okay. Up you go!
+
+She lifts Safura high into the air, smiling only at her, until the toddler is **nose to nose with her brother**. Safura pats his mask, thrilled. He shakes his head, tiny and desperate.
+
+A boot slips. A thread catches it. Suraya begins to look up. *Tap tap*, sharp, and a plate of cut mango slides out of the kitchen. She looks down. She looks round. Ozil is on the sofa, eating mango.
+
+> **OZIL:** Hi, Khala.
+
 **12. INT. LIVING ROOM – DAY, THEN NIGHT**
 Pruitt inspects. Suraya and Fahim stand very straight. On the floor, Safura points up, proud of her brother.
 
-> **SAFURA:** Bhaiya!
+> **SAFURA:** Aiya! Up!
 
-Pruitt looks up. Tiny boot prints walk across the ceiling.
+Pruitt is the first grown-up who ever looks. Tiny boot prints walk across the ceiling.
 
 > **PRUITT:** Damage. Late rent. Seven people. *(a paper)* Out by the first.
 
@@ -175,16 +256,21 @@ Fahim looks at the prints, then at Ozil. Says nothing.
 
 That night Ozil stands on the ceiling with a sponge, scrubbing. Through the wall, voices counting money.
 
-**13. EXT. UNDER THE RAILWAY BRIDGE – NIGHT, RAIN**
-Ozil has gone looking, alone. He finds it: the yellow cab, parked in the dark. He raises his hand, web ready. He looks through the window.
+**12A. EXT. HILLSIDE AVENUE – NIGHT, RAIN. THE VAN**
+On a roof sign, in the rain: a yellow van, far below. He dives. Fast, low, angry swinging. Left hand, right hand. He runs along a wall of windows beside his own reflection. He misses the last one, hits the wet ground and slides. For a moment he stays there. Then he gets up. Nobody helps him.
 
-JUNE, asleep on the back seat, small yellow hat, her father's jacket over her, a white pharmacy bag beside her. She coughs.
+**13. EXT. UNDER THE RAILWAY BRIDGE – NIGHT, RAIN**
+There it is: the yellow van, parked in the dark. He raises his hand, web ready. He looks through the window.
+
+JUNE, asleep on moving blankets among the tools, small yellow hat, her father's jacket over her, a white pharmacy bag beside her. She coughs.
 
 *His hand, up. The same hand. The same choice.*
 
 He lowers it.
 
-He was carrying a warm tiffin that Nini left by the door. He sets it on the hood, and pats it.
+On his back is a warm tiffin that Nini left by the door. He sets it on the hood, and pats it.
+
+**BREATHER.** A paper boat fills with rain. A row of family shoes by the door, with one small gap.
 
 **14. EXT. HILLSIDE AVENUE – RAIN**
 Suraya, in house slippers, glasses streaming, stopping strangers. She was the one minding him tonight. A tiny masked shape lands in front of her.
@@ -207,6 +293,17 @@ Her voice goes. She drops to her knees and holds him.
 > **SURAYA:** I am. When you're in it.
 
 Over her shoulder, his face. **Insert:** the gamcha mask, dropped in the trash.
+
+**15A. NO MORE UP**
+Ozil's feet, flat on the floor. He walks to school past a wall he would normally climb. The pigeon waits at his window and taps once.
+
+Safura stands in front of him in his rain boots, a tea towel on her face, arms up.
+
+> **SAFURA:** Up?
+>
+> **OZIL:** No more up.
+
+She sits down beside him and leans. That night a siren crosses the ceiling. He pulls the blanket over his ears.
 
 ---
 
@@ -233,17 +330,19 @@ Fahim comes back. He kneels, and for the first time he is Ozil's height.
 
 Ozil leans into his good side.
 
-> **OZIL:** It's June's dad. They live in your car.
+> **OZIL:** It's June's dad. They live in your van.
 
 Fahim closes his eyes.
 
+**BREATHER.** One twig sealed in ice, the porch light upside down in its last drop.
+
 **17. EXT. TOP OF THE HILL**
-The yellow cab noses over the crest and stops. Teddy at the wheel, a clean tiffin and an envelope on the seat beside him; the address is on the envelope. He gets out and takes one step toward the house. Behind him, the handbrake gives a small, tired click.
+The yellow van noses over the crest and stops. Teddy at the wheel, a clean tiffin and an envelope on the seat beside him; the address is on the envelope. He gets out and takes one step toward the house. Behind him, the handbrake gives a small, tired click.
 
 The streetlights go out, one by one, down to the avenue.
 
 **18. EXT. THE HILL**
-The cab starts to roll. A small yellow hat rises in the rear window. A cough. Ozil knows that cough.
+The van starts to roll. A small yellow hat rises in the rear window. A cough. Ozil knows that cough.
 
 > **OZIL:** June.
 
@@ -252,7 +351,7 @@ He turns for the door. The mask is hanging on the knob: washed, folded, dry. *On
 > **FAHIM:** Go.
 
 **19. THE CATCH**
-Boots. Stomp. Roar. Sneeze. A web stands across the street between two lamp posts, shining. The cab leans into it. The posts bow. One strand is still loose, and Ozil has it. His boots slide. His mask tears. It is far too heavy, and he is five.
+Boots. Stomp. Roar. He runs straight up a lamp post, throws himself off the top, webs from both hands, and swings across the moon. In mid-air comes the biggest sneeze of his life. A web stands across the street between two lamp posts, shining. The van leans into it. The posts bow. One strand is still loose, and Ozil has it. His boots slide. His mask tears. It is far too heavy, and he is five.
 
 A big right hand closes on the thread behind him.
 
@@ -262,7 +361,7 @@ Then a hand in a teal sleeve: Suraya, slippers, glasses iced solid white. Then N
 
 > **SURAYA:** PULL!
 
-The cab stops an inch from Baba's cart. A ketchup bottle wobbles. Falls. Rolls.
+The van stops an inch from Baba's cart. A ketchup bottle wobbles. Falls. Rolls.
 
 From a dark window, one spoon tap, and the whole street breathes out.
 
@@ -291,6 +390,8 @@ Nana, at the window, lowers his cup. Fahim moves over on the step. Room for two 
 
 ## CHAPTER FIVE: EIGHT
 
+**BREATHER.** Dawn on frozen roofs. Four pairs of boots drying in a row, from huge to very small.
+
 **21. EXT. FRONT STEPS – MORNING**
 Sun on ice. Pruitt and his smile. Suraya has her notebook, twenty days of temperatures, and a CITY INSPECTOR beside her.
 
@@ -300,6 +401,8 @@ Teddy, June, Mrs. Chen, Mr. Baptiste come and stand on the steps.
 
 > **PRUITT:** And who are all these people?
 >
+> **SAFURA:** *(on Nana's arm, looking right at him)* No.
+>
 > **FAHIM:** I know a guy.
 
 They go in. Pruitt stays, alone on the ice. A small hand offers him a cup of tea.
@@ -307,6 +410,13 @@ They go in. Pruitt stays, alone on the ice. A small hand offers him a cup of tea
 > **OZIL:** Are you cold too?
 
 He has no smile ready for this. He takes the cup.
+
+**21A. INT. BOILER ROOM – DAY**
+The inspector holds the metal door open. Teddy kneels at the old boiler, **wearing Fahim's tool belt**. He is Fahim's other arm now.
+
+> **FAHIM:** Quarter turn. Now wait. She likes to be asked nicely.
+
+*Whoomp.* A gold flame.
 
 **22. INT. LIVING ROOM – NIGHT**
 A radiator hisses. Cheers. Coats come off. Everyone says goodnight and goes to a real bed. Ozil lies alone in the big warm room.
@@ -328,10 +438,21 @@ On the doorknob, the mask, its tear mended in neat red thread. Far off, a siren.
 
 Among the sleepers, one small person is wide awake.
 
-> **SAFURA:** *(whisper, waving)* Bye-bye, Bhaiya.
+> **SAFURA:** *(whisper, waving)* Bye-bye.
 
 The window is open. The curtain moves. On the sill, Aat lifts one leg.
 
-**CUT TO BLACK.**
+**23A. EXT. QUEENS – NIGHT. THE LAST SWING**
+A tiny red dot leaps off a roof, drops out of sight, and soars. Everything he has learned, in one run: under the tracks with a train overhead, a child at the lit window pressing both hands to the glass, neck and neck with the pigeon, over Fahim and Teddy loading the van. Fahim taps his wrist: *eight o'clock.*
 
-**Over the credits:** Teddy at Baba's cart in an apron, handing Mrs. Chen free chicken and rice. June and Ozil on an upturned crate, sharing one spoon.
+At the very top he lets go, and floats in front of the moon.
+
+Then down, fast, one green door, one open window. The clock clicks to eight. He is under the blanket, eyes shut far too tight, one boot sticking out. The boot is slowly pulled in.
+
+She has been practising all film.
+
+> **SAFURA:** Bhai...ya.
+
+*One tap.* **CUT TO BLACK.**
+
+**Over the credits:** Teddy mends Mrs. Chen's pharmacy door for free. She makes him do it properly. June and Ozil on an upturned crate, sharing one spoon.

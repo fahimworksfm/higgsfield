@@ -2,9 +2,12 @@
 import re,csv,collections,pathlib
 from bible import *; from shots import SHOTS
 OUT=pathlib.Path(__file__).resolve().parent.parent
-SC={1:"Hill street",2:"Dinner",3:"The spider",4:"Best night ever",5:"Upside down",6:"Three tests",7:"Lunch with June",8:"The choice",9:"The cast",10:"The black line",11:"Making up for it",12:"Boot prints",13:"The same choice",14:"Suraya in the rain",15:"Koi chhili?!",16:"Give me half",17:"Top of the hill",18:"The mask on the door",19:"The catch",20:"Room for two more",21:"I know a guy",22:"Warm",23:"Eight minutes",24:"Credits scenes"}
-CHAP={1:"CHAPTER ONE: THE BITE",6:"CHAPTER TWO: NOT MY PROBLEM",10:"CHAPTER THREE: KOI CHHILI?!",16:"CHAPTER FOUR: GIVE ME HALF",21:"CHAPTER FIVE: EIGHT",24:"CREDITS"}
-sc=lambda s:int(s['id'][:2])
+SC={"01":"Hill street","B1":"Breather: Hillside at night","02":"Dinner","03":"The spider","04":"Best night ever","05":"Upside down","05A":"One bathroom","06":"Three tests","06A":"First flight","07":"Lunch with June","B2":"Breather: dusk","08":"The choice","09":"The cast","09A":"The toolbox","10":"The black line","11":"Making up for it","11A":"The snowman","11B":"Right above you","12":"Boot prints","12A":"The van in the rain","13":"The same choice","B3":"Breather: one gap in the shoes","14":"Suraya in the rain","15":"Koi chhili?!","15A":"No more up","16":"Give me half","B4":"Breather: ice","17":"Top of the hill","18":"The mask on the door","19":"The catch","20":"Room for two more","B5":"Breather: the morning after","21":"I know a guy","21A":"The boiler room","22":"Warm","23":"Eight minutes","23A":"The last swing","24":"Credits scenes"}
+CHAP={"01":"CHAPTER ONE: THE BITE","05A":"CHAPTER TWO: NOT MY PROBLEM","09A":"CHAPTER THREE: KOI CHHILI?!","16":"CHAPTER FOUR: GIVE ME HALF","B5":"CHAPTER FIVE: EIGHT","24":"CREDITS"}
+ORD=list(SC)
+MODEL={"S":"Seedance 2.5","A":"Kling 4.0","B":"Happy Wan"}
+COST={"S":35,"A":18.75,"B":10}
+sc=lambda s:s['id'].split('-')[0]
 MASKED={"O_HERO"}
 KEY={"OZIL":"O_","FAHIM":"F","SURAYA":"S","SAFURA":"SF","NANA":"N","PRUITT":"P","TEDDY":"T","JUNE":"J"}
 def onscreen(s,who,vo):
@@ -13,7 +16,7 @@ def lipsync(s): return [d for d in s['say'] if onscreen(s,d[0],d[2]) and not (d[
 def fn(s,i,d): return f"S{s['id']}_{d[0].lower().replace('. ','_').replace(' ','_')}{'' if len(s['say'])==1 else '_'+str(i+1)}.mp3"
 def refs(s):
     r=[CH[w][2] for w in s['who']]+[s['loc']]+s['props']
-    if sc(s)==19 and s['id'] in ('19-04',): r=[x if x!='L13' else 'L13_web' for x in r]
+    if sc(s)=='19' and s['id'] in ('19-04',): r=[x if x!='L13' else 'L13_web' for x in r]
     return list(dict.fromkeys(r))
 def people(s):
     if s['ppl']: return s['ppl']
@@ -48,7 +51,7 @@ for a,b in zip(SHOTS,SHOTS[1:]):
     if sc(a)==sc(b) and a['size']==b['size'] and a['who']==b['who'] and a['loc']==b['loc'] and a['who']: err.append((a['id'],b['id'],'same size+subject back to back'))
 print("shots",len(SHOTS),"runtime",mm(TOTAL)); print("checks:",err or "clean")
 # ---- shot list
-o=[f"# Shot list\n\n{len(SHOTS)} shots, {mm(TOTAL)} of picture, average {TOTAL/len(SHOTS):.1f} s. Titles and credits add about 1 minute. Tier **A** = hero shot, gets the best model. **LS** = needs lip-sync. *Generated from `build/`; edit there, then run `generate.py`.*\n"]
+o=[f"# Shot list\n\n{len(SHOTS)} shots, {mm(TOTAL)} of picture, average {TOTAL/len(SHOTS):.1f} s. Titles and credits add about 1 minute. Model tier: **S** = action, Seedance 2.5. **A** = hero, Kling 4.0. **B** = Happy Wan. **LS** = needs lip-sync. *Generated from `build/`; edit there, then run `generate.py`.*\n"]
 t=0
 for n in SC:
     ss=[s for s in SHOTS if sc(s)==n]
@@ -62,12 +65,12 @@ for n in SC:
 # ---- shot prompts, one file per chapter
 d=OUT/"06_SHOT_PROMPTS"; d.mkdir(exist_ok=True)
 for f in d.glob("*.md"): f.unlink()
-starts=sorted(CHAP)
+starts=list(CHAP)
 for i,c in enumerate(starts):
-    end=starts[i+1] if i+1<len(starts) else 99
+    end=starts[i+1] if i+1<len(starts) else None
     o=[f"# {CHAP[c]}: still and motion prompts\n\n**Still:** Nano Banana, 16:9, attach the references in the order listed. **Motion:** image-to-video, the approved still is the start frame, audio off, prompt enhancement off.\n"]
-    for s in [s for s in SHOTS if c<=sc(s)<end]:
-        o.append(f"\n## {s['id']} · {SC[sc(s)]} · {s['size']} · {s['dur']} s in the edit · Tier {s['tier']}\n\n**References:** {', '.join('`'+x+'`' for x in refs(s))}\n\n**Still**\n```\n{still(s)}\n```\n**Motion** (generate {gen(s)} s)\n```\n{motion(s)}\n```")
+    for s in [s for s in SHOTS if ORD.index(c)<=ORD.index(sc(s))<(ORD.index(end) if end else 999)]:
+        o.append(f"\n## {s['id']} · {SC[sc(s)]} · {s['size']} · {s['dur']} s in the edit · {MODEL[s['tier']]}\n\n**References:** {', '.join('`'+x+'`' for x in refs(s))}\n\n**Still**\n```\n{still(s)}\n```\n**Motion** (generate {gen(s)} s)\n```\n{motion(s)}\n```")
         for i2,x in enumerate(s['say']): o.append(f"**{x[0]}{' (off screen)' if x[2] else ''}:** \"{x[1]}\" → `{fn(s,i2,x)}`{' · lip-sync' if x in lipsync(s) else ''}  ")
         if s['snd']: o.append(f"**Sound:** {s['snd']}")
     (d/f"ch{i+1}_{re.sub('[^a-z]+','_',CHAP[c].split(': ')[-1].lower()).strip('_')}.md").write_text("\n".join(o)+"\n")
@@ -138,8 +141,8 @@ p.write_text(T[:T.index(H)]+H+"\n".join(o)+"\n"+T[T.index("\n## Music"):])
 with open(OUT/"build/edit_list.csv","w",newline="") as f:
     w=csv.writer(f); w.writerow("shot,scene,start,seconds,generate_seconds,tier,characters,location,dialogue,sound,still_done,video_done,approved".split(",")); t=0
     for s in SHOTS: w.writerow([s['id'],SC[sc(s)],mm(t),s['dur'],gen(s),s['tier'],"+".join(CH[w_][0] for w_ in s['who']),s['loc']," / ".join(x[1] for x in s['say']),s['snd'],"","",""]); t+=s['dur']
-A=[s for s in SHOTS if s['tier']=="A"]; B=[s for s in SHOTS if s['tier']!="A"]
-ua=sum(gen(s)//5 for s in A); ub=sum(gen(s)//5 for s in B)
-print("A",len(A),"units",ua,"B",len(B),"units",ub,"| pages",pg,"lines",nl,"lipsync shots",lsn,"sec",lss)
-print("credits 1 pass: A Kling4",ua*18.75,"B HappyWan",ub*10,"| all HappyWan",(ua+ub)*10,"| all Kling4",(ua+ub)*18.75,"| stills x3",len(SHOTS)*3*.5)
+tot=0
+for k in "SAB":
+    q=[s for s in SHOTS if s['tier']==k]; u=sum(gen(s)//5 for s in q); tot+=u*COST[k]; print(k,MODEL[k],len(q),"shots",u,"units",u*COST[k],"credits",mm(sum(s['dur'] for s in q)))
+print("TOTAL one pass",tot,"+40%",round(tot*1.4),"| pages",pg,"lines",nl,"lipsync",lsn,"sec",lss)
 for n in SC: print(n,SC[n],mm(sum(s['dur'] for s in SHOTS if sc(s)==n)),end=" | ")

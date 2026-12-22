@@ -8,7 +8,7 @@ Three panels, three AI critics each, read **draft 1** (`build/screenplay_draft1.
 
 | Note | What I did |
 |---|---|
-| Ozil never **chooses** mercy; an adult does it for him | **Biggest change.** New scene 13: he finds the cab, raises the same hand, and lowers it |
+| Ozil never **chooses** mercy; an adult does it for him | **Biggest change.** New scene 13: he finds the stolen vehicle, raises the same hand, and lowers it |
 | Teddy is one coincidence after another | Planted in shot 01-02 and scene 7. He returns because someone fed June and the address was on the envelope |
 | The guilt is forgiven too fast | Fahim walks away first, then owns his half: the keys, and "later" |
 | Suraya would see his face | Her glasses are iced white, set up by steam in scene 2 and rain in 14 |
@@ -43,11 +43,11 @@ Three panels, three AI critics each, read **draft 1** (`build/screenplay_draft1.
 | Webs will vary | One design; never seen forming |
 | It'll look like clips, not cinema | Colour rules, lens rules, five rhyming pairs |
 | Text will garble | All paper blank; text added in the edit |
-| A child near a moving car may be refused | June's face is never in a moving-cab shot |
-| **Aim for 14–15 minutes** | **Not fully taken.** It's just under 18, with a cut list ready. The animatic decides |
+| A child near a moving car may be refused | June's face is never in a moving-vehicle shot |
+| **Aim for 14–15 minutes** | **Not fully taken.** The full version is now about 25, by the director's choice. The animatic decides |
 
 ## Changed after the critics
-The director confirmed that **Safura is Ozil's 2½-year-old sister**. The aunt is Suraya Khala again, living nearby. Safura gained three short lines and Suraya gained the moment where she puts her keys down and stays. The critics have not seen these.
+The director confirmed that **Safura is Ozil's 2½-year-old sister**. The aunt is Suraya Khala again, living nearby. Safura gained three short lines and Suraya gained the moment where she puts her keys down and stays. The critics have not seen these, nor the full-length expansion: first flight, the snowman, the ceiling comedy, the rain chase, "No more up", the boiler room, the last swing and the breathers. Fahim also became a handyman, which answers the culture panel's note about stacked cab-and-cart clichés.
 
 ## Where I overruled them
 - **Length**, as above.

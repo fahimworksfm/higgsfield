@@ -3,13 +3,98 @@
 **Still:** Nano Banana, 16:9, attach the references in the order listed. **Motion:** image-to-video, the approved still is the start frame, audio off, prompt enhancement off.
 
 
-## 06-01 · Three tests · Wide · 6 s in the edit · Tier B
+## 05A-01 · One bathroom · Wide, tracking · 6 s in the edit · Happy Wan
+
+**References:** `C06_nana`, `C07_baba`, `L12`
+
+**Still**
+```
+Image 1 is the design of Nana; image 2 is the design of Baba; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, tracking shot. The narrow hallway in the morning: Nana with a toothbrush and towel, Baba asleep standing up, both queueing at a white door. NANA, a thin gentle man in his seventies with a short white beard and a grey knitted cap, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. BABA, a sturdy man in his late thirties with a thick moustache and kind tired eyes, wearing a dark green padded jacket and a white cook's apron. Location: a narrow hallway with a long mirror, a row of shoes, a small metal bin, the inside of the green front door with a round brass doorknob. Light: dim blue, amber glow from the kitchen end. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Slow track along the queue. Baba's head nods onto the wall. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Water running. Someone humming
+
+## 05A-02 · One bathroom · Medium · 4 s in the edit · Happy Wan
+
+**References:** `C05_suraya`, `C16_safura`, `L12`
+
+**Still**
+```
+Image 1 is the design of Suraya; image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Suraya knocks on the white door with Safura the toddler on her hip. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: a narrow hallway with a long mirror, a row of shoes, a small metal bin, the inside of the green front door with a round brass doorknob. Light: dim blue, amber glow from the kitchen end. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+She knocks three times. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SURAYA:** "Ozilla! How long?" → `S05A-02_suraya.mp3` · lip-sync  
+
+## 05A-03 · One bathroom · Medium, upside-down composition · 6 s in the edit · Kling 4.0
+
+**References:** `C01_ozil_home`, `L20`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, upside-down composition shot. Ozil stands on the bathroom ceiling calmly brushing his teeth, foam on his chin. Staged upright; flip the frame in the edit. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a very small bathroom with a white claw-foot bath, pale green tiles, a steamed mirror and one white door. Light: cool morning light through frosted glass. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+He brushes, spits; the foam floats past in the wrong direction. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "Almost done!" → `S05A-03_ozil.mp3` · lip-sync  
+**Sound:** Brushing. A plop on tiles
+
+## 05A-04 · One bathroom · Close insert, floor level · 4 s in the edit · Happy Wan
+
+**References:** `C16_safura`, `L12`
+
+**Still**
+```
+Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert, floor level shot. Safura the toddler lies flat on the floor, one big eye at the gap under the white door. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: a narrow hallway with a long mirror, a row of shoes, a small metal bin, the inside of the green front door with a round brass doorknob. Light: dim blue, amber glow from the kitchen end. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Her eye widens. She looks back over her shoulder. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SAFURA:** "Up! Up!" → `S05A-04_safura.mp3` · lip-sync  
+
+## 05A-05 · One bathroom · Close · 4 s in the edit · Happy Wan
+
+**References:** `C05_suraya`, `L12`
+
+**Still**
+```
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Suraya nods, not looking down, checking her watch. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: a narrow hallway with a long mirror, a row of shoes, a small metal bin, the inside of the green front door with a round brass doorknob. Light: dim blue, amber glow from the kitchen end. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+She nods absently. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SURAYA:** "Yes, baby. Everybody's up." → `S05A-05_suraya.mp3` · lip-sync  
+
+## 05A-06 · One bathroom · Medium · 4 s in the edit · Happy Wan
+
+**References:** `C01_ozil_home`, `L12`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. The white door opens and Ozil strolls out with perfect hair, except one white toothpaste footprint on the ceiling behind him. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a narrow hallway with a long mirror, a row of shoes, a small metal bin, the inside of the green front door with a round brass doorknob. Light: dim blue, amber glow from the kitchen end. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+He walks past, smug. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Everyone rushes for the door at once
+
+## 06-01 · Three tests · Wide · 6 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `C03_fahim`, `L07`
 
 **Still**
 ```
-Image 1 is the design of Ozil; image 2 is the design of Fahim; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide shot. On the left Ozil clings flat to the brown brick chimney two feet off the ground, a striped bathrobe belt tied round his waist; on the right Fahim holds the other end of the belt in his fist. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and navy blue rain boots. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. Location: a flat tar rooftop of a Queens house: anchors: a brown brick chimney, a wooden water-stained hatch, a puddle, rooftops and a distant elevated railway behind. Light: bright pale winter noon, crisp shadows. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil; image 2 is the design of Fahim; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide shot. On the left Ozil clings flat to the brown brick chimney two feet off the ground, a striped bathrobe belt tied round his waist; on the right Fahim holds the other end of the belt in his fist. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and navy blue rain boots. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Location: a flat tar rooftop of a Queens house: anchors: a brown brick chimney, a wooden water-stained hatch, a puddle, rooftops and a distant elevated railway behind. Light: bright pale winter noon, crisp shadows. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -17,7 +102,7 @@ Ozil's legs wiggle but he stays stuck. Fahim tugs the belt gently. No one speaks
 ```
 **Sound:** Tabla groove, wind
 
-## 06-02 · Three tests · Close · 5 s in the edit · Tier B
+## 06-02 · Three tests · Close · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L07`
 
@@ -31,13 +116,13 @@ Locked-off. A little pepper falls; his nose twitches, eyes squeeze shut. No one 
 ```
 **Sound:** Pepper grinding, a rising ah... ah...
 
-## 06-03 · Three tests · Medium · 5 s in the edit · Tier B
+## 06-03 · Three tests · Medium · 5 s in the edit · Happy Wan
 
 **References:** `C03_fahim`, `L07`, `P05_web`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Fahim stands stuck upright against the brown brick chimney, wrapped to the shoulders in glowing white thread, a pepper mill in one trapped hand, face completely calm. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a flat tar rooftop of a Queens house: anchors: a brown brick chimney, a wooden water-stained hatch, a puddle, rooftops and a distant elevated railway behind. Light: bright pale winter noon, crisp shadows. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Fahim; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Fahim stands stuck upright against the brown brick chimney, wrapped to the shoulders in glowing white thread, a pepper mill in one trapped hand, face completely calm. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a flat tar rooftop of a Queens house: anchors: a brown brick chimney, a wooden water-stained hatch, a puddle, rooftops and a distant elevated railway behind. Light: bright pale winter noon, crisp shadows. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -45,13 +130,13 @@ Locked-off. Only his eyes move, looking down. No one speaks. One continuous shot
 ```
 **Sound:** Sneeze on the cut, then silence
 
-## 06-04 · Three tests · Medium, low from child height · 9 s in the edit · Tier B
+## 06-04 · Three tests · Medium, low from child height · 9 s in the edit · Happy Wan
 
 **References:** `C03_fahim`, `L07`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, low from child height shot. Fahim crouches, counting on his fingers, serious, looking down toward the left of the frame. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. Location: a flat tar rooftop of a Queens house: anchors: a brown brick chimney, a wooden water-stained hatch, a puddle, rooftops and a distant elevated railway behind. Light: bright pale winter noon, crisp shadows. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, low from child height shot. Fahim crouches, counting on his fingers, serious, looking down toward the left of the frame. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Location: a flat tar rooftop of a Queens house: anchors: a brown brick chimney, a wooden water-stained hatch, a puddle, rooftops and a distant elevated railway behind. Light: bright pale winter noon, crisp shadows. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -59,7 +144,7 @@ Slow push-in, he raises one finger, then two, then three. Fahim speaks, mouth mo
 ```
 **FAHIM:** "Three rules. Nobody knows. Home by eight. And never, ever, in front of Khala." → `S06-04_fahim.mp3` · lip-sync  
 
-## 06-05 · Three tests · Close insert · 4 s in the edit · Tier B
+## 06-05 · Three tests · Close insert · 4 s in the edit · Happy Wan
 
 **References:** `C02_ozil_hero`, `L07`, `P02_mask`
 
@@ -73,7 +158,7 @@ The hands tighten the knot and pat the hood once. No one speaks. One continuous 
 ```
 **Sound:** Cloth pull
 
-## 06-06 · Three tests · Close, reflection · 5 s in the edit · Tier B
+## 06-06 · Three tests · Close, reflection · 5 s in the edit · Happy Wan
 
 **References:** `C02_ozil_hero`, `L07`
 
@@ -87,7 +172,7 @@ He tilts his head. A ripple crosses the reflection. No one speaks. One continuou
 ```
 **Sound:** Music holds its breath
 
-## 06-07 · Three tests · Wide, low heroic angle · 5 s in the edit · Tier A
+## 06-07 · Three tests · Wide, low heroic angle · 5 s in the edit · Kling 4.0
 
 **References:** `C02_ozil_hero`, `L07`
 
@@ -102,7 +187,164 @@ He stomps one boot and roars; the camera shakes very slightly. No one speaks. On
 **OZIL:** "RAAAR!" → `S06-07_ozil.mp3`  
 **Sound:** A very small roar. City birds take off
 
-## 07-01 · Lunch with June · Medium, child's eye height · 5 s in the edit · Tier B
+## 06A-01 · First flight · Wide · 6 s in the edit · Happy Wan
+
+**References:** `C02_ozil_hero`, `C03_fahim`, `L19`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the design of Fahim; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide shot. On the left Ozil stands on a low garage roof one storey up; below on the right Fahim waits with arms open beside a mountain of old mattresses. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Location: a run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+A cold wind tugs the hood. Fahim beckons. Fahim speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**FAHIM:** "I know a guy. He had mattresses." → `S06A-01_fahim.mp3` · lip-sync  
+**Sound:** Wind
+
+## 06A-02 · First flight · Extreme close · 5 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L19`, `P05_web`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme close shot. Two small hands, fingers wiggling, a bead of white light growing on one fingertip. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. Only two small hands. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+The bead glows, then a thin thread flicks out toward the camera. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Fft!
+
+## 06A-03 · First flight · Medium · 5 s in the edit · Happy Wan
+
+**References:** `C02_ozil_hero`, `L19`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. The masked boy stares at his own hand, then at a glowing thread stuck to a satellite dish. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+He tugs the thread. It holds. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "Mama! It comes out of my HANDS!" → `S06A-03_ozil.mp3`  
+
+## 06A-04 · First flight · Wide, side view · 5 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L19`, `P05_web`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, side view shot. Ozil in mid-swing on one glowing thread between two rooftops, legs kicking wildly, hood flapping. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+He swings in a wild wobbling arc from left to right. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** WHOOOA
+
+## 06A-05 · First flight · Medium · 5 s in the edit · Happy Wan
+
+**References:** `C02_ozil_hero`, `L19`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Ozil hangs tangled in a washing line, a checked lungi over his shoulders like a cape and a sock on his head. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+He rotates slowly, dripping dignity. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Whump. A single clothes peg pings off
+
+## 06A-06 · First flight · Close · 4 s in the edit · Happy Wan
+
+**References:** `L19`, `P12_pigeon`
+
+**Still**
+```
+Image 1 is the location; image 2 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. A fat grey pigeon on a chimney looks him up and down. Prop: a fat grey pigeon with one feather sticking up and a permanently offended expression. Location: a run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+The pigeon blinks, turns its back. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Coo, unimpressed
+
+## 06A-07 · First flight · Close, travelling with him · 6 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L19`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, travelling with him shot. Ozil flying straight toward camera, cloth mask rippling, eyes huge, sunset exploding behind him. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+The camera flies backward ahead of him; his eyes change from fear to joy. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Wind. Then music opens wide
+
+## 06A-08 · First flight · Extreme wide, silhouette · 6 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L19`, `P05_web`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme wide, silhouette shot. A tiny figure at the top of a perfect swing in front of an enormous orange sun. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+He hangs weightless at the top of the arc, then falls out of frame. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Everything holds its breath
+
+## 06A-09 · First flight · Over the shoulder, behind him · 6 s in the edit · Seedance 2.5
+
+**References:** `C02_ozil_hero`, `L19`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Over the shoulder, behind him shot. Close behind Ozil's red hood as he swoops low between washing lines, sheets billowing open like curtains. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Fast forward swoop; white sheets part one after another. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Whoosh, whoosh, whoosh
+
+## 06A-10 · First flight · Medium · 6 s in the edit · Kling 4.0
+
+**References:** `C03_fahim`, `C02_ozil_hero`, `L19`
+
+**Still**
+```
+Image 1 is the design of Fahim; image 2 is the design of Ozil (masked); image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Ozil lands flat on Fahim's chest and they fall backward together into the mattresses, laughing. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+They sink, bounce once, feathers drift up. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL (off screen):** "AGAIN!" → `S06A-10_ozil.mp3`  
+**Sound:** Whump. Feathers
+
+## 06A-11 · First flight · Close, overhead · 7 s in the edit · Happy Wan
+
+**References:** `C03_fahim`, `C02_ozil_hero`, `L19`
+
+**Still**
+```
+Image 1 is the design of Fahim; image 2 is the design of Ozil (masked); image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, overhead shot. Fahim on the left and masked Ozil on the right on their backs in the mattresses, feathers settling, sky going purple. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Locked-off. They breathe. Fahim smiles at the sky. Fahim speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**FAHIM:** "Small ones, hands. Big ones, sneeze. Got it." → `S06A-11_fahim.mp3` · lip-sync  
+**Sound:** Far train
+
+## 07-01 · Lunch with June · Medium, child's eye height · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `C10_june`, `L08`, `P03_tiffin`
 
@@ -117,7 +359,7 @@ Steam rises. June coughs into her elbow. June speaks, mouth moving naturally, mi
 **JUNE:** "What's that?" → `S07-01_june.mp3` · lip-sync  
 **Sound:** Children murmuring
 
-## 07-02 · Lunch with June · Close · 5 s in the edit · Tier B
+## 07-02 · Lunch with June · Close · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L08`, `P03_tiffin`
 
@@ -131,7 +373,7 @@ Slow push-in. Ozil speaks, mouth moving naturally, minimal head movement; no one
 ```
 **OZIL:** "Khichuri. My Nini made it." → `S07-02_ozil.mp3` · lip-sync  
 
-## 07-03 · Lunch with June · Close insert, overhead · 4 s in the edit · Tier B
+## 07-03 · Lunch with June · Close insert, overhead · 4 s in the edit · Happy Wan
 
 **References:** `L08`
 
@@ -145,7 +387,7 @@ The hands swap. No one speaks. One continuous shot, 5 seconds. Keep character de
 ```
 **Sound:** A crunch
 
-## 07-04 · Lunch with June · Close · 7 s in the edit · Tier B
+## 07-04 · Lunch with June · Close · 7 s in the edit · Happy Wan
 
 **References:** `C10_june`, `L08`
 
@@ -160,7 +402,7 @@ Slow push-in, minimal movement. June speaks, mouth moving naturally, minimal hea
 **JUNE:** "We sleep in different places now. Mr. Pruitt changed our key." → `S07-04_june.mp3` · lip-sync  
 **Sound:** Classroom noise fades
 
-## 07-05 · Lunch with June · Medium · 5 s in the edit · Tier B
+## 07-05 · Lunch with June · Medium · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `C10_june`, `L08`, `P03_tiffin`
 
@@ -174,7 +416,7 @@ He pushes it across. She looks at it, then at him. No one speaks. One continuous
 ```
 **Sound:** Steel sliding on wood
 
-## 07-06 · Lunch with June · Close · 5 s in the edit · Tier B
+## 07-06 · Lunch with June · Close · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L08`
 
@@ -189,13 +431,13 @@ Locked-off. Ozil speaks, mouth moving naturally, minimal head movement; no one e
 **TEACHER (off screen):** "Ozil, who's picking you up?" → `S07-06_teacher_1.mp3`  
 **OZIL:** "Mama." → `S07-06_ozil_2.mp3` · lip-sync  
 
-## 07-07 · Lunch with June · Wide, very low · 5 s in the edit · Tier A
+## 07-07 · Lunch with June · Wide, very low · 5 s in the edit · Kling 4.0
 
 **References:** `C03_fahim`, `L08`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, very low shot. Fahim bends almost double to fit through the tiny classroom door, filling it entirely. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. Location: a kindergarten classroom with very small tables and chairs, paper snowflakes in the window, a tiny low wooden door. Light: soft bounced winter daylight. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, very low shot. Fahim bends almost double to fit through the tiny classroom door, filling it entirely. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Location: a kindergarten classroom with very small tables and chairs, paper snowflakes in the window, a tiny low wooden door. Light: soft bounced winter daylight. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -203,7 +445,7 @@ He ducks through, straightens, and his head leaves the top of the frame. No one 
 ```
 **Sound:** Door creak. Tabla button
 
-## 07-08 · Lunch with June · Medium · 5 s in the edit · Tier B
+## 07-08 · Lunch with June · Medium · 5 s in the edit · Happy Wan
 
 **References:** `C09_teddy`, `L08`
 
@@ -217,13 +459,41 @@ He finds a smile and holds out his hand. No one speaks. One continuous shot, 5 s
 ```
 **Sound:** June's cough
 
-## 08-01 · The choice · Wide · 5 s in the edit · Tier B
+## B2-01 · Breather: dusk · Close insert · 4 s in the edit · Happy Wan
 
-**References:** `C03_fahim`, `L09`, `P01_cab`
+**References:** `L10`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide shot. The yellow taxi at the curb, exhaust smoking, driver's door open; Fahim beside it on his phone, back half turned. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. Prop: an unbranded bright yellow sedan taxi with a plain white roof lamp and a small dent in the rear left door. Location: four stone steps with a black iron railing leading up to the green front door of the narrow rented house, the steep street beside it. Light: blue dusk with one warm porch lamp above the door. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. A tailor's sewing machine running red cloth under its needle in a shop window.  Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. No people; two hands guiding cloth. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Locked-off. The needle flies. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Machine rhythm joins the tabla
+
+## B2-02 · Breather: dusk · Wide · 4 s in the edit · Happy Wan
+
+**References:** `L09R`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide shot. The first streetlights blink on along the block in blue dusk.  Location: looking out from the front steps across the steep street to the houses opposite: black iron railing in the near foreground, a tall black lamp post, brick houses with a few lit windows. Light: blue dusk, warm porch light falling from behind camera. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Lights come on one by one. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Buzz, buzz, buzz
+
+## 08-01 · The choice · Wide · 5 s in the edit · Happy Wan
+
+**References:** `C03_fahim`, `L09`, `P01_van`
+
+**Still**
+```
+Image 1 is the design of Fahim; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide shot. The yellow van at the curb, exhaust smoking, driver's door open; Fahim beside it on his phone, back half turned. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Prop: an unbranded bright yellow boxy work van with two square rear windows, a wooden ladder strapped to the roof and a small dent in the rear left door. Location: four stone steps with a black iron railing leading up to the green front door of the narrow rented house, the steep street beside it. Light: blue dusk with one warm porch lamp above the door. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -231,13 +501,13 @@ Locked-off. Exhaust drifts, Fahim paces two steps. No one speaks. One continuous
 ```
 **Sound:** Engine idling
 
-## 08-02 · The choice · Close insert · 4 s in the edit · Tier B
+## 08-02 · The choice · Close insert · 4 s in the edit · Happy Wan
 
 **References:** `L17`, `P06_envelope`
 
 **Still**
 ```
-Image 1 is the location; image 2 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. A blank cream envelope on the taxi dashboard, keys swinging in the ignition. Prop: a plain cream paper envelope, blank, slightly crumpled. Location: the inside of a yellow taxi: worn black seats, a string of wooden beads on the mirror, fogged windows. Light: dim, light only from outside the glass. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the location; image 2 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. A blank cream envelope on the van dashboard, keys swinging in the ignition. Prop: a plain cream paper envelope, blank, slightly crumpled. Location: the inside of a handyman's yellow van: worn black front seats, a string of wooden beads on the mirror, wooden shelves of tools and folded grey moving blankets in the back, fogged windows. Light: dim, light only from outside the glass. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -245,7 +515,7 @@ Locked-off. The keys sway with the engine. No one speaks. One continuous shot, 5
 ```
 **Sound:** Engine, keys ticking
 
-## 08-03 · The choice · Medium, low · 5 s in the edit · Tier B
+## 08-03 · The choice · Medium, low · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L09`
 
@@ -259,13 +529,13 @@ He waves with his free hand. Ozil speaks, mouth moving naturally, minimal head m
 ```
 **OZIL:** "Mama! Watch this!" → `S08-03_ozil.mp3` · lip-sync  
 
-## 08-04 · The choice · Medium, from child height · 5 s in the edit · Tier B
+## 08-04 · The choice · Medium, from child height · 5 s in the edit · Happy Wan
 
 **References:** `C03_fahim`, `L09R`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, from child height shot. Fahim from the chest up against dusk sky, phone at his ear, not looking down. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. Location: looking out from the front steps across the steep street to the houses opposite: black iron railing in the near foreground, a tall black lamp post, brick houses with a few lit windows. Light: blue dusk, warm porch light falling from behind camera. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, from child height shot. Fahim from the chest up against dusk sky, phone at his ear, not looking down. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Location: looking out from the front steps across the steep street to the houses opposite: black iron railing in the near foreground, a tall black lamp post, brick houses with a few lit windows. Light: blue dusk, warm porch light falling from behind camera. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -273,7 +543,7 @@ He half lifts a hand without turning. Fahim speaks, mouth moving naturally, mini
 ```
 **FAHIM:** "Later, Pushpee." → `S08-04_fahim.mp3` · lip-sync  
 
-## 08-05 · The choice · Close · 5 s in the edit · Tier B
+## 08-05 · The choice · Close · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L09`
 
@@ -287,13 +557,13 @@ Slow push-in. Ozil speaks, mouth moving naturally, minimal head movement; no one
 ```
 **OZIL:** "Mama. Mama." → `S08-05_ozil.mp3` · lip-sync  
 
-## 08-06 · The choice · Medium, from child height · 5 s in the edit · Tier B
+## 08-06 · The choice · Medium, from child height · 5 s in the edit · Happy Wan
 
 **References:** `C03_fahim`, `L09R`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, from child height shot. Fahim turned sharply toward camera, tired and stressed, phone pressed to his chest. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. Location: looking out from the front steps across the steep street to the houses opposite: black iron railing in the near foreground, a tall black lamp post, brick houses with a few lit windows. Light: blue dusk, warm porch light falling from behind camera. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, from child height shot. Fahim turned sharply toward camera, tired and stressed, phone pressed to his chest. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Location: looking out from the front steps across the steep street to the houses opposite: black iron railing in the near foreground, a tall black lamp post, brick houses with a few lit windows. Light: blue dusk, warm porch light falling from behind camera. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -301,7 +571,7 @@ One sharp turn, then he turns away and walks out of frame. Fahim speaks, mouth m
 ```
 **FAHIM:** "I said LATER." → `S08-06_fahim.mp3` · lip-sync  
 
-## 08-07 · The choice · Wide · 6 s in the edit · Tier B
+## 08-07 · The choice · Wide · 6 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L09`
 
@@ -315,7 +585,7 @@ Slow pull-back. No one speaks. One continuous shot, 10 seconds. Keep character d
 ```
 **Sound:** Engine idling. Then a shout far off
 
-## 08-08 · The choice · Close · 4 s in the edit · Tier B
+## 08-08 · The choice · Close · 4 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L09`
 
@@ -329,7 +599,7 @@ He looks up quickly. No one speaks. One continuous shot, 5 seconds. Keep charact
 ```
 **MRS. CHEN (off screen):** "Stop! Somebody stop him!" → `S08-08_mrs_chen.mp3`  
 
-## 08-09 · The choice · Medium wide, panning feel · 4 s in the edit · Tier B
+## 08-09 · The choice · Medium wide, panning feel · 4 s in the edit · Happy Wan
 
 **References:** `C09_teddy`, `L09`
 
@@ -343,13 +613,13 @@ He runs past left to right; the camera pans with the hat. No one speaks. One con
 ```
 **Sound:** Running feet, breath
 
-## 08-10 · The choice · Close insert · 5 s in the edit · Tier A
+## 08-10 · The choice · Close insert · 5 s in the edit · Kling 4.0
 
 **References:** `C01_ozil_home`, `L09`
 
 **Still**
 ```
-Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. Ozil's small open hand lifted in front of his red hoodie, fingers spread. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and navy blue rain boots. Location: four stone steps with a black iron railing leading up to the green front door of the narrow rented house, the steep street beside it. Light: blue dusk with one warm porch lamp above the door. Only one child's hand and chest. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. Ozil's small open hand lifted in front of his red hoodie, fingers spread, a bead of white light glowing on one fingertip. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and navy blue rain boots. Location: four stone steps with a black iron railing leading up to the green front door of the narrow rented house, the steep street beside it. Light: blue dusk with one warm porch lamp above the door. Only one child's hand and chest. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -357,13 +627,13 @@ Slow motion. The hand rises, steady. No one speaks. One continuous shot, 5 secon
 ```
 **Sound:** All sound narrows to one thin tone
 
-## 08-11 · The choice · Medium, over the shoulder · 5 s in the edit · Tier B
+## 08-11 · The choice · Medium, over the shoulder · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `C03_fahim`, `L09`
 
 **Still**
 ```
-Image 1 is the design of Ozil; image 2 is the design of Fahim; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, over the shoulder shot. Over Ozil's small shoulder in the foreground left, Fahim's distant back up the block at right, still on the phone. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and navy blue rain boots. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. Location: four stone steps with a black iron railing leading up to the green front door of the narrow rented house, the steep street beside it. Light: blue dusk with one warm porch lamp above the door. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil; image 2 is the design of Fahim; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, over the shoulder shot. Over Ozil's small shoulder in the foreground left, Fahim's distant back up the block at right, still on the phone. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and navy blue rain boots. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Location: four stone steps with a black iron railing leading up to the green front door of the narrow rented house, the steep street beside it. Light: blue dusk with one warm porch lamp above the door. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -371,13 +641,13 @@ Rack focus from the boy to the distant back. No one speaks. One continuous shot,
 ```
 **Sound:** The tone holds
 
-## 08-12 · The choice · Close insert · 4 s in the edit · Tier B
+## 08-12 · The choice · Close insert · 4 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L09`
 
 **Still**
 ```
-Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. The same small hand lowering, fingers closing. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and navy blue rain boots. Location: four stone steps with a black iron railing leading up to the green front door of the narrow rented house, the steep street beside it. Light: blue dusk with one warm porch lamp above the door. Only one child's hand and chest. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. The same small hand lowering, fingers closing, the light going out. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and navy blue rain boots. Location: four stone steps with a black iron railing leading up to the green front door of the narrow rented house, the steep street beside it. Light: blue dusk with one warm porch lamp above the door. Only one child's hand and chest. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -385,7 +655,7 @@ Slow motion. The hand lowers out of frame. No one speaks. One continuous shot, 5
 ```
 **Sound:** The tone stops
 
-## 08-13 · The choice · Close, 85mm · 10 s in the edit · Tier A
+## 08-13 · The choice · Close, 85mm · 10 s in the edit · Kling 4.0
 
 **References:** `C01_ozil_home`, `L09`
 
@@ -400,7 +670,7 @@ Locked-off, very long hold. His expression slowly changes from angry to unsure. 
 **OZIL:** "Not my problem." → `S08-13_ozil.mp3` · lip-sync  
 **Sound:** Off screen, in order: car door. Tires. FAHIM: 'Hey! HEY!' Running feet. A slip. Nothing
 
-## 09-01 · The cast · Wide · 6 s in the edit · Tier B
+## 09-01 · The cast · Wide · 6 s in the edit · Happy Wan
 
 **References:** `C04_fahim_cast`, `L02`
 
@@ -414,7 +684,7 @@ He steps in and closes the door with his shoulder. No one speaks. One continuous
 ```
 **Sound:** Door. A chair scrapes
 
-## 09-02 · The cast · Medium close · 6 s in the edit · Tier B
+## 09-02 · The cast · Medium close · 6 s in the edit · Happy Wan
 
 **References:** `C04_fahim_cast`, `L02`
 
@@ -428,7 +698,7 @@ Slow push-in. Fahim speaks, mouth moving naturally, minimal head movement; no on
 ```
 **FAHIM:** "I'm fine. I ran after it. The ice won." → `S09-02_fahim.mp3` · lip-sync  
 
-## 09-03 · The cast · Close · 4 s in the edit · Tier B
+## 09-03 · The cast · Close · 4 s in the edit · Happy Wan
 
 **References:** `C05_suraya`, `L03`
 
@@ -442,7 +712,7 @@ Slow push-in. Suraya speaks, mouth moving naturally, minimal head movement; no o
 ```
 **SURAYA:** "And the rent?" → `S09-03_suraya.mp3` · lip-sync  
 
-## 09-04 · The cast · Close · 5 s in the edit · Tier B
+## 09-04 · The cast · Close · 5 s in the edit · Happy Wan
 
 **References:** `C04_fahim_cast`, `L02`
 
@@ -456,7 +726,7 @@ He shakes his head once. No one speaks. One continuous shot, 5 seconds. Keep cha
 ```
 **SURAYA (off screen):** "What do the police say?" → `S09-04_suraya.mp3`  
 
-## 09-05 · The cast · Medium close · 9 s in the edit · Tier B
+## 09-05 · The cast · Medium close · 9 s in the edit · Happy Wan
 
 **References:** `C04_fahim_cast`, `L02`
 
@@ -468,9 +738,9 @@ Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated fe
 ```
 Slow push-in, long pause between the sentences. Fahim speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**FAHIM:** "They say maybe. Maybe is not a cab. Some guy. Yellow hat." → `S09-05_fahim.mp3` · lip-sync  
+**FAHIM:** "They say maybe. Maybe is not a van. Some guy. Yellow hat." → `S09-05_fahim.mp3` · lip-sync  
 
-## 09-06 · The cast · Close, 85mm · 7 s in the edit · Tier A
+## 09-06 · The cast · Close, 85mm · 7 s in the edit · Kling 4.0
 
 **References:** `C01_ozil_home`, `L03`
 
@@ -484,7 +754,7 @@ Very slow push-in. He does not blink. No one speaks. One continuous shot, 10 sec
 ```
 **Sound:** The kitchen spoon stops. First true silence of the film
 
-## 09-07 · The cast · Wide · 5 s in the edit · Tier B
+## 09-07 · The cast · Wide · 5 s in the edit · Happy Wan
 
 **References:** `L03`
 

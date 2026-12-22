@@ -3,7 +3,7 @@
 **Still:** Nano Banana, 16:9, attach the references in the order listed. **Motion:** image-to-video, the approved still is the start frame, audio off, prompt enhancement off.
 
 
-## 01-01 · Hill street · Extreme wide, high angle · 8 s in the edit · Tier A
+## 01-01 · Hill street · Extreme wide, high angle · 8 s in the edit · Kling 4.0
 
 **References:** `L01`
 
@@ -17,7 +17,7 @@ Slow crane down from the moon to the street over the clip. Chimney smoke drifts.
 ```
 **Sound:** Wind, far traffic, a distant subway rumble. Music: solo flute, one phrase
 
-## 01-02 · Hill street · Medium, child's eye height · 6 s in the edit · Tier B
+## 01-02 · Hill street · Medium, child's eye height · 6 s in the edit · Happy Wan
 
 **References:** `L01`
 
@@ -31,7 +31,7 @@ Slow push-in. A loose flap of cardboard lifts in the wind. No one speaks. One co
 ```
 **Sound:** Wind, cardboard tapping
 
-## 01-03 · Hill street · Wide · 5 s in the edit · Tier B
+## 01-03 · Hill street · Wide · 5 s in the edit · Happy Wan
 
 **References:** `L01`
 
@@ -45,7 +45,35 @@ Locked-off frame. Frost glitters, a shadow crosses behind the frosted glass. No 
 ```
 **Sound:** Muffled family voices, a spoon on a pot
 
-## 02-01 · Dinner · Overhead, looking straight down · 7 s in the edit · Tier A
+## B1-01 · Breather: Hillside at night · Close insert · 4 s in the edit · Happy Wan
+
+**References:** `L10`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. Orange spirals of jilapi sizzling in a wide black pan behind a steamy shop window.  Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. No people; one hand with a piping cloth. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Locked-off. Batter swirls, bubbles race. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Sizzle
+
+## B1-02 · Breather: Hillside at night · Wide · 4 s in the edit · Happy Wan
+
+**References:** `L21`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide shot. A silver elevated train slides across the night, a string of warm windows.  Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. No people visible. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Locked-off. The train crosses left to right and wipes the frame. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Train roar. TRANSITION: the train wipes to dinner
+
+## 02-01 · Dinner · Overhead, looking straight down · 7 s in the edit · Kling 4.0
 
 **References:** `L04`
 
@@ -59,7 +87,7 @@ Locked-off frame. Hands serve and eat, steam curls. No one speaks. One continuou
 ```
 **Sound:** Plates, easy overlapping chatter, bangles in the kitchen
 
-## 02-02 · Dinner · Close, child's eye height · 6 s in the edit · Tier B
+## 02-02 · Dinner · Close, child's eye height · 6 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L02`
 
@@ -73,7 +101,7 @@ Locked-off. He eats the rice, then carefully pulls the mitten back on. No one sp
 ```
 **Sound:** Chewing, a small happy hum
 
-## 02-03 · Dinner · Medium close · 6 s in the edit · Tier B
+## 02-03 · Dinner · Medium close · 6 s in the edit · Happy Wan
 
 **References:** `C05_suraya`, `L03`, `P07_notebook`
 
@@ -88,7 +116,7 @@ Slow push-in. She wipes her glasses with a sleeve, reads the thermometer, writes
 **SURAYA:** "Fifty-one degrees. Day nine." → `S02-03_suraya.mp3` · lip-sync  
 **Sound:** Pencil on paper
 
-## 02-04 · Dinner · Medium, over the shoulder · 5 s in the edit · Tier B
+## 02-04 · Dinner · Medium, over the shoulder · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L03`
 
@@ -103,7 +131,7 @@ Locked-off. He leans toward the doorway; steam drifts through the amber light. O
 **OZIL:** "Nini! Is there more?" → `S02-04_ozil.mp3` · lip-sync  
 **Sound:** Then ONE spoon tap on a pot
 
-## 02-05 · Dinner · Close · 4 s in the edit · Tier B
+## 02-05 · Dinner · Close · 4 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L02`
 
@@ -118,7 +146,7 @@ Quick small move: he spins round grinning. Ozil speaks, mouth moving naturally, 
 **OZIL:** "Nini says yes!" → `S02-05_ozil.mp3` · lip-sync  
 **Sound:** Bangles
 
-## 02-06 · Dinner · Wide, low · 6 s in the edit · Tier B
+## 02-06 · Dinner · Wide, low · 6 s in the edit · Happy Wan
 
 **References:** `C08_pruitt`, `L02`
 
@@ -132,7 +160,21 @@ Locked-off. The door swings the last few inches; mist slides along the floor. No
 ```
 **Sound:** Door latch, no knock. The chatter stops
 
-## 02-07 · Dinner · Medium close · 5 s in the edit · Tier B
+## 02-06a · Dinner · Medium close · 7 s in the edit · Happy Wan
+
+**References:** `C03_fahim`, `L02`
+
+**Still**
+```
+Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Fahim stands up from the dinner, one hand on his tool belt, controlled, looking toward the left of the frame. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Slow push-in. Fahim speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**FAHIM:** "I fix every heater on this street. You locked the boiler room." → `S02-06a_fahim.mp3` · lip-sync  
+
+## 02-07 · Dinner · Medium close · 5 s in the edit · Happy Wan
 
 **References:** `C05_suraya`, `L03`, `P07_notebook`
 
@@ -146,7 +188,7 @@ Slow push-in, minimal head movement. Suraya speaks, mouth moving naturally, mini
 ```
 **SURAYA:** "Mr. Pruitt. There are two children here." → `S02-07_suraya.mp3` · lip-sync  
 
-## 02-08 · Dinner · Medium close, slightly low · 5 s in the edit · Tier B
+## 02-08 · Dinner · Medium close, slightly low · 5 s in the edit · Happy Wan
 
 **References:** `C08_pruitt`, `L02`
 
@@ -161,7 +203,7 @@ Slow push-in, pleasant smile never changes. Pruitt speaks, mouth moving naturall
 **PRUITT:** "Not my problem." → `S02-08_pruitt.mp3` · lip-sync  
 **Sound:** The lamp hums
 
-## 02-09 · Dinner · Close, child's eye height · 5 s in the edit · Tier B
+## 02-09 · Dinner · Close, child's eye height · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L02`
 
@@ -176,13 +218,13 @@ Slow push-in. Ozil speaks, mouth moving naturally, minimal head movement; no one
 **OZIL:** "Not my problem." → `S02-09_ozil.mp3` · lip-sync  
 **Sound:** Wind through the open door
 
-## 02-10 · Dinner · Medium · 6 s in the edit · Tier B
+## 02-10 · Dinner · Medium · 6 s in the edit · Happy Wan
 
 **References:** `C03_fahim`, `C06_nana`, `L02`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the design of Nana; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. On the left Fahim pushes the green door closed with one hand; on the right Nana sits in the armchair with a glass of tea, watching something low and out of frame. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. NANA, a thin gentle man in his seventies with a short white beard and a grey knitted cap, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Fahim; image 2 is the design of Nana; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. On the left Fahim pushes the green door closed with one hand; on the right Nana sits in the armchair with a glass of tea, watching something low and out of frame. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. NANA, a thin gentle man in his seventies with a short white beard and a grey knitted cap, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -190,7 +232,7 @@ Fahim closes the door. Nana's eyes stay on the boy out of frame. No one speaks. 
 ```
 **Sound:** Door shuts. Silence, then the spoon starts again
 
-## 03-01 · The spider · Extreme close, macro · 5 s in the edit · Tier B
+## 03-01 · The spider · Extreme close, macro · 5 s in the edit · Happy Wan
 
 **References:** `C14_aat`, `L02`
 
@@ -204,7 +246,7 @@ Macro, locked-off. The spider trembles; its glow flickers. No one speaks. One co
 ```
 **Sound:** A tiny glassy shimmer
 
-## 03-02 · The spider · Close · 5 s in the edit · Tier B
+## 03-02 · The spider · Close · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L02`
 
@@ -218,7 +260,7 @@ Slow push-in. His breath fogs. Ozil speaks, mouth moving naturally, minimal head
 ```
 **OZIL:** "He's cold too." → `S03-02_ozil.mp3` · lip-sync  
 
-## 03-03 · The spider · Medium, slightly high · 4 s in the edit · Tier B
+## 03-03 · The spider · Medium, slightly high · 4 s in the edit · Happy Wan
 
 **References:** `C05_suraya`, `L03`
 
@@ -232,7 +274,7 @@ Quick small push-in as she gasps and lifts the slipper. No one speaks. One conti
 ```
 **Sound:** A gasp, a slipper squeak
 
-## 03-04 · The spider · Medium, slow-motion feel · 5 s in the edit · Tier A
+## 03-04 · The spider · Medium, slow-motion feel · 5 s in the edit · Kling 4.0
 
 **References:** `C01_ozil_home`, `L02`
 
@@ -246,7 +288,7 @@ Slow motion. He folds over his cupped hands; the slipper stops and hangs there. 
 ```
 **Sound:** Everything drops to silence
 
-## 03-05 · The spider · Extreme close · 5 s in the edit · Tier A
+## 03-05 · The spider · Extreme close · 5 s in the edit · Kling 4.0
 
 **References:** `C01_ozil_home`, `L02`
 
@@ -260,7 +302,7 @@ Locked-off. The light pulses once, brightly, then fades. The hands stay closed. 
 ```
 **Sound:** A single bright chime
 
-## 03-06 · The spider · Close · 6 s in the edit · Tier B
+## 03-06 · The spider · Close · 6 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L02`
 
@@ -274,7 +316,7 @@ Locked-off, long hold. He breathes in and keeps his hands closed. No one speaks.
 ```
 **Sound:** His breath
 
-## 03-07 · The spider · Medium close · 4 s in the edit · Tier B
+## 03-07 · The spider · Medium close · 4 s in the edit · Happy Wan
 
 **References:** `C06_nana`, `L02`
 
@@ -288,7 +330,7 @@ Slow push-in. Nana speaks, mouth moving naturally, minimal head movement; no one
 ```
 **NANA:** "It bit you?" → `S03-07_nana.mp3` · lip-sync  
 
-## 03-08 · The spider · Close · 4 s in the edit · Tier B
+## 03-08 · The spider · Close · 4 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L03`
 
@@ -302,7 +344,7 @@ He nods twice, slowly. No one speaks. One continuous shot, 5 seconds. Keep chara
 ```
 **NANA (off screen):** "And you're still holding it?" → `S03-08_nana.mp3`  
 
-## 03-09 · The spider · Extreme close · 5 s in the edit · Tier B
+## 03-09 · The spider · Extreme close · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L03`
 
@@ -316,7 +358,7 @@ Slow push-in, minimal movement. Ozil speaks, mouth moving naturally, minimal hea
 ```
 **OZIL:** "He didn't mean it. He's just scared." → `S03-09_ozil.mp3` · lip-sync  
 
-## 03-10 · The spider · Medium close · 7 s in the edit · Tier B
+## 03-10 · The spider · Medium close · 7 s in the edit · Happy Wan
 
 **References:** `C06_nana`, `L02`
 
@@ -330,7 +372,7 @@ Slow push-in. He nods to himself, lifts his tea. Nana speaks, mouth moving natur
 ```
 **NANA:** "Hm. Scared things bite. Next time, use a cup." → `S03-10_nana.mp3` · lip-sync  
 
-## 03-11 · The spider · Close insert · 5 s in the edit · Tier B
+## 03-11 · The spider · Close insert · 5 s in the edit · Happy Wan
 
 **References:** `C14_aat`, `L02`, `P04_matchbox`
 
@@ -344,7 +386,7 @@ Locked-off. A small finger tucks the cloth; the glow warms. No one speaks. One c
 ```
 **Sound:** Lamp hum
 
-## 03-12 · The spider · Close, child's eye height · 7 s in the edit · Tier B
+## 03-12 · The spider · Close, child's eye height · 7 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L02`, `P04_matchbox`
 
@@ -359,7 +401,7 @@ Slow push-in, he whispers. Ozil speaks, mouth moving naturally, minimal head mov
 **OZIL:** "We're seven. You can be eight. Your name is Aat." → `S03-12_ozil.mp3` · lip-sync  
 **Sound:** Music: flute theme, first time complete
 
-## 04-01 · Best night ever · Overhead, looking straight down · 7 s in the edit · Tier A
+## 04-01 · Best night ever · Overhead, looking straight down · 7 s in the edit · Kling 4.0
 
 **References:** `L04`
 
@@ -373,7 +415,7 @@ Very slow descending camera. Blankets rise and fall with breath. No one speaks. 
 ```
 **Sound:** Wind, breathing, bangles still working in the kitchen
 
-## 04-02 · Best night ever · Close, overhead · 6 s in the edit · Tier B
+## 04-02 · Best night ever · Close, overhead · 6 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `L04`
 
@@ -387,13 +429,13 @@ Locked-off. He whispers. Ozil speaks, mouth moving naturally, minimal head movem
 ```
 **OZIL:** "This is the best night ever." → `S04-02_ozil.mp3` · lip-sync  
 
-## 04-03 · Best night ever · Close, overhead · 7 s in the edit · Tier B
+## 04-03 · Best night ever · Close, overhead · 7 s in the edit · Happy Wan
 
 **References:** `C03_fahim`, `C06_nana`, `L04`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the design of Nana; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, overhead shot. On the left Fahim and on the right Nana, lying down, looking at each other over a gap, not smiling. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. NANA, a thin gentle man in his seventies with a short white beard and a grey knitted cap, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Fahim; image 2 is the design of Nana; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, overhead shot. On the left Fahim and on the right Nana, lying down, looking at each other over a gap, not smiling. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. NANA, a thin gentle man in his seventies with a short white beard and a grey knitted cap, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -401,7 +443,7 @@ Locked-off, long hold. Their eyes meet, then go to the ceiling. No one speaks. O
 ```
 **Sound:** Nobody answers. The lamp clicks off
 
-## 05-01 · Upside down · Extreme close · 5 s in the edit · Tier B
+## 05-01 · Upside down · Extreme close · 5 s in the edit · Happy Wan
 
 **References:** `L02`, `P04_matchbox`, `P05_web`
 
@@ -415,7 +457,7 @@ Slow tilt up along the thread. No one speaks. One continuous shot, 5 seconds. Ke
 ```
 **Sound:** Dawn birds, thin and cold
 
-## 05-02 · Upside down · Medium, upside-down composition · 7 s in the edit · Tier A
+## 05-02 · Upside down · Medium, upside-down composition · 7 s in the edit · Kling 4.0
 
 **References:** `C01_ozil_home`, `L05`
 
@@ -429,13 +471,13 @@ Slow drift across the plaster to the sleeping boy, his chest rising. No one spea
 ```
 **Sound:** A tiny snore
 
-## 05-03 · Upside down · Close, overhead · 6 s in the edit · Tier B
+## 05-03 · Upside down · Close, overhead · 6 s in the edit · Happy Wan
 
 **References:** `C03_fahim`, `L04`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, overhead shot. Fahim lying on the floor under a blanket, one eye open, staring straight up into camera, pale dawn light. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, overhead shot. Fahim lying on the floor under a blanket, one eye open, staring straight up into camera, pale dawn light. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -443,7 +485,7 @@ Locked-off. The second eye slowly opens. Fahim speaks, mouth moving naturally, m
 ```
 **FAHIM:** "...Pushpee?" → `S05-03_fahim.mp3` · lip-sync  
 
-## 05-04 · Upside down · Medium, child's eye height · 5 s in the edit · Tier A
+## 05-04 · Upside down · Medium, child's eye height · 5 s in the edit · Kling 4.0
 
 **References:** `C16_safura`, `L02`
 
@@ -455,15 +497,15 @@ Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated f
 ```
 She points up and beams. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "Bhaiya up!" → `S05-04_safura.mp3` · lip-sync  
+**SAFURA:** "Up!" → `S05-04_safura.mp3` · lip-sync  
 
-## 05-05 · Upside down · Medium · 5 s in the edit · Tier B
+## 05-05 · Upside down · Medium · 5 s in the edit · Happy Wan
 
 **References:** `C03_fahim`, `C16_safura`, `L02`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. On the left Fahim, one finger to his lips, looks in alarm toward the front door; on the right Safura the toddler copies him, finger to her own lips. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Fahim; image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. On the left Fahim, one finger to his lips, looks in alarm toward the front door; on the right Safura the toddler copies him, finger to her own lips. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```

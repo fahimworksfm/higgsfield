@@ -22,7 +22,7 @@ Image 1 is the character to keep identical. Animated film character model sheet,
 ### `C03_fahim`: Fahim
 Attach `references/prepared/Fahim_Prepared_Reference.jpg` (repo root) for his likeness and `C01_ozil_home` for the style. The prompt never describes his face: the photo carries it.
 ```
-Image 1 is @FAHIM's real likeness, image 2 is the art style. Redesign @FAHIM as an animated character in that style, clearly recognisable: same hair, beard, build and proportions. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. @FAHIM, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. Stylised 3D animated feature film design, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
+Image 1 is @FAHIM's real likeness, image 2 is the art style. Redesign @FAHIM as an animated character in that style, clearly recognisable: same hair, beard, build and proportions. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. @FAHIM, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Stylised 3D animated feature film design, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C04_fahim_cast`: Fahim
 Attach `C03_fahim`.
@@ -156,6 +156,22 @@ Stylised 3D animated feature film still, hand-painted textures with visible brus
 ```
 Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide establishing view, empty, camera at a child's eye height. A busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. No people. No text, no letters, no logos, no watermark.
 ```
+### `L19`: Rooftops at sunset
+```
+Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide establishing view, empty, camera at a child's eye height. A run of low flat rooftops, washing lines, water-stained hatches and satellite dishes stepping down toward the avenue, a distant elevated train line. Light: huge orange and pink winter sunset, long shadows, warm rim light. No people. No text, no letters, no logos, no watermark.
+```
+### `L20`: Bathroom
+```
+Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide establishing view, empty, camera at a child's eye height. A very small bathroom with a white claw-foot bath, pale green tiles, a steamed mirror and one white door. Light: cool morning light through frosted glass. No people. No text, no letters, no logos, no watermark.
+```
+### `L21`: Hillside Avenue from the air
+```
+Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide establishing view, empty, camera at a child's eye height. A high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. No people. No text, no letters, no logos, no watermark.
+```
+### `L22`: Boiler room
+```
+Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide establishing view, empty, camera at a child's eye height. A low brick basement with an old round iron boiler, copper pipes and a heavy metal door standing open. Light: one hanging bulb, warm dust in the light. No people. No text, no letters, no logos, no watermark.
+```
 ### `L18`: Hillside Avenue, day
 ```
 Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide establishing view, empty, camera at a child's eye height. The same avenue of small South Asian sweet shops, grocers and a pharmacy with blurred awnings; anchor: the silver food cart with the striped green-and-white umbrella at the corner. Light: clear cold winter sunlight, melting ice dripping. No people. No text, no letters, no logos, no watermark.
@@ -184,9 +200,9 @@ Stylised 3D animated feature film still, hand-painted textures with visible brus
 ```
 Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide establishing view, empty, camera at a child's eye height. The same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. No people. No text, no letters, no logos, no watermark.
 ```
-### `L17`: Taxi interior
+### `L17`: Van interior
 ```
-Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide establishing view, empty, camera at a child's eye height. The inside of a yellow taxi: worn black seats, a string of wooden beads on the mirror, fogged windows. Light: dim, light only from outside the glass. No people. No text, no letters, no logos, no watermark.
+Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide establishing view, empty, camera at a child's eye height. The inside of a handyman's yellow van: worn black front seats, a string of wooden beads on the mirror, wooden shelves of tools and folded grey moving blankets in the back, fogged windows. Light: dim, light only from outside the glass. No people. No text, no letters, no logos, no watermark.
 ```
 ## The web, for the catch
 ### `L13_web`
@@ -196,9 +212,21 @@ Image 1 is the location, image 2 is the web material. The same icy street, same 
 ```
 ## Props
 
-### `P01_cab`
+### `P01_van`
 ```
-Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: an unbranded bright yellow sedan taxi with a plain white roof lamp and a small dent in the rear left door. No people, no hands. No text, no letters, no logos, no watermark.
+Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: an unbranded bright yellow boxy work van with two square rear windows, a wooden ladder strapped to the roof and a small dent in the rear left door. No people, no hands. No text, no letters, no logos, no watermark.
+```
+### `P10_belt`
+```
+Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: a worn brown leather tool belt with a hammer, two screwdrivers and a roll of silver tape. No people, no hands. No text, no letters, no logos, no watermark.
+```
+### `P11_snowman`
+```
+Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: a gigantic three-storey inflatable snowman with stick arms, a carrot-orange nose, a long blue scarf and a cheerful stitched smile, slightly wrinkled where it is losing air. No people, no hands. No text, no letters, no logos, no watermark.
+```
+### `P12_pigeon`
+```
+Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: a fat grey pigeon with one feather sticking up and a permanently offended expression. No people, no hands. No text, no letters, no logos, no watermark.
 ```
 ### `P02_mask`
 ```

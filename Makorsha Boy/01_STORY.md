@@ -6,15 +6,15 @@
 
 ## In five chapters
 1. **The Bite.** Seven people rent a small three-bedroom house. The heat has been off nine days. The landlord, Mr. Pruitt, says kindly, "Not my problem," and Ozil learns the phrase. Ozil saves a shivering spider from his khala's slipper. It bites him, and he doesn't let go: "He's just scared." By morning he is asleep on the ceiling.
-2. **Not My Problem.** Fahim Mama trains him: nobody knows, home by eight, never in front of Khala. At school his friend June, coughing, says Mr. Pruitt changed their key. That evening Fahim is too busy to look at him. A man in a yellow hat runs past and someone shouts to stop him. Ozil could. "Not my problem." The man takes Fahim's cab, with the rent in it. Fahim runs after it, slips on the ice, and breaks his arm.
-3. **Koi Chhili?!** One black line on the wall, and red ones for every good deed, but the black one won't rub out. His own boot prints on the ceiling help get the family thrown out. He hunts down the cab, hand raised, and finds June asleep inside. The same choice again: this time he lowers his hand out of mercy, and leaves his dinner. Suraya, searching for him in the rain, begs the masked hero to find her boy. He quits.
-4. **Give Me Half.** In an ice storm he tells Fahim everything. Fahim walks away, then comes back with his own half: he left the keys in, and he said "later." June's father brings the cab back, the brake slips, and it slides downhill with June inside. Ozil catches it, and it is too heavy. Then the whole street takes hold of one thread. His mask falls; the neighbors turn their backs to protect him.
-5. **Eight.** Pruitt meets the notebook, the inspector and the block. Ozil brings him tea: "Are you cold too?" The heat comes back. Everyone goes to a proper bed, and then, one by one, they all come back to the living room floor. Even Suraya, who was on her way home.
+2. **Not My Problem.** Fahim Mama trains him: nobody knows, home by eight, never in front of Khala. At school his friend June, coughing, says Mr. Pruitt changed their key. That evening Fahim is too busy to look at him. A man in a yellow hat runs past and someone shouts to stop him. Ozil could. "Not my problem." The man takes Fahim's work van, with the rent in it. Fahim runs after it, slips on the ice, and breaks his arm.
+3. **Koi Chhili?!** One black line on the wall, and red ones for every good deed, but the black one won't rub out. His own boot prints on the ceiling help get the family thrown out. He wrestles a giant runaway snowman, hides on the ceiling above Suraya, and is called a menace on the radio. He hunts down the stolen van, hand raised, and finds June asleep inside. The same choice again: this time he lowers his hand out of mercy, and leaves his dinner. Suraya, searching for him in the rain, begs the masked hero to find her boy. He quits.
+4. **Give Me Half.** In an ice storm he tells Fahim everything. Fahim walks away, then comes back with his own half: he left the keys in, and he said "later." June's father brings the van back, the brake slips, and it slides downhill with June inside. Ozil catches it, and it is too heavy. Then the whole street takes hold of one thread. His mask falls; the neighbors turn their backs to protect him.
+5. **Eight.** Pruitt meets the notebook, the inspector and the block, and has to unlock the boiler room. Teddy becomes Fahim's other arm and they fix it together. Ozil brings him tea: "Are you cold too?" The heat comes back. Everyone goes to a proper bed, and then, one by one, they all come back to the living room floor. Even Suraya, who was on her way home. Then one last, joyful swing across Queens, and home by eight.
 
 ## The Spider-Man blueprint, kept
 | Blueprint | Here |
 |---|---|
-| Lets a thief go; family pays | Yellow hat, the cab, Fahim's arm |
+| Lets a thief go; family pays | Yellow hat, the van, Fahim's arm |
 | Power and responsibility | "Give me half": responsibility is shared, not carried alone |
 | Broke, rent due | No heat, stolen rent, "Out by the first" |
 | Aunt May | Suraya Khala: loves him, scolds him, never finds out |
@@ -25,9 +25,9 @@
 
 ## Who's who
 - **Ozil**, 5. *Ozilla* at home, *Pushpee* only to Fahim. **Wants** to undo one bad thing. **Needs** to stop carrying it alone.
-- **Fahim Mama**, 6'2", cab driver, knows everyone, and knows the secret. **Flaw:** "later."
+- **Fahim Mama**, 6'2", neighborhood handyman, knows everyone, and knows the secret. He fixes every heater on the street except his own, because the landlord keeps the boiler room locked. A broken arm means no work at all. **Flaw:** "later."
 - **Suraya Khala**, sister to Maa and Fahim. Lives around the corner, minds the children while their parents work. Fear comes out as anger, anger ends as a hug. She is also the one who beats the landlord, with a thermometer and a notebook.
-- **Safura**, 2½, Ozil's little sister. Knows everything, tells everyone, is believed by no one. Her pointing finger is what makes Pruitt look at the ceiling. Calls Ozil *Bhaiya*.
+- **Safura**, 2½, Ozil's little sister. Sees everything, knows everything, and has about six words: *Up. Aiya. No. Bye-bye.* "Up!" means *my brother is on the ceiling*; every adult picks her up instead. Mr. Pruitt is the first grown-up who actually looks where she points, and it costs the family the house. The last word of the film is her first proper *Bhaiya*.
 - **Nana**, in the window. Sees everything, says little.
 - **Nini**, the kitchen. Never seen, never heard. One tap yes, two taps no.
 - **Maa and Baba**: hands, a cart, a green sleeve on the rope. Present, always working.
@@ -35,10 +35,27 @@
 - **Teddy and June**, put out by Pruitt in the first shot of the film.
 - **Aat**, "eight." The spider.
 
+## What a Spider-Man film needs, and where it is
+| Must-have | Scene |
+|---|---|
+| The bite, waking up changed | 3, 5 |
+| Learning powers, badly | 6 |
+| First swing: fear into joy | **6A** |
+| Hiding it at home (comedy) | 5A, 11B |
+| Little good deeds | 11 |
+| Big daytime-movie action set piece | **11A The snowman** |
+| The press calls him a menace | 11A radio |
+| A chase driven by anger | **12A The van in the rain** |
+| Aunt May meets the hero | 14 |
+| "No more" | 15A |
+| Impossible weight, saved by the city | **19 The catch** |
+| The final swing | **23A** |
+
 ## Assumptions to confirm
+- **Confirmed:** Fahim is the neighborhood handyman.
 - **Confirmed:** Safura is Ozil's 2½-year-old sister, and Maa is Fahim's older sister.
 - **Suraya Khala lives nearby**, not in the house. That keeps the household at exactly seven.
-- Safura calls Ozil **Bhaiya**. Change it if she says something else.
+- Safura is learning to say **Bhaiya** (big brother). Swap in her real word for him if it is different.
 - The family's **religion is not stated**.
 - If Ozil or the others are real people, only Fahim's likeness is used. Everyone else is an original design. Get Ozil's parents' OK before the film is public.
 - The hero is **Makorsha Boy**. "Spider-Man" is Marvel's, so the name and suit don't appear in the film or the prompts.
