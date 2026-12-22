@@ -10,28 +10,30 @@ For **Anime Studio → Style → Custom style** (up to 10 reference images; seen
 
 ### `ST1` street, blue night (makes the style)
 ```
-Stylised 3D animated feature film frame, hand-painted textures with clearly visible brush strokes on every surface, soft rounded shapes, slightly wobbly hand-made edges, no outlines, real-world cinematic lighting. A narrow brick house on a steep street on a cold winter night, frosted windows glowing warm from inside, one black lamp post, deep blue shadows with small pools of amber light. No people. No text, no letters, no logos. 16:9.
+Stylised 3D animated feature film frame, smooth rendered forms with real volume and a subtle hand-painted brush texture, soft rounded shapes, slightly wobbly hand-made edges, no outlines, real-world cinematic lighting. A narrow brick house on a steep street on a cold winter night, frosted windows glowing warm from inside, one black lamp post, deep blue shadows with small pools of amber light. No people. No text, no letters, no logos. 16:9.
 ```
 ### `ST2` kitchen, amber
 ```
-Image 1 is the art style: match its brush strokes, shapes and materials exactly. A small old kitchen glowing deep amber, a steel pot steaming on the stove, a wooden spoon, brass and steel dishes, peeling pale blue paint. No people. No text, no letters. 16:9.
+Image 1 is the art style: match its rendering, shapes and materials exactly. A small old kitchen glowing deep amber, a steel pot steaming on the stove, a wooden spoon, brass and steel dishes, peeling pale blue paint. No people. No text, no letters. 16:9.
 ```
 ### `ST3` a face
 ```
-Image 1 is the art style: match its brush strokes, shapes and materials exactly. Close-up of an invented elderly shopkeeper with a kind wrinkled brown face and a wool hat, large expressive eyes, painted skin with visible brush strokes, warm lamp light on one side and blue night on the other. Only one person. No text, no letters. 16:9.
+Image 1 is the art style: match its rendering, shapes and materials exactly. Close-up of an invented elderly shopkeeper with a kind wrinkled brown face and a wool hat, natural eyes only slightly enlarged, soft smooth skin with a subtle painted texture, warm lamp light on one side and blue night on the other. Only one person. No text, no letters. 16:9.
 ```
 ### `ST4` rooftops, sunset
 ```
-Image 1 is the art style: match its brush strokes, shapes and materials exactly. Low flat city rooftops with washing lines and billowing white sheets in front of an enormous orange and pink winter sunset, long shadows, painted clouds. No people. No text, no letters. 16:9.
+Image 1 is the art style: match its rendering, shapes and materials exactly. Low flat city rooftops with washing lines and billowing white sheets in front of an enormous orange and pink winter sunset, long shadows, painted clouds. No people. No text, no letters. 16:9.
 ```
 ### `ST5` hands and cloth
 ```
-Image 1 is the art style: match its brush strokes, shapes and materials exactly. Close-up of two rounded painted hands folding a red-and-white checked cotton cloth on a wooden table, thick visible weave, soft window light. Only two hands. No text, no letters. 16:9.
+Image 1 is the art style: match its rendering, shapes and materials exactly. Close-up of two rounded painted hands folding a red-and-white checked cotton cloth on a wooden table, thick visible weave, soft window light. Only two hands. No text, no letters. 16:9.
 ```
 ### `ST6` ice and glowing thread
 ```
-Image 1 is the art style: match its brush strokes, shapes and materials exactly. A bare tree branch and an iron railing sealed in clear ice under moonlight, one thick smooth glowing white thread stretched between them, sparkling painted highlights. No people. No text, no letters. 16:9.
+Image 1 is the art style: match its rendering, shapes and materials exactly. A bare tree branch and an iron railing sealed in clear ice under moonlight, one thick smooth glowing white thread stretched between them, sparkling painted highlights. No people. No text, no letters. 16:9.
 ```
+
+**Ozil's approved face sets the finish.** Put `ST1` beside `C00_ozil_face`: they should look like the same film. If `ST1` is rougher or more painterly than he is, redo `ST1`.
 
 ## In Anime Studio
 1. Upload `ST1` to `ST6`, name it **Makorsha Painted 3D**, press **Create style**.
@@ -41,7 +43,7 @@ Image 1 is the art style: match its brush strokes, shapes and materials exactly.
 
 ### Fahim, first test
 ```
-@Fahim redesigned as a character in a hand-painted 3D animated film, clearly recognisable as himself: same hair, beard, build and proportions, but stylised, with large expressive eyes and soft rounded shapes. Full body, facing camera, relaxed, a small warm smile. Very tall and broad, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Plain light grey background, soft even light. Only one person. No text.
+@Fahim redesigned as a character in a hand-painted 3D animated film, clearly recognisable as himself: same hair, beard, build and proportions, but stylised, with proportions only slightly exaggerated, natural eyes and soft smooth 3D shapes. Full body, facing camera, relaxed, a small warm smile. Very tall and broad, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers, navy sneakers and a worn brown leather tool belt. Plain light grey background, soft even light. Only one person. No text.
 ```
 Save the winner as a **new look** on Fahim and use that look in scenes, never the photo.
 

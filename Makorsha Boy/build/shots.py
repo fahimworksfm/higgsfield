@@ -222,7 +222,7 @@ S("16-10","Extreme close, 85mm","L14","F_CAST","Fahim closer now, ashamed and st
 S("16-11","Close, 85mm","L14R","O_STEP","Ozil finally looks up toward the right of the frame, lip unsteady","Locked-off",4,[D("OZIL","It's heavy.")])
 S("16-12","Close, 85mm","L14","F_CAST","Fahim holds out his open right palm between them","He opens his hand, palm up",5,[D("FAHIM","I know. So give me half.")],"Music: flute theme over tanpura",tier="A")
 S("16-13","Medium","L14","O_STEP F_CAST","Ozil leans into Fahim's good right side, the camel parka wrapped round him","The parka closes round the boy",8,[D("OZIL","It's June's dad. They live in your van.")])
-S("16-14","Close","L14","F_CAST","Fahim's eyes close over the top of a messy black tuft of hair","His eyes close; breath clouds",5,snd="A long breath out")
+S("16-14","Close","L14","F_CAST","Fahim's eyes close over the top of a head of soft black waves","His eyes close; breath clouds",5,snd="A long breath out")
 # ---- breather 4
 S("B4-01","Extreme close","L13","","One bare twig sealed in clear ice, a warm porch lamp glowing upside down inside the drop at its tip","Locked-off. The drop trembles and does not fall",6,snd="Ice ticking. Two people breathing",ppl="No people.")
 # ---- 17

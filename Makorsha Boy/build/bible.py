@@ -1,4 +1,4 @@
-STYLE = ("Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, "
+STYLE = ("Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, "
  "real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame")
 NEG = "No text, no letters, no logos, no watermark."
 

@@ -339,7 +339,7 @@
 | 16-11 | Close, 85mm | Ozil | Ozil finally looks up toward the right of the frame, lip unsteady | **OZIL:** It's heavy. |  | 4 | B LS |
 | 16-12 | Close, 85mm | Fahim | Fahim holds out his open right palm between them | **FAHIM:** I know. So give me half. | Music: flute theme over tanpura | 5 | A LS |
 | 16-13 | Medium | Ozil, Fahim | Ozil leans into Fahim's good right side, the camel parka wrapped round him | **OZIL:** It's June's dad. They live in your van. |  | 8 | B LS |
-| 16-14 | Close | Fahim | Fahim's eyes close over the top of a messy black tuft of hair |  | A long breath out | 5 | B |
+| 16-14 | Close | Fahim | Fahim's eyes close over the top of a head of soft black waves |  | A long breath out | 5 | B |
 
 ### Scene B4: Breather: ice (0:06, starts 17:35)
 

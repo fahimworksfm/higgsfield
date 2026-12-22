@@ -367,7 +367,7 @@ Panel 1 (front steps), extreme close, 85mm: Fahim closer now, ashamed and steady
 Panel 2 (front steps ice night), close, 85mm: Ozil finally looks up toward the right of the frame, lip unsteady.
 Panel 3 (front steps), close, 85mm: Fahim holds out his open right palm between them.
 Panel 4 (front steps), medium: Ozil leans into Fahim's good right side, the camel parka wrapped round him.
-Panel 5 (front steps), close: Fahim's eyes close over the top of a messy black tuft of hair.
+Panel 5 (front steps), close: Fahim's eyes close over the top of a head of soft black waves.
 Panel 6 (hill street), extreme close: One bare twig sealed in clear ice, a warm porch lamp glowing upside down inside the drop at its tip.
 ```
 
