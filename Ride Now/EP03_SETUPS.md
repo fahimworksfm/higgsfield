@@ -21,7 +21,7 @@ This replaces clips C to I in `EP03_SEEDANCE.md`. Episode 3 clips A, A-P and B a
 | 6 | Hook and bridges | G1, G2, G3, bridge from fight to letter, ridge threat (during the fight), I5, I4 |
 | 7 | Dusk | H1 to H4 and the ride out; needs `@prop_ship-photo-1886` |
 | 8 | Canyon pick-ups | **Ep 2:** D1b, C2 "Ride!", Fahim after "You left him.", creek breathers |
-| 9 | The guns | Cutter's belt off (before C2), Fahim's hand and the ridge (during D1), the blocked canyon mouth, Cutter's belt on (before G) |
+| 9 | The guns | Cutter's belt off (before C2), Fahim's hand and the ridge (during D1), the blocked canyon mouth, Cutter's belt on (after the fight, before he mounts) |
 
 **Quality first (set by the creator, 22 Dec 2026):** no render budget. If a scene is better with another setup, add it.
 
@@ -161,17 +161,17 @@ Sound (natural sound only, no music, no score, no musical tones): pounding hoove
 ## Setup 9 · The guns (30 s)
 Attach: `@prop_fahim-s-horse`, `@prop_mizan-s-horse`. **No characters, no location Element.**
 
-Every gun moment of the episode is here, so if the site blocks one clip nothing else is lost. No gun is drawn, aimed or fired. **Cut order in the fight:** Rakib slammed down, hand clawing (Setup 5) → shot 2 → Fahim's face, starting forward (Setup 2 shot 1, first half) → shot 3 → shot 4 → Fahim's face, stopping (second half) → shot 5 → Cutter's fist (Setup 5) → "Enough." Shot 1 goes after Cutter's "Don't." in Clip B. Shot 6 goes after Mizan's "You come with it." Shot 7 goes before Udoy rides away.
+Every gun moment of the episode is here, so if the site blocks one clip nothing else is lost. No gun is drawn, aimed or fired. **Cut order in the fight:** Rakib slammed down, hand clawing (Setup 5) → shot 2 → Fahim's face, starting forward (Setup 2 shot 1, first half) → shot 3 → shot 4 → Fahim's face, stopping (second half) → shot 5 → Cutter's fist (Setup 5) → "Enough." Shot 1 goes after Cutter's "Don't." in Clip B. Shot 6 goes after Mizan's "You come with it." Shot 7 goes right after Cutter walks off (Setup 5 shot 7), before he mounts (Setup 6 shot 4).
 ```
 No faces anywhere: only hands, horses, and riders from behind or in black silhouette. Every gun stays fully inside its holster or scabbard from start to finish; nobody grips, draws, lifts, aims or fires one. @prop_fahim-s-horse is the very dark horse. @prop_mizan-s-horse is the pure white horse. No dialogue, no music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, sunset in a wide golden grass valley, deep orange low light from the RIGHT, the sun disc never in frame. Seven separate shots with clean cuts, 30 seconds. Very still and tense.
 Shot 1 (0–4s): Close-up, hands only: two broad dark-skinned hands in long dark brown oilskin sleeves hang a leather cartridge belt with bullet loops, its holster closed, over the saddle horn of a black horse, and let go.
-Shot 2 (4–9s): Close-up at waist height, a rider on the very dark horse: a bare hand pushes back the edge of a long brown duster and rests flat and open on an old plain leather holster worn high on the hip. The fingers never close. The hand stays there, completely still.
+Shot 2 (4–9s): Close-up at waist height, a rider on the very dark horse, facing RIGHT: a bare hand pushes back the edge of a long brown duster and rests flat and open on an old plain leather holster worn high on the hip. The fingers never close. The hand stays there, completely still.
 Shot 3 (9–12s): Close-up: a hand in a pale grey wool sleeve resting on the saddle horn of the pure white horse raises one finger, then lays it down again.
 Shot 4 (12–16s): Low close shot from behind at hip height: the flanks of four dark horses side by side, a wooden rifle butt sticking up out of the leather scabbard on each saddle, sharp in the foreground; the horses walk one step forward and stop.
 Shot 5 (16–20s): Same framing as shot 2: the open hand lifts slowly off the holster and comes to rest on the rider's own thigh; the brown duster falls closed over the holster.
 Shot 6 (20–25s): Long lens: four riders sit their horses in a line across the dark mouth of a canyon, black silhouettes, dust drifting behind them, nobody moving.
-Shot 7 (25–30s): Medium from behind: a very broad man in a long dark oilskin coat and a black low-crowned hat, standing beside a black horse, buckles his gun belt back on. Hold.
+Shot 7 (25–30s): Medium from behind: a very broad man in a long dark oilskin coat and a black low-crowned hat, standing beside a black horse with a broad white blaze and four white socks, buckles his gun belt back on. Hold.
 Style: Roger Deakins golden-hour light, 35mm film grain, realistic horse motion.
 Sound (natural sound only, no music, no score, no musical tones): wind in the grass, leather creaking, a buckle, horses shifting, hooves taking one step together.
 ```
