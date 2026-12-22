@@ -11,7 +11,7 @@ Make these **before any shot still**. 16:9 for everything except character sheet
 ## Characters
 
 ### `C00_ozil_face`: from the real Ozil to the cartoon Ozil
-**Before you start:** get a clear yes from his parents, for the photo upload and for the film.
+**Permission:** his parents have said yes. Show them this cartoon face before building on it.
 - Use one sharp, front-facing photo in daylight, relaxed face, **cropped to just his face and hair**.
 - This is the **only** step that uses his photo. Everything after it uses the cartoon, so his real photo isn't uploaded hundreds of times.
 - **Keep the photo out of this repository. It is public.**
