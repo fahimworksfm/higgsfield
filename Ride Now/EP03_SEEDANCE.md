@@ -54,11 +54,11 @@ Sound: wind in the grass, a horse shifting, near silence under the lines.
 ## Clip C · The fight, part 1 · 21 s
 Attach: `@char_rakib_v1`, `@char_cutter_v1`, `@prop_rakib-s-horse`
 ```
-@char_rakib_v1 and @char_cutter_v1 are the men in their reference photos; keep both faces EXACTLY as in the references. @char_rakib_v1 wears NO HAT: short black hair swept back; black wool sack coat, maroon shirt and waistcoat, a gamchha with bold red-and-white checks at his neck. @char_cutter_v1 is a broad Black man with a shaved head, a short thick beard and a scar through one eyebrow, in a long dark brown oilskin coat and a black low-crowned hat. EVERY SHOT IS SIDE-ON AT CHEST HEIGHT: Rakib always on the LEFT of the frame, Cutter always on the RIGHT. Guns stay holstered. No blood. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_rakib_v1 and @char_cutter_v1 are the men in their reference photos; keep both faces EXACTLY as in the references. @char_rakib_v1 wears NO HAT: a full head of short black hair swept back, never bald; black wool sack coat, maroon shirt and waistcoat, a gamchha with bold red-and-white checks at his neck. @char_cutter_v1 is a broad Black man with a shaved head, a short thick beard and a scar through one eyebrow, in a long dark brown oilskin coat and a black low-crowned hat. EVERY SHOT IS SIDE-ON AT CHEST HEIGHT: Rakib always on the LEFT of the frame, Cutter always on the RIGHT. Guns stay holstered. No blood. Nobody looks at the camera. No music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, sunset, the sun touching the horizon, long gold side light from the RIGHT, tall golden grass. Six shots, 21 seconds.
-Shot 1 (0–3s): @char_rakib_v1 swings down from @prop_rakib-s-horse, the black-and-white paint, and charges toward the RIGHT through the grass.
-Shot 2 (3–6s): Rakib's right fist cracks into Cutter's jaw; Cutter's head snaps round and his black hat flies off into the grass.
-Shot 3 (6–10s): Close-up of @char_cutter_v1, bareheaded: he touches his lip with two fingers, looks at them, and almost smiles.
+Shot 1 (0–3s): @char_rakib_v1 swings down from @prop_rakib-s-horse, the black-and-white paint, and charges toward the RIGHT through the grass. On the RIGHT, Cutter has already stepped down from his black horse and stands on foot in the grass, arms loose, waiting; his horse stands behind him.
+Shot 2 (3–6s): Both men on foot. Rakib's right fist cracks into Cutter's jaw; Cutter's head snaps round and his black hat flies off into the grass.
+Shot 3 (6–10s): Close-up of @char_cutter_v1, his shaved head bare: he touches his lip with two fingers, looks at them, and almost smiles.
 Shot 4 (10–14s): Without hurrying, Cutter bends, picks his black hat out of the grass and sets it back on his head.
 Shot 5 (14–17s): Cutter drives his shoulder into Rakib's chest and both men go down out of frame into the tall golden grass; seed heads and dust burst up. From here on, grass seed and dust on both men's coats.
 Shot 6 (17–21s): @char_rakib_v1 comes up on one knee in the grass, breathing hard, dust and seed on his coat, his gamchha askew, looking toward the RIGHT. Hold.
@@ -140,16 +140,17 @@ Style: Roger Deakins golden-hour light, 35mm film grain, realistic horse motion.
 Sound: wind, slow hooves fading away.
 ```
 
-## Clip I · Inserts (six shots) · 18 s
+## Clip I · Inserts (seven shots) · 21 s
 Attach: **nothing.**
 ```
-Six separate insert shots, 18 seconds. Cinematic western, 1899 American frontier, sunset, the sun touching the horizon, low gold light from the RIGHT, tall golden grass. No faces anywhere. No music. No on-screen text or subtitles.
+Seven separate insert shots, 21 seconds. Cinematic western, 1899 American frontier, sunset, the sun touching the horizon, low gold light from the RIGHT, tall golden grass. No faces anywhere. No music. No on-screen text or subtitles.
 Shot 1 (0–3s): Close-up at grass level: heavy boots skidding through the tall golden grass, seed heads flying.
 Shot 2 (3–6s): Close-up: a hand in a black wool sleeve clawing at the grass and dirt.
 Shot 3 (6–9s): Close-up: a hand in a pale grey wool frock-coat sleeve resting perfectly still on the saddle horn of a pure white horse.
 Shot 4 (9–12s): Seed heads drifting down slowly through the gold light.
 Shot 5 (12–15s): Extreme close-up: a fist in a black wool sleeve whipping past the lens; a black low-crowned hat flips off to the RIGHT in a blur behind it.
-Shot 6 (15–18s): From behind, over the shoulder of a rider in a long brown duster and black flat-brim hat on a very dark horse: he starts forward in the saddle; on the ridge ahead, a line of silhouetted riders nudges forward a step; he stops. Hold.
+Shot 6 (15–18s): From behind, over the shoulder of a rider in a long brown duster and black flat-brim hat on a very dark horse: he starts forward in the saddle; on the ridge ahead, a line of silhouetted riders nudges forward a step; he stops.
+Shot 7 (18–21s): Close-up: a hand in a dark brown tweed sleeve resting flat on a buckled leather saddlebag behind the saddle of a red-brown chestnut horse; the fingers tighten on the buckle. Hold.
 Style: Roger Deakins golden light, 35mm film grain, realistic motion.
 Sound: grass, a fist whoosh, breathing, a horse stamping.
 ```
