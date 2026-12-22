@@ -69,11 +69,13 @@ SHOTS = [
     ("E4_you_left_him", "RC", 4.2, 8.0, {}),
     ("E5_udoy_looks", "E", 16.8, 19.5, {}),
     # F
-    ("F0_canyon_light", "F", 4.0, 7.0, {}),  # breather: the empty canyon in late light
+    ("F0_ride_on", "X", 4.8, 8.9, {}),  # Clip X shot 2: the three ride on under the gold-topped wall (breather, late afternoon)
     ("F1_udoy_looks_up", "F", 0.0, 3.8, {}),  # raw already looks up-RIGHT: no flip
     ("F2_far_rim", "W2", 1.0, 5.5, {"aud": ("F", 5.0), "zoom": 1.15}),
     ("F3_thats_family", "RC", 8.0, 14.0, {}),
     # G
+    ("G0_the_mouth", "X", 15.8, 18.9, {}),  # Clip X shot 5: gallop toward the gold opening
+    ("G0_into_sun", "X", 20.6, 22.2, {}),  # Clip X shot 6: Fahim rides into the sun
     ("G1_valley", "G", 0.0, 5.0, {}),
     ("G2_white_horse", "G", 5.0, 9.8, {}),
     ("G3_letter", "G", 9.8, 13.6, {}),

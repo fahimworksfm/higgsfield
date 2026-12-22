@@ -26,8 +26,8 @@ CUES = [
     ("e2_escape", "D3_boulder_falls", 0.6, 0.0, "U1_udoy_escapes", 0.2, 0.3, -3),
     ("e2_impact", "D3_wall_comes_down", 0.5, 0.0, "D2_thank_me", 0.0, 1.0, 0),
     ("e2_creek", "E1_spectacles", 0.0, 0.0, "E5_udoy_looks", 1.0, 1.0, -7),
-    ("e2_farrim", "F0_canyon_light", 0.0, 0.0, "F3_thats_family", 0.8, 1.0, -3),
-    ("e2_valley", "G1_valley", 0.0, 0.0, "G4_ammar_chithi", 0.2, 0.03, -4),
+    ("e2_farrim", "F0_ride_on", 0.0, 0.0, "F3_thats_family", 0.8, 1.0, -3),
+    ("e2_valley", "G0_the_mouth", 0.0, 0.0, "G4_ammar_chithi", 0.2, 0.03, -4),
     ("e2_end", "END", 0.0, 0.0, "END", 0.0, 0.8, 0),
     ("e2_stinger", "H_stinger", 0.0, 0.0, "H_stinger", 0.5, 0.8, -2),
 ]
