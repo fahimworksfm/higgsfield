@@ -1,0 +1,76 @@
+# Ride Now, Episode 2 "The Pass": rough cut v1 (22 Dec 2026, overnight)
+
+**Runtime:** 2:49, with the recap, end card and stinger. The boulder goes over at about 1:21.
+**Built from:** the 18 Seedance takes on Higgsfield, all of them already generated. No Higgsfield credits were used.
+**Follows:** `EP02_EDL.md` and the director's notes, then the critics' free fixes (`EP02_REVIEW_V1.md`).
+**Tools** (in `edit/`):
+- `ep02_assemble.py` builds the cut and each separate shot.
+- `score_ep02.py` lays the score.
+- `revoice_multi.py` swaps Udoy's voice.
+
+## What the overnight cut does
+- **Recap (8 s):** the poster burns → the lasso splash → Rakib on the rim → the grey sleeve pockets the letter, with **Mizan's "আম্মা… Still sweet."** (Ep 1, take 2) over it. This tells a new viewer who the grey sleeve is.
+- **Cold open:** no "EARLIER THAT MORNING" card, because the "12 YEARS LATER" card fell flat in Ep 1. The same rim and the column of dust carry the time jump.
+  - New insert: Toofan's ears flick and his head comes up (Insert I 12–14.5) before Rakib sees the dust.
+- **Title:** RIDE NOW (Rye), with no episode name, as in Ep 1.
+- **Back to the present:** Ep 1's E_1 0–2.5 (Fahim and Udoy ride into the canyon) goes before Rakib's "wrong way, bhai".
+- **Flips removed** on B0 (Rakib) and F1 (Udoy). The raw takes already look the right way: Rakib down-right to the brothers, Udoy up-right to the far rim. The EDL had them flipped, which turned their eyes away.
+- **New breather:** F_1 4–7, the empty canyon in late light, between the creek quarrel and Udoy looking up.
+- **New insert:** a crack opening at the base of the boulder (Insert I 4–6.8), before the high angle on the riders.
+- **Trims:**
+  - C1 starts at 1.5 s.
+  - D1 high angle: 2.5 s with a slight punch-in.
+  - Riders reining in: 3.5 s.
+  - A2: 3.4 s.
+  - F2 far rim: W2 1.0–5.5 with a punch-in. Udoy's "That's not the law" plays under it.
+- **G4** cuts to black on Udoy's last word.
+- **Sound:**
+  - The hum is notched per clip: 110.7 Hz in F; 90 Hz in R1, E and RC; about 117 Hz in W2, H and B; 109 Hz in RA.
+  - H's sound is replaced with quiet canyon wind.
+- **Subtitles** only on the non-English lines:
+  - "Easy, Toofan. Easy."
+  - "Eat your gur." / "The brothers are coming today."
+  - "In God's name!"
+  - "Amma's letter."
+- **Voices:** only Udoy is cloned (his EN voice changer on his two lines). Fahim and Rakib keep their Seedance voices. A no-clone version is included too.
+- **Score:** 13 new Seedance-style cues (A minor; harmonica, whistle, twangy guitar, low brass; no esraj or dhol).
+  - Each cue is pinned to its shot.
+  - The score dips gently under lines: 6 dB normally, deeper only where a line would be buried, with 0.35 s ramps. No hard ducking.
+  - Half a second of only wind as the boulder tips, a big boom on the impact, and a hard cut to black after "Ammar chithi".
+
+## Check by ear (I can't listen)
+1. **C2: Fahim says "Run!", not "Ride."** The transcript hears "Run!". "Ride" matters for the show's name. Re-record it, or keep it.
+2. **G4: Udoy's whisper sounds like "আমার ছেতি" (amar), not "আম্মার চিঠি" (Ammar chithi).** That changes "Amma's letter" to "my letter". **Ask Udoy to record "আম্মার চিঠি" as a whisper**, and I'll drop it in.
+3. **"Bismillah"** is muffled by the gamchha, as the dailies warned. Rakib's phone re-record would fix it.
+4. **Mizan's line in the recap:** check that it reads as Mizan, and as a memory.
+
+## Missing shots: the critics' list (prompts in `EP02_REVIEW_V1.md` §5)
+| Rank | Shot | Goes between | Length |
+|---|---|---|---|
+| MUST | **E0 The way down**: Rakib comes down the goat trail and the three are together for the first time; he says "OO-doy" | D2_thank_me → E1 | 7 s |
+| SHOULD | **F0 Ride on**: the three in single file, late gold light (a breather) | E5 → F1 | 5 s |
+| SHOULD | **G0 The mouth**: the three gallop toward the gold canyon opening | F3 → G1 | 4 s |
+| NICE | **D1b Too close**: the posse thirty yards behind the brothers | D1_crack → D1_riders_below | 4 s |
+| NICE | **C1b White horse in the dust** | C1 → C2 | 3 s |
+
+**Expected score:** about 8.2 now with the free fixes, about 8.7 with E0, F0 and G0.
+
+## Lessons from Episode 1 used here
+- **Clarity first.** The friend who felt lost is why the recap now names the letter's thief by voice, and why E0 (the three together, Udoy named) is the MUST.
+- **No time or name cards.** The year card and the RIDE NOW title are fine.
+- **Subtitles only on foreign lines,** bottom centre, same font as Ep 1.
+- **Only Udoy is re-voiced,** and his clone is a voice changer, never TTS.
+- **Gentle score dips.** Never re-time or process a line that sits on lip sync.
+- **Continuous ambience under swapped lines,** so nothing sounds recorded in a booth.
+- **No eagles or hawks,** and no shot of a letter alone.
+- **Fahim cuts the final in DaVinci.** Give him the assembly, the separate shots, a full-mix WAV and a score stem.
+- **Check eyelines against the raw frames,** not the notes: two "flip" notes were wrong.
+- **Transcribe the assembled cut** to catch missing or misspoken lines. It caught "Run!" and "amar".
+
+## Credits used overnight
+- **ElevenLabs:**
+  - Transcript: 901.
+  - Score (13 cues): about 1,275.
+  - Udoy's two lines: about 120.
+  - **Total: about 2,300.**
+- **Higgsfield:** 0.
