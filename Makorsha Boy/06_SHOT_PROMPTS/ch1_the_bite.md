@@ -51,7 +51,7 @@ Locked-off frame. Frost glitters, a shadow crosses behind the frosted glass. No 
 
 **Still**
 ```
-Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Overhead, looking straight down shot. Six pairs of hands in winter coat sleeves reach for food around a cream cotton cloth with a blue border spread on the floor, steel bowls of yellow khichuri, seven plates laid, one plate untouched, steam rising, no faces visible.  Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly six pairs of hands, no faces. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Overhead, looking straight down shot. Seven pairs of hands in winter coat sleeves, one pair very tiny, reach for food around a cream cotton cloth with a blue border spread on the floor, steel bowls of yellow khichuri, eight plates laid, one plate untouched, steam rising, no faces visible.  Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly seven pairs of hands, no faces. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -75,17 +75,17 @@ Locked-off. He eats the rice, then carefully pulls the mitten back on. No one sp
 
 ## 02-03 · Dinner · Medium close · 6 s in the edit · Tier B
 
-**References:** `C05_safura`, `L03`, `P07_notebook`
+**References:** `C05_suraya`, `L03`, `P07_notebook`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Safura kneels at the cloth, a puffy plum coat over her cardigan, glasses fogged white with steam, holding a small glass thermometer up near her face. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Prop: a small teal notebook with a plain glass thermometer clipped to it. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Suraya kneels at the cloth, a puffy plum coat over her cardigan, glasses fogged white with steam, holding a small glass thermometer up near her face. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Prop: a small teal notebook with a plain glass thermometer clipped to it. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
-Slow push-in. She wipes her glasses with a sleeve, reads the thermometer, writes in the notebook. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+Slow push-in. She wipes her glasses with a sleeve, reads the thermometer, writes in the notebook. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "Fifty-one degrees. Day nine." → `S02-03_safura.mp3` · lip-sync  
+**SURAYA:** "Fifty-one degrees. Day nine." → `S02-03_suraya.mp3` · lip-sync  
 **Sound:** Pencil on paper
 
 ## 02-04 · Dinner · Medium, over the shoulder · 5 s in the edit · Tier B
@@ -134,17 +134,17 @@ Locked-off. The door swings the last few inches; mist slides along the floor. No
 
 ## 02-07 · Dinner · Medium close · 5 s in the edit · Tier B
 
-**References:** `C05_safura`, `L03`, `P07_notebook`
+**References:** `C05_suraya`, `L03`, `P07_notebook`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Safura standing now in a puffy plum coat over her cardigan, notebook against her chest, chin up, looking toward the left of the frame. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Prop: a small teal notebook with a plain glass thermometer clipped to it. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Suraya standing now in a puffy plum coat over her cardigan, notebook against her chest, chin up, looking toward the left of the frame. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Prop: a small teal notebook with a plain glass thermometer clipped to it. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
-Slow push-in, minimal head movement. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+Slow push-in, minimal head movement. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "Mr. Pruitt. There is a child here." → `S02-07_safura.mp3` · lip-sync  
+**SURAYA:** "Mr. Pruitt. There are two children here." → `S02-07_suraya.mp3` · lip-sync  
 
 ## 02-08 · Dinner · Medium close, slightly low · 5 s in the edit · Tier B
 
@@ -220,11 +220,11 @@ Slow push-in. His breath fogs. Ozil speaks, mouth moving naturally, minimal head
 
 ## 03-03 · The spider · Medium, slightly high · 4 s in the edit · Tier B
 
-**References:** `C05_safura`, `L03`
+**References:** `C05_suraya`, `L03`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, slightly high shot. Safura in a puffy plum coat over her cardigan, mid-gasp, one grey slipper in her raised hand, aimed at the wall, eyes on the wall. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, slightly high shot. Suraya in a puffy plum coat over her cardigan, mid-gasp, one grey slipper in her raised hand, aimed at the wall, eyes on the wall. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -365,7 +365,7 @@ Slow push-in, he whispers. Ozil speaks, mouth moving naturally, minimal head mov
 
 **Still**
 ```
-Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Overhead, looking straight down shot. Six sleepers under a patchwork of every blanket in the house on the floorboards, only tufts of hair and foreheads showing, a small red-hooded boy in the middle, one empty pillow at the edge.  Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly six people asleep under blankets, no clear faces, one empty pillow. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Overhead, looking straight down shot. Six sleepers under a patchwork of every blanket in the house on the floorboards, only tufts of hair and foreheads showing, a small red-hooded boy in the middle with a tiny toddler tucked against him, one empty pillow at the edge.  Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly six people asleep under blankets, no clear faces, one empty pillow. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -389,11 +389,11 @@ Locked-off. He whispers. Ozil speaks, mouth moving naturally, minimal head movem
 
 ## 04-03 · Best night ever · Close, overhead · 7 s in the edit · Tier B
 
-**References:** `C03_fahim`, `C05_safura`, `L04`
+**References:** `C03_fahim`, `C06_nana`, `L04`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, overhead shot. On the left Fahim and on the right Safura, lying down, looking at each other over a gap, not smiling. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Fahim; image 2 is the design of Nana; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, overhead shot. On the left Fahim and on the right Nana, lying down, looking at each other over a gap, not smiling. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. NANA, a thin gentle man in his seventies with a short white beard and a grey knitted cap, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -443,16 +443,30 @@ Locked-off. The second eye slowly opens. Fahim speaks, mouth moving naturally, m
 ```
 **FAHIM:** "...Pushpee?" → `S05-03_fahim.mp3` · lip-sync  
 
-## 05-04 · Upside down · Medium, overhead · 5 s in the edit · Tier B
+## 05-04 · Upside down · Medium, child's eye height · 5 s in the edit · Tier A
 
-**References:** `C03_fahim`, `C05_safura`, `L04`
+**References:** `C16_safura`, `L02`
 
 **Still**
 ```
-Image 1 is the design of Fahim; image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, overhead shot. Safura on the right begins to stir; Fahim on the left, eyes fixed upward, holds the corner of a blanket above her face. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, child's eye height shot. Safura the toddler sits bolt upright among the blankets in pale dawn light, hair wild, one tiny finger pointing straight up. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
-Fahim very calmly lowers the blanket over Safura's face, never looking away from the ceiling. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+She points up and beams. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**Sound:** Music: tabla enters. TITLE CARD (edit)
+**SAFURA:** "Bhaiya up!" → `S05-04_safura.mp3` · lip-sync  
+
+## 05-05 · Upside down · Medium · 5 s in the edit · Tier B
+
+**References:** `C03_fahim`, `C16_safura`, `L02`
+
+**Still**
+```
+Image 1 is the design of Fahim; image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. On the left Fahim, one finger to his lips, looks in alarm toward the front door; on the right Safura the toddler copies him, finger to her own lips. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Fahim's eyes dart to the door; Safura copies his gesture, delighted. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Keys in the front door. SURAYA (off): 'Good morning!' Music: tabla enters. TITLE CARD (edit)

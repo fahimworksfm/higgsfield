@@ -3,7 +3,7 @@
 **In one line:** a hand-painted storybook lit like a real film.
 
 ## Format
-16:9, 24 fps, stylised 3D animation with visible brush strokes. This replaces the usual photoreal 9:16: it is a cinema film, it's about a child, and an invented design holds together across 178 shots better than a realistic child would.
+16:9, 24 fps, stylised 3D animation with visible brush strokes. This replaces the usual photoreal 9:16: it is a cinema film, it's about a child, and an invented design holds together across 182 shots better than a realistic child would.
 
 ## Colour is the plot
 | Colour | Belongs to | Rule |
@@ -12,7 +12,7 @@
 | **Amber** | Nini | Comes from the kitchen doorway; elsewhere just one small lamp, until the heat returns and it fills the room |
 | **Red** | Ozil: hoodie, gamcha, thread, crayon | Nothing else is red, except the ketchup bottle |
 | **Yellow** | The mistake: cab, both hats | When you see yellow, feel it |
-| **Teal** | Safura | |
+| **Teal** | Suraya | |
 | **White glow** | Aat and the web | Always one thick thread |
 
 ## Camera (who we borrow from)
@@ -28,7 +28,7 @@
 ## Rhymes: these pairs must match exactly
 | First | Again | What changed |
 |---|---|---|
-| 04-01 sleepers, blue | 22-06 sleepers, amber | From need to choice |
+| 04-01 sleepers, blue | 22-06 sleepers, amber | From need to choice, and one more person: Suraya stayed |
 | 08-10 / 08-12 the hand | 13-03 / 13-06 the hand | From spite to mercy |
 | 10-01 the black line | 23-01 the drawn spider | Not erased, turned into something |
 | 08-06 "I said LATER" | 16-10 "I said later" | Blame to ownership |
@@ -41,7 +41,7 @@ Make the second from the first: attach the approved first still and ask for the 
 |---|---|---|
 | Fahim's **left** arm | 1–8 / 9–24 | Bare / cast and sling. He grips the web with his **right** |
 | Mask | 6–14 / 15 / 18 / 19 / 23 | Clean / in the bin / washed / torn on the cheek / mended in red |
-| Safura's glasses | 2 / 14 / 19 / 21 | Steam / rain / solid ice / clear. **This is why she never sees his face** |
+| Suraya's glasses | 2 / 14 / 19 / 21 | Steam / rain / solid ice / clear. **This is why she never sees his face** |
 | Tiffin | 7, 13, 17, 20 | One dent. Goes out full, comes home clean |
 | Weather | 1–9 / 11–14 / 16–20 / 21 | Dry cold / rain / freezing rain / sun on ice |
 | Yellow hats | 7 onward | Teddy big, June small |

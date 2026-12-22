@@ -430,17 +430,17 @@ Slow push-in. Fahim speaks, mouth moving naturally, minimal head movement; no on
 
 ## 09-03 · The cast · Close · 4 s in the edit · Tier B
 
-**References:** `C05_safura`, `L03`
+**References:** `C05_suraya`, `L03`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Safura, both hands over the notebook, looking up toward the left of the frame. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Suraya, both hands over the notebook, looking up toward the left of the frame. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
-Slow push-in. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+Slow push-in. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "And the rent?" → `S09-03_safura.mp3` · lip-sync  
+**SURAYA:** "And the rent?" → `S09-03_suraya.mp3` · lip-sync  
 
 ## 09-04 · The cast · Close · 5 s in the edit · Tier B
 
@@ -454,7 +454,7 @@ Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated fe
 ```
 He shakes his head once. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA (off screen):** "What do the police say?" → `S09-04_safura.mp3`  
+**SURAYA (off screen):** "What do the police say?" → `S09-04_suraya.mp3`  
 
 ## 09-05 · The cast · Medium close · 9 s in the edit · Tier B
 

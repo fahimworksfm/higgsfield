@@ -11,7 +11,7 @@ Three panels, three AI critics each, read **draft 1** (`build/screenplay_draft1.
 | Ozil never **chooses** mercy; an adult does it for him | **Biggest change.** New scene 13: he finds the cab, raises the same hand, and lowers it |
 | Teddy is one coincidence after another | Planted in shot 01-02 and scene 7. He returns because someone fed June and the address was on the envelope |
 | The guilt is forgiven too fast | Fahim walks away first, then owns his half: the keys, and "later" |
-| Safura would see his face | Her glasses are iced white, set up by steam in scene 2 and rain in 14 |
+| Suraya would see his face | Her glasses are iced white, set up by steam in scene 2 and rain in 14 |
 | Fifty marks don't fit in December; the heat just comes back | Several marks a night; an inspector arrives |
 | Overstuffed | Kitten cut, inspection and scrubbing merged, ending shortened |
 
@@ -23,7 +23,7 @@ Three panels, three AI critics each, read **draft 1** (`build/screenplay_draft1.
 | Tells a child an adult's injury was his fault | "You're five. Stopping him was never your job." |
 | Things kids might copy | Aat glows; Nana says use a cup; Fahim holds a rope on the roof and trails him; adults pull from the sidewalk |
 | Teddy never apologises | He does, returns everything, and works at Baba's cart in the credits |
-| Stacked immigrant clichés | No lunch-shaming: June trades for it. Safura gets the notebook and the win |
+| Stacked immigrant clichés | No lunch-shaming: June trades for it. Suraya gets the notebook and the win |
 | Nobody eats rice in mittens | One mitten off, eat, mitten back on |
 | Nini's code needs teaching | "Nini says yes!" in scene 2 |
 
@@ -44,8 +44,11 @@ Three panels, three AI critics each, read **draft 1** (`build/screenplay_draft1.
 | It'll look like clips, not cinema | Colour rules, lens rules, five rhyming pairs |
 | Text will garble | All paper blank; text added in the edit |
 | A child near a moving car may be refused | June's face is never in a moving-cab shot |
-| **Aim for 14–15 minutes** | **Not fully taken.** It's about 17½, with a cut list ready. The animatic decides |
+| **Aim for 14–15 minutes** | **Not fully taken.** It's just under 18, with a cut list ready. The animatic decides |
+
+## Changed after the critics
+The director confirmed that **Safura is Ozil's 2½-year-old sister**. The aunt is Suraya Khala again, living nearby. Safura gained three short lines and Suraya gained the moment where she puts her keys down and stays. The critics have not seen these.
 
 ## Where I overruled them
 - **Length**, as above.
-- **Ozil alone at night** (13, 14) stays. It is the story's cost, and Safura's fear is the answer to it.
+- **Ozil alone at night** (13, 14) stays. It is the story's cost, and Suraya's fear is the answer to it.

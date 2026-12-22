@@ -1,15 +1,15 @@
 # MAKORSHA BOY
 
-*An animated short film, about 17½ minutes. A five-year-old spider hero in Jamaica, Queens.*
+*An animated short film, just under 18 minutes. A five-year-old spider hero in Jamaica, Queens.*
 
-Pre-production is written. **No images, voices or video have been made yet.**
+Pre-production is written. **Open: Fahim's new job (he is a cab driver in this version).** **No images, voices or video have been made yet.**
 
 | Read | For |
 |---|---|
 | [01_STORY.md](01_STORY.md) | The story, and what to confirm |
 | [02_SCREENPLAY.md](02_SCREENPLAY.md) | The full script |
 | [03_LOOK_BIBLE.md](03_LOOK_BIBLE.md) | Colour, camera, continuity, traps |
-| [04_SHOTLIST.md](04_SHOTLIST.md) | All 178 shots |
+| [04_SHOTLIST.md](04_SHOTLIST.md) | All 182 shots |
 | [05_REFERENCE_KIT.md](05_REFERENCE_KIT.md) | Character, location and prop prompts |
 | [06_SHOT_PROMPTS/](06_SHOT_PROMPTS/) | Still + motion prompt for every shot |
 | [07_STORYBOARDS.md](07_STORYBOARDS.md) | 31 pencil storyboard pages. **Start here** |

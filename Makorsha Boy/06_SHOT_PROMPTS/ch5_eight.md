@@ -33,31 +33,31 @@ He tips his head pleasantly. No one speaks. One continuous shot, 5 seconds. Keep
 
 ## 21-03 · I know a guy · Medium · 5 s in the edit · Tier B
 
-**References:** `C05_safura`, `C13_inspector`, `L15`, `P07_notebook`
+**References:** `C05_suraya`, `C13_inspector`, `L15`, `P07_notebook`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the design of Inspector; image 3 is the location; image 4 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. On the top step Safura on the left holds the teal notebook open; the inspector on the right reads over her shoulder. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. THE CITY INSPECTOR, a calm middle-aged Black woman with short natural hair, wearing a navy blue work jacket and holding a plain clipboard. Prop: a small teal notebook with a plain glass thermometer clipped to it. Location: the four stone steps with black iron railing and the green front door, everything coated in glittering ice. Light: low golden winter sunrise, long shadows, blue shade. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the design of Inspector; image 3 is the location; image 4 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. On the top step Suraya on the left holds the teal notebook open; the inspector on the right reads over her shoulder. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. THE CITY INSPECTOR, a calm middle-aged Black woman with short natural hair, wearing a navy blue work jacket and holding a plain clipboard. Prop: a small teal notebook with a plain glass thermometer clipped to it. Location: the four stone steps with black iron railing and the green front door, everything coated in glittering ice. Light: low golden winter sunrise, long shadows, blue shade. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
-Safura turns a page. The inspector writes. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+Suraya turns a page. The inspector writes. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
 **Sound:** Page turning
 
 ## 21-04 · I know a guy · Close · 9 s in the edit · Tier B
 
-**References:** `C05_safura`, `L15`
+**References:** `C05_suraya`, `L15`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Safura, glasses clear for once, looking down toward the right of the frame, perfectly polite. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the four stone steps with black iron railing and the green front door, everything coated in glittering ice. Light: low golden winter sunrise, long shadows, blue shade. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Suraya, glasses clear for once, looking down toward the right of the frame, perfectly polite. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the four stone steps with black iron railing and the green front door, everything coated in glittering ice. Light: low golden winter sunrise, long shadows, blue shade. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
-Slow push-in. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+Slow push-in. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "Only a judge can put us out, Mr. Pruitt. We would love to meet one." → `S21-04_safura.mp3` · lip-sync  
+**SURAYA:** "Only a judge can put this family out, Mr. Pruitt. We would love to meet one." → `S21-04_suraya.mp3` · lip-sync  
 
 ## 21-05 · I know a guy · Wide, low · 5 s in the edit · Tier B
 
@@ -202,17 +202,31 @@ He shuffles in. No one speaks. One continuous shot, 5 seconds. Keep character de
 
 ## 22-05 · Warm · Medium, low · 4 s in the edit · Tier B
 
-**References:** `C05_safura`, `L16`
+**References:** `C16_safura`, `L16`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, low shot. Safura in the doorway wrapped in a blanket, not meeting anyone's eye. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, low shot. Safura the toddler in the doorway dragging a blanket three times her size. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
-She pads in and drops down. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+She marches in, dragging it, and flops down. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**Sound:** Another door
+**Sound:** Tiny feet, dragging cloth
+
+## 22-05a · Warm · Medium · 6 s in the edit · Tier A
+
+**References:** `C05_suraya`, `L16`
+
+**Still**
+```
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Suraya by the green front door with her coat on and house keys in her hand, looking back at the floor full of blankets. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+She looks at the keys, sets them down, and takes her coat off. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Keys on wood
 
 ## 22-06 · Warm · Overhead, looking straight down · 7 s in the edit · Tier A
 
@@ -220,7 +234,7 @@ She pads in and drops down. No one speaks. One continuous shot, 5 seconds. Keep 
 
 **Still**
 ```
-Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Overhead, looking straight down shot. Six sleepers together on the floor under light blankets, a small red-hooded boy in the middle, one empty pillow at the edge, framed exactly like the cold night but glowing amber.  Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Exactly six people lying under blankets, no clear faces, one empty pillow. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Overhead, looking straight down shot. Seven sleepers together on the floor under light blankets, a small red-hooded boy in the middle with a tiny toddler tucked against him, one empty pillow at the edge, framed exactly like the cold night but glowing amber.  Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Exactly seven people lying under blankets, no clear faces, one empty pillow. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -250,7 +264,7 @@ Locked-off. He whispers. Ozil speaks, mouth moving naturally, minimal head movem
 
 **Still**
 ```
-Image 1 is the location; image 2 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. On the pale wall under the bed the thick black line has become the body of a drawn spider with eight red crayon legs and two dot eyes. Prop: one thick black charcoal line low on a pale cream wall, with short red crayon strokes beside it. Location: a tiny shared bedroom: two narrow beds, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the location; image 2 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. On the pale wall under the bed the thick black line has become the body of a drawn spider with eight red crayon legs and two dot eyes. Prop: one thick black charcoal line low on a pale cream wall, with short red crayon strokes beside it. Location: a tiny bedroom shared by two small children: one narrow bed and one wooden toddler cot, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -286,6 +300,21 @@ He listens, then looks up at the clock. Ozil speaks, mouth moving naturally, min
 ```
 **OZIL:** "Eight minutes." → `S23-03_ozil.mp3` · lip-sync  
 **Sound:** A siren, far off
+
+## 23-03a · Eight minutes · Close, child's eye height · 4 s in the edit · Tier B
+
+**References:** `C16_safura`, `L16`
+
+**Still**
+```
+Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, child's eye height shot. Safura the toddler wide awake among sleeping blanket shapes, waving one tiny hand. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+She waves and whispers. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SAFURA:** "Bye-bye, Bhaiya." → `S23-03a_safura.mp3` · lip-sync  
+**Sound:** Suraya stirs, and settles
 
 ## 23-04 · Eight minutes · Wide · 7 s in the edit · Tier A
 

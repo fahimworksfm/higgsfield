@@ -484,17 +484,17 @@ The hand closes and grips. The strand stops moving. No one speaks. One continuou
 
 ## 19-11 · The catch · Close · 4 s in the edit · Tier B
 
-**References:** `C05_safura`, `L13`, `P05_web`
+**References:** `C05_suraya`, `L13`, `P05_web`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Safura, glasses iced solid white, both hands on the strand, teeth set. SAFURA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice; anchors: two tall black lamp posts facing each other across the street halfway down, a leaning bare tree, the narrow house with the green door on the left, the silver food cart with the green-and-white umbrella at the bottom corner on the right. Light: power out: deep blue moonlit night, only a cold moon and the cart's warm lantern. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Suraya, glasses iced solid white, both hands on the strand, teeth set. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice; anchors: two tall black lamp posts facing each other across the street halfway down, a leaning bare tree, the narrow house with the green door on the left, the silver food cart with the green-and-white umbrella at the bottom corner on the right. Light: power out: deep blue moonlit night, only a cold moon and the cart's warm lantern. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
-She plants her slippers and heaves. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+She plants her slippers and heaves. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "PULL!" → `S19-11_safura.mp3` · lip-sync  
+**SURAYA:** "PULL!" → `S19-11_suraya.mp3` · lip-sync  
 **Sound:** Full music
 
 ## 19-12 · The catch · Close insert, tracking · 7 s in the edit · Tier A
@@ -611,17 +611,17 @@ One by one the last two turn round and close the gap. No one speaks. One continu
 
 ## 19-20 · The catch · Medium · 5 s in the edit · Tier B
 
-**References:** `C05_safura`, `L13`
+**References:** `C05_suraya`, `L13`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Safura feels her way forward with both hands out, glasses solid white. SAFURA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice; anchors: two tall black lamp posts facing each other across the street halfway down, a leaning bare tree, the narrow house with the green door on the left, the silver food cart with the green-and-white umbrella at the bottom corner on the right. Light: power out: deep blue moonlit night, only a cold moon and the cart's warm lantern. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Suraya feels her way forward with both hands out, glasses solid white. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice; anchors: two tall black lamp posts facing each other across the street halfway down, a leaning bare tree, the narrow house with the green door on the left, the silver food cart with the green-and-white umbrella at the bottom corner on the right. Light: power out: deep blue moonlit night, only a cold moon and the cart's warm lantern. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
-She gropes toward the lower left of the frame. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+She gropes toward the lower left of the frame. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "Where is he? Is the little one all right?" → `S19-20_safura.mp3` · lip-sync  
+**SURAYA:** "Where is he? Is the little one all right?" → `S19-20_suraya.mp3` · lip-sync  
 
 ## 19-21 · The catch · Close · 3 s in the edit · Tier B
 
@@ -639,17 +639,17 @@ The parka falls and settles. No one speaks. One continuous shot, 5 seconds. Keep
 
 ## 19-22 · The catch · Medium · 7 s in the edit · Tier B
 
-**References:** `C05_safura`, `L13`
+**References:** `C05_suraya`, `L13`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Safura on her knees hugs a small bundle completely wrapped in a camel-brown parka, then leans back, scolding it. SAFURA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice; anchors: two tall black lamp posts facing each other across the street halfway down, a leaning bare tree, the narrow house with the green door on the left, the silver food cart with the green-and-white umbrella at the bottom corner on the right. Light: power out: deep blue moonlit night, only a cold moon and the cart's warm lantern. Only Safura and a fully covered bundle. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Suraya on her knees hugs a small bundle completely wrapped in a camel-brown parka, then leans back, scolding it. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the same steep street in an ice storm, every branch, wire and railing coated in clear glass-like ice; anchors: two tall black lamp posts facing each other across the street halfway down, a leaning bare tree, the narrow house with the green door on the left, the silver food cart with the green-and-white umbrella at the bottom corner on the right. Light: power out: deep blue moonlit night, only a cold moon and the cart's warm lantern. Only Suraya and a fully covered bundle. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
-She hugs it hard, then holds it at arm's length. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+She hugs it hard, then holds it at arm's length. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "Does your mother know you're out this late?!" → `S19-22_safura.mp3` · lip-sync  
+**SURAYA:** "Does your mother know you're out this late?!" → `S19-22_suraya.mp3` · lip-sync  
 
 ## 19-23 · The catch · Close · 5 s in the edit · Tier B
 

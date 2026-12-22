@@ -1,30 +1,31 @@
 # Sound: voices, music, effects
 
 ## Voices (ElevenLabs, recorded before any video)
-63 lines. **Only 53 shots need lip-sync, about 5½ minutes**, because the hero's mask hides his mouth. That fits the ~742 s Starter allowance in the playbook, with room for a few retakes. Check the current limit first.
+66 lines. **Only 56 shots need lip-sync, about 5½ minutes**, because the hero's mask hides his mouth. That fits the ~742 s Starter allowance in the playbook, with room for a few retakes. Check the current limit first.
 
 | Character | Voice | Direction |
 |---|---|---|
 | Ozil | A **designed or library** child voice, or an adult who does children's voices. Don't clone a real child | Plain, not cute. Hero voice = the same child trying to sound forty |
 | Fahim | Your clone (**Fahim EN: still to record**, playbook §9) | Low, slow, warm. Stability ~60%; 35% for 16-10 |
-| Safura | Designed: mid-20s, Queens accent with Bangla warmth | Fast when frightened. 15-02 needs a real Bangla speaker |
+| Suraya | Designed: mid-20s, Queens accent with Bangla warmth | Fast when frightened. 15-02 needs a real Bangla speaker |
+| Safura | Designed or library toddler voice; don't clone a real child | Three lines, all delighted |
 | Nana | Designed: 70s, Bangladeshi accent, soft | Every line is half a thought |
 | Pruitt | Designed: 60, gentle, educated | **Never** nasty. Kindness is the scary part |
 | Teddy | Designed: 30s, hoarse | One speech. No tears, just tired |
 | June | Designed or library child voice | Matter-of-fact |
 | Mrs. Chen, Teacher | Library | One line each |
 
-**Say it like this:** Ozil "OH-zil" · Pushpee "PUSH-pee" · Khala "KHAH-lah" · Nini "NEE-nee" · khichuri "KHI-chu-ri" · Aat "aaht" · Makorsha "MAH-kor-sha" · Koi chhili "koy CHHI-lee"
+**Say it like this:** Ozil "OH-zil" · Pushpee "PUSH-pee" · Bhaiya "BHAI-yah" · Khala "KHAH-lah" · Nini "NEE-nee" · khichuri "KHI-chu-ri" · Aat "aaht" · Makorsha "MAH-kor-sha" · Koi chhili "koy CHHI-lee"
 
 Record scene 16 in one sitting, both parts, then cut it into lines.
 
 ### All lines
 | File | Speaker | Line | Shot length | Lip-sync |
 |---|---|---|---|---|
-| `S02-03_safura.mp3` | Safura | Fifty-one degrees. Day nine. | 6 s | yes |
+| `S02-03_suraya.mp3` | Suraya | Fifty-one degrees. Day nine. | 6 s | yes |
 | `S02-04_ozil.mp3` | Ozil | Nini! Is there more? | 5 s | yes |
 | `S02-05_ozil.mp3` | Ozil | Nini says yes! | 4 s | yes |
-| `S02-07_safura.mp3` | Safura | Mr. Pruitt. There is a child here. | 5 s | yes |
+| `S02-07_suraya.mp3` | Suraya | Mr. Pruitt. There are two children here. | 5 s | yes |
 | `S02-08_pruitt.mp3` | Pruitt | Not my problem. | 5 s | yes |
 | `S02-09_ozil.mp3` | Ozil | Not my problem. | 5 s | yes |
 | `S03-02_ozil.mp3` | Ozil | He's cold too. | 5 s | yes |
@@ -35,6 +36,7 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S03-12_ozil.mp3` | Ozil | We're seven. You can be eight. Your name is Aat. | 7 s | yes |
 | `S04-02_ozil.mp3` | Ozil | This is the best night ever. | 6 s | yes |
 | `S05-03_fahim.mp3` | Fahim | ...Pushpee? | 6 s | yes |
+| `S05-04_safura.mp3` | Safura | Bhaiya up! | 5 s | yes |
 | `S06-04_fahim.mp3` | Fahim | Three rules. Nobody knows. Home by eight. And never, ever, in front of Khala. | 9 s | yes |
 | `S06-07_ozil.mp3` | Ozil | RAAAR! | 5 s | no, masked |
 | `S07-01_june.mp3` | June | What's that? | 5 s | yes |
@@ -49,16 +51,17 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S08-08_mrs_chen.mp3` | Mrs. Chen | Stop! Somebody stop him! | 4 s | no, off screen |
 | `S08-13_ozil.mp3` | Ozil | Not my problem. | 10 s | yes |
 | `S09-02_fahim.mp3` | Fahim | I'm fine. I ran after it. The ice won. | 6 s | yes |
-| `S09-03_safura.mp3` | Safura | And the rent? | 4 s | yes |
-| `S09-04_safura.mp3` | Safura | What do the police say? | 5 s | no, off screen |
+| `S09-03_suraya.mp3` | Suraya | And the rent? | 4 s | yes |
+| `S09-04_suraya.mp3` | Suraya | What do the police say? | 5 s | no, off screen |
 | `S09-05_fahim.mp3` | Fahim | They say maybe. Maybe is not a cab. Some guy. Yellow hat. | 9 s | yes |
+| `S12-01a_safura.mp3` | Safura | Bhaiya! | 4 s | yes |
 | `S12-03_pruitt.mp3` | Pruitt | Damage. Late rent. Seven people. Out by the first. | 9 s | yes |
-| `S14-03_safura.mp3` | Safura | Makorsha Boy! Please. My boy. He's this small. He's afraid of the dark, and he won't tell anyone. | 10 s | yes |
+| `S14-03_suraya.mp3` | Suraya | Makorsha Boy! Please. My boy. He's this small. He's afraid of the dark, and he won't tell anyone. | 10 s | yes |
 | `S14-04_ozil.mp3` | Ozil | Go home, ma'am. He's coming. | 7 s | no, masked |
-| `S15-02_safura.mp3` | Safura | KOI CHHILI?! | 5 s | yes |
-| `S15-03_safura.mp3` | Safura | Where were you?! I looked everywhere, I... | 7 s | yes |
+| `S15-02_suraya.mp3` | Suraya | KOI CHHILI?! | 5 s | yes |
+| `S15-03_suraya.mp3` | Suraya | Where were you?! I looked everywhere, I... | 7 s | yes |
 | `S15-05_ozil.mp3` | Ozil | I'm not scared of the dark, Khala. | 5 s | yes |
-| `S15-06_safura.mp3` | Safura | I am. When you're in it. | 7 s | yes |
+| `S15-06_suraya.mp3` | Suraya | I am. When you're in it. | 7 s | yes |
 | `S16-03_ozil.mp3` | Ozil | Mama? How many good things until one bad thing goes away? | 8 s | yes |
 | `S16-04_fahim.mp3` | Fahim | What bad thing? | 5 s | yes |
 | `S16-05_ozil.mp3` | Ozil | I saw him. Yellow hat. I could've stopped him. I said... not my problem. | 10 s | yes |
@@ -71,19 +74,20 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S18-05_fahim.mp3` | Fahim | Go. | 3 s | yes |
 | `S19-02_ozil.mp3` | Ozil | RAAAR! | 4 s | no, masked |
 | `S19-10_fahim.mp3` | Fahim | Give me half. | 5 s | no, off screen |
-| `S19-11_safura.mp3` | Safura | PULL! | 4 s | yes |
-| `S19-20_safura.mp3` | Safura | Where is he? Is the little one all right? | 5 s | yes |
-| `S19-22_safura.mp3` | Safura | Does your mother know you're out this late?! | 7 s | yes |
+| `S19-11_suraya.mp3` | Suraya | PULL! | 4 s | yes |
+| `S19-20_suraya.mp3` | Suraya | Where is he? Is the little one all right? | 5 s | yes |
+| `S19-22_suraya.mp3` | Suraya | Does your mother know you're out this late?! | 7 s | yes |
 | `S19-23_ozil.mp3` | Ozil | ...Yes, ma'am. | 5 s | no, off screen |
 | `S20-02_teddy.mp3` | Teddy | I hurt you. I'm sorry. She was sick, and I got scared. | 8 s | yes |
 | `S20-04_ozil.mp3` | Ozil | Scared things bite. | 5 s | yes |
-| `S21-04_safura.mp3` | Safura | Only a judge can put us out, Mr. Pruitt. We would love to meet one. | 9 s | yes |
+| `S21-04_suraya.mp3` | Suraya | Only a judge can put this family out, Mr. Pruitt. We would love to meet one. | 9 s | yes |
 | `S21-06_pruitt.mp3` | Pruitt | And who are all these people? | 5 s | yes |
 | `S21-07_fahim.mp3` | Fahim | I know a guy. | 4 s | yes |
 | `S21-09_ozil.mp3` | Ozil | Are you cold too? | 5 s | yes |
 | `S22-07_ozil_1.mp3` | Ozil | This is the best night ever. | 9 s | yes |
 | `S22-07_all_2.mp3` | All | Yes. Best one. Go to sleep, Ozilla. | 9 s | no, off screen |
 | `S23-03_ozil.mp3` | Ozil | Eight minutes. | 6 s | yes |
+| `S23-03a_safura.mp3` | Safura | Bye-bye, Bhaiya. | 4 s | yes |
 
 ## Music (Suno; describe the sound, never name an artist)
 One tune, **Aat's theme**: five notes on a bamboo flute. It is incomplete until 03-12, missing after the mistake, and whole again at 13-06.

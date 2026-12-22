@@ -2,11 +2,11 @@
 import re,csv,collections,pathlib
 from bible import *; from shots import SHOTS
 OUT=pathlib.Path(__file__).resolve().parent.parent
-SC={1:"Hill street",2:"Dinner",3:"The spider",4:"Best night ever",5:"Upside down",6:"Three tests",7:"Lunch with June",8:"The choice",9:"The cast",10:"The black line",11:"Making up for it",12:"Boot prints",13:"The same choice",14:"Safura in the rain",15:"Koi chhili?!",16:"Give me half",17:"Top of the hill",18:"The mask on the door",19:"The catch",20:"Room for two more",21:"I know a guy",22:"Warm",23:"Eight minutes",24:"Credits scenes"}
+SC={1:"Hill street",2:"Dinner",3:"The spider",4:"Best night ever",5:"Upside down",6:"Three tests",7:"Lunch with June",8:"The choice",9:"The cast",10:"The black line",11:"Making up for it",12:"Boot prints",13:"The same choice",14:"Suraya in the rain",15:"Koi chhili?!",16:"Give me half",17:"Top of the hill",18:"The mask on the door",19:"The catch",20:"Room for two more",21:"I know a guy",22:"Warm",23:"Eight minutes",24:"Credits scenes"}
 CHAP={1:"CHAPTER ONE: THE BITE",6:"CHAPTER TWO: NOT MY PROBLEM",10:"CHAPTER THREE: KOI CHHILI?!",16:"CHAPTER FOUR: GIVE ME HALF",21:"CHAPTER FIVE: EIGHT",24:"CREDITS"}
 sc=lambda s:int(s['id'][:2])
 MASKED={"O_HERO"}
-KEY={"OZIL":"O_","FAHIM":"F","SAFURA":"S","NANA":"N","PRUITT":"P","TEDDY":"T","JUNE":"J"}
+KEY={"OZIL":"O_","FAHIM":"F","SURAYA":"S","SAFURA":"SF","NANA":"N","PRUITT":"P","TEDDY":"T","JUNE":"J"}
 def onscreen(s,who,vo):
     return not vo and any(w==KEY[who] or w.startswith(KEY[who] if KEY[who].endswith('_') else KEY[who]+'_') for w in s['who'])
 def lipsync(s): return [d for d in s['say'] if onscreen(s,d[0],d[2]) and not (d[0]=="OZIL" and "O_HERO" in s['who'])]
@@ -72,7 +72,7 @@ for i,c in enumerate(starts):
         if s['snd']: o.append(f"**Sound:** {s['snd']}")
     (d/f"ch{i+1}_{re.sub('[^a-z]+','_',CHAP[c].split(': ')[-1].lower()).strip('_')}.md").write_text("\n".join(o)+"\n")
 # ---- storyboards
-def short(w): return {"O_HERO":"a tiny boy in a hood and checked cloth mask","O_":"a small boy in a hoodie","F_CAST":"a very tall man with one arm in a cast","F":"a very tall man in a parka","S":"a young woman with round glasses and a long braid","N":"an old man in a cap and shawl","B":"a moustached man in an apron","P":"a neat smiling man in an overcoat","T":"a tired man in a big pom-pom hat","J":"a small girl in a pom-pom hat","C":"a short older woman in a white coat","BP":"a tall old man in an overcoat","I":"a woman with a clipboard","AAT":"a tiny round spider"}
+def short(w): return {"O_HERO":"a tiny boy in a hood and checked cloth mask","O_":"a small boy in a hoodie","F_CAST":"a very tall man with one arm in a cast","F":"a very tall man in a parka","S":"a young woman with round glasses and a long braid","SF":"a tiny toddler with two pigtails","N":"an old man in a cap and shawl","B":"a moustached man in an apron","P":"a neat smiling man in an overcoat","T":"a tired man in a big pom-pom hat","J":"a small girl in a pom-pom hat","C":"a short older woman in a white coat","BP":"a tall old man in an overcoat","I":"a woman with a clipboard","AAT":"a tiny round spider"}
 def desc(w):
     m=short(w)
     for k in (w,w.split('_')[0]+'_',w.split('_')[0]):
@@ -99,14 +99,14 @@ for r,(n,l) in seen.items():
     kind="four views of the same creature: front, side, back, and curled asleep" if r=="C14_aat" else "full-body front view, side view and back view with neutral expression, plus one large face close-up"
     o.append(f"### `{r}`: {n}\n{EX.get(r,'' if r=='C01_ozil_home' else 'Attach `C01_ozil_home` as style.')}\n```\n{lead}Animated film character model sheet, {kind}, plain light grey background, soft even light. {l}. {STYLE.replace(', 16:9 widescreen frame','').replace('film still','film design')}. No text, no letters, no logos.\n```")
 o.append("""### `C15_heights`: height chart
-Attach `C01`, `C03`, `C05`, `C06`, `C10`.
+Attach `C01`, `C03`, `C05`, `C06`, `C10`, `C16`.
 ```
-Animated film character line-up on a plain light grey background, standing side by side on one floor line, left to right: a 5-year-old girl in a yellow pom-pom hat and a 5-year-old boy in a red hoodie, both the same height; a slim young woman with round glasses, about one and a half times the boy's height; a thin old man in a brown shawl, slightly shorter than her; @FAHIM, almost twice the boy's height, his head well above everyone. Keep every design identical to the attached sheets. Exactly five people. No text, no letters.
+Animated film character line-up on a plain light grey background, standing side by side on one floor line, left to right: a tiny toddler girl with two pigtails, reaching the boy's chest; a 5-year-old girl in a yellow pom-pom hat and a 5-year-old boy in a red hoodie, both the same height; a slim young woman with round glasses, about one and a half times the boy's height; a thin old man in a brown shawl, slightly shorter than her; @FAHIM, almost twice the boy's height, his head well above everyone. Keep every design identical to the attached sheets. Exactly six people. No text, no letters.
 ```
 **Attach `C15_heights` as an extra reference to every shot where Ozil stands beside an adult.**
 
 ## Expressions
-For Ozil, Fahim and Safura make one extra sheet each (`C01x`, `C03x`, `C05x`):
+For Ozil, Fahim and Suraya make one extra sheet each (`C01x`, `C03x`, `C05x`):
 ```
 Image 1 is the character to keep identical. Animated film expression sheet, eight head-and-shoulders views of the same character on plain light grey: calm, delighted, hurt, stubborn, frightened, trying not to cry, tender, asleep. Same clothing in every view. No text, no letters.
 ```

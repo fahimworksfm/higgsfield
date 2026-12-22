@@ -29,10 +29,15 @@ Attach `C03_fahim`.
 ```
 Image 1 is the character to keep identical. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers, his LEFT forearm in a plain white plaster cast held in a pale blue sling. Stylised 3D animated feature film design, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
-### `C05_safura`: Safura
+### `C05_suraya`: Suraya
 Attach `C01_ozil_home` as style.
 ```
-Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Stylised 3D animated feature film design, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
+Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Stylised 3D animated feature film design, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
+```
+### `C16_safura`: Safura
+Attach `C01_ozil_home` as style.
+```
+Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Stylised 3D animated feature film design, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C06_nana`: Nana
 Attach `C01_ozil_home` as style.
@@ -80,14 +85,14 @@ Attach `C01_ozil_home` as style.
 Match the art style of image 1; this is a different character. Animated film character model sheet, four views of the same creature: front, side, back, and curled asleep, plain light grey background, soft even light. AAT, a tiny round silver spider the size of a fingernail with eight short legs, two big shiny black eyes and a faint blue-white glow. Stylised 3D animated feature film design, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C15_heights`: height chart
-Attach `C01`, `C03`, `C05`, `C06`, `C10`.
+Attach `C01`, `C03`, `C05`, `C06`, `C10`, `C16`.
 ```
-Animated film character line-up on a plain light grey background, standing side by side on one floor line, left to right: a 5-year-old girl in a yellow pom-pom hat and a 5-year-old boy in a red hoodie, both the same height; a slim young woman with round glasses, about one and a half times the boy's height; a thin old man in a brown shawl, slightly shorter than her; @FAHIM, almost twice the boy's height, his head well above everyone. Keep every design identical to the attached sheets. Exactly five people. No text, no letters.
+Animated film character line-up on a plain light grey background, standing side by side on one floor line, left to right: a tiny toddler girl with two pigtails, reaching the boy's chest; a 5-year-old girl in a yellow pom-pom hat and a 5-year-old boy in a red hoodie, both the same height; a slim young woman with round glasses, about one and a half times the boy's height; a thin old man in a brown shawl, slightly shorter than her; @FAHIM, almost twice the boy's height, his head well above everyone. Keep every design identical to the attached sheets. Exactly six people. No text, no letters.
 ```
 **Attach `C15_heights` as an extra reference to every shot where Ozil stands beside an adult.**
 
 ## Expressions
-For Ozil, Fahim and Safura make one extra sheet each (`C01x`, `C03x`, `C05x`):
+For Ozil, Fahim and Suraya make one extra sheet each (`C01x`, `C03x`, `C05x`):
 ```
 Image 1 is the character to keep identical. Animated film expression sheet, eight head-and-shoulders views of the same character on plain light grey: calm, delighted, hurt, stubborn, frightened, trying not to cry, tender, asleep. Same clothing in every view. No text, no letters.
 ```
@@ -117,7 +122,7 @@ Stylised 3D animated feature film still, hand-painted textures with visible brus
 ```
 ### `L06`: Bedroom
 ```
-Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide establishing view, empty, camera at a child's eye height. A tiny shared bedroom: two narrow beds, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. No people. No text, no letters, no logos, no watermark.
+Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide establishing view, empty, camera at a child's eye height. A tiny bedroom shared by two small children: one narrow bed and one wooden toddler cot, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. No people. No text, no letters, no logos, no watermark.
 ```
 ### `L07`: Rooftop
 ```

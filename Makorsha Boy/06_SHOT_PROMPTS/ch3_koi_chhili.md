@@ -9,7 +9,7 @@
 
 **Still**
 ```
-Image 1 is the design of Ozil; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert, low shot. Under a bed, a small hand presses a stick of charcoal to a pale cream wall beside one thick black line. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Prop: one thick black charcoal line low on a pale cream wall, with short red crayon strokes beside it. Location: a tiny shared bedroom: two narrow beds, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. Only one child's hand. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert, low shot. Under a bed, a small hand presses a stick of charcoal to a pale cream wall beside one thick black line. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Prop: one thick black charcoal line low on a pale cream wall, with short red crayon strokes beside it. Location: a tiny bedroom shared by two small children: one narrow bed and one wooden toddler cot, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. Only one child's hand. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -23,13 +23,13 @@ The hand drags down once and lifts away. No one speaks. One continuous shot, 10 
 
 **Still**
 ```
-Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, low shot. Ozil lies on his tummy under the bed, chin on fists, a red crayon waiting in his fingers, looking at the wall. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a tiny shared bedroom: two narrow beds, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, low shot. Ozil lies on his tummy under the bed, chin on fists, a red crayon waiting in his fingers, looking at the wall. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a tiny bedroom shared by two small children: one narrow bed and one wooden toddler cot, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
 Slow push-in. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**Sound:** Safura breathing asleep above. Music: sitar, low
+**Sound:** Little Safura breathing asleep in the cot above. Music: sitar, low
 
 ## 11-01 · Making up for it · Medium wide · 4 s in the edit · Tier B
 
@@ -107,7 +107,7 @@ He looks up, half smiles, looks down again. No one speaks. One continuous shot, 
 
 **Still**
 ```
-Image 1 is the location; image 2 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. The pale wall: one black line surrounded by many short red crayon strokes. Prop: one thick black charcoal line low on a pale cream wall, with short red crayon strokes beside it. Location: a tiny shared bedroom: two narrow beds, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. Only one child's hand. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the location; image 2 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. The pale wall: one black line surrounded by many short red crayon strokes. Prop: one thick black charcoal line low on a pale cream wall, with short red crayon strokes beside it. Location: a tiny bedroom shared by two small children: one narrow bed and one wooden toddler cot, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. Only one child's hand. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -121,7 +121,7 @@ A small hand adds one more red stroke. No one speaks. One continuous shot, 5 sec
 
 **Still**
 ```
-Image 1 is the design of Ozil; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Ozil rubs the black line hard with his sleeve, face close to the wall. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Prop: one thick black charcoal line low on a pale cream wall, with short red crayon strokes beside it. Location: a tiny shared bedroom: two narrow beds, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Ozil rubs the black line hard with his sleeve, face close to the wall. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Prop: one thick black charcoal line low on a pale cream wall, with short red crayon strokes beside it. Location: a tiny bedroom shared by two small children: one narrow bed and one wooden toddler cot, a pale cream wall, a small window with a streetlight outside, a round wall clock. Light: blue night with a stripe of orange streetlight. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -142,6 +142,21 @@ Image 1 is the design of Mr. Pruitt; image 2 is the location. Stylised 3D animat
 He looks up; the smile stays but the eyes sharpen. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
 **Sound:** Polished shoes on boards
+
+## 12-01a · Boot prints · Medium, child's eye height · 4 s in the edit · Tier B
+
+**References:** `C16_safura`, `L03`
+
+**Still**
+```
+Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, child's eye height shot. Safura the toddler on the floor with a wooden spoon, proudly pointing straight up at the ceiling. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+She points up and bounces. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SAFURA:** "Bhaiya!" → `S12-01a_safura.mp3` · lip-sync  
+**Sound:** Every adult stops breathing
 
 ## 12-02 · Boot prints · Wide, looking up · 5 s in the edit · Tier A
 
@@ -309,15 +324,15 @@ Image 1 is the design of Teddy; image 2 is the location; image 3 is the prop; im
 ```
 He stops suddenly, then slowly looks around. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**Sound:** Rain. Safura's voice, very far: 'Ozil!'
+**Sound:** Rain. Suraya's voice, very far: 'Ozil!'
 
-## 14-01 · Safura in the rain · Medium wide, handheld feel · 5 s in the edit · Tier B
+## 14-01 · Suraya in the rain · Medium wide, handheld feel · 5 s in the edit · Tier B
 
-**References:** `C05_safura`, `L10`
+**References:** `C05_suraya`, `L10`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium wide, handheld feel shot. Safura in the rain among blurred umbrellas, turning, searching, one slipper missing its shape in the wet. SAFURA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Only one clear person; blurred umbrellas behind her. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium wide, handheld feel shot. Suraya in the rain among blurred umbrellas, turning, searching, one slipper missing its shape in the wet. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Only one clear person; blurred umbrellas behind her. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -325,13 +340,13 @@ She turns one way, then the other. No one speaks. One continuous shot, 5 seconds
 ```
 **Sound:** Rain, traffic, her breath
 
-## 14-02 · Safura in the rain · Wide, low · 5 s in the edit · Tier B
+## 14-02 · Suraya in the rain · Wide, low · 5 s in the edit · Tier B
 
-**References:** `C02_ozil_hero`, `C05_safura`, `L10`
+**References:** `C02_ozil_hero`, `C05_suraya`, `L10`
 
 **Still**
 ```
-Image 1 is the design of Ozil (masked); image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, low shot. On the left the tiny masked boy has just landed in a crouch; on the right Safura, tall over him, hands to her mouth. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. SAFURA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil (masked); image 2 is the design of Suraya; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, low shot. On the left the tiny masked boy has just landed in a crouch; on the right Suraya, tall over him, hands to her mouth. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -339,21 +354,21 @@ He straightens up. Water rings spread from his boots. No one speaks. One continu
 ```
 **Sound:** A splash
 
-## 14-03 · Safura in the rain · Close, from child height · 10 s in the edit · Tier A
+## 14-03 · Suraya in the rain · Close, from child height · 10 s in the edit · Tier A
 
-**References:** `C05_safura`, `L10R`
+**References:** `C05_suraya`, `L10R`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, from child height shot. Safura bends down toward the lower left of the frame, pleading, glasses streaming. SAFURA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the opposite side of the same avenue: dark parked cars, a bus shelter, blurred blue and green shop light through rain. Light: night, coloured light on wet ground, rain. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, from child height shot. Suraya bends down toward the lower left of the frame, pleading, glasses streaming. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the opposite side of the same avenue: dark parked cars, a bus shelter, blurred blue and green shop light through rain. Light: night, coloured light on wet ground, rain. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
-Slow push-in, minimal head movement. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+Slow push-in, minimal head movement. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "Makorsha Boy! Please. My boy. He's this small. He's afraid of the dark, and he won't tell anyone." → `S14-03_safura.mp3` · lip-sync  
+**SURAYA:** "Makorsha Boy! Please. My boy. He's this small. He's afraid of the dark, and he won't tell anyone." → `S14-03_suraya.mp3` · lip-sync  
 
-## 14-04 · Safura in the rain · Extreme close · 7 s in the edit · Tier B
+## 14-04 · Suraya in the rain · Extreme close · 7 s in the edit · Tier B
 
 **References:** `C02_ozil_hero`, `L10`
 
@@ -368,13 +383,13 @@ Locked-off. The eyes blink slowly. No one speaks. One continuous shot, 10 second
 **OZIL:** "Go home, ma'am. He's coming." → `S14-04_ozil.mp3`  
 **Sound:** His voice cracks on 'coming'
 
-## 14-05 · Safura in the rain · Close · 5 s in the edit · Tier A
+## 14-05 · Suraya in the rain · Close · 5 s in the edit · Tier A
 
-**References:** `C02_ozil_hero`, `C05_safura`, `L10`
+**References:** `C02_ozil_hero`, `C05_suraya`, `L10`
 
 **Still**
 ```
-Image 1 is the design of Ozil (masked); image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. A woman's hands tuck the edges of the red hood snugly round the masked face. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. SAFURA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Only one boy; a woman's hands and teal sleeves. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil (masked); image 2 is the design of Suraya; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. A woman's hands tuck the edges of the red hood snugly round the masked face. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, big dark brown eyes visible through the holes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Only one boy; a woman's hands and teal sleeves. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -382,7 +397,7 @@ The hands tuck, pause half a second, then leave the frame. No one speaks. One co
 ```
 **Sound:** Rain softens
 
-## 14-06 · Safura in the rain · Wide · 5 s in the edit · Tier B
+## 14-06 · Suraya in the rain · Wide · 5 s in the edit · Tier B
 
 **References:** `C02_ozil_hero`, `L10`
 
@@ -412,40 +427,40 @@ Locked-off. Water drips from his sleeves. No one speaks. One continuous shot, 5 
 
 ## 15-02 · Koi chhili?! · Medium · 5 s in the edit · Tier B
 
-**References:** `C05_safura`, `L03`
+**References:** `C05_suraya`, `L03`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Safura, soaked, turns from the telephone, fury and relief together. SAFURA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Suraya, soaked, turns from the telephone, fury and relief together. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
-She turns and takes two steps toward the left of the frame. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+She turns and takes two steps toward the left of the frame. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "KOI CHHILI?!" → `S15-02_safura.mp3` · lip-sync  
+**SURAYA:** "KOI CHHILI?!" → `S15-02_suraya.mp3` · lip-sync  
 **Sound:** Everything else stops
 
 ## 15-03 · Koi chhili?! · Close · 7 s in the edit · Tier A
 
-**References:** `C05_safura`, `L03`
+**References:** `C05_suraya`, `L03`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Safura's face, voice failing, glasses in her hand. SAFURA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Suraya's face, voice failing, glasses in her hand. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
-Slow push-in; her mouth trembles to a stop. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+Slow push-in; her mouth trembles to a stop. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "Where were you?! I looked everywhere, I..." → `S15-03_safura.mp3` · lip-sync  
+**SURAYA:** "Where were you?! I looked everywhere, I..." → `S15-03_suraya.mp3` · lip-sync  
 
 ## 15-04 · Koi chhili?! · Medium, child's eye height · 6 s in the edit · Tier B
 
-**References:** `C01_ozil_home`, `C05_safura`, `L02`
+**References:** `C01_ozil_home`, `C05_suraya`, `L02`
 
 **Still**
 ```
-Image 1 is the design of Ozil; image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, child's eye height shot. Safura on her knees holds Ozil tight, her back to camera, his chin on her shoulder. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and wet black hair stuck to his forehead, wearing a rain-darkened faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and shiny navy blue rain boots. SAFURA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil; image 2 is the design of Suraya; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, child's eye height shot. Suraya on her knees holds Ozil tight, her back to camera, his chin on her shoulder. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and wet black hair stuck to his forehead, wearing a rain-darkened faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and shiny navy blue rain boots. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -469,17 +484,17 @@ Locked-off, minimal movement. Ozil speaks, mouth moving naturally, minimal head 
 
 ## 15-06 · Koi chhili?! · Close, 85mm · 7 s in the edit · Tier A
 
-**References:** `C05_safura`, `L03`
+**References:** `C05_suraya`, `L03`
 
 **Still**
 ```
-Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, 85mm shot. Safura's face pressed to a red hood, eyes closed. SAFURA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, 85mm shot. Suraya's face pressed to a red hood, eyes closed. SURAYA, a slim woman in her mid-twenties with large round glasses blurred white by rain and frost and one long wet black braid, wearing a rain-darkened teal wool cardigan over a cream salwar kameez and soaked grey house slippers. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
-Locked-off, long hold after the line. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+Locked-off, long hold after the line. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SAFURA:** "I am. When you're in it." → `S15-06_safura.mp3` · lip-sync  
+**SURAYA:** "I am. When you're in it." → `S15-06_suraya.mp3` · lip-sync  
 **Sound:** One low cello note
 
 ## 15-07 · Koi chhili?! · Close insert · 5 s in the edit · Tier B

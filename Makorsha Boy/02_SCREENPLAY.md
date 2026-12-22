@@ -3,6 +3,8 @@
 Animated short film. December, Jamaica, Queens.
 
 **Nini's rule:** Ozil's grandmother is never seen and never speaks. She answers from the kitchen: **one spoon tap = yes, two = no**. Bangles jingle. Things she wants you to have simply appear.
+**The household (seven):** Baba, Maa, Nana, Nini, Fahim Mama, Ozil (5) and his little sister SAFURA (2½). **Suraya Khala**, sister to Maa and Fahim, lives around the corner and looks after the children while their parents work.
+**The running joke:** Safura knows everything. She tells everyone. Nobody believes her. She calls Ozil *Bhaiya*, big brother.
 **Names:** Ozil at school. Ozilla at home. Pushpee only from Fahim. Makorsha (spider) Boy to the neighborhood.
 
 ---
@@ -13,11 +15,11 @@ Animated short film. December, Jamaica, Queens.
 Bitter cold. A steep street runs down to the lights of Hillside Avenue. Halfway along, cardboard boxes and a child's lamp sit on the curb outside a dark house: somebody has just been put out. Next door, a narrow house, windows frosted **on the inside**.
 
 **2. INT. LIVING ROOM – NIGHT**
-Dinner in winter coats around a cloth on the floor. From above: hands, plates, khichuri steaming. Six people, seven plates. OZIL, 5, pulls off one mitten, eats with his fingers, puts the mitten back on.
+Dinner in winter coats around a cloth on the floor. From above: hands, plates, khichuri steaming. Seven people, eight plates; one is for Nini. OZIL, 5, pulls off one mitten, eats with his fingers, puts the mitten back on.
 
-SAFURA KHALA, glasses fogged white by the rice, reads a thermometer and writes it in a notebook.
+SURAYA KHALA, glasses fogged white by the rice, reads a thermometer and writes it in a notebook.
 
-> **SAFURA:** Fifty-one degrees. Day nine.
+> **SURAYA:** Fifty-one degrees. Day nine.
 >
 > **OZIL:** Nini! Is there more?
 
@@ -27,7 +29,7 @@ SAFURA KHALA, glasses fogged white by the rice, reads a thermometer and writes i
 
 The front door opens without a knock. MR. PRUITT, the landlord, always smiling.
 
-> **SAFURA:** Mr. Pruitt. There is a child here.
+> **SURAYA:** Mr. Pruitt. There are two children here.
 >
 > **PRUITT:** *(kindly)* Not my problem.
 
@@ -42,7 +44,7 @@ A tiny silver spider on the wall, glowing faintly, shivering.
 
 > **OZIL:** He's cold too.
 
-Safura sees it. A gasp. A slipper comes off. Ozil jumps in front of the wall and cups the spider. The slipper stops in the air.
+Suraya sees it. A gasp. A slipper comes off. Ozil jumps in front of the wall and cups the spider. The slipper stops in the air.
 
 A flash of light between his fingers. His eyes water. **He doesn't open his hands.**
 
@@ -61,7 +63,7 @@ A matchbox. A scrap of red gamcha. A warm lamp.
 > **OZIL:** We're seven. You can be eight. Your name is Aat.
 
 **4. LATER**
-Too cold for the bedrooms. Everyone on the living room floor under every blanket they own. One pillow is empty: from the kitchen, bangles, still working.
+Too cold for the bedrooms. Suraya has gone home. The family is on the living room floor under every blanket they own, little Safura tucked against her brother. One pillow is empty: from the kitchen, bangles, still working.
 
 > **OZIL:** *(whisper)* This is the best night ever.
 
@@ -72,7 +74,13 @@ The matchbox is empty except for one bright thread. We follow it up the wall, ac
 
 > **FAHIM:** ...Pushpee?
 
-Safura stirs. Fahim, very calmly, lowers a blanket over her face.
+SAFURA sits bolt upright, hair wild, and points at the ceiling.
+
+> **SAFURA:** Bhaiya up!
+
+Fahim puts a finger to his lips. She copies him, delighted. Keys in the front door.
+
+> **SURAYA** *(off)*: Good morning!
 
 **TITLE: MAKORSHA BOY**
 
@@ -134,11 +142,11 @@ Fahim comes in with his left arm in a cast. No keys. No envelope.
 
 > **FAHIM:** I'm fine. I ran after it. The ice won.
 >
-> **SAFURA:** And the rent?
+> **SURAYA:** And the rent?
 
 Fahim shakes his head.
 
-> **SAFURA:** What do the police say?
+> **SURAYA:** What do the police say?
 >
 > **FAHIM:** They say maybe. Maybe is not a cab. *(beat)* Some guy. Yellow hat.
 
@@ -155,7 +163,11 @@ Under his bed, on the pale wall, Ozil draws one thick **black** charcoal line. H
 An umbrella flies off BABA's halal cart; a thread catches it. Heavy shopping bags float up a stoop behind old MR. BAPTISTE. A string of lights, broken, is tied together across the street. Always, a block behind: a tall man with one arm in a cast, pretending to look at his phone. Red marks. More red marks. Ozil rubs at the black one with his sleeve. It stays.
 
 **12. INT. LIVING ROOM – DAY, THEN NIGHT**
-Pruitt inspects. Looks up. Tiny boot prints walk across the ceiling.
+Pruitt inspects. Suraya and Fahim stand very straight. On the floor, Safura points up, proud of her brother.
+
+> **SAFURA:** Bhaiya!
+
+Pruitt looks up. Tiny boot prints walk across the ceiling.
 
 > **PRUITT:** Damage. Late rent. Seven people. *(a paper)* Out by the first.
 
@@ -175,9 +187,9 @@ He lowers it.
 He was carrying a warm tiffin that Nini left by the door. He sets it on the hood, and pats it.
 
 **14. EXT. HILLSIDE AVENUE – RAIN**
-Safura, in house slippers, glasses streaming, stopping strangers. A tiny masked shape lands in front of her.
+Suraya, in house slippers, glasses streaming, stopping strangers. She was the one minding him tonight. A tiny masked shape lands in front of her.
 
-> **SAFURA:** Makorsha Boy! Please. My boy. He's this small. He's afraid of the dark, and he won't tell anyone.
+> **SURAYA:** Makorsha Boy! Please. My boy. He's this small. He's afraid of the dark, and he won't tell anyone.
 >
 > **OZIL** *(deep voice, cracking)*: Go home, ma'am. He's coming.
 
@@ -186,13 +198,13 @@ Without thinking, she tucks his hood in against the rain. Then she runs.
 **15. INT. LIVING ROOM – NIGHT**
 Ozil in the doorway, dripping, pajamas and rain boots.
 
-> **SAFURA:** KOI CHHILI?! *Where were you?!* I looked everywhere, I...
+> **SURAYA:** KOI CHHILI?! *Where were you?!* I looked everywhere, I...
 
 Her voice goes. She drops to her knees and holds him.
 
 > **OZIL:** I'm not scared of the dark, Khala.
 >
-> **SAFURA:** I am. When you're in it.
+> **SURAYA:** I am. When you're in it.
 
 Over her shoulder, his face. **Insert:** the gamcha mask, dropped in the trash.
 
@@ -246,9 +258,9 @@ A big right hand closes on the thread behind him.
 
 > **FAHIM:** Give me half.
 
-Then a hand in a teal sleeve: Safura, slippers, glasses iced solid white. Then Nana's. Mrs. Chen's. Mr. Baptiste's. Baba's. Teddy's. All of them on the sidewalk, one line, one thread.
+Then a hand in a teal sleeve: Suraya, slippers, glasses iced solid white. Then Nana's. Mrs. Chen's. Mr. Baptiste's. Baba's. Teddy's. All of them on the sidewalk, one line, one thread.
 
-> **SAFURA:** PULL!
+> **SURAYA:** PULL!
 
 The cab stops an inch from Baba's cart. A ketchup bottle wobbles. Falls. Rolls.
 
@@ -256,11 +268,11 @@ From a dark window, one spoon tap, and the whole street breathes out.
 
 The torn mask slips off. Mrs. Chen sees a small boy. So does Mr. Baptiste. They look at each other. One by one, the neighbors **turn their backs**, and make a wall.
 
-> **SAFURA:** *(groping, white glasses)* Where is he? Is the little one all right?
+> **SURAYA:** *(groping, white glasses)* Where is he? Is the little one all right?
 
-Fahim's coat drops over him, head to boots. Safura finds the bundle, hugs it hard, and then:
+Fahim's coat drops over him, head to boots. Suraya finds the bundle, hugs it hard, and then:
 
-> **SAFURA:** Does your mother know you're out this late?!
+> **SURAYA:** Does your mother know you're out this late?!
 >
 > **OZIL** *(deep voice, from inside)*: ...Yes, ma'am.
 
@@ -280,9 +292,9 @@ Nana, at the window, lowers his cup. Fahim moves over on the step. Room for two 
 ## CHAPTER FIVE: EIGHT
 
 **21. EXT. FRONT STEPS – MORNING**
-Sun on ice. Pruitt and his smile. Safura has her notebook, twenty days of temperatures, and a CITY INSPECTOR beside her.
+Sun on ice. Pruitt and his smile. Suraya has her notebook, twenty days of temperatures, and a CITY INSPECTOR beside her.
 
-> **SAFURA:** Only a judge can put us out, Mr. Pruitt. We would love to meet one.
+> **SURAYA:** Only a judge can put this family out, Mr. Pruitt. We would love to meet one.
 
 Teddy, June, Mrs. Chen, Mr. Baptiste come and stand on the steps.
 
@@ -299,7 +311,7 @@ He has no smile ready for this. He takes the cup.
 **22. INT. LIVING ROOM – NIGHT**
 A radiator hisses. Cheers. Coats come off. Everyone says goodnight and goes to a real bed. Ozil lies alone in the big warm room.
 
-A door. Fahim, with his pillow. A door. Safura, with her blanket. Then all of them, down on the floor, because they want to be. Same frame as before, now amber.
+A door. Fahim, with his pillow. A door. Safura, dragging a blanket three times her size. At the front door Suraya has her coat on, keys in hand, going home. She looks back. She puts the keys down. Then all of them, down on the floor, because they want to be. Same frame as before, now amber, with one more person in it.
 
 > **OZIL:** *(whisper)* This is the best night ever.
 >
@@ -313,6 +325,10 @@ Under the bed: the black line is still there. Around it, in red crayon, eight le
 On the doorknob, the mask, its tear mended in neat red thread. Far off, a siren. Ozil sits up and checks the clock: 7:52.
 
 > **OZIL:** *(whisper)* Eight minutes.
+
+Among the sleepers, one small person is wide awake.
+
+> **SAFURA:** *(whisper, waving)* Bye-bye, Bhaiya.
 
 The window is open. The curtain moves. On the sill, Aat lifts one leg.
 
