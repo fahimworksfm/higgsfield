@@ -16,12 +16,13 @@ This replaces clips C to I in `EP03_SEEDANCE.md`. Episode 3 clips A, A-P and B a
 | 1 | Mizan | D2-2, new demand (before E1-1), E1-2, E1-3, E2-1, E2-3, his private moment (after F1) |
 | 2 | The brothers | I6, E1-1, E2-2, F1, F2, F3, F4 |
 | 3 | Rakib and Udoy | D2-4, remount (breather before E1), gamchha goodbye (after F3), Udoy's breath, new whisper for **Ep 2 G4** |
-| 4 | The fight | C1 to C4, D1-2, D1-3, D2-1 and D2-3 |
-| 5 | Hook and bridges | G1, G2, G3, bridge from fight to letter, ridge threat (during the fight), I5, I4 |
-| 6 | Dusk | H1 to H4 and the ride out; needs `@prop_ship-photo-1886` |
-| 7 | Canyon pick-ups | **Ep 2:** D1b, C2 "Ride!", Fahim after "You left him.", creek breathers |
+| 4 | Fight one | B5 retake, C1 to C6 |
+| 5 | Fight two | D1-1 to D1-3, I2, D2-1, D2-3, Cutter's respect |
+| 6 | Hook and bridges | G1, G2, G3, bridge from fight to letter, ridge threat (during the fight), I5, I4 |
+| 7 | Dusk | H1 to H4 and the ride out; needs `@prop_ship-photo-1886` |
+| 8 | Canyon pick-ups | **Ep 2:** D1b, C2 "Ride!", Fahim after "You left him.", creek breathers |
 
-Checked by Critics A, Critics B and Crew 1 on 22 Dec 2026. The two fight setups became one.
+**Quality first (set by the creator, 22 Dec 2026):** no render budget. If a scene is better with another setup, add it.
 
 **Settings:** Seedance 2.6, 16:9, 1080p, **30 s**, audio on. One at a time.
 
@@ -75,23 +76,39 @@ Style: Roger Deakins golden-hour light, 35mm film grain, realistic motion, keep 
 Sound (natural sound only, no music, no score, no musical tones): wind in the grass, a horse breathing, leather creaking.
 ```
 
-## Setup 4 · The fight (30 s)
+## Setup 4 · Fight one (30 s)
 Attach: `@char_rakib_v1`, `@char_cutter_v1`, `@prop_rakib-s-horse`
 ```
 @char_rakib_v1 and @char_cutter_v1 are the men in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_rakib_v1 wears NO HAT: a full head of short black hair swept back, never bald; black wool sack coat, maroon shirt and waistcoat, a gamchha with bold red-and-white checks at his neck. @char_cutter_v1 is a broad Black man with a shaved head, a short thick beard and a scar through one eyebrow, in a long dark brown oilskin coat and a black low-crowned hat. Whenever both men are in frame the camera is SIDE-ON AT CHEST HEIGHT: Rakib always on the LEFT of the frame, Cutter always on the RIGHT. Guns stay holstered. No blood. Nobody looks at the camera. No music. No on-screen text or subtitles.
 Cinematic western, 1899 American frontier, sunset, deep orange low light from the RIGHT, the sun disc never in frame, tall golden grass. Seven separate shots with clean cuts, 30 seconds, one action per shot.
-Shot 1 (0–4s): @char_rakib_v1, on foot, charges through the grass past the shoulder of @prop_rakib-s-horse toward the RIGHT, where Cutter stands on foot waiting, arms loose, in front of his black horse with a broad white blaze and four white socks.
-Shot 2 (4–8s): Rakib's right fist cracks into Cutter's jaw; Cutter's head snaps round and his black hat flies off into the grass.
-Shot 3 (8–12s): Close-up of @char_cutter_v1, his shaved head bare: he touches his lip with two fingers, looks at them, and almost smiles.
-Shot 4 (12–16s): Medium of @char_cutter_v1 alone: his black hat already in his hand, he sets it back on his head without hurrying.
-Shot 5 (16–21s): Cutter, hat on, wraps both arms round Rakib's waist and lifts him clean off the ground.
-Shot 6 (21–24s): Low at grass level: the back of a man with a full head of short black hair, NO HAT, in a black wool coat, slams down into the tall golden grass; seed heads and dust burst up.
-Shot 7 (24–30s): Close-up of @char_cutter_v1 at eye level, one fist drawn back. He hears something, lowers it, and looks down toward the LEFT, never at the camera. Very low, in English with a slight 1890s American frontier accent: "Told you. Don't." Hold.
+Shot 1 (0–4s): Close-up at eye level of @char_rakib_v1 on horseback, coat clean, gamchha neat, gathering his reins, jaw set, looking toward the RIGHT edge of the frame, never at the camera.
+Shot 2 (4–8s): @char_rakib_v1, on foot, charges through the grass past the shoulder of @prop_rakib-s-horse toward the RIGHT, where Cutter stands on foot waiting, arms loose, in front of his black horse with a broad white blaze and four white socks.
+Shot 3 (8–12s): Rakib's right fist cracks into Cutter's jaw; Cutter's head snaps round and his black hat flies off into the grass.
+Shot 4 (12–16s): Close-up of @char_cutter_v1, his shaved head bare: he touches his lip with two fingers, looks at them, and almost smiles.
+Shot 5 (16–20s): Medium of @char_cutter_v1 alone: his black hat already in his hand, he sets it back on his head without hurrying.
+Shot 6 (20–25s): Cutter, hat on, drives his shoulder into Rakib's chest and both men go down out of frame into the tall golden grass; seed heads and dust burst up.
+Shot 7 (25–30s): @char_rakib_v1 comes up on one knee in the grass, breathing hard, dust and grass seed on his coat, his gamchha askew, looking toward the RIGHT. Hold.
 Style: Roger Deakins golden light, 35mm film grain, realistic weight and impact, keep faces exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): grass thrashing, a hard knuckle impact, a hat thudding into the grass, heavy breathing, a body hitting the ground.
 ```
 
-## Setup 5 · The hook and the inserts (30 s)
+## Setup 5 · Fight two (30 s)
+Attach: `@char_rakib_v1`, `@char_cutter_v1`
+```
+@char_rakib_v1 and @char_cutter_v1 are the men in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_rakib_v1 wears NO HAT: a full head of short black hair swept back, never bald; black wool sack coat, maroon shirt and waistcoat, a red-and-white checked gamchha askew at his neck, dust and grass seed on his coat. @char_cutter_v1 is a broad Black man with a shaved head, a short thick beard and a scar through one eyebrow, in a long dark brown oilskin coat and a black low-crowned hat that stays on in every shot, grass seed on his coat. Whenever both men are in frame the camera is SIDE-ON AT CHEST HEIGHT: Rakib always on the LEFT of the frame, Cutter always on the RIGHT. Guns stay holstered. No blood. Nobody looks at the camera. No music. No on-screen text or subtitles.
+Cinematic western, 1899 American frontier, sunset, deep orange low light from the RIGHT, the sun disc never in frame, tall golden grass. Seven separate shots with clean cuts, 30 seconds, one action per shot.
+Shot 1 (0–4s): Rakib swings a wide right hook; Cutter leans back and the fist passes clearly short of his face. A miss.
+Shot 2 (4–9s): Cutter wraps both arms round Rakib's waist and lifts him clean off the ground.
+Shot 3 (9–12s): Low at grass level: the back of a man with a full head of short black hair, NO HAT, in a black wool coat, slams down into the tall golden grass; seed heads and dust burst up.
+Shot 4 (12–15s): Close-up, no face: a hand in a black wool sleeve claws at the grass and dirt.
+Shot 5 (15–19s): Low angle from the ground: @char_cutter_v1 stands looking down past the camera, never into it, a near-black silhouette against the gold sky, one fist drawn back. He stops.
+Shot 6 (19–25s): Close-up of @char_cutter_v1 at eye level: he lowers his fist, looking down toward the LEFT, never at the camera. Very low, in English with a slight 1890s American frontier accent: "Told you. Don't."
+Shot 7 (25–30s): Medium of @char_cutter_v1 alone, his back half turned, walking away toward the RIGHT through the grass. He rubs his jaw once and gives a small nod to himself: respect. Hold.
+Style: Roger Deakins golden light, 35mm film grain, realistic weight and impact, keep faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): grass thrashing, a hard knuckle impact, a hat thudding into the grass, heavy breathing, a body hitting the ground.
+```
+
+## Setup 6 · The hook and the inserts (30 s)
 Attach: `@prop_udoy-s-horse`, `@prop_mizan-s-horse`, `@prop_fahim-s-horse`, `@prop_rakib-s-horse`. **No characters.**
 ```
 No faces seen clearly anywhere: every rider is small, from behind, or in silhouette, or only a hand is seen. @prop_udoy-s-horse is the red-brown chestnut, @prop_mizan-s-horse the pure white horse, @prop_fahim-s-horse the very dark horse, @prop_rakib-s-horse the black-and-white paint. No dialogue, no music. No on-screen text or subtitles.
@@ -107,7 +124,7 @@ Style: Roger Deakins golden-hour light, 35mm film grain, realistic horse motion.
 Sound (natural sound only, no music, no score, no musical tones): wind, slow hooves fading away, a fist through air, grass.
 ```
 
-## Setup 6 · Dusk: the photograph (30 s)
+## Setup 7 · Dusk: the photograph (30 s)
 Attach: `@char_fahim_v1`, `@prop_fahim-s-horse`, `@prop_ship-photo-1886`, `@prop_rakib-s-horse`
 ```
 @char_fahim_v1 is the man in his reference photos; keep his face EXACTLY as in the references in every shot. He wears a long brown duster, a gamchha with bold blue-and-white checks at his throat and a black flat-brim hat, and rides @prop_fahim-s-horse, the very dark horse. @prop_ship-photo-1886 is a small old photograph on a card; it stays sharp, flat and still, and its picture never changes from the reference; only the thumb moves. Nobody looks at the camera. No dialogue, no music. No on-screen text or subtitles.
@@ -122,7 +139,7 @@ Style: Roger Deakins natural dusk light, 35mm film grain, realistic motion, keep
 Sound (natural sound only, no music, no score, no musical tones): wind, crickets beginning, leather creaking, slow hooves.
 ```
 
-## Setup 7 · Episode 2 canyon pick-ups (30 s)
+## Setup 8 · Episode 2 canyon pick-ups (30 s)
 Attach: `@char_fahim_v1`, `@prop_fahim-s-horse`, `@prop_udoy-s-horse`, `@prop_rakib-s-horse`. **No location Element.**
 
 Covers: D1b (the posse too close), Fahim's "Ride." (it came out as "Run!"), Fahim's private moment after "You left him.", and four quiet breathers for the creek scene. (The ride-on and canyon-mouth shots are already in the editing session's own 30 s clip.)

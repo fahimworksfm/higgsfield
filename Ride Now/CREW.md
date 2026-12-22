@@ -31,3 +31,6 @@ Set by the creator, 22 Dec 2026. Reviewers run when the director's session calls
 
 ## Tie-break
 If the teams disagree, the director's session decides and says why. The creator overrules everyone.
+
+## Quality first
+The creator has lifted any render budget (22 Dec 2026). Do not argue for fewer clips to save time or money. Ask only: does this make the episode better?
