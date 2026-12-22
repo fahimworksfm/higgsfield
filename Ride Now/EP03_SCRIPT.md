@@ -51,6 +51,7 @@ CANYON MOUTH (LEFT): four of Mizan's riders block it (B3)
   - **Mizan:** long full black beard, pale grey frock coat, black waistcoat, black string tie, light grey wide-brim hat, on a pure white horse.
   - **Cutter:** a Black man in his late 30s, broad, shaved head, short thick beard, a scar through one eyebrow. Long dark brown oilskin coat, black low-crowned hat. His horse is black with a broad white blaze and four white socks.
 - **Guns stay holstered.** No blood.
+- **Order in every wide, LEFT to RIGHT:** Rakib (paint), Udoy (chestnut), Fahim (very dark horse). In F2 Fahim looks LEFT at Udoy; in F3 Udoy turns RIGHT to Fahim.
 
 ---
 
@@ -128,13 +129,14 @@ Dusk, deep blue. Two horses now, not three.
 
 → Solo esraj, sparse.
 
-## Insert clip I (15 s)
-Five shots, sunset with the sun touching the horizon, low gold light from the RIGHT. **No character tags.**
+## Insert clip I (18 s)
+Six shots, sunset with the sun touching the horizon, low gold light from the RIGHT. **No character tags.**
 1. **I1 (0–3 s):** boots skidding through the tall golden grass.
 2. **I2 (3–6 s):** a hand in a black wool sleeve clawing at the grass.
 3. **I3 (6–9 s):** a pale grey sleeve resting perfectly still on the saddle horn of a pure white horse.
 4. **I4 (9–12 s):** seed heads drifting down through the gold light.
 5. **I5 (12–15 s):** an extreme close-up of a fist in a black wool sleeve whipping past the lens, Cutter's hat flipping off in a blur behind it. This is the contact for Rakib's punch: cut C2 to it on the snap.
+6. **I6 (15–18 s):** Fahim, on his very dark horse, starts forward in the saddle; on the ridge behind, the line of riders nudges forward a step; he stops. *(Cut between D1-2 and D1-3: it shows why nobody helps Rakib.)*
 
 ---
 
@@ -162,6 +164,7 @@ Five shots, sunset with the sun touching the horizon, low gold light from the RI
   - C4, the hat pickup, to 3 s
   - E1 and E2 to 12 s each
   - G1 to 5 s
+- **I3** (Mizan's still sleeve) cuts in between C5 and C6, as his calm cutaway.
 - **Fight sound:** no score from C1 to "Enough", only breath, grass and thuds. Silence under "Enough", then Mizan's motif fragment under E2's reading.
 - **After "Same Amma":** cut back to Udoy's close-up for 1 s, so "I'll go" reads as the answer.
 - **Re-records:** Mizan re-records the E2 Bangla, *AHM-mah* (double m), not "Ammu".
