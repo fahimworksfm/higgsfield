@@ -1,0 +1,145 @@
+"""Builds the shot list, prompts, storyboards and dialogue sheet from bible.py + shots.py. Run: python3 generate.py"""
+import re,csv,collections,pathlib
+from bible import *; from shots import SHOTS
+OUT=pathlib.Path(__file__).resolve().parent.parent
+SC={1:"Hill street",2:"Dinner",3:"The spider",4:"Best night ever",5:"Upside down",6:"Three tests",7:"Lunch with June",8:"The choice",9:"The cast",10:"The black line",11:"Making up for it",12:"Boot prints",13:"The same choice",14:"Safura in the rain",15:"Koi chhili?!",16:"Give me half",17:"Top of the hill",18:"The mask on the door",19:"The catch",20:"Room for two more",21:"I know a guy",22:"Warm",23:"Eight minutes",24:"Credits scenes"}
+CHAP={1:"CHAPTER ONE: THE BITE",6:"CHAPTER TWO: NOT MY PROBLEM",10:"CHAPTER THREE: KOI CHHILI?!",16:"CHAPTER FOUR: GIVE ME HALF",21:"CHAPTER FIVE: EIGHT",24:"CREDITS"}
+sc=lambda s:int(s['id'][:2])
+MASKED={"O_HERO"}
+KEY={"OZIL":"O_","FAHIM":"F","SAFURA":"S","NANA":"N","PRUITT":"P","TEDDY":"T","JUNE":"J"}
+def onscreen(s,who,vo):
+    return not vo and any(w==KEY[who] or w.startswith(KEY[who] if KEY[who].endswith('_') else KEY[who]+'_') for w in s['who'])
+def lipsync(s): return [d for d in s['say'] if onscreen(s,d[0],d[2]) and not (d[0]=="OZIL" and "O_HERO" in s['who'])]
+def fn(s,i,d): return f"S{s['id']}_{d[0].lower().replace('. ','_').replace(' ','_')}{'' if len(s['say'])==1 else '_'+str(i+1)}.mp3"
+def refs(s):
+    r=[CH[w][2] for w in s['who']]+[s['loc']]+s['props']
+    if sc(s)==19 and s['id'] in ('19-04',): r=[x if x!='L13' else 'L13_web' for x in r]
+    return list(dict.fromkeys(r))
+def people(s):
+    if s['ppl']: return s['ppl']
+    n=len([w for w in s['who'] if w!="AAT"])
+    return {0:"No people.",1:"Only one person in the frame.",2:"Exactly two people in the frame."}[n]
+def still(s):
+    rf=refs(s); im="; ".join(f"image {i+1} is {('the design of '+CH[[w for w in s['who'] if CH[w][2]==x][0]][0]) if x.startswith('C') else ('the location' if x.startswith('L') else 'the prop')}" for i,x in enumerate(rf))
+    cl=" ".join(CH[w][1]+"." for w in s['who']); t,d,l=LOC[s['loc']]
+    pr=" ".join("Prop: "+PROPS[p]+"." for p in s['props'])
+    return (f"{im[0].upper()+im[1:]}. {STYLE}. {s['size']} shot. {s['still']}. {cl} {pr} Location: {d}. Light: {l}. {people(s)} "
+            f"Match the materials, colour and lighting of the location image exactly. {NEG}").replace("  "," ")
+def motion(s):
+    ls=lipsync(s)
+    sp=f" {ls[0][0].title()} speaks, mouth moving naturally, minimal head movement; no one else speaks." if ls else " No one speaks."
+    return (f"{s['move']}.{sp} One continuous shot, {gen(s)} seconds. Keep character design, clothing, props and background exactly as in the first frame. "
+            f"Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.")
+gen=lambda s:5 if s['dur']<=5 else 10
+TOTAL=sum(s['dur'] for s in SHOTS); mm=lambda t:f"{int(t)//60}:{int(t)%60:02d}"
+# ---- checks
+err=[]
+ids=[s['id'] for s in SHOTS]; assert len(set(ids))==len(ids)
+BAN=r"\b(spider-?man|marvel|nini|grandmother|gun|blood|crash|weapon|horror|terror|dead|kill|arrest)\b"
+for s in SHOTS:
+    if len(s['who'])>2: err.append((s['id'],'>2 characters'))
+    for p in (still(s),motion(s)):
+        m=re.search(BAN,p,re.I)
+        if m: err.append((s['id'],'word',m.group()))
+    w=sum(len(re.findall(r"[\w']+",d[1])) for d in s['say'])
+    if w/2.5>s['dur']: err.append((s['id'],'line too long'))
+    if len(refs(s))>6: err.append((s['id'],'refs>6'))
+for a,b in zip(SHOTS,SHOTS[1:]):
+    if sc(a)==sc(b) and a['size']==b['size'] and a['who']==b['who'] and a['loc']==b['loc'] and a['who']: err.append((a['id'],b['id'],'same size+subject back to back'))
+print("shots",len(SHOTS),"runtime",mm(TOTAL)); print("checks:",err or "clean")
+# ---- shot list
+o=[f"# Shot list\n\n{len(SHOTS)} shots, {mm(TOTAL)} of picture, average {TOTAL/len(SHOTS):.1f} s. Titles and credits add about 1 minute. Tier **A** = hero shot, gets the best model. **LS** = needs lip-sync. *Generated from `build/`; edit there, then run `generate.py`.*\n"]
+t=0
+for n in SC:
+    ss=[s for s in SHOTS if sc(s)==n]
+    if n in CHAP: o.append(f"\n## {CHAP[n]}\n")
+    o.append(f"\n### Scene {n}: {SC[n]} ({mm(sum(s['dur'] for s in ss))}, starts {mm(t)})\n\n| # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |\n|---|---|---|---|---|---|---|---|")
+    for s in ss:
+        t+=s['dur']
+        dl="<br>".join(f"**{d[0]}{' (off)' if d[2] else ''}:** {d[1]}" for d in s['say'])
+        o.append(f"| {s['id']} | {s['size']} | {', '.join(CH[w][0] for w in s['who']) or '–'} | {s['still']} | {dl} | {s['snd']} | {s['dur']} | {s['tier']}{' LS' if lipsync(s) else ''} |")
+(OUT/"04_SHOTLIST.md").write_text("\n".join(o)+"\n")
+# ---- shot prompts, one file per chapter
+d=OUT/"06_SHOT_PROMPTS"; d.mkdir(exist_ok=True)
+for f in d.glob("*.md"): f.unlink()
+starts=sorted(CHAP)
+for i,c in enumerate(starts):
+    end=starts[i+1] if i+1<len(starts) else 99
+    o=[f"# {CHAP[c]}: still and motion prompts\n\n**Still:** Nano Banana, 16:9, attach the references in the order listed. **Motion:** image-to-video, the approved still is the start frame, audio off, prompt enhancement off.\n"]
+    for s in [s for s in SHOTS if c<=sc(s)<end]:
+        o.append(f"\n## {s['id']} · {SC[sc(s)]} · {s['size']} · {s['dur']} s in the edit · Tier {s['tier']}\n\n**References:** {', '.join('`'+x+'`' for x in refs(s))}\n\n**Still**\n```\n{still(s)}\n```\n**Motion** (generate {gen(s)} s)\n```\n{motion(s)}\n```")
+        for i2,x in enumerate(s['say']): o.append(f"**{x[0]}{' (off screen)' if x[2] else ''}:** \"{x[1]}\" → `{fn(s,i2,x)}`{' · lip-sync' if x in lipsync(s) else ''}  ")
+        if s['snd']: o.append(f"**Sound:** {s['snd']}")
+    (d/f"ch{i+1}_{re.sub('[^a-z]+','_',CHAP[c].split(': ')[-1].lower()).strip('_')}.md").write_text("\n".join(o)+"\n")
+# ---- storyboards
+def short(w): return {"O_HERO":"a tiny boy in a hood and checked cloth mask","O_":"a small boy in a hoodie","F_CAST":"a very tall man with one arm in a cast","F":"a very tall man in a parka","S":"a young woman with round glasses and a long braid","N":"an old man in a cap and shawl","B":"a moustached man in an apron","P":"a neat smiling man in an overcoat","T":"a tired man in a big pom-pom hat","J":"a small girl in a pom-pom hat","C":"a short older woman in a white coat","BP":"a tall old man in an overcoat","I":"a woman with a clipboard","AAT":"a tiny round spider"}
+def desc(w):
+    m=short(w)
+    for k in (w,w.split('_')[0]+'_',w.split('_')[0]):
+        if k in m: return m[k]
+o=["# Pencil storyboards\n\nPaste each block into Nano Banana: no references needed. One page is up to 8 panels. **Approve all pages before any colour still.** Fixing a sketch is free; fixing a clip is not.\n"]; pg=0
+for n in SC:
+    ss=[s for s in SHOTS if sc(s)==n]
+    for k in range(0,len(ss),8):
+        q=ss[k:k+8]; pg+=1
+        o.append(f"\n## Page {pg}: scene {n}, {SC[n]} ({q[0]['id']} to {q[-1]['id']})\n```\nA film storyboard page, {len(q)} panel{'s' if len(q)>1 else ''} in a two-column grid, each a 16:9 frame with a thin black border and a small number 1 to {len(q)} in the top-left corner. Loose graphite pencil sketches with light grey shading, professional animation storyboard style, no colour, no speech bubbles, no other text. Setting: {LOC[{'L04':'L02','L05':'L02'}.get(q[0]['loc'],q[0]['loc'])][1].split(';')[0].split(':')[0]}.")
+        for i,s in enumerate(q):
+            who=("; "+", ".join(f"{CH[w][0]} is {desc(w)}" for w in s['who'])) if s['who'] else ""
+            o.append(f"Panel {i+1}: {s['size'].lower()}; {s['still']}{who}.")
+        o.append("```")
+(OUT/"07_STORYBOARDS.md").write_text("\n".join(o)+"\n")
+# ---- reference kit
+o=["# Reference kit\n\nMake these **before any shot still**. 16:9 for everything except character sheets (3:2). Save with the exact file name: every shot prompt refers to it.\n\n## Order\n1. `C01` Ozil until he is perfect. He sets the style for the whole film.\n2. Every other character, with `C01` attached as the **style** reference.\n3. The height chart, then locations, then props.\n\n## Characters\n"]
+seen={}
+for k,(n,l,r) in CH.items(): seen.setdefault(r,(n,l))
+EX={"C02_ozil_hero":"Attach `C01_ozil_home` and `P02_mask`.","C03_fahim":"Attach `references/prepared/Fahim_Prepared_Reference.jpg` (repo root) for his likeness and `C01_ozil_home` for the style. The prompt never describes his face: the photo carries it.","C04_fahim_cast":"Attach `C03_fahim`."}
+for r,(n,l) in seen.items():
+    lead="Image 1 is @FAHIM's real likeness, image 2 is the art style. Redesign @FAHIM as an animated character in that style, clearly recognisable: same hair, beard, build and proportions. " if r=="C03_fahim" else "Image 1 is the character to keep identical. " if r in("C02_ozil_hero","C04_fahim_cast") else "" if r=="C01_ozil_home" else "Match the art style of image 1; this is a different character. "
+    if r=="C03_fahim": l=l.replace("@FAHIM as designed in his character sheet","@FAHIM")
+    kind="four views of the same creature: front, side, back, and curled asleep" if r=="C14_aat" else "full-body front view, side view and back view with neutral expression, plus one large face close-up"
+    o.append(f"### `{r}`: {n}\n{EX.get(r,'' if r=='C01_ozil_home' else 'Attach `C01_ozil_home` as style.')}\n```\n{lead}Animated film character model sheet, {kind}, plain light grey background, soft even light. {l}. {STYLE.replace(', 16:9 widescreen frame','').replace('film still','film design')}. No text, no letters, no logos.\n```")
+o.append("""### `C15_heights`: height chart
+Attach `C01`, `C03`, `C05`, `C06`, `C10`.
+```
+Animated film character line-up on a plain light grey background, standing side by side on one floor line, left to right: a 5-year-old girl in a yellow pom-pom hat and a 5-year-old boy in a red hoodie, both the same height; a slim young woman with round glasses, about one and a half times the boy's height; a thin old man in a brown shawl, slightly shorter than her; @FAHIM, almost twice the boy's height, his head well above everyone. Keep every design identical to the attached sheets. Exactly five people. No text, no letters.
+```
+**Attach `C15_heights` as an extra reference to every shot where Ozil stands beside an adult.**
+
+## Expressions
+For Ozil, Fahim and Safura make one extra sheet each (`C01x`, `C03x`, `C05x`):
+```
+Image 1 is the character to keep identical. Animated film expression sheet, eight head-and-shoulders views of the same character on plain light grey: calm, delighted, hurt, stubborn, frightened, trying not to cry, tender, asleep. Same clothing in every view. No text, no letters.
+```
+
+## Locations
+No people in any plate. Pairs marked *reverse* are the two sides of one conversation: attach the first when making the second.
+""")
+for k,(t,d_,l) in LOC.items():
+    o.append(f"### `{k}`: {t}\n```\n{STYLE}. Wide establishing view, empty, camera at a child's eye height. {d_[0].upper()+d_[1:]}. Light: {l}. No people. {NEG}\n```")
+o.append("""## The web, for the catch
+### `L13_web`
+Attach `L13` and `P05_web`. Make it once; use it for every wide in scene 19.
+```
+Image 1 is the location, image 2 is the web material. The same icy street, same camera. A single enormous shining web of thick smooth white threads stretches across the street between the two black lamp posts, about eight strands meeting at the centre with four rings, glowing softly. No people, no vehicles. No text.
+```
+## Props
+""")
+for k,v in PROPS.items(): o.append(f"### `{k}`\n```\n{STYLE}. Single prop on a plain light grey background, three-quarter view, soft even light: {v}. No people, no hands. {NEG}\n```")
+(OUT/"05_REFERENCE_KIT.md").write_text("\n".join(o)+"\n")
+print("kit:",len(seen)+1+3,"character,",len(LOC)+1,"location,",len(PROPS),"prop")
+# ---- dialogue + csv
+o=["| File | Speaker | Line | Shot length | Lip-sync |\n|---|---|---|---|---|"]; nl=0; lsn=0; lss=0
+for s in SHOTS:
+    for i,x in enumerate(s['say']):
+        nl+=1; l=x in lipsync(s); o.append(f"| `{fn(s,i,x)}` | {x[0].title()} | {x[1]} | {s['dur']} s | {'yes' if l else 'no, '+('masked' if not x[2] else 'off screen')} |")
+    if lipsync(s): lsn+=1; lss+=s['dur']
+p=OUT/"08_SOUND.md"; T=p.read_text(); H="### All lines\n"
+p.write_text(T[:T.index(H)]+H+"\n".join(o)+"\n"+T[T.index("\n## Music"):])
+with open(OUT/"build/edit_list.csv","w",newline="") as f:
+    w=csv.writer(f); w.writerow("shot,scene,start,seconds,generate_seconds,tier,characters,location,dialogue,sound,still_done,video_done,approved".split(",")); t=0
+    for s in SHOTS: w.writerow([s['id'],SC[sc(s)],mm(t),s['dur'],gen(s),s['tier'],"+".join(CH[w_][0] for w_ in s['who']),s['loc']," / ".join(x[1] for x in s['say']),s['snd'],"","",""]); t+=s['dur']
+A=[s for s in SHOTS if s['tier']=="A"]; B=[s for s in SHOTS if s['tier']!="A"]
+ua=sum(gen(s)//5 for s in A); ub=sum(gen(s)//5 for s in B)
+print("A",len(A),"units",ua,"B",len(B),"units",ub,"| pages",pg,"lines",nl,"lipsync shots",lsn,"sec",lss)
+print("credits 1 pass: A Kling4",ua*18.75,"B HappyWan",ub*10,"| all HappyWan",(ua+ub)*10,"| all Kling4",(ua+ub)*18.75,"| stills x3",len(SHOTS)*3*.5)
+for n in SC: print(n,SC[n],mm(sum(s['dur'] for s in SHOTS if sc(s)==n)),end=" | ")

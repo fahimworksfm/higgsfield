@@ -1,0 +1,458 @@
+# CHAPTER ONE: THE BITE: still and motion prompts
+
+**Still:** Nano Banana, 16:9, attach the references in the order listed. **Motion:** image-to-video, the approved still is the start frame, audio off, prompt enhancement off.
+
+
+## 01-01 · Hill street · Extreme wide, high angle · 8 s in the edit · Tier A
+
+**References:** `L01`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme wide, high angle shot. The steep street falls away toward the glowing avenue, a big pale moon above, breath-cold air.  Location: a steep residential street of narrow brick and vinyl-sided houses in Jamaica, Queens, running downhill to the glowing shops of a wide avenue; anchors: two tall black lamp posts facing each other across the street halfway down, a leaning bare tree, a narrow three-storey house with a green front door and four stone steps. Light: deep blue winter night, warm sodium lamp pools, faint moon. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Slow crane down from the moon to the street over the clip. Chimney smoke drifts. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Wind, far traffic, a distant subway rumble. Music: solo flute, one phrase
+
+## 01-02 · Hill street · Medium, child's eye height · 6 s in the edit · Tier B
+
+**References:** `L01`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, child's eye height shot. Cardboard boxes, a rolled rug and a small lilac child's lamp left on the curb in front of a dark house.  Location: a steep residential street of narrow brick and vinyl-sided houses in Jamaica, Queens, running downhill to the glowing shops of a wide avenue; anchors: two tall black lamp posts facing each other across the street halfway down, a leaning bare tree, a narrow three-storey house with a green front door and four stone steps. Light: deep blue winter night, warm sodium lamp pools, faint moon. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Slow push-in. A loose flap of cardboard lifts in the wind. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Wind, cardboard tapping
+
+## 01-03 · Hill street · Wide · 5 s in the edit · Tier B
+
+**References:** `L01`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide shot. The narrow house with the green door, its lit windows frosted white on the inside, blurred warm shapes behind the glass.  Location: a steep residential street of narrow brick and vinyl-sided houses in Jamaica, Queens, running downhill to the glowing shops of a wide avenue; anchors: two tall black lamp posts facing each other across the street halfway down, a leaning bare tree, a narrow three-storey house with a green front door and four stone steps. Light: deep blue winter night, warm sodium lamp pools, faint moon. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Locked-off frame. Frost glitters, a shadow crosses behind the frosted glass. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Muffled family voices, a spoon on a pot
+
+## 02-01 · Dinner · Overhead, looking straight down · 7 s in the edit · Tier A
+
+**References:** `L04`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Overhead, looking straight down shot. Six pairs of hands in winter coat sleeves reach for food around a cream cotton cloth with a blue border spread on the floor, steel bowls of yellow khichuri, seven plates laid, one plate untouched, steam rising, no faces visible.  Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly six pairs of hands, no faces. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Locked-off frame. Hands serve and eat, steam curls. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Plates, easy overlapping chatter, bangles in the kitchen
+
+## 02-02 · Dinner · Close, child's eye height · 6 s in the edit · Tier B
+
+**References:** `C01_ozil_home`, `L02`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, child's eye height shot. Ozil sits cross-legged in a puffy navy coat over his hoodie, one mitten off, fingers holding rice to his mouth. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Locked-off. He eats the rice, then carefully pulls the mitten back on. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Chewing, a small happy hum
+
+## 02-03 · Dinner · Medium close · 6 s in the edit · Tier B
+
+**References:** `C05_safura`, `L03`, `P07_notebook`
+
+**Still**
+```
+Image 1 is the design of Safura; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Safura kneels at the cloth, a puffy plum coat over her cardigan, glasses fogged white with steam, holding a small glass thermometer up near her face. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Prop: a small teal notebook with a plain glass thermometer clipped to it. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Slow push-in. She wipes her glasses with a sleeve, reads the thermometer, writes in the notebook. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SAFURA:** "Fifty-one degrees. Day nine." → `S02-03_safura.mp3` · lip-sync  
+**Sound:** Pencil on paper
+
+## 02-04 · Dinner · Medium, over the shoulder · 5 s in the edit · Tier B
+
+**References:** `C01_ozil_home`, `L03`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, over the shoulder shot. Ozil seen from behind, sitting on the floor, calling toward the glowing empty kitchen doorway. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person. The kitchen doorway is empty. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Locked-off. He leans toward the doorway; steam drifts through the amber light. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "Nini! Is there more?" → `S02-04_ozil.mp3` · lip-sync  
+**Sound:** Then ONE spoon tap on a pot
+
+## 02-05 · Dinner · Close · 4 s in the edit · Tier B
+
+**References:** `C01_ozil_home`, `L02`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Ozil turns back to the room, delighted, arms half raised. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Quick small move: he spins round grinning. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "Nini says yes!" → `S02-05_ozil.mp3` · lip-sync  
+**Sound:** Bangles
+
+## 02-06 · Dinner · Wide, low · 6 s in the edit · Tier B
+
+**References:** `C08_pruitt`, `L02`
+
+**Still**
+```
+Image 1 is the design of Mr. Pruitt; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, low shot. The green front door stands open on blue night, Mr. Pruitt in the doorway, gloves folded, smiling, cold mist rolling in round his polished shoes. MR. PRUITT, a slim man of about sixty with neat silver hair, pale skin and a permanent pleasant smile, wearing a spotless beige overcoat, a pale grey scarf and black leather gloves. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Locked-off. The door swings the last few inches; mist slides along the floor. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Door latch, no knock. The chatter stops
+
+## 02-07 · Dinner · Medium close · 5 s in the edit · Tier B
+
+**References:** `C05_safura`, `L03`, `P07_notebook`
+
+**Still**
+```
+Image 1 is the design of Safura; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Safura standing now in a puffy plum coat over her cardigan, notebook against her chest, chin up, looking toward the left of the frame. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Prop: a small teal notebook with a plain glass thermometer clipped to it. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Slow push-in, minimal head movement. Safura speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SAFURA:** "Mr. Pruitt. There is a child here." → `S02-07_safura.mp3` · lip-sync  
+
+## 02-08 · Dinner · Medium close, slightly low · 5 s in the edit · Tier B
+
+**References:** `C08_pruitt`, `L02`
+
+**Still**
+```
+Image 1 is the design of Mr. Pruitt; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close, slightly low shot. Mr. Pruitt looks kindly down toward the right of the frame, head tilted. MR. PRUITT, a slim man of about sixty with neat silver hair, pale skin and a permanent pleasant smile, wearing a spotless beige overcoat, a pale grey scarf and black leather gloves. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Slow push-in, pleasant smile never changes. Pruitt speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**PRUITT:** "Not my problem." → `S02-08_pruitt.mp3` · lip-sync  
+**Sound:** The lamp hums
+
+## 02-09 · Dinner · Close, child's eye height · 5 s in the edit · Tier B
+
+**References:** `C01_ozil_home`, `L02`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, child's eye height shot. Ozil watches the open door, lips just parted, trying out words. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Slow push-in. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "Not my problem." → `S02-09_ozil.mp3` · lip-sync  
+**Sound:** Wind through the open door
+
+## 02-10 · Dinner · Medium · 6 s in the edit · Tier B
+
+**References:** `C03_fahim`, `C06_nana`, `L02`
+
+**Still**
+```
+Image 1 is the design of Fahim; image 2 is the design of Nana; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. On the left Fahim pushes the green door closed with one hand; on the right Nana sits in the armchair with a glass of tea, watching something low and out of frame. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. NANA, a thin gentle man in his seventies with a short white beard and a grey knitted cap, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Fahim closes the door. Nana's eyes stay on the boy out of frame. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Door shuts. Silence, then the spoon starts again
+
+## 03-01 · The spider · Extreme close, macro · 5 s in the edit · Tier B
+
+**References:** `C14_aat`, `L02`
+
+**Still**
+```
+Image 1 is the design of Aat; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme close, macro shot. On the peeling pale blue wall the tiny silver spider clings and glows, legs tucked in tight. AAT, a tiny round silver spider the size of a fingernail with eight short legs, two big shiny black eyes and a faint blue-white glow. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Macro, locked-off. The spider trembles; its glow flickers. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** A tiny glassy shimmer
+
+## 03-02 · The spider · Close · 5 s in the edit · Tier B
+
+**References:** `C01_ozil_home`, `L02`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Ozil's face very near the wall, lit from below by a faint blue-white glow, eyes wide with tenderness. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Slow push-in. His breath fogs. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "He's cold too." → `S03-02_ozil.mp3` · lip-sync  
+
+## 03-03 · The spider · Medium, slightly high · 4 s in the edit · Tier B
+
+**References:** `C05_safura`, `L03`
+
+**Still**
+```
+Image 1 is the design of Safura; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, slightly high shot. Safura in a puffy plum coat over her cardigan, mid-gasp, one grey slipper in her raised hand, aimed at the wall, eyes on the wall. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Quick small push-in as she gasps and lifts the slipper. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** A gasp, a slipper squeak
+
+## 03-04 · The spider · Medium, slow-motion feel · 5 s in the edit · Tier A
+
+**References:** `C01_ozil_home`, `L02`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, slow-motion feel shot. Ozil stands with his back against the wall, arms wrapped round his cupped hands, a grey slipper stopped still in the air at the frame's top edge. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person; a hand holding a slipper enters from the top edge. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Slow motion. He folds over his cupped hands; the slipper stops and hangs there. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Everything drops to silence
+
+## 03-05 · The spider · Extreme close · 5 s in the edit · Tier A
+
+**References:** `C01_ozil_home`, `L02`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme close shot. Two small cupped hands, a soft blue-white light leaking between the fingers. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only two small hands. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Locked-off. The light pulses once, brightly, then fades. The hands stay closed. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** A single bright chime
+
+## 03-06 · The spider · Close · 6 s in the edit · Tier B
+
+**References:** `C01_ozil_home`, `L02`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Ozil, eyes glistening, mouth pressed tight, hands held to his chest. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Locked-off, long hold. He breathes in and keeps his hands closed. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** His breath
+
+## 03-07 · The spider · Medium close · 4 s in the edit · Tier B
+
+**References:** `C06_nana`, `L02`
+
+**Still**
+```
+Image 1 is the design of Nana; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Nana leans forward in the armchair, tea forgotten, looking down toward the left of the frame. NANA, a thin gentle man in his seventies with a short white beard and a grey knitted cap, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Slow push-in. Nana speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**NANA:** "It bit you?" → `S03-07_nana.mp3` · lip-sync  
+
+## 03-08 · The spider · Close · 4 s in the edit · Tier B
+
+**References:** `C01_ozil_home`, `L03`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Ozil looks up toward the right of the frame, hands still cupped, and nods. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+He nods twice, slowly. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**NANA (off screen):** "And you're still holding it?" → `S03-08_nana.mp3`  
+
+## 03-09 · The spider · Extreme close · 5 s in the edit · Tier B
+
+**References:** `C01_ozil_home`, `L03`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme close shot. Ozil looks up toward the right of the frame, earnest. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Slow push-in, minimal movement. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "He didn't mean it. He's just scared." → `S03-09_ozil.mp3` · lip-sync  
+
+## 03-10 · The spider · Medium close · 7 s in the edit · Tier B
+
+**References:** `C06_nana`, `L02`
+
+**Still**
+```
+Image 1 is the design of Nana; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Nana sits back, thoughtful, a small smile starting under his beard. NANA, a thin gentle man in his seventies with a short white beard and a grey knitted cap, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Slow push-in. He nods to himself, lifts his tea. Nana speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**NANA:** "Hm. Scared things bite. Next time, use a cup." → `S03-10_nana.mp3` · lip-sync  
+
+## 03-11 · The spider · Close insert · 5 s in the edit · Tier B
+
+**References:** `C14_aat`, `L02`, `P04_matchbox`
+
+**Still**
+```
+Image 1 is the design of Aat; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. The matchbox bed on the stool under the warm lamp, the tiny silver spider curled on the checked cloth. AAT, a tiny round silver spider the size of a fingernail with eight short legs, two big shiny black eyes and a faint blue-white glow. Prop: a small plain wooden matchbox tray lined with a scrap of red-and-white checked cloth. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. No people; one small finger at the edge. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Locked-off. A small finger tucks the cloth; the glow warms. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Lamp hum
+
+## 03-12 · The spider · Close, child's eye height · 7 s in the edit · Tier B
+
+**References:** `C01_ozil_home`, `L02`, `P04_matchbox`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, child's eye height shot. Ozil's chin rests on the stool beside the lamp, face gold in the light, looking at the matchbox. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Prop: a small plain wooden matchbox tray lined with a scrap of red-and-white checked cloth. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Slow push-in, he whispers. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "We're seven. You can be eight. Your name is Aat." → `S03-12_ozil.mp3` · lip-sync  
+**Sound:** Music: flute theme, first time complete
+
+## 04-01 · Best night ever · Overhead, looking straight down · 7 s in the edit · Tier A
+
+**References:** `L04`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Overhead, looking straight down shot. Six sleepers under a patchwork of every blanket in the house on the floorboards, only tufts of hair and foreheads showing, a small red-hooded boy in the middle, one empty pillow at the edge.  Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly six people asleep under blankets, no clear faces, one empty pillow. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Very slow descending camera. Blankets rise and fall with breath. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Wind, breathing, bangles still working in the kitchen
+
+## 04-02 · Best night ever · Close, overhead · 6 s in the edit · Tier B
+
+**References:** `C01_ozil_home`, `L04`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, overhead shot. Ozil on his back between two blanket shapes, eyes shining, smiling at the ceiling. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Locked-off. He whispers. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "This is the best night ever." → `S04-02_ozil.mp3` · lip-sync  
+
+## 04-03 · Best night ever · Close, overhead · 7 s in the edit · Tier B
+
+**References:** `C03_fahim`, `C05_safura`, `L04`
+
+**Still**
+```
+Image 1 is the design of Fahim; image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, overhead shot. On the left Fahim and on the right Safura, lying down, looking at each other over a gap, not smiling. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Locked-off, long hold. Their eyes meet, then go to the ceiling. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Nobody answers. The lamp clicks off
+
+## 05-01 · Upside down · Extreme close · 5 s in the edit · Tier B
+
+**References:** `L02`, `P04_matchbox`, `P05_web`
+
+**Still**
+```
+Image 1 is the location; image 2 is the prop; image 3 is the prop. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme close shot. The matchbox bed, empty, one shining white thread rising out of it. Prop: a small plain wooden matchbox tray lined with a scrap of red-and-white checked cloth. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a tall frosted bay window with a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Slow tilt up along the thread. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Dawn birds, thin and cold
+
+## 05-02 · Upside down · Medium, upside-down composition · 7 s in the edit · Tier A
+
+**References:** `C01_ozil_home`, `L05`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, upside-down composition shot. Ozil fast asleep lying flat on the white plaster ceiling as if it were a bed, arms and legs spread, mouth open. Staged upright on the plaster surface; flip the frame in the edit. OZIL, a small 5-year-old boy with big dark brown eyes, round cheeks and messy black hair with one tuft sticking up, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: the cracked white plaster ceiling of the same living room with a small brass light fitting and a brown damp stain. Light: soft cold light from the window side. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Slow drift across the plaster to the sleeping boy, his chest rising. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** A tiny snore
+
+## 05-03 · Upside down · Close, overhead · 6 s in the edit · Tier B
+
+**References:** `C03_fahim`, `L04`
+
+**Still**
+```
+Image 1 is the design of Fahim; image 2 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, overhead shot. Fahim lying on the floor under a blanket, one eye open, staring straight up into camera, pale dawn light. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Locked-off. The second eye slowly opens. Fahim speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**FAHIM:** "...Pushpee?" → `S05-03_fahim.mp3` · lip-sync  
+
+## 05-04 · Upside down · Medium, overhead · 5 s in the edit · Tier B
+
+**References:** `C03_fahim`, `C05_safura`, `L04`
+
+**Still**
+```
+Image 1 is the design of Fahim; image 2 is the design of Safura; image 3 is the location. Stylised 3D animated feature film still, hand-painted textures with visible brush strokes, rounded expressive character design, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, overhead shot. Safura on the right begins to stir; Fahim on the left, eyes fixed upward, holds the corner of a blanket above her face. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers. SAFURA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same living room seen from directly above: worn floorboards, a cast-iron radiator along one edge, bare floor space in the middle. Light: cold blue light with a warm amber edge from one side. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Fahim very calmly lowers the blanket over Safura's face, never looking away from the ceiling. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Music: tabla enters. TITLE CARD (edit)

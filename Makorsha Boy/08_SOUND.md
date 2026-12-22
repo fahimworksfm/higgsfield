@@ -1,0 +1,112 @@
+# Sound: voices, music, effects
+
+## Voices (ElevenLabs, recorded before any video)
+63 lines. **Only 53 shots need lip-sync, about 5½ minutes**, because the hero's mask hides his mouth. That fits the ~742 s Starter allowance in the playbook, with room for a few retakes. Check the current limit first.
+
+| Character | Voice | Direction |
+|---|---|---|
+| Ozil | A **designed or library** child voice, or an adult who does children's voices. Don't clone a real child | Plain, not cute. Hero voice = the same child trying to sound forty |
+| Fahim | Your clone (**Fahim EN: still to record**, playbook §9) | Low, slow, warm. Stability ~60%; 35% for 16-10 |
+| Safura | Designed: mid-20s, Queens accent with Bangla warmth | Fast when frightened. 15-02 needs a real Bangla speaker |
+| Nana | Designed: 70s, Bangladeshi accent, soft | Every line is half a thought |
+| Pruitt | Designed: 60, gentle, educated | **Never** nasty. Kindness is the scary part |
+| Teddy | Designed: 30s, hoarse | One speech. No tears, just tired |
+| June | Designed or library child voice | Matter-of-fact |
+| Mrs. Chen, Teacher | Library | One line each |
+
+**Say it like this:** Ozil "OH-zil" · Pushpee "PUSH-pee" · Khala "KHAH-lah" · Nini "NEE-nee" · khichuri "KHI-chu-ri" · Aat "aaht" · Makorsha "MAH-kor-sha" · Koi chhili "koy CHHI-lee"
+
+Record scene 16 in one sitting, both parts, then cut it into lines.
+
+### All lines
+| File | Speaker | Line | Shot length | Lip-sync |
+|---|---|---|---|---|
+| `S02-03_safura.mp3` | Safura | Fifty-one degrees. Day nine. | 6 s | yes |
+| `S02-04_ozil.mp3` | Ozil | Nini! Is there more? | 5 s | yes |
+| `S02-05_ozil.mp3` | Ozil | Nini says yes! | 4 s | yes |
+| `S02-07_safura.mp3` | Safura | Mr. Pruitt. There is a child here. | 5 s | yes |
+| `S02-08_pruitt.mp3` | Pruitt | Not my problem. | 5 s | yes |
+| `S02-09_ozil.mp3` | Ozil | Not my problem. | 5 s | yes |
+| `S03-02_ozil.mp3` | Ozil | He's cold too. | 5 s | yes |
+| `S03-07_nana.mp3` | Nana | It bit you? | 4 s | yes |
+| `S03-08_nana.mp3` | Nana | And you're still holding it? | 4 s | no, off screen |
+| `S03-09_ozil.mp3` | Ozil | He didn't mean it. He's just scared. | 5 s | yes |
+| `S03-10_nana.mp3` | Nana | Hm. Scared things bite. Next time, use a cup. | 7 s | yes |
+| `S03-12_ozil.mp3` | Ozil | We're seven. You can be eight. Your name is Aat. | 7 s | yes |
+| `S04-02_ozil.mp3` | Ozil | This is the best night ever. | 6 s | yes |
+| `S05-03_fahim.mp3` | Fahim | ...Pushpee? | 6 s | yes |
+| `S06-04_fahim.mp3` | Fahim | Three rules. Nobody knows. Home by eight. And never, ever, in front of Khala. | 9 s | yes |
+| `S06-07_ozil.mp3` | Ozil | RAAAR! | 5 s | no, masked |
+| `S07-01_june.mp3` | June | What's that? | 5 s | yes |
+| `S07-02_ozil.mp3` | Ozil | Khichuri. My Nini made it. | 5 s | yes |
+| `S07-04_june.mp3` | June | We sleep in different places now. Mr. Pruitt changed our key. | 7 s | yes |
+| `S07-06_teacher_1.mp3` | Teacher | Ozil, who's picking you up? | 5 s | no, off screen |
+| `S07-06_ozil_2.mp3` | Ozil | Mama. | 5 s | yes |
+| `S08-03_ozil.mp3` | Ozil | Mama! Watch this! | 5 s | yes |
+| `S08-04_fahim.mp3` | Fahim | Later, Pushpee. | 5 s | yes |
+| `S08-05_ozil.mp3` | Ozil | Mama. Mama. | 5 s | yes |
+| `S08-06_fahim.mp3` | Fahim | I said LATER. | 5 s | yes |
+| `S08-08_mrs_chen.mp3` | Mrs. Chen | Stop! Somebody stop him! | 4 s | no, off screen |
+| `S08-13_ozil.mp3` | Ozil | Not my problem. | 10 s | yes |
+| `S09-02_fahim.mp3` | Fahim | I'm fine. I ran after it. The ice won. | 6 s | yes |
+| `S09-03_safura.mp3` | Safura | And the rent? | 4 s | yes |
+| `S09-04_safura.mp3` | Safura | What do the police say? | 5 s | no, off screen |
+| `S09-05_fahim.mp3` | Fahim | They say maybe. Maybe is not a cab. Some guy. Yellow hat. | 9 s | yes |
+| `S12-03_pruitt.mp3` | Pruitt | Damage. Late rent. Seven people. Out by the first. | 9 s | yes |
+| `S14-03_safura.mp3` | Safura | Makorsha Boy! Please. My boy. He's this small. He's afraid of the dark, and he won't tell anyone. | 10 s | yes |
+| `S14-04_ozil.mp3` | Ozil | Go home, ma'am. He's coming. | 7 s | no, masked |
+| `S15-02_safura.mp3` | Safura | KOI CHHILI?! | 5 s | yes |
+| `S15-03_safura.mp3` | Safura | Where were you?! I looked everywhere, I... | 7 s | yes |
+| `S15-05_ozil.mp3` | Ozil | I'm not scared of the dark, Khala. | 5 s | yes |
+| `S15-06_safura.mp3` | Safura | I am. When you're in it. | 7 s | yes |
+| `S16-03_ozil.mp3` | Ozil | Mama? How many good things until one bad thing goes away? | 8 s | yes |
+| `S16-04_fahim.mp3` | Fahim | What bad thing? | 5 s | yes |
+| `S16-05_ozil.mp3` | Ozil | I saw him. Yellow hat. I could've stopped him. I said... not my problem. | 10 s | yes |
+| `S16-09_fahim.mp3` | Fahim | You're five. Stopping him was never your job. | 6 s | yes |
+| `S16-10_fahim.mp3` | Fahim | I left the keys in. You called me, and I said later. That's my half. | 10 s | yes |
+| `S16-11_ozil.mp3` | Ozil | It's heavy. | 4 s | yes |
+| `S16-12_fahim.mp3` | Fahim | I know. So give me half. | 5 s | yes |
+| `S16-13_ozil.mp3` | Ozil | It's June's dad. They live in your car. | 8 s | yes |
+| `S18-03_ozil.mp3` | Ozil | June. | 4 s | yes |
+| `S18-05_fahim.mp3` | Fahim | Go. | 3 s | yes |
+| `S19-02_ozil.mp3` | Ozil | RAAAR! | 4 s | no, masked |
+| `S19-10_fahim.mp3` | Fahim | Give me half. | 5 s | no, off screen |
+| `S19-11_safura.mp3` | Safura | PULL! | 4 s | yes |
+| `S19-20_safura.mp3` | Safura | Where is he? Is the little one all right? | 5 s | yes |
+| `S19-22_safura.mp3` | Safura | Does your mother know you're out this late?! | 7 s | yes |
+| `S19-23_ozil.mp3` | Ozil | ...Yes, ma'am. | 5 s | no, off screen |
+| `S20-02_teddy.mp3` | Teddy | I hurt you. I'm sorry. She was sick, and I got scared. | 8 s | yes |
+| `S20-04_ozil.mp3` | Ozil | Scared things bite. | 5 s | yes |
+| `S21-04_safura.mp3` | Safura | Only a judge can put us out, Mr. Pruitt. We would love to meet one. | 9 s | yes |
+| `S21-06_pruitt.mp3` | Pruitt | And who are all these people? | 5 s | yes |
+| `S21-07_fahim.mp3` | Fahim | I know a guy. | 4 s | yes |
+| `S21-09_ozil.mp3` | Ozil | Are you cold too? | 5 s | yes |
+| `S22-07_ozil_1.mp3` | Ozil | This is the best night ever. | 9 s | yes |
+| `S22-07_all_2.mp3` | All | Yes. Best one. Go to sleep, Ozilla. | 9 s | no, off screen |
+| `S23-03_ozil.mp3` | Ozil | Eight minutes. | 6 s | yes |
+
+## Music (Suno; describe the sound, never name an artist)
+One tune, **Aat's theme**: five notes on a bamboo flute. It is incomplete until 03-12, missing after the mistake, and whole again at 13-06.
+
+| Cue | Where | Suno prompt |
+|---|---|---|
+| **M1 Aat's theme** | 01-01, 03-12 | `solo bansuri bamboo flute, simple tender five-note lullaby melody, soft tanpura drone, sparse, winter night, 60 BPM, instrumental` |
+| **M2 Three rules** | 05-04 to 07-07 | `playful tabla and dholak groove, pizzicato strings, cheeky clarinet, handclaps, bouncy, comedic, 112 BPM, instrumental` |
+| **M3 Red marks** | 10-02 to 11-07 | `sitar and tabla pulse with warm electronic bass, driving but lonely, rising layers that suddenly stop, 100 BPM, instrumental` |
+| **M4 In the dark** | 15-06, 16-01 | `solo cello, long low notes, very sparse, wide silence between phrases, intimate, 50 BPM, instrumental` |
+| **M5 Give me half** | 16-12 to 16-14 | `bamboo flute lullaby melody over cello and tanpura, gentle, forgiving, slowly blooming, 60 BPM, instrumental` |
+| **M6 The catch** | 19-01 to 19-19 | `epic orchestral build with huge dhol drums and tabla, low brass, wordless choir, one held string note stretching to breaking point, then a triumphant release, 130 BPM, instrumental` |
+| **M7 Credits** | 24 | `joyful Bengali folk fusion, dotara, dhol, handclaps, children's wordless la-la chorus, warm brass, 118 BPM` |
+
+**Silence is a cue.** No music in 08-07 to 09-07, 13-01 to 13-05, 16-03 to 16-11 or 20-03.
+
+## Effects (ElevenLabs Sound Effects)
+- **Nini kit:** one wooden spoon on a steel pot (single, double), bangles, pressure cooker, steam. Record these for real in a real kitchen: they're a character.
+- **House:** old door latch, floorboards, radiator clank then hiss.
+- **Powers:** sneeze, web as a plucked harp string, boot suction on plaster.
+- **Ice:** ticking rain on glass, creaks, slow tires.
+- **City:** distant subway, bus brakes, siren.
+- **Per-shot notes** are in the shot list. **08-13 is built entirely in sound**: door, tires, shout, feet, slip, nothing.
+
+## Mix
+Dialogue first, Nini second, music third. Taps are always in the same place: right side, one room away.
