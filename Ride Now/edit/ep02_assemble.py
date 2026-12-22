@@ -72,12 +72,14 @@ SHOTS = [
     ("E4_you_left_him", "RC", 4.2, 8.0, {}),
     ("E5_udoy_looks", "E", 16.8, 19.5, {}),
     # F
-    ("F0_ride_on", "F", 4.0, 7.5, {}),  # breather: the empty canyon in late light (X had Rakib in a hat)
+    ("F0_ride_on", "T", 0.2, 4.6, {}),  # Clip T shot 1: the three in single file, late light (no hats but Fahim)
+    ("F0b_rakib_rides", "T", 4.8, 7.8, {}),  # Clip T shot 2: Rakib alone, after "You left him"
     ("F1_udoy_looks_up", "F", 0.0, 3.8, {}),  # raw already looks up-RIGHT: no flip
     ("F2_far_rim", "W2", 1.0, 5.5, {"aud": ("F", 5.0), "zoom": 1.15}),
     ("F3_thats_family", "RC", 8.0, 14.0, {}),
     # G
-    ("G0_the_mouth", "X", 22.8, 25.8, {}),  # Clip X: hooves and gold dust (no hats in frame)
+    ("G0_the_mouth", "T", 8.8, 12.7, {}),  # Clip T shot 3: the race to the gold opening
+    ("G0_into_sun", "T", 12.9, 16.0, {}),  # Clip T shot 4: through the mouth
     ("G1_valley", "G", 0.0, 5.0, {}),
     ("G2_white_horse", "G", 5.0, 9.8, {}),
     ("G3_letter", "Gremake", 10.4, 15.4, {"crush": True}),  # the white-horse rider, a silhouette, tucks the letter into his coat
