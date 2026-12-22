@@ -66,3 +66,14 @@ Only change: around 0:37–0:45 (the rider shot 0.17 s shorter, Udoy's "hears th
 
 ## Voice decision (22 Dec 2026)
 **Only Udoy is cloned**, with his regular voice-changer clone (his performance → Udoy EN). The text-to-speech clone takes were rejected. **Fahim and Rakib keep their Seedance voices.** Delivered `E1-V3_UDOY_clone_score` (Rakib's two shots, 144.17–156.21 s, back to the cut's audio).
+
+## Critics on E1-V3, Udoy clone + score (22 Dec 2026)
+| Critic | Score | Note |
+|---|---|---|
+| Screenwriter | 7.5 | Sounds and looks finished; the story gaps are unchanged: no names, no Mizan voice on the letter, "I said ride" answers nothing. |
+| Director/DP | 8.6 | Round spectacles in every shot now; Rakib's reveal is the best image. Empty creek and Rakib's close-up head still long. |
+| Bengali historian | 8.9 | Udoy's one consistent voice helps; wudu, ৭৮৬, gur, gamchhas, Bangla all right. |
+| Editor | 8.2 | Score lands on its marks (chase stop on the creek cut, stinger on the title), no dead silences. Still: creek 9.3 s, Rakib head, no black after "bhai", 0.6 s ledger slip. |
+| Continuity | 8.4 | Glasses fixed; Udoy one voice throughout. Udoy's thinning hair in the Clip E creek is the only flag. |
+| **Average** | **8.3** | |
+Panel 2: the first-time viewer still calls the stinger "a hand takes a letter" without Mizan's voice; the showrunner keeps it to two added lines (names, Mizan) plus the off-screen "Ride now". With those, the trims and the black: about **8.8**.
