@@ -137,3 +137,6 @@ Shot 7 (25–30s): American West. Very wide, golden evening: one empty single ra
 Style: Roger Deakins natural light, 35mm film grain, realistic motion.
 Sound (natural sound only, no music, no score, no musical tones): horses breathing and shifting, a distant rooster in shot 3, dry wind over stones, a tin cup set on stone, a very far train fading in shot 7, evening insects.
 ```
+
+### M6789 cut times (23 Dec 20:11 UTC, Muse, 720p: upscale)
+Herd at first light 0.2–3.8, brighten (Ep 6) · **ears turn 5.4–7.8** (Ep 7) · winter mist 8.3–11.8, reads a little like smoke (Ep 7) · dry riverbed 12.3–17.4 (Ep 8) · two cups 18.5–22.5, **spare**: the tin cup has no handle and the mug looks filled with white; reshoot once 1A fixes the cup (Ep 8) · **boat on the sand 23.0–26.2** (Ep 8) · **train smoke 26.8–29.9** (Ep 9).

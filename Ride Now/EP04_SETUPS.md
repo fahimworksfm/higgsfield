@@ -30,23 +30,25 @@ Rain on the yard, into rain on the home pond (Muse, H1A) · Sumit's shoes 4 s (M
 
 ## 4A · The takedown at the gate (MUST)
 Nobody is hurt: the man faints and is seen breathing; the lantern goes back to its post so nobody comes to look. Fahim saves the lantern instead of speaking.
-Attach: `@char_fahim_v1`, `@char_rakib_v1`, `@loc_mission-gate-night`
+Shot 1 is for the Episode 2 opening (replaces P2); shots 2 to 7 are the takedown. If shot 1 fails, run the full P2 alone.
+Attach: @char_fahim_v1 @char_rakib_v1 @loc_mission-gate-night @prop_rakib-s-horse
 ```
 Keep every named man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or raised. Only one line in shot 5 and one in shot 6; otherwise nobody speaks or murmurs.
 @char_fahim_v1: very tall and broad, an old black flat-brim hat, a long worn brown cotton-canvas duster, a grey waistcoat, a thin faded gamchha with bold blue-and-white checks at his throat.
 @char_rakib_v1: thick short black hair swept back, NO HAT, an old black wool coat over a maroon shirt and maroon waistcoat, a thin faded gamchha with bold red-and-white checks at his neck; no gun, no holster. From behind, the back and crown of his head are one solid, even black of thick short hair.
 @char_fahim_v1 is clearly the taller and broader of the two. THE SENTRY is a hired rider in a plain dark coat and wide hat, unarmed, holding a lantern; his face is never clearly seen.
-Cinematic western, 1899 American frontier, a mild night after rain: damp packed dirt, a few shallow puddles. @loc_mission-gate-night is the location: the worn adobe wall with its arched gateway and open wooden doors on the RIGHT, boulders and brush along the foot of the wall on the LEFT; cold moonlight on the wall, orange firelight in the arch. The brothers always move from LEFT to RIGHT. Seven separate shots with clean cuts, 30 seconds. Slow, silent, tense.
-Shot 1 (0–5s): Wide: THE SENTRY stands by the open gateway on the RIGHT with his lantern. In the deep shadow along the wall on the LEFT, two low shapes, one very big, slip from one boulder to the next. The lantern flame flickers.
-Shot 2 (5–9s): Close-up of @char_rakib_v1, three-quarter, crouched in shadow, looking RIGHT, not blinking, breathing slowly through his nose.
-Shot 3 (9–14s): Medium shot, side-on: @char_rakib_v1 steps in from the LEFT behind THE SENTRY, one hand over his mouth, one arm across his chest, and holds him up as he goes limp, as if fainting.
-Shot 4 (14–17s): Close insert: THE SENTRY's fingers loosen on the lantern; @char_fahim_v1's very large hand in a worn brown canvas sleeve closes round the handle and takes its weight. The flame steadies.
-Shot 5 (17–22s): Medium shot, low, in the shadow behind a boulder: THE SENTRY already sits asleep, his chest rising and falling, his hands resting in his lap. @char_rakib_v1 tips the man's hat down over his eyes. Behind them the lantern burns on the ground at the gate. He whispers, in English: "Sleep well."
+@prop_rakib-s-horse is his black-and-white paint, seen only in shot 1.
+Cinematic western, 1899 American frontier. Seven separate shots with clean cuts, 30 seconds. SHOT 1 IS A DIFFERENT DAY AND PLACE: bright late morning, hard sun, a high rocky canyon rim with pines. SHOTS 2 TO 7 are one mild night after rain: damp packed dirt, a few shallow puddles. @loc_mission-gate-night is the location of shots 2 to 7 only: the worn adobe wall with its arched gateway and open wooden doors on the RIGHT, boulders and brush along the foot of the wall on the LEFT; cold moonlight on the wall, orange firelight in the arch. In the night shots the brothers always move from LEFT to RIGHT, slow, silent, tense.
+Shot 1 (0–6s): Daylight, on the sunny rim. Medium close two-shot at eye level, a shallow rain pool in the bare rock between them: @char_rakib_v1 crouches on the RIGHT, facing LEFT, a small wooden comb held still in his neatly oiled hair; on the LEFT the dripping muzzle of @prop_rakib-s-horse lifts from the pool and snorts, and a fine spray of water hits his face. He shuts his eyes, very still, then slowly gives up and smiles.
+Shot 2 (6–10s): Night. Wide: THE SENTRY stands by the open gateway on the RIGHT with his lantern. In the deep shadow along the wall on the LEFT, two low shapes, one very big, slip from one boulder to the next. The lantern flame flickers.
+Shot 3 (10–15s): Medium shot, side-on: @char_rakib_v1 steps in from the LEFT behind THE SENTRY, one hand over his mouth, one arm across his chest, and holds him up as he goes limp, as if fainting.
+Shot 4 (15–18s): Close insert: THE SENTRY's fingers loosen on the lantern; @char_fahim_v1's very large hand in a worn brown canvas sleeve closes round the handle and takes its weight. The flame steadies.
+Shot 5 (18–22s): Medium shot, low, in the shadow behind a boulder: THE SENTRY already sits asleep, his chest rising and falling, his hands resting in his lap. @char_rakib_v1 tips the man's hat down over his eyes. Behind them the lantern burns on the ground at the gate. He whispers, in English: "Sleep well."
 Shot 6 (22–26s): Medium close-up of @char_fahim_v1 at the edge of the arch, orange light across half his face, looking RIGHT into the yard. His jaw sets. A whisper, in English: "Too many."
 Shot 7 (26–30s): From behind both men crouched low in the dark beside the arch, looking through it: a flickering bonfire in the packed-dirt yard with small lamplit arches behind it, @char_fahim_v1 on the RIGHT, @char_rakib_v1 on the LEFT; around the fire many small dark shapes of men, a few moving. @char_fahim_v1's hand closes on @char_rakib_v1's shoulder and draws him back. Hold.
 English lines have a slight 1890s American frontier accent.
-Style: Roger Deakins night look, firelight against deep blue moonlight, 35mm film grain, realistic motion, faces exactly as in the references.
-Sound (natural sound only, no music, no score, no musical tones): crickets, a far fire crackling, one boot in damp dirt, a soft breath, the lantern handle's small creak, low murmur of distant men.
+Style: Roger Deakins natural light; hard white sun in shot 1, firelight against deep blue moonlight in shots 2 to 7; 35mm film grain, realistic motion, faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): shot 1: wind, a horse snorting water; then night crickets, a far fire crackling, one boot in damp dirt, a soft breath, the lantern handle's small creak, low murmur of distant men.
 ```
 
 ## 4B · Mizan and Udoy at the fire (MUST)
