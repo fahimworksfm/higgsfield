@@ -9,7 +9,7 @@
  ["B2_thirty_riders", 5.12, 6.14, "R"],
  ["B2_thirty_riders", 7.06, 7.84, "R"],
  ["D1_come_on", 8.86, 9.88, "R"],
- ["D2_bismillah", 0.12, 1.0, "R"],
+ ["D2_bismillah", 0.52, 1.4, "R"],
  ["D2_thank_me", 12.9, 14.22, "R"],
  ["E0_the_way_down", 7.25, 8.04, "R"],
  ["E2_you_left_apurbo", 0.6, 2.32, "R"],
@@ -20,5 +20,6 @@
  ["F3_thats_family", 9.62, 9.8, "R"],
  ["F3_thats_family", 11.02, 11.7, "R"],
  ["C2_ride", 6.2, 7.0, "F"],
- ["G4_ammar_chithi", 26.7, 27.7, "U"]
+ ["G4_ammar_chithi", 26.7, 27.7, "U"],
+ ["A4_dust", 14.2, 15.35, "R"]
 ]

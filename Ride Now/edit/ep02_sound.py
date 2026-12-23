@@ -1,0 +1,240 @@
+#!/usr/bin/env python3
+"""Ride Now, Episode 2: the production sound, built from the source clips (replaces ep02_dialogue.py).
+
+    python3 ep02_sound.py --ep2 raw --ep1 clips_raw --cut <cut folder> --fix <word takes> \
+        --udoy udoy_EN_out.mp3 --mizan mizan_amma_take2.wav --work <folder for fixed source audio>
+
+- Every cut is a crossfade: each shot's sound runs a little past its picture on both sides ("lead" / "trail" in the
+  shot's options make a longer J- or L-cut, in seconds).
+- A continuous background bed per scene, so the air doesn't change at every cut.
+- Lines are brought to an even level; shots with no line that are much louder than their scene are eased down.
+- Word fixes ("Apurbo", "Udoy") and Udoy's clone are applied to the source audio once, in source time.
+Writes EP02_production.wav, EP02_production.mov (picture + sound) and speech.json.
+"""
+import argparse, json, subprocess, sys
+from pathlib import Path
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import ep02_assemble as A
+
+SR = 48000
+S = lambda t: int(round(t * SR))
+db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
+amp = lambda d: 10 ** (d / 20)
+XF = 0.12          # default half-width of a crossfade
+# lines: (target level in dB, most change allowed)
+SHOUT = {"C2_ride": -15.5, "D1_come_on": -17.5, "D2_bismillah": -17.5, "B1_says_who": -19}
+SOFT = {"A2_hoof": -25, "A3_gur": -22.5, "G4_ammar_chithi": -23, "A4_dust": -21, "recap_sleeve": -21, "E0_the_way_down": -22}
+LINE = -20.5
+# beds: (source, from, to: a stretch without speech), first shot, last shot, level in dB
+BEDS = [
+    (("RA", 0.6, 2.8), "A1_rim_whistle", "A4_dust", -42),
+    (("S8", 0.6, 3.5), "B_gallop_in", "B3_fahim_looks_back", -40),
+    (("Y", 4.2, 7.2), "C1_posse_pours_in", "D2_bismillah", -34),
+    (("S", 21.0, 24.4), "S4_boulder_falls", "S7_brothers_look_back", -33),
+    (("S8", 8.5, 11.5), "E0_the_way_down", "F0b_rakib_rides", -40),
+    (("RC", 12.4, 13.9), "F1_udoy_looks_up", "F3_thats_family", -43),
+    (("G", 6.0, 9.4), "G1_valley", "G4_ammar_chithi", -43),
+]
+
+
+def dec(p, *pre, af=None):
+    cmd = ["ffmpeg", "-nostdin", "-v", "error", *map(str, pre), "-i", str(p), "-vn"] + (["-af", af] if af else [])
+    r = subprocess.run(cmd + ["-f", "f32le", "-ac", "2", "-ar", str(SR), "-"], capture_output=True, check=True)
+    return np.frombuffer(r.stdout, np.float32).reshape(-1, 2).copy()
+
+
+def put(path, y, video=None):
+    inp = ["-f", "f32le", "-ac", "2", "-ar", str(SR), "-i", "-"]
+    cmd = ["ffmpeg", "-v", "error", "-y"] + (["-i", str(video)] if video else []) + inp
+    cmd += (["-map", "0:v", "-map", "1:a", "-c:v", "copy"] if video else []) + ["-c:a", "pcm_s16le", str(path)]
+    subprocess.run(cmd, input=np.clip(y, -1, 1).astype(np.float32).tobytes(), check=True)
+
+
+def ramp(n, up=True):
+    t = np.linspace(0, np.pi / 2, max(1, n))[:, None]
+    return np.sin(t) if up else np.cos(t)
+
+
+def word(p, a, b, tempo):
+    x = dec(p, "-ss", a, "-t", round(b - a, 3), af=f"highpass=f=120,lowpass=f=7000,atempo={tempo}")
+    n = S(0.012)
+    x[:n] *= ramp(n)
+    x[-n:] *= ramp(n, False)
+    return x
+
+
+def join(a, b, n=720):
+    w = np.linspace(0, 1, n)[:, None]
+    return np.concatenate([a[:-n], a[-n:] * (1 - w) + b[:n] * w, b[n:]])
+
+
+def prep(a):
+    """Fixed source audio, in source time, made once."""
+    a.work.mkdir(parents=True, exist_ok=True)
+    if not (a.work / "RC.wav").exists():     # "Apurbo" for the mispronounced word; "Twelve years" stays in sync
+        y = dec(a.ep2 / "RC.mp4")
+        w = word(a.fix / "r_apurbo_take1.mp3", 1.16, 2.04, 1.5)
+        w *= amp(db(y[S(1.02):S(1.42)]) - db(w))
+        over = len(w) - S(0.42)
+        seg = join(join(join(y[:S(1.0)], w), y[S(1.42):S(2.45)]), y[S(2.45) + over:S(4.2)])
+        y[:len(seg)] = seg
+        put(a.work / "RC.wav", y)
+    if not (a.work / "E0.wav").exists():     # "Udoy", over the creek
+        y = dec(a.ep2 / "E0.mp4")
+        i, j, n = S(7.10), min(len(y), S(8.04)), S(0.04)
+        ref = db(y[S(7.22):S(7.58)])
+        amb = y[S(6.15):S(6.15) + j - i].copy()
+        amb[:n] = y[i:i + n] * ramp(n, False) + amb[:n] * ramp(n)
+        w = word(a.fix / "r_udoy_take2.mp3", 0.20, 1.32, 1.25)
+        w *= amp(ref - db(w))
+        y = np.concatenate([y[:i], amb, np.repeat(amb[-S(0.3):][::-1], 1, 0)])
+        y[S(7.18):S(7.18) + len(w)] += w[:len(y) - S(7.18)]
+        put(a.work / "E0.wav", y)
+    if not (a.work / "RD2.wav").exists():    # "Bismillah" 0.4 s later: it started on the very first frame
+        y = dec(a.ep2 / "RD2.mp4")
+        air, n = y[S(1.5):S(1.95)], S(0.05)
+        y[:S(1.6)] = join(air, y[:S(1.2)], n)[:S(1.6)]
+        put(a.work / "RD2.wav", y)
+    if not (a.work / "F.wav").exists():      # "That's not the law.": Udoy's clone, same performance
+        plan = a.work / "F_plan.json"
+        json.dump({"speech": [[8.12, 8.86]], "remove": [], "replace": [
+            {"start": 7.70, "end": 9.30, "file": str(a.udoy.resolve()), "file_start": 0, "line": [8.12, 8.86],
+             "tone_at": 5.2}]}, open(plan, "w"))
+        subprocess.run([sys.executable, HERE / "revoice_multi.py", "--video", a.ep2 / "F.mp4", "--plan", plan,
+                        "--out", a.work / "F_udoy.mov", "--stem", a.work / "F_stem.wav"], check=True)
+        put(a.work / "F.wav", dec(a.work / "F_udoy.mov"))
+
+
+def bed_loop(x, n):
+    """A seamless loop of a short stretch, long enough for n samples."""
+    k = min(S(0.5), len(x) // 3)
+    out = x.copy()
+    while len(out) < n:
+        out = np.concatenate([out[:-k], out[-k:] * ramp(k, False) + x[:k] * ramp(k), x[k:]])
+    return out[:n]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    for k in ("ep2", "ep1", "cut", "fix", "udoy", "mizan", "work"):
+        ap.add_argument(f"--{k}", required=True, type=Path)
+    a = ap.parse_args()
+    prep(a)
+    cut = json.load(open(a.cut / "EP02_cut.json"))
+    by = {c["name"]: c for c in cut}
+    cache = {}
+
+    def source(name):
+        if name not in cache:
+            f = a.work / f"{name}.wav"
+            key = name[4:] if name.startswith(A.EP1) else name
+            cache[name] = dec(f if f.exists() else A.src_path(a, name), af=(A.notch(key) + "anull"))
+        return cache[name]
+
+    lines = {}
+    speech = []
+    for n, s, e, who in json.load(open(HERE / "ep02_speech.json")):
+        if n not in by:
+            print("no shot for line:", n)
+            continue
+        c = by[n]
+        off = c["start"] - (c["aud"][1] if c.get("aud") else c["in"])
+        speech.append([round(s + off, 3), round(e + off, 3), who, n])
+        lines.setdefault(n, []).append((s, e))
+        if s + off < c["start"] - 0.05 - c.get("lead", 0) or e + off > c["end"] + 0.05 + c.get("trail", 0):
+            print("LINE CUT SHORT:", n, s, e)
+    json.dump(sorted(speech), open(a.cut / "speech.json", "w"), indent=1)
+
+    total = S(cut[-1]["end"])
+    y = np.zeros((total, 2), np.float32)
+    scene = {}
+    for b in BEDS:
+        on = False
+        for c in cut:
+            on = on or c["name"] == b[1]
+            if on:
+                scene[c["name"]] = b[3]
+            if c["name"] == b[2]:
+                on = False
+    silent = lambda c: c["src"] in ("card", "black")
+    for i, c in enumerate(cut):
+        if silent(c):
+            continue
+        src, t0 = c["aud"] if c.get("aud") else (c["src"], c["in"])
+        x = source(src)
+        hard_in = i == 0 or silent(cut[i - 1])
+        hard_out = i == len(cut) - 1 or silent(cut[i + 1])
+        dis_in, dis_out = (cut[i - 1].get("dis", 0) if i else 0) / 24, c.get("dis", 0) / 24
+        pre = c.get("lead", 0 if hard_in or dis_in else XF)
+        post = c.get("trail", 0 if hard_out or dis_out else XF)
+        d = c["end"] - c["start"]
+        if pre > t0:  # no sound that early in the clip: hold its own air instead
+            k = S(pre - t0)
+            air = bed_loop(x[S(t0 + 0.05):S(t0 + 0.75)], k)
+            x, t0 = np.concatenate([air, x]), pre
+            shift = pre - (c["aud"][1] if c.get("aud") else c["in"])
+        else:
+            shift = 0
+        pre, post = pre, min(post, max(0, len(x) / SR - t0 - d))
+        g = np.ones((S(t0 + d + post) - S(t0 - pre), 1), np.float32)
+        seg = x[S(t0 - pre):S(t0 + d + post)].copy()
+        g = g[:len(seg)]
+        # even out the lines
+        for s, e in lines.get(c["name"], []):
+            s, e = s + shift, e + shift
+            if c["name"] == "recap_sleeve":
+                continue
+            want = SHOUT.get(c["name"], SOFT.get(c["name"], LINE))
+            chg = float(np.clip(want - db(x[S(s):S(e)]), -6, 6))
+            p, q, r = max(0, S(s - 0.12 - t0 + pre)), min(len(seg), S(e + 0.15 - t0 + pre)), S(0.1)
+            env = np.zeros(len(seg))
+            env[p:q] = chg
+            env = np.convolve(np.pad(env, r, "edge"), np.ones(2 * r + 1) / (2 * r + 1), "valid")[:len(seg)]
+            g *= amp(env)[:, None]
+        # ease a loud silent shot towards its scene
+        if c["name"] not in lines and "level" in c:
+            g *= amp(c["level"])
+        seg *= g
+        # crossfade: centred on the cut
+        fi = S(min(pre, 0.5)) if "lead" in c else S(dis_in) if dis_in else S(2 * pre)
+        fo = S(min(post, 0.35)) if "trail" in c else S(dis_out) if dis_out else S(2 * post)
+        fi, fo = max(fi, S(0.02)), max(fo, S(0.02))
+        fi, fo = min(fi, len(seg) // 2), min(fo, len(seg) // 2)
+        seg[:fi] *= ramp(fi)
+        seg[-fo:] *= ramp(fo, False)
+        at = S(c["start"] - pre)
+        seg = seg[max(0, -at):total - at]
+        y[max(0, at):max(0, at) + len(seg)] += seg
+    for (src, s, e), first, last, level in BEDS:
+        if first not in by or last not in by:
+            print("bed skipped:", first, last)
+            continue
+        x = source(src)[S(s):S(e)]
+        i0, i1 = by[first], by[last]
+        lead = 0 if silent(cut[max(0, i0["i"] - 1)]) else 0.5
+        trail = 0 if i1["i"] + 1 < len(cut) and silent(cut[i1["i"] + 1]) else 0.5
+        p, q = S(i0["start"] - lead), S(i1["end"] + trail)
+        b = bed_loop(x, q - p) * amp(level - db(x))
+        n = S(1.0) if lead else S(0.25)
+        b[:n] *= ramp(n)
+        n = S(1.0) if trail else S(0.02)
+        b[-n:] *= ramp(n, False)
+        y[p:q] += b[:total - p]
+    # Mizan's voice-over in the recap
+    c = by["recap_sleeve"]
+    v = dec(a.mizan, af="highpass=f=160,lowpass=f=6000,equalizer=f=3000:t=q:w=1.2:g=-3,aecho=0.85:0.55:38|83:0.22|0.12")
+    v *= amp(SOFT["recap_sleeve"] - np.percentile([db(v[i:i + 4800]) for i in range(0, len(v) - 4800, 4800)], 75))
+    p = S(c["start"] + c["vo"][1])
+    room = S(c["end"]) - p + (S(1.0) if cut[c["i"] + 1]["src"] == "black" else 0)
+    v = v[:room]
+    y[p:p + len(v)] += v
+    put(a.cut / "EP02_production.wav", y)
+    put(a.cut / "EP02_production.mov", y, a.cut / "EP02_picture.mov")
+    print(f"production sound {len(y) / SR:.2f} s, peak {np.abs(y).max():.2f}")
+
+
+if __name__ == "__main__":
+    main()

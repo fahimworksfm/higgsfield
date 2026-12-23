@@ -133,3 +133,19 @@ Cut times come from the director's session (`EP02_EDL.md` and `EP03_EDL_NOTES.md
 | 50.917–55.542 | from 5.70 | it starts to burn |
 | 64.500–67.167 | from 12.40 | the portrait, over "Six of us had that picture." (new cutaway) |
 | 78.583–80.583 | from 20.90 | the portrait burns away, after "Twelve years nobody came." (new cutaway) |
+
+## v10 (23 Dec): 3:13, the cutting pass
+Both critics panels judged every cut of v9 (`EP02_REVIEW_V9.md`), then checked v10. Runtime was not a limit.
+
+**What was wrong in v9, and is fixed**
+- **Sound drift.** Shots weren't whole frames, so sound slipped about 0.3 s against picture by the end. Every shot is now an exact number of frames.
+- **A lost line.** v7 trimmed off Rakib's "...So's everybody else." (RA 14.2–15.35). A4 now runs to 16.0. Never cut it before 15.4.
+- **The slide was out of order.** Now: heave, boulder, wall falls, Udoy outruns the dust, posse skids, brothers look back, the cough.
+- **Hats in the valley.** G1 is now T 17.2–20.9.
+- **Hard sound cuts.** `ep02_sound.py` builds the production track from the source clips: a crossfade at every cut, a continuous bed per scene, sound leads and trails, and even dialogue levels.
+
+**New beats:** the brothers waiting below (E0 0.1–2.4); "And a white horse." and "Twelve years." over Fahim's face; Fahim silent after "You left him."; hooves digging in before the race; the dust settling, then Udoy seeing the riders.
+
+**Dissolves** only where time passes: inside the recap, morning to canyon, quarrel to rest, rest to dusk, canyon to valley, and the brothers pulling up.
+
+**Lesson:** when a review says "trim", check the line list first. A line that isn't in `ep02_speech.json` isn't protected.

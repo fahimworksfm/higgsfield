@@ -26,75 +26,93 @@ HUM = {"F": [110.7, 221.4], "R1": [90.0, 180.0], "E": [90.0], "RC": [90.0, 160.0
 # (name, source, in, out, options)
 #   flip: mirror; aud: (source, in) for the sound; subs: [(t_from_shot_start, t_end, text)]; crop: zoom on the left
 EP1 = "ep1:"
-# grades for the Setup 8 pick-ups, to sit with their neighbours
-SHADE = "curves=all='0/0.02 0.2/0.27 0.5/0.6 1/1',colorbalance=rs=.07:bs=-.06:rm=.06:bm=-.05"
-WARM = "colorbalance=rm=.05:bm=-.05:rh=.03:bh=-.04"
-HANDS = "selectivecolor=reds=0 .06 .10 .28:yellows=0 .04 .08 .22,eq=gamma=0.94"
+# grades, so neighbours match (critics' notes on v9)
+SHADE = "curves=all='0/0.02 0.2/0.30 0.5/0.64 1/1',hue=s=0.65,colorbalance=rm=.05:bm=-.03"   # Setup 8, the creek
+COOL = "colorbalance=rm=-.05:gm=.01:bm=.05:rs=-.02:bs=.03,eq=saturation=0.92"                  # W1 leans purple-brown
+WARM = "selectivecolor=greens=0 .25 .1 .1:yellows=0 .08 -.05 .06,colorbalance=rm=.03:bm=-.03:rh=.03:bh=-.03,eq=saturation=0.9"                  # late gold, less green
+HANDS = "selectivecolor=reds=0 .06 .10 .28:yellows=0 .04 .08 .22,eq=gamma=0.94,colorbalance=rm=.02:bm=-.03"
+QUARREL = "curves=all='0/0 0.5/0.45 1/0.95',hue=s=0.78,colorbalance=rm=-.06:gm=.005:bm=.05:rs=-.02:bs=.03"      # Rakib to match Fahim
+DUSK = "curves=all='0/0 0.5/0.38 1/0.82',colorbalance=rh=.04:bs=.05:bm=.04"                    # Udoy looks up, at dusk
+SLIDE = "curves=all='0/0 0.5/0.43 1/0.88',colorbalance=rm=-.03:bm=.04"                         # U1 darker and bluer
+RIM = "curves=all='0/0 0.6/0.57 1/0.9'"                                                        # B0's sky down to B2's
+PINK = "eq=saturation=0.82,colorbalance=rm=-.02:gm=.01:rh=.02:bs=.02"                                     # Udoy at sunset
+TAN = "colorbalance=rs=.04:rm=.06:gm=-.02:bm=-.04:rh=.04:gh=-.01:bh=-.04,eq=gamma=0.9:saturation=0.92"                   # S4's stone to match RD2
+SUNSET = "eq=saturation=0.7,colorbalance=bm=.04:bh=.05"                                        # G3's sky towards G2
 
+# options: subs, flip, zoom + anchor, box (crop x:y:w:h), grade, crush, memory
+#   dis: dissolve into the next shot (frames; inside the in/out points)   fin / fout: fade from / to black (frames)
+#   lead / trail: the sound starts before / runs on after the picture (seconds)   aud: (source, in) for the sound
 SHOTS = [
-    # Recap: four images, Ep 1's sound
-    ("recap_poster", "POSTER", 4.2, 5.8, {"memory": True}),  # the new wanted poster (23 Dec)
-    ("recap_lasso", EP1 + "D2_t2", 14.4, 16.4, {"memory": True}),
-    ("recap_rim", "R1", 0.3, 2.5, {"memory": True}),
-    ("recap_sleeve", EP1 + "F", 11.6, 14.0, {"vo": ("mizan", 0.05), "memory": True}),  # Mizan: "Amma... Still sweet." (Ep 1, take 2)
-    ("GAP", "black", 0, 1.2, {}),  # a beat of black and silence: the recap ends, the episode begins
+    # Recap: four images as one memory
+    ("recap_poster", "POSTER", 8.2, 10.2, {"memory": True, "dis": 8}),
+    ("recap_lasso", EP1 + "D2_t2", 14.5, 16.6, {"memory": True, "dis": 8, "level": -6}),
+    ("recap_rim", "R1", 0.3, 2.3, {"memory": True, "dis": 8}),
+    ("recap_sleeve", EP1 + "F", 11.6, 14.4, {"vo": ("mizan", 0.35), "memory": True, "fout": 8, "trail": 0.4}),
+    ("GAP", "black", 0, 1.0, {}),
     # A: cold open, Rakib and Toofan
-    ("A1_rim_whistle", "RA", 0.0, 2.85, {}),
+    ("A1_rim_whistle", "RA", 0.0, 2.85, {"fin": 10, "lead": 0.6}),
     ("A2_hoof", "RA", 3.4, 6.7, {"subs": [(1.1, 3.1, "Easy, Toofan. Easy.")]}),
-    ("A3_gur", "RA", 6.8, 11.70, {"subs": [(2.35, 3.55, "Eat your gur."), (3.75, 4.88, "The brothers are coming today.")]}),  # RA cuts at 11.71
-    ("A3b_toofan_ears", "I", 12.0, 14.5, {}),
-    ("A4_dust", "RA", 11.95, 15.0, {}),
-    ("B_gallop_in", "S", 0.6, 3.6, {}),  # the narrows, hooves coming in (Ep 1's take had a bald Udoy)
-    # B
-    ("B0_wrong_way", "R1", 6.8, 9.4, {}),  # raw already looks down-RIGHT: no flip
-    ("B1_says_who", "S", 4.0, 7.2, {}),  # Clip S shot 2: high angle past the boulder, "Says who?"
-    ("B2_thirty_riders", "R2", 4.4, 8.3, {}),
-    ("B3_fahim_looks_back", "S8", 0.6, 3.6, {"grade": SHADE}),  # Setup 8: he hears the posse
+    ("A3_gur", "RA", 6.8, 11.62, {"subs": [(2.35, 3.55, "Eat your gur."), (3.75, 4.75, "The brothers are coming today.")]}),
+    ("A3b_toofan_ears", "I", 12.0, 13.9, {"lead": 0.4}),
+    ("A4_dust", "RA", 11.95, 16.0, {"dis": 14}),  # his line "...So's everybody else." is at 14.2-15.35: never cut before it
+    # B: back to the present
+    ("B_gallop_in", "S", 0.05, 3.55, {}),
+    ("B0_wrong_way", "R1", 6.8, 9.35, {"grade": RIM}),
+    ("B1_says_who", "S", 3.7, 7.0, {}),
+    ("B2_thirty_riders", "R2", 4.1, 7.35, {"trail": 0.7}),  # "And a white horse." over Fahim
+    ("B3_fahim_looks_back", "S8", 0.05, 3.3, {"grade": SHADE}),
     # C
-    ("C1_posse_pours_in", "W1", 1.5, 5.3, {}),
-    ("C1b_white_horse", "Y", 4.2, 7.3, {}),  # Clip Y shot 2: the white horse rides with the posse
-    ("C2_ride", "S8", 4.6, 7.6, {"grade": SHADE}),  # Setup 8: "RIDE!" (the old take said "Run!")
-    ("C3_gallop_out", "C", 8.5, 10.8, {}),
-    # D
-    ("D1_run_to_boulder", "RD1", 0.5, 5.5, {}),  # run and pole in one piece (Y's Udoy had a different face)
-    ("D1x_udoy_looks_back", "S", 8.4, 11.4, {}),  # Clip S shot 3: Udoy glances back
-    ("D1x_fahim_drives", "Y", 11.3, 13.8, {}),  # Clip Y shot 4
-    ("D1_come_on", "RD1", 7.1, 10.6, {}),
-    ("D1_crack", "I", 4.25, 6.8, {}),  # I cuts at 4.21
-    ("D1_riders_below", "Y", 18.2, 20.6, {}),  # Clip Y shot 6: the high angle, riders clearly visible
-    ("D2_bismillah", "RD2", 0.0, 3.1, {"subs": [(0.1, 1.3, "In God's name!")]}),
-    ("S4_boulder_falls", "S", 13.2, 15.5, {}),  # over Rakib's shoulder: the boulder goes, the posse below
-    ("U1_udoy_escapes", "U1", 0.0, 4.0, {}),
-    ("S5_wall_falls", "S", 15.7, 20.7, {}),  # the wall comes down BETWEEN the brothers and the posse
-    ("I3_hooves_skid", "I", 8.6, 10.5, {}),
-    ("S6_posse_reins_in", "S", 20.9, 24.4, {}),  # the posse reins in in the dust
-    ("S7_brothers_look_back", "S", 26.2, 29.4, {}),  # beyond the rubble, the two look back
-    ("D2_thank_me", "RD2", 9.8, 14.6, {}),
-    # E
-    ("E0_the_way_down", "E0", 2.7, 8.04, {}),  # Rakib comes down; the three together ("OO-doy" at the very end)
-    ("E1_spectacles", "E", 0.0, 3.9, {}),
-    ("E2_you_left_apurbo", "RC", 0.0, 4.2, {}),
-    ("E3_left_him_alive", "E", 10.0, 13.25, {}),
-    ("E4_you_left_him", "RC", 4.3, 7.6, {}),
-    ("E4b_fahim_alone", "S8", 12.2, 15.8, {"zoom": 1.5, "anchor": "tl", "grade": WARM}),  # Setup 8: he takes it in
-    ("E5_udoy_looks", "E", 16.8, 19.5, {}),
-    ("E6_horses_drink", "S8", 8.6, 11.0, {"zoom": 1.4, "anchor": "l"}),  # breather
-    ("E7_sugar_shared", "S8", 21.5, 24.5, {"grade": HANDS}),  # Rakib shares the gur with Udoy (pays off A3)
-    # F
-    ("F0_ride_on", "T", 1.2, 4.6, {}),  # Clip T shot 1: the three in single file, late light (no hats but Fahim)
-    ("F0b_rakib_rides", "T", 4.8, 7.8, {}),  # Clip T shot 2: Rakib alone, after "You left him"
-    ("F1_udoy_looks_up", "F", 0.0, 3.7, {}),  # raw already looks up-RIGHT: no flip
+    ("C1_posse_pours_in", "W1", 1.5, 5.6, {"grade": COOL}),
+    ("C1b_white_horse", "Y", 4.95, 7.35, {"trail": 0.5}),
+    ("C2_ride", "S8", 5.2, 7.65, {"grade": SHADE}),
+    ("C3_gallop_out", "Y", 0.1, 3.85, {"trail": 0.4}),  # the old C take was a different-looking canyon
+    # D: the boulder
+    ("D1_run_to_boulder", "RD1", 0.5, 5.5, {}),
+    ("D1x_udoy_looks_back", "S", 8.6, 11.1, {}),
+    ("D1y_posse_hooves", "Y", 22.0, 23.6, {"trail": 0.4}),
+    ("D1_come_on", "RD1", 7.7, 10.4, {}),
+    ("D1_crack", "I", 4.9, 6.7, {"lead": 0.3}),
+    ("D1x_fahim_drives", "Y", 12.4, 14.3, {}),
+    ("D1_riders_below", "Y", 18.2, 20.6, {}),
+    ("D2_bismillah", "RD2", 0.0, 3.2, {"subs": [(0.5, 1.75, "In God's name!")]}),
+    ("S4_boulder_falls", "S", 13.42, 15.2, {"grade": TAN}),
+    ("S5_wall_falls", "S", 15.7, 20.7, {"trail": 0.8}),       # the wall falls first...
+    ("U1_udoy_escapes", "U1", 1.2, 4.1, {"grade": SLIDE}),    # ...then Udoy outruns the dust
+    ("I3_hooves_skid", "I", 8.4, 10.4, {}),
+    ("S6_posse_reins_in", "S", 20.9, 24.4, {}),
+    ("S7_brothers_look_back", "S", 25.9, 29.6, {}),
+    ("D2_thank_me", "RD2", 9.8, 14.95, {}),
+    # E: the creek
+    ("E0_the_way_down", "E0", 0.1, 8.04, {"lead": 0.5}),      # opens on the two of them waiting below
+    ("E1_spectacles", "E", 0.0, 3.85, {}),
+    ("E2_you_left_apurbo", "RC", 0.2, 2.6, {"grade": QUARREL, "trail": 1.1}),  # "Twelve years." over Fahim
+    ("E3_left_him_alive", "E", 10.5, 13.2, {}),
+    ("E4_you_left_him", "RC", 4.6, 7.7, {"grade": QUARREL}),
+    ("E3b_fahim_takes_it", "E", 9.25, 10.95, {}),
+    ("E5_udoy_looks", "E", 16.8, 19.8, {"dis": 14}),
+    ("E6_horses_drink", "S8", 8.3, 11.4, {"zoom": 1.4, "anchor": "l", "grade": WARM, "lead": 0.5}),
+    ("E4b_fahim_alone", "S8", 12.2, 15.8, {"zoom": 1.5, "anchor": "tl", "grade": WARM}),
+    ("E7_sugar_shared", "S8", 21.1, 24.6, {"grade": HANDS, "dis": 8}),  # the gur is in Udoy's hand before it dissolves
+    # F: dusk
+    ("F0_ride_on", "T", 0.6, 4.6, {}),
+    ("F0b_rakib_rides", "T", 4.8, 8.0, {}),
+    ("F1_udoy_looks_up", "F", 0.0, 3.7, {"grade": DUSK}),
     ("F2_far_rim", "W2", 1.0, 5.5, {"aud": ("F", 5.0), "zoom": 1.15}),
-    ("F3_thats_family", "RC", 8.1, 12.8, {}),
-    # G
-    ("G0_the_mouth", "T", 9.0, 12.7, {}),  # Clip T shot 3: the race to the gold opening
-    ("G0_into_sun", "T", 12.9, 16.0, {}),  # Clip T shot 4: through the mouth
-    ("G1_valley", "G", 0.0, 4.8, {}),
-    ("G2_white_horse", "G", 5.0, 9.0, {}),
-    ("G3_letter", "Gremake", 10.4, 15.4, {"crush": True}),  # the white-horse rider, a silhouette, tucks the letter into his coat
-    ("G4_ammar_chithi", "S3", 26.05, 27.95, {"subs": [(0.6, 1.75, "Amma's letter.")]}),  # Ep 3 Setup 3: whisper confirmed by Fahim; its own sound
+    ("F3_thats_family", "RC", 8.1, 12.7, {}),
+    # G: the valley
+    ("G0a_spurs", "X", 23.2, 24.4, {"lead": 0.5}),
+    ("G0_the_mouth", "T", 9.2, 12.7, {}),
+    ("G0_into_sun", "T", 12.9, 16.6, {"dis": 12}),
+    ("G1_valley", "T", 17.2, 20.9, {}),                       # the old G take had hats on all three
+    ("G1a_dust_settles", "T", 22.9, 24.5, {"dis": 10}),        # the last hooves stop: they have pulled up
+    ("G1b_udoy_sees", "S3", 28.35, 29.9, {"grade": PINK}),
+    ("G2_white_horse", "G", 5.0, 9.5, {}),
+    ("G3_letter", "Gremake", 10.3, 16.2, {"crush": True, "box": "1130:636:680:40", "grade": SUNSET}),  # closer: it reads as a letter, no text
+    ("G4_ammar_chithi", "S3", 25.8, 28.4, {"subs": [(0.9, 2.2, "Amma's letter.")], "grade": PINK}),
+    ("BLACK1", "black", 0, 0.7, {}),
     ("END", "card", 0, 4.0, {}),
-    ("H_stinger", "H", 1.5, 8.0, {"crop": True, "aud": ("F", 0.0)}),
+    ("BLACK2", "black", 0, 0.5, {}),
+    ("H_stinger", "H", 0.0, 8.0, {"box": "1536:864:0:0", "aud": ("F", 0.0), "fin": 12, "fout": 14, "lead": 0.5}),
 ]
 
 
@@ -102,6 +120,10 @@ def run(cmd):
     r = subprocess.run([str(c) for c in cmd], capture_output=True, text=True)
     if r.returncode:
         sys.exit(f"failed: {' '.join(map(str, cmd))}\n{r.stderr[-1500:]}")
+
+
+def frames(shot):
+    return round((shot[3] - shot[2]) * FPS)
 
 
 def src_path(a, name):
@@ -114,11 +136,12 @@ def notch(name):
 
 def render(a, tmp, i, shot, out):
     name, src, t0, t1, o = shot
-    d = round(t1 - t0, 3)
+    nf = frames(shot)
+    d = nf / FPS  # whole frames only, or sound and picture drift apart over the episode
     if src == "black":
         run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-t", d, "-i", f"color=black:s={W}x{H}:r={FPS}",
              "-f", "lavfi", "-t", d, "-i", "anullsrc=r=48000:cl=stereo", "-vf", "format=yuv420p",
-             "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-c:a", "pcm_s16le", "-shortest", out])
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-c:a", "pcm_s16le", "-shortest", out])
         return
     if src == "card":
         png = tmp / f"{name}.png"
@@ -126,7 +149,7 @@ def render(a, tmp, i, shot, out):
         run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", FPS, "-t", d, "-i", png,
              "-f", "lavfi", "-t", d, "-i", "anullsrc=r=48000:cl=stereo",
              "-vf", f"fade=t=in:d=0.4,fade=t=out:st={d - 0.5}:d=0.5,format=yuv420p",
-             "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-c:a", "pcm_s16le", "-shortest", out])
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-c:a", "pcm_s16le", "-shortest", out])
         return
     vf = [f"scale={W}:{H}"]
     if o.get("crop"):
@@ -136,6 +159,8 @@ def render(a, tmp, i, shot, out):
                   "colorchannelmixer=.9:.1:0:0:.05:.85:.05:0:0:.1:.75:0,vignette=PI/4.5,noise=alls=9:allf=t")
     if o.get("crush"):
         vf.append("curves=all='0/0 0.3/0.12 0.6/0.5 1/1'")
+    if o.get("box"):
+        vf.append(f"scale={W}:{H},crop={o['box']},scale={W}:{H}:flags=lanczos")
     if o.get("zoom"):
         z = o["zoom"]
         an = o.get("anchor", "")
@@ -146,22 +171,26 @@ def render(a, tmp, i, shot, out):
         vf.append("hflip")
     if o.get("grade"):
         vf.append(o["grade"])
+    if o.get("fin"):
+        vf.append(f"fade=t=in:s=0:n={o['fin']}")
+    if o.get("fout"):
+        vf.append(f"fade=t=out:s={nf - o['fout']}:n={o['fout']}")
     vf.append(f"fps={FPS},format=yuv420p")
-    asrc, ain = o.get("aud", (src, t0))
-    cmd = ["ffmpeg", "-y", "-v", "error", "-ss", t0, "-t", d, "-i", src_path(a, src),
-           "-ss", ain, "-t", d, "-i", src_path(a, asrc)]
+    asrc, ain = o.get("aud", (src, t0))  # the shot's own sound; the real mix is ep02_sound.py
+    cmd = ["ffmpeg", "-y", "-v", "error", "-ss", t0, "-t", d + 0.2, "-i", src_path(a, src),
+           "-ss", ain, "-t", d + 0.2, "-i", src_path(a, asrc)]
     fc = f"[0:v]{','.join(vf)}[v0];"
     last = "v0"
     for k, (s, e, text) in enumerate(o.get("subs", []), 1):
         png = tmp / f"{name}_{k}.png"
         sub_png(text, png)
-        cmd += ["-loop", "1", "-framerate", FPS, "-t", d, "-i", png]
+        cmd += ["-loop", "1", "-framerate", FPS, "-t", d + 0.2, "-i", png]
         fc += (f"[{k + 1}:v]format=rgba,fade=t=in:st={s}:d=0.12:alpha=1,fade=t=out:st={e - 0.12}:d=0.12:alpha=1[s{k}];"
                f"[{last}][s{k}]overlay=0:0:enable='between(t,{s},{e})'[v{k}];")
         last = f"v{k}"
     aname = asrc[4:] if asrc.startswith(EP1) else asrc
     fc += (f"[1:a]{notch(aname)}aresample=48000,aformat=channel_layouts=stereo,"
-           f"afade=t=in:d=0.04,afade=t=out:st={d - 0.04}:d=0.04[a]")
+           f"apad,atrim=end_sample={nf * 2000},afade=t=in:d=0.04,afade=t=out:st={d - 0.04}:d=0.04[a]")
     if o.get("vo") and a.mizan:
         k = len(o.get("subs", [])) + 2
         cmd += ["-i", a.mizan]
@@ -172,8 +201,8 @@ def render(a, tmp, i, shot, out):
                         f"highpass=f=160,lowpass=f=6000,equalizer=f=3000:t=q:w=1.2:g=-3,"
                         f"aecho=0.85:0.55:38|83:0.22|0.12,volume=8dB,adelay={ms}|{ms}[vo];"
                         f"[bed][vo]amix=inputs=2:duration=first:normalize=0[a]")
-    cmd += ["-filter_complex", fc, "-map", f"[{last}]", "-map", "[a]", "-t", d,
-            "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-c:a", "pcm_s16le", out]
+    cmd += ["-filter_complex", fc, "-map", f"[{last}]", "-map", "[a]", "-frames:v", nf,
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-c:a", "pcm_s16le", out]
     run(cmd)
 
 
@@ -201,22 +230,43 @@ def main():
 
     with ThreadPoolExecutor(3) as ex:
         files = list(ex.map(job, SHOTS))
-    t, cut, lst = 0.0, [], []
+    t, cut, groups = 0.0, [], [[]]
     for i, (shot, f) in enumerate(zip(SHOTS, files)):
         out = a.out / "shots" / f"{i:02d}_{shot[0]}.mov"
         if not out.exists():
             os.link(f, out)
-        d = round(shot[3] - shot[2], 3)
-        cut.append({"i": i, "name": shot[0], "src": shot[1], "in": shot[2], "out": shot[3], "start": round(t, 3),
-                    "end": round(t + d, 3), **{k: v for k, v in shot[4].items() if k != "subs"}})
-        lst.append(f"file '{out.resolve()}'")
-        t += d
+        o, nf = shot[4], frames(shot)
+        cut.append({"i": i, "name": shot[0], "src": shot[1], "in": shot[2], "out": shot[3], "start": round(t / FPS, 4),
+                    "end": round((t + nf) / FPS, 4), **{k: v for k, v in o.items() if k != "subs"}})
+        groups[-1].append((out.resolve(), nf, o.get("dis", 0)))
+        if not o.get("dis"):
+            groups.append([])
+        t += nf - o.get("dis", 0)
         print(f"{i:02d} {shot[0]:22s} {cut[-1]['start']:7.2f}-{cut[-1]['end']:7.2f}")
-    (tmp / "list.txt").write_text("\n".join(lst) + "\n")
-    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", tmp / "list.txt",
-         "-c:v", "copy", "-c:a", "pcm_s16le", a.out / "EP02_rough_dialogue.mov"])
+
+    def joined(g):  # shots linked by dissolves become one piece
+        if len(g) == 1:
+            return g[0][0]
+        f = (tmp / f"{g[0][0].stem}_dis.mov").resolve()
+        cmd = ["ffmpeg", "-y", "-v", "error"]
+        fc, last, off = "", "0:v", 0
+        for k, (p, nf, dis) in enumerate(g):
+            cmd += ["-i", p]
+            if k:
+                off += g[k - 1][1] - g[k - 1][2]
+                fc += f"[{last}][{k}:v]xfade=transition=fade:duration={g[k - 1][2] / FPS}:offset={off / FPS}[x{k}];"
+                last = f"x{k}"
+        run(cmd + ["-filter_complex", fc.rstrip(";"), "-map", f"[{last}]", "-an", "-r", FPS, "-c:v", "libx264", "-preset",
+                   "veryfast", "-crf", "15", "-pix_fmt", "yuv420p", f])
+        return f
+
+    with ThreadPoolExecutor(3) as ex:
+        parts = list(ex.map(joined, [g for g in groups if g]))
+    (tmp / "list.txt").write_text("".join(f"file '{p}'\n" for p in parts))
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", tmp / "list.txt", "-map", "0:v",
+         "-c:v", "copy", a.out / "EP02_picture.mov"])
     (a.out / "EP02_cut.json").write_text(json.dumps(cut, indent=1))
-    print(f"total {t:.2f} s")
+    print(f"total {t / FPS:.2f} s, {t} frames")
 
 
 if __name__ == "__main__":
