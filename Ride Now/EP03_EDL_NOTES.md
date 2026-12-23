@@ -138,3 +138,21 @@ Goes inside Setup 7, after 21.4 s. All shots keep, no retake.
 | Mizan: "Ekhon tui kerani." | 17.6 – 21.5 | keep; speech at about 18.7 – 20.0; the words need the creator's ear |
 | Udoy pushes his spectacles up | 21.8 – 25.5 | keep |
 | lens cap comes off | 26.0 – 29.9 | keep; last shot of the flashback, match cut to the photograph |
+
+## Setup 11 · Ship, 1886: the boy (30 s, 23 Dec 15:37)
+
+Checked by picture only. Faces match the young portraits. Six shots keep; the last needs a crop.
+
+| Beat | In – out | Verdict |
+|---|---|---|
+| Apurbo alone on the rope | 0.2 – 3.8 | keep |
+| Fahim looks, his face softens | 4.2 – 7.8 | keep; use from 4.8, the smile comes at about 5.5 |
+| hands on the ektara | 8.1 – 11.8 | keep; 3 s is enough |
+| Apurbo looks up and smiles | 12.2 – 16.6 | keep |
+| Fahim draws him close: "Ay. Amader shathe." | 16.9 – 21.6 | keep, the heart of the flashback; the words need the creator's ear |
+| two hands clasped | 23.8 – 24.85 | use only the finished clasp, slowed to about 2.5 s; before 23.8 the fingers tangle |
+| six from behind | 25.1 – 29.9 | the plate camera stands behind them with its lens toward us, and there is no photographer. Crop it out: 54 % of the frame, left edge at 24.5 %, top edge at 0. Soft, so 1.5 to 2 s at most, or skip it |
+
+**Flashback order:** 10.2 to 10.6, 11.1 to 11.6, (11.7 cropped, optional), 10.7 lens cap, match cut to the photograph (Setup 7, 17.0 – 21.4), Fahim lifts his eyes.
+
+**All Episode 3 story footage is now shot.** Still to come: the life pass clips L3 and Home.
