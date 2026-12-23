@@ -10,7 +10,8 @@ Writes:
   - shots/NN_name.mp4: every shot as its own 1080p file, for re-cutting in DaVinci.
 No grade, no name cards, no time stamps. Subtitles only on foreign-language lines.
 """
-import argparse, json, subprocess, sys, tempfile
+import argparse, hashlib, json, os, subprocess, sys, tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -25,9 +26,14 @@ HUM = {"F": [110.7, 221.4], "R1": [90.0, 180.0], "E": [90.0], "RC": [90.0, 160.0
 # (name, source, in, out, options)
 #   flip: mirror; aud: (source, in) for the sound; subs: [(t_from_shot_start, t_end, text)]; crop: zoom on the left
 EP1 = "ep1:"
+# grades for the Setup 8 pick-ups, to sit with their neighbours
+SHADE = "curves=all='0/0.02 0.2/0.27 0.5/0.6 1/1',colorbalance=rs=.07:bs=-.06:rm=.06:bm=-.05"
+WARM = "colorbalance=rm=.05:bm=-.05:rh=.03:bh=-.04"
+HANDS = "selectivecolor=reds=0 .06 .10 .28:yellows=0 .04 .08 .22,eq=gamma=0.94"
+
 SHOTS = [
     # Recap: four images, Ep 1's sound
-    ("recap_poster", EP1 + "B_t2", 17.0, 18.6, {"memory": True}),
+    ("recap_poster", "POSTER", 4.2, 5.8, {"memory": True}),  # the new wanted poster (23 Dec)
     ("recap_lasso", EP1 + "D2_t2", 14.4, 16.4, {"memory": True}),
     ("recap_rim", "R1", 0.3, 2.5, {"memory": True}),
     ("recap_sleeve", EP1 + "F", 11.6, 14.0, {"vo": ("mizan", 0.05), "memory": True}),  # Mizan: "Amma... Still sweet." (Ep 1, take 2)
@@ -43,11 +49,11 @@ SHOTS = [
     ("B0_wrong_way", "R1", 6.8, 9.4, {}),  # raw already looks down-RIGHT: no flip
     ("B1_says_who", "S", 4.0, 7.2, {}),  # Clip S shot 2: high angle past the boulder, "Says who?"
     ("B2_thirty_riders", "R2", 4.4, 8.3, {}),
-    ("B3_fahim_looks_back", "B", 11.2, 14.0, {"flip": True}),
+    ("B3_fahim_looks_back", "S8", 0.6, 3.6, {"grade": SHADE}),  # Setup 8: he hears the posse
     # C
     ("C1_posse_pours_in", "W1", 1.5, 5.3, {}),
     ("C1b_white_horse", "Y", 4.2, 7.3, {}),  # Clip Y shot 2: the white horse rides with the posse
-    ("C2_ride", "C", 5.1, 8.5, {}),
+    ("C2_ride", "S8", 4.6, 7.6, {"grade": SHADE}),  # Setup 8: "RIDE!" (the old take said "Run!")
     ("C3_gallop_out", "C", 8.5, 10.8, {}),
     # D
     ("D1_run_to_boulder", "RD1", 0.5, 5.5, {}),  # run and pole in one piece (Y's Udoy had a different face)
@@ -70,7 +76,10 @@ SHOTS = [
     ("E2_you_left_apurbo", "RC", 0.0, 4.2, {}),
     ("E3_left_him_alive", "E", 10.0, 13.25, {}),
     ("E4_you_left_him", "RC", 4.3, 7.6, {}),
+    ("E4b_fahim_alone", "S8", 12.2, 15.8, {"zoom": 1.5, "anchor": "tl", "grade": WARM}),  # Setup 8: he takes it in
     ("E5_udoy_looks", "E", 16.8, 19.5, {}),
+    ("E6_horses_drink", "S8", 8.6, 11.0, {"zoom": 1.4, "anchor": "l"}),  # breather
+    ("E7_sugar_shared", "S8", 21.5, 24.5, {"grade": HANDS}),  # Rakib shares the gur with Udoy (pays off A3)
     # F
     ("F0_ride_on", "T", 1.2, 4.6, {}),  # Clip T shot 1: the three in single file, late light (no hats but Fahim)
     ("F0b_rakib_rides", "T", 4.8, 7.8, {}),  # Clip T shot 2: Rakib alone, after "You left him"
@@ -83,7 +92,7 @@ SHOTS = [
     ("G1_valley", "G", 0.0, 4.8, {}),
     ("G2_white_horse", "G", 5.0, 9.0, {}),
     ("G3_letter", "Gremake", 10.4, 15.4, {"crush": True}),  # the white-horse rider, a silhouette, tucks the letter into his coat
-    ("G4_ammar_chithi", "G", 13.7, 16.3, {"subs": [(1.7, 2.75, "Amma's letter.")]}),  # cut to black on the last word
+    ("G4_ammar_chithi", "S3", 26.05, 27.95, {"subs": [(0.6, 1.75, "Amma's letter.")]}),  # Ep 3 Setup 3: whisper confirmed by Fahim; its own sound
     ("END", "card", 0, 4.0, {}),
     ("H_stinger", "H", 1.5, 8.0, {"crop": True, "aud": ("F", 0.0)}),
 ]
@@ -129,9 +138,14 @@ def render(a, tmp, i, shot, out):
         vf.append("curves=all='0/0 0.3/0.12 0.6/0.5 1/1'")
     if o.get("zoom"):
         z = o["zoom"]
-        vf.append(f"crop=iw/{z}:ih/{z},scale={W}:{H}")
+        an = o.get("anchor", "")
+        x = "0" if "l" in an else "iw-ow" if "r" in an else "(iw-ow)/2"
+        y = "0" if "t" in an else "ih-oh" if "b" in an else "(ih-oh)/2"
+        vf.append(f"crop=iw/{z}:ih/{z}:{x}:{y},scale={W}:{H}")
     if o.get("flip"):
         vf.append("hflip")
+    if o.get("grade"):
+        vf.append(o["grade"])
     vf.append(f"fps={FPS},format=yuv420p")
     asrc, ain = o.get("aud", (src, t0))
     cmd = ["ffmpeg", "-y", "-v", "error", "-ss", t0, "-t", d, "-i", src_path(a, src),
@@ -156,7 +170,7 @@ def render(a, tmp, i, shot, out):
         # production dialogue, with a short outdoor reflection (a dry close voice is what sounded "recorded")
         fc = fc[:-3] + (f",volume=-3dB[bed];[{k}:a]aresample=48000,aformat=channel_layouts=stereo,"
                         f"highpass=f=160,lowpass=f=6000,equalizer=f=3000:t=q:w=1.2:g=-3,"
-                        f"aecho=0.85:0.55:38|83:0.22|0.12,volume=-2dB,adelay={ms}|{ms}[vo];"
+                        f"aecho=0.85:0.55:38|83:0.22|0.12,volume=8dB,adelay={ms}|{ms}[vo];"
                         f"[bed][vo]amix=inputs=2:duration=first:normalize=0[a]")
     cmd += ["-filter_complex", fc, "-map", f"[{last}]", "-map", "[a]", "-t", d,
             "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-c:a", "pcm_s16le", out]
@@ -168,14 +182,30 @@ def main():
     ap.add_argument("--ep2", required=True, type=Path)
     ap.add_argument("--ep1", required=True, type=Path)
     ap.add_argument("--out", required=True, type=Path)
+    ap.add_argument("--cache", type=Path, help="keep rendered shots here between versions")
     ap.add_argument("--mizan", type=Path, help="Mizan's 'Amma... Still sweet.' take (kept out of the repo)")
     a = ap.parse_args()
     (a.out / "shots").mkdir(parents=True, exist_ok=True)
     tmp = Path(tempfile.mkdtemp())
+    cache = a.cache or a.out / "cache"
+    cache.mkdir(parents=True, exist_ok=True)
+    code = hashlib.md5(Path(__file__).read_text().split("def run(")[1].encode()).hexdigest()
+
+    def job(shot):  # unchanged shots come from the cache
+        f = cache / (hashlib.md5((repr(shot) + code + str(a.mizan)).encode()).hexdigest()[:16] + ".mov")
+        if not f.exists():
+            part = f.with_suffix(".part.mov")
+            render(a, tmp, 0, shot, part)
+            part.rename(f)
+        return f
+
+    with ThreadPoolExecutor(3) as ex:
+        files = list(ex.map(job, SHOTS))
     t, cut, lst = 0.0, [], []
-    for i, shot in enumerate(SHOTS):
+    for i, (shot, f) in enumerate(zip(SHOTS, files)):
         out = a.out / "shots" / f"{i:02d}_{shot[0]}.mov"
-        render(a, tmp, i, shot, out)
+        if not out.exists():
+            os.link(f, out)
         d = round(shot[3] - shot[2], 3)
         cut.append({"i": i, "name": shot[0], "src": shot[1], "in": shot[2], "out": shot[3], "start": round(t, 3),
                     "end": round(t + d, 3), **{k: v for k, v in shot[4].items() if k != "subs"}})

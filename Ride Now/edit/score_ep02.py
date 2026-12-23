@@ -26,7 +26,8 @@ CUES = [
     ("e2_escape", "U1_udoy_escapes", 0.4, 0.0, "U1_udoy_escapes", 0.2, 0.3, -3),
     ("e2_impact", "S5_wall_falls", 1.0, 0.0, "D2_thank_me", 0.0, 1.0, 0),
     ("e2_creek", "E1_spectacles", 0.0, 0.0, "E5_udoy_looks", 1.0, 1.0, -7),
-    ("e2_farrim", "F0_ride_on", 0.0, 0.0, "F3_thats_family", 0.8, 1.0, -3),
+    ("e2_coldopen", "E6_horses_drink", 0.0, 0.0, "F0b_rakib_rides", 1.0, 1.8, -5),  # the harmonica from the gur scene comes back
+    ("e2_farrim", "F1_udoy_looks_up", 0.0, 0.0, "F3_thats_family", 0.8, 1.0, -3),
     ("e2_valley", "G0_the_mouth", 0.0, 0.0, "G4_ammar_chithi", 0.2, 0.03, -4),
     ("e2_end", "END", 0.0, 0.0, "END", 0.0, 0.8, 0),
     ("e2_stinger", "H_stinger", 0.0, 0.0, "H_stinger", 0.5, 0.8, -2),
@@ -105,7 +106,7 @@ def main():
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ac", "2", "-ar", str(SR), "-i", "-",
                     "-c:a", "pcm_s24le", mix], input=out.astype(np.float32).tobytes(), check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a.video, "-i", mix, "-map", "0:v", "-map", "1:a",
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", a.out], check=True)
     print("peak", round(float(pk), 2), "->", a.out)
 

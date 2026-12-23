@@ -105,3 +105,31 @@ New footage, all of it from 30-second coverage clips, cut in post:
 
 ## Voice test (23 Dec): keep the clones
 I tested ElevenLabs Voice Design for Rakib against his clone: three candidates, Bengali accent with a frontier drawl worn in. **Fahim chose to keep the clone.** The designed voice is saved but unused: "Rakib frontier (design)" `SxaGVhcEsF2ugBOS5zCn`. Remixing an existing clone isn't possible with the MCP tools.
+
+## Rough cut v9 (23 Dec): 3:05, with the new pick-ups
+Cut times come from the director's session (`EP02_EDL.md` and `EP03_EDL_NOTES.md` on `main`).
+
+| Shot | Source | Note |
+|---|---|---|
+| Recap poster | POSTER 4.2–5.8 | the new wanted poster |
+| Fahim hears the posse | S8 0.6–3.6 | replaces B 11.2–14.0; shadows lifted, blue warmed |
+| "RIDE!" | S8 4.6–7.6 | replaces C2 ("Run!"); same grade |
+| Fahim alone | S8 12.2–15.8 | after "You left him."; 150 %, top left, hides three stray riders |
+| Horses drink | S8 8.6–11.0 | 140 %, left, hides the wrong third horse |
+| Sugar shared | S8 21.5–24.5 | Rakib gives Udoy the gur; pays off the cold open |
+| "আম্মার চিঠি" | S3 26.05–27.95 | new whisper, confirmed by Fahim; own sound, so the ElevenLabs take is out |
+
+- **Not used:** the canteen (reads as a liquor flask) and the gamchha wringing (spare, S8 17.5–20.6).
+- **Score:** the cold open's harmonica returns from the horses to Rakib riding alone. The far-rim cue now starts on Udoy looking up, so it no longer runs out before "That's family."
+- **Mizan's recap line** is about 10 dB louder; v8 had it too low.
+- **Tools:** `ep02_assemble.py` renders in parallel with `--cache`; `ep02_dialogue.py` does the voice passes; `ep02_speech.json` holds every line in source time.
+
+## Episode 1 V4: the new poster (23 Dec)
+`edit/ep01_poster_swap.py` puts it into E1-V3. Picture only; the audio is copied untouched.
+
+| Timeline | Poster clip | Shot |
+|---|---|---|
+| 48.875–50.917 | from 0.30 | the poster is dropped on the fire |
+| 50.917–55.542 | from 5.70 | it starts to burn |
+| 64.500–67.167 | from 12.40 | the portrait, over "Six of us had that picture." (new cutaway) |
+| 78.583–80.583 | from 20.90 | the portrait burns away, after "Twelve years nobody came." (new cutaway) |
