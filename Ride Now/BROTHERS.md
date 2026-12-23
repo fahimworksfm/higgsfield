@@ -51,7 +51,7 @@ Six character seats (one per brother) and the historian settled this. *(inv)* = 
 | 9 | Apurbo's humming always stops where Fahim stopped teaching him: "The rest on land." He waits, nobody helps, and he finishes it himself. |
 
 ## Story and dialogue changes to test in the scripts
-- **The page (Ep 5):** Udoy's page has only the date, the sum and a small "?". The railroad's receipt is pinned to it by Sumit. Udoy suspected; Sumit proves. (Before, Udoy seemed to own the proof and say nothing.) The torn page prop needs remaking.
+- **DECIDED by the creator, 23 Dec: the page (Eps 4, 5, 7, 8).** One torn page from Udoy's ledger: his Bengali date and a small "?". Pasted on it, the railroad's receipt: **PAID TO MIZAN, $2,000**, signed in Mizan's own hand, **মিজান**, and dated **the day before the robbery**. Udoy suspected and never knew; Sumit hid the receipt for twelve years and now gives it up; Mizan's own hand gives him away. Ep 4: Sumit tears out the page and pastes the receipt on it. Ep 5: Rakib reads the two dates. Ep 7: Udoy "They never added up." Fahim: "আমিও।" ("Me too."). Remake `@prop_torn-page`. Checked: nothing shot contradicts it; the 1887 rain scene is that payment.
 - **Apurbo:** "অনেক দেরি করলেন, ভাই।" with the formal *korlen*, as to a stranger; he returns to *korle* in Ep 9. He says "Mizan **bhai**", and Rakib flinches.
 - **Fahim says less.** Ep 5 "I'm here now" becomes "জানি।" Ep 8: "Read them." Mizan reads one letter aloud and stops. "Forty-one."
 - **Mizan:** "Fahim comes back for his people. Late. But he comes." In Ep 7 he doesn't snatch the ledger and run: he picks it up, puts on his hat and walks to his horse.

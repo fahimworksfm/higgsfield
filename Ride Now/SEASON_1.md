@@ -69,7 +69,7 @@ What makes "Ride Now" different from every other Western. Use these in every epi
 
 ### Locked in (the top five)
 1. **The gamchha is the gang's sign.** Every Ledger Boy wears the checked cotton gamchha somewhere: bandana, sweatband, sling. Rakib's dark red bandana becomes a **red gamchha**. Brothers recognise each other by it at a distance; in Ep 7, Mizan's men who turn tie one on.
-2. **Udoy's ledger is in Bengali script and Bengali numerals (১২৩).** Nobody outside the old crew can read it, which is why everyone needs Udoy, not just the book. The torn page: date and amount in Bengali numerals; only "MIZAN — PAID BY RAILROAD" in English, the railroad's own receipt line, so it jumps out.
+2. **Udoy's ledger is in Bengali script and Bengali numerals (১২৩).** Nobody outside the old crew can read it, which is why everyone needs Udoy, not just the book. The torn page (decided 23 Dec): his Bengali date and a small "?"; pasted on it, the railroad's receipt, "PAID TO MIZAN, $2,000", signed মিজান and dated the day before the robbery. Udoy suspected; Sumit proves.
 3. **Fahim's dawn prayer.** Ep 7 opens on Fahim praying alone on a cloth in the dirt, the mission in the mist below, before he rides in. No words. The quietest and strongest image of the season.
 4. **Boli khela for the big fights.** Traditional Chittagong wrestling (grips, throws, no punches): Rakib vs Kalu in Ep 7, Fahim vs Mizan in Ep 8. Different from every saloon brawl.
 5. **The theme turns from whistle to ektara.** Morricone whistle and twangy guitar that becomes an ektara or sarod line on the same melody. Suno: "spaghetti western with sitar and ektara". Western first, Bengali underneath.
@@ -158,7 +158,7 @@ Each episode, about 2:00 (flexible): cold open (10–15 s) · story (40–45 s) 
 - Sumit takes the ledger. **SUMIT:** "Twelve years of numbers. Every dollar, every name. You have beautiful handwriting, Mr. Udoy." **UDOY:** "And you're still his lawyer." **SUMIT:** "Somebody has to be."
 - A buggy. **Colonel Pierce** steps down, white gloves. **PIERCE:** "The book is your business, Mizan. The valley is mine. By the end of the week."
 - **MIZAN:** "It was never about the book." **UDOY:** "It's about Fahim." **MIZAN:** "Fahim always comes back for his people. It's his worst habit."
-- Unseen, Sumit tears a page from the ledger.
+- Unseen, Sumit tears a page from the ledger and pastes onto it the receipt he has hidden for twelve years.
 - **ACTION: the silent takedown.** Outside the wall, Fahim and Rakib creep up on the gate sentry. Rakib's arm around his neck, a hand over his mouth, the man lowered limp to the ground. **FAHIM** (whispering): "Quiet." Through an archway they see Udoy and thirty men: too many. They pull back.
 - **Hook:** On the ridge, Fahim and Rakib look down at the fire. Behind them, a stone rolls in the dark.
 
@@ -167,7 +167,7 @@ Each episode, about 2:00 (flexible): cold open (10–15 s) · story (40–45 s) 
 - **ACTION: the fight on the ridge.** Apurbo scrambles up the rocks in the dark, two of Mizan's men climbing after him with torches. Fahim drops off a boulder onto the first. Rakib and the second roll among the rocks; the man tumbles down the slope in a slide of stones. Fahim pulls Apurbo up by the hand.
 - **RAKIB:** "*Ke pathaise tore?*" (Who sent you?) **APURBO:** "Nobody. I came by myself."
 - **FAHIM:** "Little brother." **APURBO:** "You said you'd come back for me." **FAHIM:** "I'm here now." **APURBO:** "*Onek deri korle, bhai.*" (You took very long.)
-- The page: *MIZAN — PAID BY RAILROAD.* **APURBO:** "Sumit gave it to me. He says it's time they knew. And Pierce wants the river valley cleared. Mizan rides at dawn." **RAKIB:** "Rosa's valley." **FAHIM:** "And the River People's."
+- The page: Udoy's date and "?", and the receipt: *PAID TO MIZAN, $2,000*, signed মিজান. Rakib reads the dates: it is the day before. **APURBO:** "Sumit gave it to me. He says it's time they knew. And Pierce wants the river valley cleared. Mizan rides at dawn." **RAKIB:** "Rosa's valley." **FAHIM:** "And the River People's."
 - **Hook:** **FAHIM:** "Then we need Rosa."
 
 ### Ep 6: "Rosa"

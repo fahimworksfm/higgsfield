@@ -156,3 +156,17 @@ Checked by picture only. Faces match the young portraits. Six shots keep; the la
 **Flashback order:** 10.2 to 10.6, 11.1 to 11.6, (11.7 cropped, optional), 10.7 lens cap, match cut to the photograph (Setup 7, 17.0 – 21.4), Fahim lifts his eyes.
 
 **All Episode 3 story footage is now shot.** Still to come: the life pass clips L3 and Home.
+
+## L3 · the valley at dusk (keeper, generated 23 Dec 16:55 UTC)
+| Shot | In–out (s) | Use |
+|---|---|---|
+| Empty valley, glow low right | 0.2–4.1 | dusk scene, opening or breather |
+| Hoof prints in the grass | 4.8–7.0 | short, 2 s; the prints are soft, don't hold |
+| Far rainstorm | 9.4–13.4 | **3 s, just after Fahim turns right.** Add far thunder. It becomes the rain in Ep 4. A bright gap shows on the right: cool and darken it a little so it isn't a second sunset |
+| The two horses' heads | 14.0–17.8 | the dark horse's ears come forward at about 14.9; cut in just before |
+| Seed heads against the glow | 18.4–21.7 | 2 s, into the rice field from home |
+| Bedrolls and cup | 22.3–25.2 | spare. The open bedroll came out folded, so "one slept in, one not" doesn't read |
+| Fahim's horse alone, the paint far off | 26.0–29.9 | strongest shot; last breath before the hook, or Ep 4 opening |
+
+## Home stills (keepers)
+River (`hf_20261223_171554`), date palm (`171657`), pond (`171712`). The boat points LEFT: flip that shot so it moves RIGHT.
