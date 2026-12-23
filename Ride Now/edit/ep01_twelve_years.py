@@ -1,5 +1,5 @@
 # Ride Now Ep 1: put a new take of the "12 years" line (1:14.7) into the voices track, matched to Udoy's "ship" line, then rebuild the mix.
-# 6 = his own recording of 23 Dec (used), 7 = the same through his clone. Run in scratchpad/twelve. Recordings are not in the repo.
+# 6 = his own recording of 23 Dec, 7 = the same through his clone (used: Fahim's pick). Run in scratchpad/twelve. Recordings are not in the repo.
 import sys; sys.path.insert(0,'/home/user/higgsfield/Ride Now/edit')
 import numpy as np, subprocess, os
 from concurrent.futures import ThreadPoolExecutor
