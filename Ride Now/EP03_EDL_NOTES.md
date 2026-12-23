@@ -170,3 +170,13 @@ Checked by picture only. Faces match the young portraits. Six shots keep; the la
 
 ## Home stills (keepers)
 River (`hf_20261223_171554`), date palm (`171657`), pond (`171712`). The boat points LEFT: flip that shot so it moves RIGHT.
+
+## H1A · Home, cool morning (keeper, all six shots, generated 23 Dec 18:13 UTC, `hf_20261223_181335`)
+| Shot | In–out (s) | Use |
+|---|---|---|
+| Boat on the wide river | 0.2–5.3 | Ep 1, Udoy writing. **Flip it** so the boat moves RIGHT |
+| River surface | 5.7–9.6 | bridge, or under a line |
+| Drop falling into the clay pot | 10.0–14.7, drop falls about 13.2 | Ep 2, after the sugar |
+| Clay pot on the date palm | 15.1–20.2 | Ep 2, or spare |
+| Hut and pond in rain | 20.6–25.2 | Ep 4, from rain on the courtyard |
+| Banana leaf tips its water | 25.6–29.9, pours about 27.3 | Ep 4; a good cut on the pour |
