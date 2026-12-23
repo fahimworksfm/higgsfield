@@ -84,3 +84,17 @@ Lift his face slightly in the grade in every shot.
 | Fahim's hand comes away | 15.8 – 18.9 | after Fahim stops (Setup 2, 2.0 – 4.0); then Cutter's fist (Setup 5, 15.2) |
 | four riders block the canyon | 20.0 – 24.4 | **do not use:** it reads as a cave, not the canyon mouth. Clip B 10.9 – 13.7 already covers it |
 | Cutter puts his belt back on | 24.8 – 28.0 | after he walks off (Setup 5, 24.8 – 28.4) |
+
+## Setup 3 · Rakib and Udoy (30 s, 23 Dec 04:03): all seven keep
+
+| Beat | In – out | Where it goes |
+|---|---|---|
+| Rakib rolls onto his back, winded | 0.2 – 3.9 | after Cutter walks off (Setup 5, 24.8 – 28.4) |
+| forehead against the paint horse | 4.3 – 8.6 | next; hold it, this is the breather |
+| climbs into the saddle | 9.1 – 12.8 | before "He's not going anywhere" |
+| Udoy's hand straightens his gamchha | 13.2 – 18.0 | after "I'll go." |
+| Udoy looks at him, small smile | 18.7 – 21.4 | straight after the hand |
+| Udoy shuts his eyes and breathes | 21.9 – 25.4 | before he rides out |
+| whisper, "Ammar chithi" | 26.0 – 29.6 (speech 26.7 – 27.7) | **Episode 2, G4** |
+
+Listen: double M in "Ammar". If it says "amar", Udoy records the line; do not redo the clip.
