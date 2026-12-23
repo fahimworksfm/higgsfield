@@ -49,7 +49,7 @@ Start a new chat with:
 | @Sumit | 5'9" | The fixer / lawyer. Smooth, polished | Smooth, confident |
 | @Rakib | 5'8" | The enforcer / muscle. Loyal, short fuse | Rough, gravelly, quick |
 | @Apurbo | 5'2" (shortest by far) | The youngest, the "little brother". Emotional | Softer, younger |
-| @Udoy | — | Second lead for two-character (duo) stories with Fahim | — |
+| @Udoy | 5'10" | Second lead for two-character (duo) stories with Fahim | — |
 
 - Each of us has a **front-facing portrait** and a **full-body photo** (front, side, back) on a plain background.
 - Reference wardrobe from the full-body photos: Fahim navy shirt; Mizan olive jacket over a light tee; Apurbo beige shirt; Rakib navy suit; Sumit black tee (dark suit works for him as the lawyer).
