@@ -60,3 +60,15 @@ Lift his face slightly in the grade in every shot.
 | Cutter lowers the fist | 18.7 – 19.9 | |
 | D2-3 "Told you. Don't." | 22.2 – 24.4 | speech 22.5 and 23.8; lift his face slightly |
 | Cutter walks off, rubs his jaw | 24.8 – 28.4 | then his belt (Setup 9 shot 7) |
+
+## Setup 4 · Fight one (30 s, 23 Dec 01:22): all keep, two edit fixes
+
+| Script shot | In – out | Note |
+|---|---|---|
+| B5 Rakib gathers the reins (retake) | 0.4 – 3.4 | replaces Clip B 17.0 – 19.0; lift his face |
+| C1 the charge | 4.7 – 7.5 | he comes out from behind the paint horse |
+| C2 the punch | 8.5 – 9.6 | **Rakib has a holstered revolver here, which is wrong: Cutter took his belt off for this fight.** Scale 162 %, anchored top right: it goes out of frame. Darken the bottom edge to lose two small belt glints. Never use 9.6 – 11.3. Setup 6 shot 6 can go on the impact |
+| C3 Cutter touches his lip | 11.6 – 15.0 | the almost-smile is at 14.4 |
+| hat back on | 15.8 – 19.8 | |
+| C4 the tackle | 20.6 – 22.4 | darken Rakib's waist until 21.0; the horse alone 22.4 – 24.3 is a spare |
+| I1 Rakib comes up | 25.0 – 28.5 | then the miss (Setup 5, 0.8) |
