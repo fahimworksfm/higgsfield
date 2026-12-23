@@ -1,0 +1,154 @@
+# Episode 4, "The Bait": six setups (lean plan, Seedance 2.6, 30 s each)
+
+Reviewed by director, screenwriter, Western speaker, outlaw, Crew 1, Mizan and Sumit; fixes in. Shoot in this order: if free time ends after 4D, the episode still stands.
+
+| Rank | Setup | What it is | Need |
+|---|---|---|---|
+| 1 | **4A** | The takedown at the gate | MUST |
+| 2 | **4B** | Mizan and Udoy at the fire | MUST |
+| 3 | **4C** | Sumit, the page and the boy | MUST |
+| 4 | **4D** | The ridge: the cup and the stone | MUST |
+| 5 | **4E** | Pierce | SHOULD |
+| 6 | **4F** | Two cents, and the sack | SHOULD |
+
+No setup is only "nice to have"; those shots went to Muse and stills.
+
+## Running order (about 2:30)
+Rain on the yard, into rain on the home pond (Muse, H1A) · Sumit's shoes 4 s (Muse) · 4F two cents · 4C Sumit and Udoy · 4E Pierce · 2 s of 4D shot 1, the brothers watching · 4F the sack · 4B Mizan and Udoy, the mug · 4A the takedown · 4C the page and the plate · Udoy's prayer (4F shot 3) · 4D the cup, the stone. **Hook:** both heads turn. Black.
+
+## Not Seedance
+| Shot | Made with |
+|---|---|
+| Rain drumming on the courtyard dirt, puddles, dripping roof beams; then drying ground under the moon | Muse, `@loc_mission-courtyard-night` picture |
+| Sumit's shoes: a rag, perfect black toecaps, then a hole in the sole plugged with folded paper | Muse, hands only |
+| Two saddled horses, very dark and black-and-white paint, tied under a rock overhang in rain, after Sumit's shoes | Muse |
+| White horse on a picket line at night; empty road and hills; crickets in wet grass | Muse |
+| The torn page with the receipt, 3 to 4 s after 4C shot 5 | Still, `@prop_torn-page`, slow push |
+| The jute sack stencilled CALCUTTA | Nano Banana still, slow push |
+| Rakib's ১৮৮_ in the dirt, last figure wrong, wiped out by his palm | Nano Banana still; optional |
+| Far storm; hut and banana leaf in rain | Already shot: L3, H1A |
+
+## 4A · The takedown at the gate (MUST)
+Nobody is hurt: the man faints and is seen breathing; the lantern goes back to its post so nobody comes to look. Fahim saves the lantern instead of speaking.
+Attach: `@char_fahim_v1`, `@char_rakib_v1`, `@loc_mission-gate-night`
+```
+Keep every named man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or raised. Only one line in shot 5 and one in shot 6; otherwise nobody speaks or murmurs.
+@char_fahim_v1: very tall and broad, an old black flat-brim hat, a long worn brown cotton-canvas duster, a grey waistcoat, a thin faded gamchha with bold blue-and-white checks at his throat.
+@char_rakib_v1: thick short black hair swept back, NO HAT, an old black wool coat over a maroon shirt and maroon waistcoat, a thin faded gamchha with bold red-and-white checks at his neck; no gun, no holster. From behind, the back and crown of his head are one solid, even black of thick short hair.
+@char_fahim_v1 is clearly the taller and broader of the two. THE SENTRY is a hired rider in a plain dark coat and wide hat, unarmed, holding a lantern; his face is never clearly seen.
+Cinematic western, 1899 American frontier, a mild night after rain: damp packed dirt, a few shallow puddles. @loc_mission-gate-night is the location: cold moonlight on the wall, orange firelight in the arch. The brothers always move from LEFT to RIGHT. Seven separate shots with clean cuts, 30 seconds. Slow, silent, tense.
+Shot 1 (0–5s): Wide: THE SENTRY stands by the open gateway on the RIGHT with his lantern. In the deep shadow along the wall on the LEFT, two low shapes, one very big, slip from one boulder to the next. The lantern flame flickers.
+Shot 2 (5–9s): Close-up of @char_rakib_v1, three-quarter, crouched in shadow, looking RIGHT, not blinking, breathing slowly through his nose.
+Shot 3 (9–14s): Medium shot, side-on: @char_rakib_v1 steps in from the LEFT behind THE SENTRY, one hand over his mouth, one arm across his chest, and holds him up as he goes limp, as if fainting.
+Shot 4 (14–17s): Close insert: THE SENTRY's fingers loosen on the lantern; @char_fahim_v1's very large hand in a worn brown canvas sleeve closes round the handle and takes its weight. The flame steadies.
+Shot 5 (17–22s): Medium shot, low, in the shadow behind a boulder: THE SENTRY already sits asleep, his chest rising and falling, his hands resting in his lap. @char_rakib_v1 tips the man's hat down over his eyes. Behind them the lantern burns on the ground at the gate. He whispers, in English: "Sleep well."
+Shot 6 (22–26s): Medium close-up of @char_fahim_v1 at the edge of the arch, orange light across half his face, looking RIGHT into the yard. His jaw sets. A whisper, in English: "Too many."
+Shot 7 (26–30s): From behind both men crouched low in the dark beside the arch, looking through it: a flickering bonfire far off, @char_fahim_v1 on the RIGHT, @char_rakib_v1 on the LEFT; around the fire many small dark shapes of men, a few moving. @char_fahim_v1's hand closes on @char_rakib_v1's shoulder and draws him back. Hold.
+English lines have a slight 1890s American frontier accent.
+Style: Roger Deakins night look, firelight against deep blue moonlight, 35mm film grain, realistic motion, faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): crickets, a far fire crackling, one boot in damp dirt, a soft breath, the lantern handle's small creak, low murmur of distant men.
+```
+
+## 4B · Mizan and Udoy at the fire (MUST)
+The heart of the episode: Udoy is the bait. The mug pays off in 4D and in Episode 8.
+Attach: `@char_mizan_v1`, `@char_udoy_v1`, `@loc_mission-courtyard-night`
+```
+Keep every named man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or raised. One line per shot at most.
+@char_udoy_v1: thick black wavy hair, full to the crown, NO HAT, a big black beard, small round steel wire-rimmed spectacles with round lenses, an old dark brown tweed three-piece suit, a cream collarless shirt, a short thin faded cotton gamchha with bold green-and-white checks over his LEFT shoulder.
+@char_mizan_v1: a long full black beard, a tailored pale grey frock coat, black waistcoat, white shirt, black string tie, a light grey wide-brim hat, very clean and well kept; no gun, no holster.
+@char_mizan_v1 is a little taller than @char_udoy_v1.
+Cinematic western, 1899 American frontier, a mild night after rain: damp packed dirt, a few shallow puddles. @loc_mission-courtyard-night is the location. The fire is in the middle. @char_udoy_v1 sits on a wooden crate on the LEFT of the fire, looking RIGHT. @char_mizan_v1 sits on a chair on the RIGHT of the fire, looking LEFT. Between them on a low box: a dark teapot, a thin white china cup full of tea, set in front of @char_udoy_v1, who never touches it, and one old chipped blue enamel mug with a rusty handle. English lines have a slight 1890s American frontier accent. Seven separate shots with clean cuts, 30 seconds. Quiet and warm; the warmth is the threat.
+Shot 1 (0–4s): Wide, side-on: the two men across the fire, @char_udoy_v1 LEFT, @char_mizan_v1 RIGHT; the arches glow behind them; the fire flickers and a few small figures move in the dark beyond.
+Shot 2 (4–8s): Medium close-up of @char_mizan_v1, looking LEFT, almost fond: "It was never about the book."
+Shot 3 (8–12s): Close-up of @char_udoy_v1, looking RIGHT, firelight on his round lenses. He has already worked it out. Flat: "It's about fah-HEEM."
+Shot 4 (12–18s): Close-up of @char_mizan_v1, looking LEFT into the fire, with small pauses: "fah-HEEM comes back for his people. Late. But he comes."
+Shot 5 (18–21s): Medium close-up of @char_udoy_v1: he looks away from the fire over his shoulder toward the dark gateway on the LEFT, and quickly back down, afraid he has shown something.
+Shot 6 (21–26s): Insert, hands only: a clean brown hand in a pale grey sleeve pours amber tea into the old chipped blue enamel mug standing on the box, then slowly turns its handle toward bare ground by the fire where nobody sits.
+Shot 7 (26–30s): Medium shot of @char_mizan_v1 alone, looking LEFT at the full mug nobody will drink, its steam rising. His smile fades. Hold.
+Style: Roger Deakins night look, firelight against deep blue moonlight, 35mm film grain, realistic motion, faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): fire crackling, tea pouring, crickets, horses shifting far off, near silence under the lines.
+```
+
+## 4C · Sumit, the page and the boy (MUST)
+Episode 5 can't happen without it. Readable paper is a still (see below); in the clip it is never readable.
+Attach: `@char_sumit_v1`, `@char_udoy_v1`, `@char_apurbo_v1`, `@loc_mission-courtyard-night`, `@prop_udoy-s-journal`
+```
+Keep every named man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or raised. One line per shot at most.
+@char_sumit_v1: an old ready-made black three-piece suit, brushed and neat, a white wing collar, a black tie, a black bowler hat; no gun.
+@char_udoy_v1: thick black wavy hair, full to the crown, NO HAT, a big black beard, small round steel wire-rimmed spectacles with round lenses, an old dark brown tweed three-piece suit, a cream collarless shirt, a short thin faded cotton gamchha with bold green-and-white checks over his LEFT shoulder.
+@char_apurbo_v1: a small, slight man of about 25, clothes too big for him, a cap, a faded blue shirt with the sleeves rolled, braces, a thin grey scarf, and an old small one-string ektara slung on his back by a cord.
+@char_sumit_v1 and @char_udoy_v1 are about the same height; @char_apurbo_v1 is much shorter than both. @prop_udoy-s-journal is the ledger. Writing on any paper stays soft and unreadable.
+Cinematic western, 1899 American frontier, a mild night after rain: damp packed dirt, a few shallow puddles. @loc_mission-courtyard-night is the location. The fire is in the middle. @char_udoy_v1 sits on a wooden crate on the LEFT of the fire, looking RIGHT. @char_sumit_v1 is on the RIGHT of the fire, looking LEFT. English lines have a slight 1890s American frontier accent. Seven separate shots with clean cuts, 30 seconds.
+Shot 1 (0–5s): Medium two-shot, side-on: @char_sumit_v1 stands on the RIGHT with the ledger open in one hand, turning a page with one finger; @char_udoy_v1 sits on the LEFT watching the book, not the man. @char_sumit_v1, smooth: "You have beautiful handwriting, Mister OO-doy."
+Shot 2 (5–8s): Close-up of @char_udoy_v1, looking up to the RIGHT. Dry: "And you're still his lawyer."
+Shot 3 (8–12s): Medium close-up of @char_sumit_v1, looking LEFT; the smile stays, the eyes don't: "Somebody has to be."
+Shot 4 (12–16s): Insert, hands only, low angle: below the firelight, a pale grey sleeve gesturing, blurred, just beyond; brown hands in black sleeves and white cuffs hold the ledger; a wet thumb runs slowly down the fold and one page comes away without a sound.
+Shot 5 (16–21s): Medium close-up of @char_sumit_v1 alone by one candle, bareheaded, the bowler upside down in his hand: he draws a small yellowed slip of paper from its lining, and presses it flat onto the page in front of him.
+Shot 6 (21–26s): Medium two-shot by a low wall, away from the fire: @char_sumit_v1 squats barefoot on the RIGHT, his black shoes set neatly beside him, a tin plate of rice in his hand; without looking at him he slides the plate LEFT to @char_apurbo_v1, whose fingers find a small folded paper under it.
+Shot 7 (26–30s): Close-up of @char_apurbo_v1, looking down, then up to the RIGHT, eyes wide, understanding only that it matters. He says nothing. Hold.
+Style: Roger Deakins night look, firelight against deep blue moonlight, 35mm film grain, realistic motion, faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): fire crackling, a page turning, no tearing sound, a tin plate sliding on stone, crickets.
+```
+
+## 4D · The ridge: the cup and the stone (MUST)
+The hook. The cup is the one Fahim hid in his coat in 1A.
+Attach: `@char_fahim_v1`, `@char_rakib_v1`, `@loc_mission-ridge-night`
+```
+Keep every named man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or raised. One line per shot at most.
+@char_fahim_v1: very tall and broad, an old black flat-brim hat, a long worn brown cotton-canvas duster, a grey waistcoat, a thin faded gamchha with bold blue-and-white checks at his throat.
+@char_rakib_v1: thick short black hair swept back, NO HAT, an old black wool coat over a maroon shirt and maroon waistcoat, a thin faded gamchha with bold red-and-white checks at his neck; no gun, no holster. From behind, the back and crown of his head are one solid, even black of thick short hair.
+@char_fahim_v1 is clearly the taller and broader of the two.
+Cinematic western, 1899 American frontier, a mild night after rain: damp packed dirt, a few shallow puddles. @loc_mission-ridge-night is the location: a cold camp with NO fire, only blue moonlight and a faint orange glow from the mission far below. The brothers sit low on the open shelf; the mission is to their RIGHT; the dark rocks are behind them on the LEFT. English lines have a slight 1890s American frontier accent. Seven separate shots with clean cuts, 30 seconds.
+Shot 1 (0–4s): Wide from behind: @char_rakib_v1 on the LEFT and @char_fahim_v1 on the RIGHT sit apart in the dark, just below the crest, dark hillside beyond them, never against the sky, looking down at the small fire far below.
+Shot 2 (4–9s): Insert, hands only: very large brown hands in worn canvas sleeves set a dented tin cup beside another on a flat stone, then pour clear water into it from a round, cloth-covered army water bottle.
+Shot 3 (9–13s): Medium close-up of @char_rakib_v1, looking RIGHT and down at the second cup. The anger goes out of his face. Low: "He's not here, bh-eye." The last word is Bangla for "brother": one short, breathy syllable.
+Shot 4 (13–17s): Close-up of @char_fahim_v1, looking RIGHT at the far fire. A long breath, then, barely heard: "I know."
+Shot 5 (17–21s): Medium two-shot, side-on: they sit without talking, the full cup standing between them. @char_rakib_v1 moves it an inch further from the edge, so it won't fall.
+Shot 6 (21–25s): Close shot at ground level: dark grass and stones on the LEFT; one small stone rolls out of the dark, ticks against the tin cup and stops. The water shivers.
+Shot 7 (25–30s): Medium shot, side-on, both men facing RIGHT: neither moves; then slowly both heads turn LEFT, over their shoulders, toward the dark behind them. @char_fahim_v1's hand rises: wait. Hold.
+Style: Roger Deakins night look, cold blue moonlight only, no firelight on the men, 35mm film grain, realistic motion, faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): crickets all around; in shot 5 the far crickets stop, then the near ones; a tethered horse blows softly off screen; water into tin; one stone rolling and a small tick against metal; then complete silence.
+```
+
+## 4E · Pierce (SHOULD)
+The white glove is the hand from 1887. Mizan takes his hat off for him and for nobody else.
+Attach: `@char_colonel_v1`, `@char_mizan_v1`, `@char_udoy_v1`, `@prop_pierce-buggy`, `@loc_mission-courtyard-night`
+```
+Keep every named man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or raised. One line per shot at most.
+@char_colonel_v1: silver hair, neat white mutton-chop whiskers, a dove-grey three-piece suit, a grey top hat, WHITE KID GLOVES, a silver-topped cane.
+@char_mizan_v1: a long full black beard, a tailored pale grey frock coat, black waistcoat, white shirt, black string tie, a light grey wide-brim hat, very clean and well kept; no gun, no holster.
+@char_udoy_v1: thick black wavy hair, full to the crown, NO HAT, a big black beard, small round steel wire-rimmed spectacles with round lenses, an old dark brown tweed three-piece suit, a cream collarless shirt, a short thin faded cotton gamchha with bold green-and-white checks over his LEFT shoulder.
+@prop_pierce-buggy is his buggy; its driver is only a dark back.
+Cinematic western, 1899 American frontier, a mild night after rain: damp packed dirt, a few shallow puddles. @loc_mission-courtyard-night is the location. The fire is in the middle. @char_udoy_v1 sits on a wooden crate on the LEFT of the fire, looking RIGHT. @char_colonel_v1 stands on the LEFT looking RIGHT; @char_mizan_v1 stands on the RIGHT looking LEFT, clearly the taller. @char_colonel_v1 has a soft Virginia accent; every courtesy is a threat. Seven separate shots with clean cuts, 30 seconds.
+Shot 1 (0–5s): Wide, low: the black buggy rolls in from the LEFT, brass lamps burning, wheels through a puddle, and stops in the flickering firelight, two dark riders halting behind it. Dark shapes of men move back from it.
+Shot 2 (5–8s): Insert: a WHITE-GLOVED hand closes on the buggy's black rail and grips it.
+Shot 3 (8–12s): Medium shot of @char_mizan_v1, looking LEFT: he takes off his light grey hat and holds it low at his side. The smile stays; the eyes go flat.
+Shot 4 (12–18s): Close-up of @char_colonel_v1, looking RIGHT, pleasant: "The book is your business, MEE-zahn. The valley is mine."
+Shot 5 (18–22s): Medium two-shot, side-on: with one white-gloved finger @char_colonel_v1 brushes a speck of dust from @char_mizan_v1's lapel. Softly: "Cleared. By the end of the week."
+Shot 6 (22–26s): Close-up of @char_udoy_v1, looking RIGHT past the fire. He has seen the hat come off. He understands who owns whom.
+Shot 7 (26–30s): Medium shot of @char_mizan_v1 alone as the buggy's lamplight slides off his face to the LEFT; he wipes his lapel where the glove touched it, then puts the hat back on, slowly. Hold.
+Style: Roger Deakins night look, firelight against deep blue moonlight, 35mm film grain, realistic motion, faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): buggy wheels on damp dirt, harness, a horse blowing, the fire, near silence under the lines.
+```
+
+## 4F · Two cents, and the sack (SHOULD)
+Character. First you pity Mizan; then you don't. The CALCUTTA stencil is a still.
+Attach: `@char_udoy_v1`, `@char_luis_v1`, `@char_mizan_v1`, `@prop_mizan-s-horse`, `@loc_mission-courtyard-night`
+```
+Keep every named man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or raised. No dialogue; nobody speaks or murmurs.
+@char_udoy_v1: thick black wavy hair, full to the crown, NO HAT, a big black beard, small round steel wire-rimmed spectacles with round lenses, an old dark brown tweed three-piece suit, a cream collarless shirt, a short thin faded cotton gamchha with bold green-and-white checks over his LEFT shoulder.
+@char_luis_v1: a young man with a bruised cheek, a tan cotton shirt still damp, a brown waistcoat, a red bandana, a straw sombrero; no gun.
+@char_mizan_v1: a long full black beard, a tailored pale grey frock coat, black waistcoat, white shirt, black string tie, a light grey wide-brim hat, very clean and well kept; no gun, no holster.
+@prop_mizan-s-horse is the pure white horse. Lettering on the sack stays faded and unreadable.
+Cinematic western, 1899 American frontier, a mild night after rain: damp packed dirt, a few shallow puddles. @loc_mission-courtyard-night is the location. The fire is in the middle. @char_udoy_v1 sits on a wooden crate on the LEFT of the fire, looking RIGHT. The horses stand along the wall on the RIGHT. Seven separate shots with clean cuts, 30 seconds. Nothing is explained.
+Shot 1 (0–4s): Medium two-shot: @char_luis_v1 comes in from the RIGHT, sets a tin bowl of beans on the crate beside @char_udoy_v1 on the LEFT, and can't look at him.
+Shot 2 (4–8s): Insert, hands only: beside the same tin bowl, now empty and wiped clean, brown fingers stained with ink square two small copper coins neatly, edge to edge; a hand in a tan sleeve hesitates over them, then leaves them.
+Shot 3 (8–12s): Close-up of @char_udoy_v1, eyes closed, palms cupped before his face, lips barely moving without sound; he draws his palms down over his face and beard.
+Shot 4 (12–16s): Medium shot by the horses: @char_mizan_v1, beside his white horse on the RIGHT, lifts an empty old jute sack and stops, looking at it.
+Shot 5 (16–21s): Close-up of @char_mizan_v1: he raises the rough jute to his face and breathes in, eyes shut, his face homesick and hopeful. Then his eyes open.
+Shot 6 (21–25s): Medium two-shot: @char_mizan_v1 on the RIGHT finds @char_luis_v1 watching from the LEFT. He smiles, holds out the sack, and tips his head toward the fire.
+Shot 7 (25–30s): Low wide across the flames: @char_luis_v1 lays the sack on the fire; it catches at once. Beyond the flames @char_mizan_v1 watches it burn, no longer smiling. Hold.
+Style: Roger Deakins night look, firelight against deep blue moonlight, 35mm film grain, realistic motion, faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): fire, a tin bowl on wood, two coins, a horse blowing, jute rustling, the sack catching with a soft rush.
+```
+
