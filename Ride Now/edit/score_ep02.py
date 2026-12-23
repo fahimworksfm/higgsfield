@@ -16,7 +16,7 @@ SR = 48000
 # (cue, shot it starts on, offset into the shot, cue in, play until: shot name it ends with (end of that shot) or seconds,
 #  fade in, fade out, gain dB)
 CUES = [
-    ("e2_recap", "recap_poster", 0.0, 0.0, "recap_sleeve", 0.3, 1.2, -2),
+    ("e2_recap", "recap_poster", 0.0, 0.0, "GAP", 0.3, 1.6, -2),
     ("e2_coldopen", "A1_rim_whistle", 0.0, 0.0, "A4_dust", 0.8, 0.6, -3),
     ("e2_title", "B_gallop_in", 0.0, 0.0, 5.0, 0.0, 1.5, -2),  # no title card now: the drum hit marks the jump back to the present
     ("e2_sayswho", "B0_wrong_way", 0.0, 0.0, "B3_fahim_looks_back", 1.0, 0.5, -4),

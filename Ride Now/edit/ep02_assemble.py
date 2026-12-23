@@ -27,10 +27,11 @@ HUM = {"F": [110.7, 221.4], "R1": [90.0, 180.0], "E": [90.0], "RC": [90.0, 160.0
 EP1 = "ep1:"
 SHOTS = [
     # Recap: four images, Ep 1's sound
-    ("recap_poster", EP1 + "B_t2", 17.0, 18.6, {}),
-    ("recap_lasso", EP1 + "D2_t2", 14.4, 16.4, {}),
-    ("recap_rim", "R1", 0.3, 2.5, {}),
-    ("recap_sleeve", EP1 + "F", 11.6, 14.0, {"vo": ("mizan", 0.05)}),  # Mizan: "Amma... Still sweet." (Ep 1, take 2)
+    ("recap_poster", EP1 + "B_t2", 17.0, 18.6, {"memory": True}),
+    ("recap_lasso", EP1 + "D2_t2", 14.4, 16.4, {"memory": True}),
+    ("recap_rim", "R1", 0.3, 2.5, {"memory": True}),
+    ("recap_sleeve", EP1 + "F", 11.6, 14.0, {"vo": ("mizan", 0.05), "memory": True}),  # Mizan: "Amma... Still sweet." (Ep 1, take 2)
+    ("GAP", "black", 0, 1.2, {}),  # a beat of black and silence: the recap ends, the episode begins
     # A: cold open, Rakib and Toofan
     ("A1_rim_whistle", "RA", 0.0, 2.85, {}),
     ("A2_hoof", "RA", 3.4, 6.7, {"subs": [(1.1, 3.1, "Easy, Toofan. Easy.")]}),
@@ -105,6 +106,11 @@ def notch(name):
 def render(a, tmp, i, shot, out):
     name, src, t0, t1, o = shot
     d = round(t1 - t0, 3)
+    if src == "black":
+        run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-t", d, "-i", f"color=black:s={W}x{H}:r={FPS}",
+             "-f", "lavfi", "-t", d, "-i", "anullsrc=r=48000:cl=stereo", "-vf", "format=yuv420p",
+             "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-c:a", "pcm_s16le", "-shortest", out])
+        return
     if src == "card":
         png = tmp / f"{name}.png"
         centre_card(png, [("RIDE NOW", font("Rye-Regular.ttf", 190), 200)])
@@ -116,6 +122,9 @@ def render(a, tmp, i, shot, out):
     vf = [f"scale={W}:{H}"]
     if o.get("crop"):
         vf.append(f"crop={int(W / 1.5)}:{int(H / 1.5)}:0:{int(H * 0.2)},scale={W}:{H}")
+    if o.get("memory"):  # the recap looks like a memory: faded, warm, grainy, vignetted
+        vf.append("eq=saturation=0.3:contrast=1.06:brightness=-0.02,"
+                  "colorchannelmixer=.9:.1:0:0:.05:.85:.05:0:0:.1:.75:0,vignette=PI/4.5,noise=alls=9:allf=t")
     if o.get("crush"):
         vf.append("curves=all='0/0 0.3/0.12 0.6/0.5 1/1'")
     if o.get("zoom"):
@@ -143,7 +152,11 @@ def render(a, tmp, i, shot, out):
         k = len(o.get("subs", [])) + 2
         cmd += ["-i", a.mizan]
         ms = int(o["vo"][1] * 1000)
-        fc = fc[:-3] + (f",volume=-8dB[bed];[{k}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={ms}|{ms}[vo];"
+        # the line sits in the scene: production sound barely dipped, the voice band-limited like the
+        # production dialogue, with a short outdoor reflection (a dry close voice is what sounded "recorded")
+        fc = fc[:-3] + (f",volume=-3dB[bed];[{k}:a]aresample=48000,aformat=channel_layouts=stereo,"
+                        f"highpass=f=160,lowpass=f=6000,equalizer=f=3000:t=q:w=1.2:g=-3,"
+                        f"aecho=0.85:0.55:38|83:0.22|0.12,volume=-2dB,adelay={ms}|{ms}[vo];"
                         f"[bed][vo]amix=inputs=2:duration=first:normalize=0[a]")
     cmd += ["-filter_complex", fc, "-map", f"[{last}]", "-map", "[a]", "-t", d,
             "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-c:a", "pcm_s16le", out]
