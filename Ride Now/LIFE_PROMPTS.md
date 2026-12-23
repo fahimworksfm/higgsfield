@@ -119,3 +119,6 @@ Sound (natural sound only, no music, no score, no musical tones): creek water, w
 
 ### M12 cut times (23 Dec 20:03 UTC, Muse, 720p: upscale)
 Canyon light 0.2–4.8, almost a still: use 2–3 s with a slow push and creek sound · **rim, pine and Toofan's tail 5.2–8.8** (Ep 1) · **lone cup, fire burning 9.2–13.3** (Ep 1 stinger) · **slide dust 13.7–18.4** (Ep 2) · ektara 18.9–22.3, no clear pluck: add the note in the edit, 2.5 s (Ep 2) · tracks swept, needles dropped 22.7–25.1 (Ep 2) · **riderless chestnut 25.5–27.9** (Ep 1) · second take of the needles 28.3–29.9, spare.
+
+### M356 cut times (23 Dec 20:06 UTC, Muse, 720p: upscale)
+**Doe drinks, lifts her head, stares 0.2–4.3** (Ep 3) · **rice 4.7–6.0** or 8.0–8.7, avoid the odd spray at 6.2–7.8 (Ep 3) · **Fahim's hand on the flattened grass 9.3–12.5** (Ep 5) · **village smoke 13.0–17.4** (Ep 5) · **clay lamp 17.8–21.8** cut to **porch lantern 25.4–29.9** (Ep 6) · dog 22.9–25.1: drinks from the tin cup, not the rock, and it works (Ep 5).
