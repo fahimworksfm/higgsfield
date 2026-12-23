@@ -23,3 +23,7 @@ Ep 1: new preferred in most windows, ridge 4 of 4. Ep 2: new preferred in most w
 - "Apurbo" (Ep 2, 1:51) is smooth now but listeners who don't know the name hear "a poor boat". Needs Rakib's own recording.
 - "bhai" is heard as "pie" (Ep 2 0:29 and 1:37, Ep 1 2:31). Rakib's own recording again.
 - The strings stop dead as the boulder goes (Ep 2, 1:15) and as the bandit hits the water (Ep 1, 1:57). That is on purpose; every listener notices it.
+
+## The "12 years" line (Ep 1, 1:14)
+The old version was Udoy's first memo sped up 15% and put through a noise remover and the voice changer: boxy, higher than his other lines (111-120 Hz against 97-102). He re-recorded it on 23 Dec: clean, the right length at its own pace, 95-98 Hz. Used as recorded, with 0.3 s more air between the sentences (`edit/ep01_twelve_years.py`). Finals are at -15.5 LUFS, true peak about -1.4 dB.
+Gemini's speech voices work through the OpenAI-style address (`chat/completions`, `modalities: ["audio"]`, lowercase voice names), but not its native address with our key. Not tried yet: the credit ran out. The dollar figures in `listen.py` for the hydrogen, neon and pro models are guesses and came out too low.
