@@ -98,3 +98,15 @@ Lift his face slightly in the grade in every shot.
 | whisper, "Ammar chithi" | 26.0 – 29.6 (speech 26.7 – 27.7) | **Episode 2, G4** |
 
 Whisper confirmed by the creator's ear, 23 Dec: "Amma" is right. Use the clip's own sound.
+
+## Setup 6 · Udoy rides away, inserts (30 s, 23 Dec 05:14)
+
+| Beat | In – out | Verdict |
+|---|---|---|
+| Udoy rides away through the gap | 3.0 – 7.6 | **retake in Setup 7, shot 2:** Rakib has a bald crown and the paint's rump is plain white. Fallback: scale 150 %, anchored top right, which leaves Fahim and Udoy only |
+| Fahim's hand reaches, stops, closes | 8.0 – 11.6 | keep |
+| three riders leave under the last sun | 12.0 – 15.6 | keep; the white horse is in the middle, too small to matter |
+| the ridge steps forward | 15.9 – 19.6 | keep |
+| standoff side-on, Cutter mounts | 20.0 – 23.7 | keep the RIGHT half only (scale 200 %): the brothers on the left have no hats and no paint horse |
+| fist and flying hat | 23.95 – 24.8 | keep, short; after that the hat floats |
+| seed heads | 27.3 – 29.9 | keep, breather |
