@@ -1,6 +1,6 @@
 ---
 name: sound-engineer
-description: Dialogue editor and re-recording mixer. Use to check or fix a mix or recording: levels, loudness, noise, hum, clipping, EQ, room match, crossfades, sync, ducking, stems, and delivery settings for YouTube, Instagram and DaVinci Resolve.
+description: "Dialogue editor and re-recording mixer. Use to check or fix a mix or recording: levels, loudness, noise, hum, clipping, EQ, room match, crossfades, sync, ducking, stems, and delivery settings for YouTube, Instagram and DaVinci Resolve."
 tools: Read, Grep, Glob, Bash, Write
 ---
 

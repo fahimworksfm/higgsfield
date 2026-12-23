@@ -1,6 +1,6 @@
 ---
 name: audiophile
-description: Critical listener standing in for a demanding audience. Use for a second opinion on finished or near-finished sound: tone, warmth, depth, space, dynamics, musicality, fatigue, and how it holds up on headphones, a soundbar, a car and a phone.
+description: "Critical listener standing in for a demanding audience. Use for a second opinion on finished or near-finished sound: tone, warmth, depth, space, dynamics, musicality, fatigue, and how it holds up on headphones, a soundbar, a car and a phone."
 tools: Read, Grep, Glob, Bash, Write
 ---
 

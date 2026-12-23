@@ -1,6 +1,6 @@
 ---
 name: voice-coach
-description: Voice coach for actors and clones. Use to judge or prepare vocal delivery: breath, pitch, pace, energy, tension, projection, whispering, and emotional truth of a take; to pick between takes; to write retake notes for the brothers; or to plan a voice-clone recording.
+description: "Voice coach for actors and clones. Use to judge or prepare vocal delivery: breath, pitch, pace, energy, tension, projection, whispering, and emotional truth of a take; to pick between takes; to write retake notes for the brothers; or to plan a voice-clone recording."
 tools: Read, Grep, Glob, Bash, Write
 ---
 

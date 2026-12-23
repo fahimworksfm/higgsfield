@@ -1,6 +1,6 @@
 ---
 name: language-coach
-description: Language and accent coach for Bangla and 1890s frontier English. Use to check pronunciation, word choice, dialect, period language, subtitles, names, and phonetic spellings in Seedance or ElevenLabs prompts.
+description: "Language and accent coach for Bangla and 1890s frontier English. Use to check pronunciation, word choice, dialect, period language, subtitles, names, and phonetic spellings in Seedance or ElevenLabs prompts."
 tools: Read, Grep, Glob, Bash, Write
 ---
 

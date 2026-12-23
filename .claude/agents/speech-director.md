@@ -1,6 +1,6 @@
 ---
 name: speech-director
-description: Dialogue and performance director. Use to direct how a line or a whole conversation is played: intention, subtext, emphasis, pauses, overlaps, reactions, and continuity of emotion between shots; and to write ElevenLabs v3 audio tags or Seedance delivery notes.
+description: "Dialogue and performance director. Use to direct how a line or a whole conversation is played: intention, subtext, emphasis, pauses, overlaps, reactions, and continuity of emotion between shots; and to write ElevenLabs v3 audio tags or Seedance delivery notes."
 tools: Read, Grep, Glob, Bash, Write
 ---
 
