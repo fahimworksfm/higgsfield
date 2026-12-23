@@ -25,8 +25,8 @@ Attach: `@char_fahim_v1`, `@char_udoy_v1`, `@loc_river-camp`
 Cinematic western, 1899 American frontier, bright late morning, a green mountain valley with a clear fast river, pines and snow-capped peaks soft behind. Hard late-morning sun from the LEFT, short shadows falling to the RIGHT, deep contrast, rich dark tones. @char_udoy_v1 sits on a fallen grey log on the LEFT, looking up to the RIGHT. @char_fahim_v1 stands on the RIGHT, looking down to the LEFT. English lines have a slight 1890s American frontier accent. Seven separate shots with clean cuts, 30 seconds.
 Shot 1 (0–4s): Medium close-up of @char_fahim_v1 from a slightly low angle, pines behind him, looking down to the LEFT. Flat and quiet: "It's a good enough one."
 Shot 2 (4–9s): Close-up of @char_udoy_v1, the smile gone, looking down at the fire on the lower RIGHT, faint firelight on his face. Quietly: "That's from the ship. Six of us had that picture."
-Shot 3 (9–13s): Medium shot of @char_fahim_v1, lifting his eyes to the far ridge on the LEFT. Low: "I know. Riders. An hour behind me."
-Shot 4 (13–18s): Three-quarter close-up of @char_udoy_v1, his head bowed, taking it in. Quietly, in Bangladeshi Bengali with a soft standard Bangladeshi pronunciation, not Hindi, not Nepali: "BAH-roh BAW-chhor, bh-eye. BAH-roh BAW-chhor KAY-oo AH-sheh-nee." ("bh-eye" is one short breathy syllable)
+Shot 3 (9–13s): Medium shot of @char_fahim_v1, lifting his eyes to the far ridge on the LEFT. Low, a clear stop after "I know": "I know. Riders. An hour behind me."
+Shot 4 (13–18s): Three-quarter close-up of @char_udoy_v1, his head bowed, taking it in. Quietly, in Bangladeshi Bengali with a soft standard Bangladeshi pronunciation, not Hindi, not Nepali: "BAH-roh BAW-chhor, bh-eye. BAH-roh BAW-chhor KEH-oo AH-sheh-nee." ("bh-eye" is one short breathy syllable; "KEH-oo" is one quick gliding syllable)
 Shot 5 (18–22s): Close-up of @char_fahim_v1 under the hat brim, looking down to the LEFT. Gently: "Twelve years is a long time to be lucky."
 Shot 6 (22–26s): Full-length shot of @char_fahim_v1 standing by the log: he takes one swallow from the second tin cup and lowers it, one eye half closed at the taste. Dry: "Still too sweet."
 Shot 7 (26–30s): Low medium close-up of @char_fahim_v1, already turning to go to the RIGHT, looking back down to the LEFT. Quiet, an order, a full second between the two sentences, the second lower and firmer: "Leave the pot. Ride now." Hold.
@@ -44,7 +44,7 @@ Shot 2 (4–9s): Medium two-shot, side-on: @char_udoy_v1, his spectacles crooked
 Shot 3 (9–13s): Close-up of @char_fahim_v1 looking ahead to the RIGHT, the faintest smile. "I did. I said ride."
 Shot 4 (13–17s): Medium close-up of @char_udoy_v1: he tries to stay cross and can't; one short breath of a laugh escapes him, and he straightens his spectacles with one wet finger.
 Shot 5 (17–21s): Medium two-shot, side-on, from slightly below: a sharp two-note whistle echoes off the walls. Both men look up to the upper LEFT at once. Udoy's smile is gone.
-Shot 6 (21–25s): Close-up of @char_fahim_v1, still looking up to the upper LEFT. He knows that whistle. Low: "RAH-keeb."
+Shot 6 (21–25s): Close-up of @char_fahim_v1, still looking up to the upper LEFT. He knows that whistle. Low, a man's name said the Bengali way, not American: "RAH-keeb."
 Shot 7 (25–30s): Looking straight up the dark rock wall to the sunlit rim high above: one small pine bends in the wind against the sky. Nobody is there. Hold.
 Style: Roger Deakins natural light, 35mm film grain, realistic horse motion, keep both faces exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): shallow water, water dripping, horses blowing, leather creaking, a two-note human whistle with a long echo in shot 5, then only wind.
