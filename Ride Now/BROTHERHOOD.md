@@ -1,4 +1,4 @@
-# Why are they brothers? (23 Dec 2026, reviewed; creator's final yes on Amma pending)
+# Why are they brothers? (decided 23 Dec 2026)
 
 **Home districts (creator):** Mizan, Sylhet · Fahim, Udoy, Rakib, Chittagong (Rakib moved from Dhaka) · Sumit, Apurbo, Dhaka. Spoken Bangla stays standard; spell it Dacca and Chittagong on any 1880s to 1890s paper.
 
@@ -8,7 +8,9 @@
 3. **The money.** Someone sends Amma money with no name. It is Mizan, out of the railroad's $2,000. It travels by hand, through the peddlers.
 4. **The seventh name.** The register has seven names, one crossed out: a brother for Season 2 (the creator has someone in mind).
 
-**Vote, is she alive:** ALIVE 22, DEAD 1, one still to come.
+**DECIDED by the creator: Amma is alive.** Reviewers: alive 23, dead 1.
+
+**REMINDER, seventh brother:** ask the creator for his name, height, home district and one line about him when the Episode 8 setups are written, because the register is made then. Not before.
 
 | Ep | Beat |
 |---|---|
