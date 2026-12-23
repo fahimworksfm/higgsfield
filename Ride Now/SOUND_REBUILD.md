@@ -1,0 +1,25 @@
+# Sound rebuild: Episode 1 V5 and Episode 2 v11 (23 Dec 2026)
+
+Pictures are unchanged (Ep 1 V4, Ep 2 v10). Only the sound is new. Checked by blind listening (`edit/listen.py`, `edit/ears.py`), not by a person: the last ear is Fahim's.
+
+## What was wrong
+- **The old score was mostly modern trailer sound** (risers, sub-bass booms, synth pads). Of the old cues only the cold-open harmonica, the Ep 1 dawn harmonica and guitar, and the `o5b_brother` harmonica have long clean acoustic stretches.
+- **The video generator put its own synth music inside several clips.** Ep 1: 0:07-0:12, 0:36-0:42, 1:30-1:34, 1:43-2:00, 2:24-2:30. Ep 2: 0:03-0:05 and the last shot. No score laid on top could sound like 1899 there. **Prompt every future clip with "no music, natural sound only", and run a music check on each new clip.**
+- Short looped backgrounds were heard as loops. Thirty-second outdoor recordings now run under every scene.
+
+## What changed
+| | Episode 1 V5 (`ep01_sound_v5.py`) | Episode 2 v11 (`ep02_sound.py`, `score_ep02.py --score acoustic`) |
+|---|---|---|
+| Music | cello, mandolin, guitar, whistle, harmonica | the same family |
+| Backgrounds | camp fire, creek, prairie wind | prairie, rim wind, creek, dust |
+| Baked-in music | those stretches rebuilt with real effects; 1:44.9-1:46.1 ("আল্লাহরে") untouched | recap rim shot and last shot rebuilt |
+| Lines | "Still too sweet" was chopped at the cut: end of the word restored | "Udoy!" is now Rakib's Bangla clone; Rakib's three quarrel lines are one voice (voice changer) instead of one pasted word |
+| Other | siren-like wail at 1:11 removed; 1.5 dB louder, to match Ep 2 | canyon echo on the shouts |
+
+## Blind old-against-new (two listeners, order swapped)
+Ep 1: new preferred in most windows, ridge 4 of 4. Ep 2: new preferred in most windows; the ambush (2:33-2:42) stays split 2-2: one listener hears the strings there as modern.
+
+## Still open
+- "Apurbo" (Ep 2, 1:51) is smooth now but listeners who don't know the name hear "a poor boat". Needs Rakib's own recording.
+- "bhai" is heard as "pie" (Ep 2 0:29 and 1:37, Ep 1 2:31). Rakib's own recording again.
+- The strings stop dead as the boulder goes (Ep 2, 1:15) and as the bandit hits the water (Ep 1, 1:57). That is on purpose; every listener notices it.

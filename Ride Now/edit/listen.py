@@ -39,13 +39,16 @@ def ask(question, clips, model="gemini-3.6-flash", as_json=False, temperature=0.
     for n in range(4):
         try:
             req = urllib.request.Request(URL, json.dumps(body).encode(), {"Content-Type": "application/json"})
-            d = json.load(urllib.request.urlopen(req, timeout=240))
+            d = json.load(urllib.request.urlopen(req, timeout=75))
             break
         except urllib.error.HTTPError as e:
             msg = e.read().decode()[:500]
             if e.code not in (402, 429, 500, 503) or n == 3:  # 402 can be brief just after a top-up
                 sys.exit(f"HTTP {e.code}: {msg}")
-            time.sleep(8 * (n + 1))
+            time.sleep(6 * (n + 1))
+        except (TimeoutError, urllib.error.URLError) as e:
+            if n >= 1:
+                sys.exit(f"no answer from {model}: {e}")
     u = d["usage"]
     tin, tout = u["prompt_tokens"], u["total_tokens"] - u["prompt_tokens"]  # out includes its thinking
     x = PRICE.get(model)

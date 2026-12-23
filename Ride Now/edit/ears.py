@@ -23,8 +23,8 @@ MIX = [
      "good sound. With exact times (m:ss): where does the music help most; where is it missing, wrong, or badly joined; where is the sound tiring "
      "or empty; the best and the worst moment. Honest and specific, at most 180 words."),
 ]
-LM = ["gemini-4-hydrogen", "gemini-pro-latest", "gemini-3.6-flash"]
-MM = ["gemini-4-hydrogen", "gemini-pro-latest", "gemini-4-neon"]
+LM = ["gemini-4-hydrogen", "gemini-4-neon", "gemini-3.6-flash"]
+MM = ["gemini-4-hydrogen", "gemini-4-neon"]
 
 
 def main():
@@ -32,6 +32,7 @@ def main():
     ap.add_argument("mix")
     ap.add_argument("speech")
     ap.add_argument("out")
+    ap.add_argument("--mix-only", action="store_true")
     a = ap.parse_args()
     L = []
     for s, e, *r in json.load(open(a.speech)):
@@ -40,6 +41,9 @@ def main():
             L[-1][1] = e
         else:
             L.append([s, e, name])
+
+    if a.mix_only:
+        L = []
 
     def safe(q, c, m):
         try:

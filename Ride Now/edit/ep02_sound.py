@@ -26,26 +26,34 @@ amp = lambda d: 10 ** (d / 20)
 # the mix, per shot: dB on shots without a line, so the score can lead the chase and the slide
 LEVEL = {"recap_lasso": -6, "C1_posse_pours_in": -3, "C1b_white_horse": -4, "C3_gallop_out": -4, "D1x_udoy_looks_back": -4,
          "D1y_posse_hooves": -5, "D1x_fahim_drives": -4, "D1_riders_below": -3, "S5_wall_falls": -1.5, "U1_udoy_escapes": -5,
-         "I3_hooves_skid": -4, "S6_posse_reins_in": -5, "S7_brothers_look_back": -3, "G0a_spurs": -5, "G0_the_mouth": -4,
-         "G0_into_sun": -3}
+         "I3_hooves_skid": -5, "S6_posse_reins_in": -7, "S7_brothers_look_back": -3, "G0a_spurs": -9, "G0_the_mouth": -10,
+         "G0_into_sun": -7}
 # sound leads and trails that differ from the picture list (seconds)
-OVER = {"E0_the_way_down": {"lead": 0.9, "trail": 0.5}, "G0a_spurs": {"lead": 0.9}, "G4_ammar_chithi": {"trail": 0.65},
+OVER = {"E0_the_way_down": {"lead": 0.9, "trail": 0.5}, "G0a_spurs": {"lead": 0.9}, "G4_ammar_chithi": {"trail": 0.4}, "B_gallop_in": {"lead": 0.9},
         "D2_thank_me": {"trail": 0.6}, "S7_brothers_look_back": {"trail": 0.6}}
+# shouts across the canyon come back off the far wall: (delay s, level dB)
+ECHO = {"B0_wrong_way": [(0.31, -15), (0.66, -21)], "B1_says_who": [(0.24, -15), (0.55, -21)], "B2_thirty_riders": [(0.33, -19)],
+        "C2_ride": [(0.21, -14), (0.46, -19)], "D2_bismillah": [(0.29, -14), (0.63, -20)], "D2_thank_me": [(0.35, -22)],
+        "E0_the_way_down": [(0.12, -15), (0.27, -20)]}
+# the video generator put its own synth music into these clips' sound; they get real effects instead (--foley folder)
+FOLEY = {"recap_rim": ("ridge", 0.3, -34), "H_stinger": ("boots", 1.0, -38)}   # file, start, level
+HUSH = {"recap_lasso": 0.85}                                                   # seconds kept before its trailer hit
 XF = 0.12          # default half-width of a crossfade
 # lines: (target level in dB, most change allowed)
 SHOUT = {"C2_ride": -15.5, "D1_come_on": -17.5, "D2_bismillah": -19.5, "B1_says_who": -19}
 SOFT = {"A2_hoof": -25, "A3_gur": -22.5, "G4_ammar_chithi": -23, "A4_dust": -21, "recap_sleeve": -21, "E0_the_way_down": -20.5}
 LINE = -20.5
 # beds: (source, from, to: a stretch without speech), first shot, last shot, level in dB
-BEDS = [
-    (("RA", 12.0, 14.0), "A1_rim_whistle", "A4_dust", -44),   # not RA 0-3: it holds the two-note whistle, which would repeat
-    (("S8", 0.6, 3.5), "B_gallop_in", "B3_fahim_looks_back", -40),
-    (("Y", 4.2, 7.2), "C1_posse_pours_in", "D2_bismillah", -34),
-    (("D3", 9.3, 11.8), "S4_boulder_falls", "S7_brothers_look_back", -35),   # dust hiss, no voices or horses to repeat
-    (("RD2", 9.75, 11.2), "D2_thank_me", "D2_thank_me", -40),
-    (("S8", 8.5, 11.5), "E0_the_way_down", "F0b_rakib_rides", -40),
-    (("RC", 12.4, 13.9), "F1_udoy_looks_up", "F3_thats_family", -43),
-    (("G", 6.0, 9.4), "G1_valley", "G4_ammar_chithi", -43),
+BEDS = [  # 30 s outdoor recordings (--beds folder), so nothing repeats: a short looped creek was heard at once
+    ("b_prairie", "recap_poster", "GAP", -42),
+    ("b_rimwind", "A1_rim_whistle", "A4_dust", -42),
+    ("b_creek", "B_gallop_in", "B3_fahim_looks_back", -43),
+    ("b_rimwind", "C1_posse_pours_in", "D2_bismillah", -44),
+    ("b_dust", "S4_boulder_falls", "S7_brothers_look_back", -38),
+    ("b_rimwind", "D2_thank_me", "D2_thank_me", -42),
+    ("b_creek", "E0_the_way_down", "F0b_rakib_rides", -47),
+    ("b_creek2", "F1_udoy_looks_up", "F3_thats_family", -45),
+    ("b_prairie", "G1_valley", "H_stinger", -36),
 ]
 
 
@@ -83,14 +91,24 @@ def join(a, b, n=720):
 def prep(a):
     """Fixed source audio, in source time, made once."""
     a.work.mkdir(parents=True, exist_ok=True)
-    if not (a.work / "RC.wav").exists():     # "Apurbo" for the mispronounced word; "Twelve years" stays in sync
-        y = dec(a.ep2 / "RC.mp4")
-        # take 2 was chosen by blind listening (listen.py): the only one heard right every time
-        w = word(a.fix / "r_apurbo_take2.mp3", 1.10, 2.02, 1.5)
-        w *= amp(db(y[S(1.02):S(1.42)]) - db(w) + 2.5)
-        over = max(0, len(w) - S(0.43))
-        seg = join(join(join(y[:S(0.99)], w), y[S(1.42):S(2.45)]), y[S(2.45) + over:S(4.2)])
-        y[:len(seg)] = seg
+    if not (a.work / "RC.wav").exists():
+        # Rakib's three quiet lines (E2, E4, F3) as one voice: his Seedance performance through his own clone (voice changer),
+        # after "Apurbo" was put in. A single swapped word was heard as pasted in by every listener; this was not.
+        # rakib_sts was made from: 0.3 s, RC 0.45-3.62, 0.9 s, RC 5.7-6.8, 0.9 s, RC 9.3-12.4.
+        y, v = dec(a.ep2 / "RC.mp4"), dec(a.sts, af="highpass=f=90,equalizer=f=320:t=q:w=1:g=-2.5,equalizer=f=3000:t=q:w=1.2:g=3.5,lowpass=f=11000")
+        for at, t0, t1, air, talk in ((0.30, 0.45, 3.62, (4.35, 5.6), (0.64, 2.38)), (4.37, 5.70, 6.80, (4.35, 5.6), (5.96, 6.5)),
+                                      (6.37, 9.30, 12.40, (12.6, 13.9), (11.0, 11.7))):
+            n, k = S(t1) - S(t0), S(0.06)
+            want = db(y[S(talk[0]):S(talk[1])])
+            b = bed_loop(y[S(air[0]):S(air[1])], n)
+            b[:k] = y[S(t0):S(t0) + k] * ramp(k, False) + b[:k] * ramp(k)
+            b[-k:] = b[-k:] * ramp(k, False) + y[S(t1) - k:S(t1)] * ramp(k)
+            w = v[S(at):S(at) + n].copy()
+            w *= amp(want - db(w[S(talk[0] - t0):S(talk[1] - t0)]))
+            w[:k] *= ramp(k)
+            w[-k:] *= ramp(k, False)
+            b[:len(w)] += w
+            y[S(t0):S(t1)] = b
         put(a.work / "RC.wav", y)
     if not (a.work / "E0.wav").exists():     # "Udoy", over the creek
         y = dec(a.ep2 / "E0.mp4")
@@ -98,11 +116,11 @@ def prep(a):
         ref = db(y[S(7.22):S(7.58)])
         amb = y[S(6.15):S(6.15) + j - i].copy()
         amb[:n] = y[i:i + n] * ramp(n, False) + amb[:n] * ramp(n)
-        # take 1 at its own speed: speeding it up made it sound like "Hridoy"
-        w = word(a.fix / "r_udoy_take1.mp3", 0.15, 1.60, 1.0)
-        w *= amp(ref + 2 - db(w))
+        # Rakib's BANGLA clone saying "উদয়!" (his English clone never got the name right): heard correctly by every model
+        w = word(a.name, 0.26, 1.02, 1.0)
+        w *= amp(ref + 1.0 - db(w))
         y = np.concatenate([y[:i], amb, amb[-S(0.7):][::-1]])
-        y[S(6.75):S(6.75) + len(w)] += w[:len(y) - S(6.75)]
+        y[S(7.18):S(7.18) + len(w)] += w[:len(y) - S(7.18)]
         put(a.work / "E0.wav", y)
     if not (a.work / "RD2.wav").exists():    # "Bismillah" 0.4 s later: it started on the very first frame
         y = dec(a.ep2 / "RD2.mp4")
@@ -121,7 +139,7 @@ def prep(a):
 
 def bed_loop(x, n):
     """A seamless loop of a short stretch, long enough for n samples."""
-    k = min(S(0.5), len(x) // 3)
+    k = min(S(2.5), len(x) // 3)
     out = x.copy()
     while len(out) < n:
         out = np.concatenate([out[:-k], out[-k:] * ramp(k, False) + x[:k] * ramp(k), x[k:]])
@@ -130,7 +148,7 @@ def bed_loop(x, n):
 
 def main():
     ap = argparse.ArgumentParser()
-    for k in ("ep2", "ep1", "cut", "fix", "udoy", "mizan", "work"):
+    for k in ("ep2", "ep1", "cut", "fix", "udoy", "mizan", "beds", "sts", "name", "foley", "work"):
         ap.add_argument(f"--{k}", required=True, type=Path)
     a = ap.parse_args()
     prep(a)
@@ -166,21 +184,16 @@ def main():
 
     total = S(cut[-1]["end"])
     y = np.zeros((total, 2), np.float32)
-    scene = {}
-    for b in BEDS:
-        on = False
-        for c in cut:
-            on = on or c["name"] == b[1]
-            if on:
-                scene[c["name"]] = b[3]
-            if c["name"] == b[2]:
-                on = False
     silent = lambda c: c["src"] in ("card", "black")
     for i, c in enumerate(cut):
         if silent(c):
             continue
         src, t0 = c["aud"] if c.get("aud") else (c["src"], c["in"])
         x = source(src)
+        if c["name"] in FOLEY:
+            f, t0, lv = FOLEY[c["name"]]
+            x = dec(a.foley / f"{f}.mp3")
+            x = x * amp(lv - db(x))
         hard_in = i == 0 or silent(cut[i - 1])
         hard_out = i == len(cut) - 1 or silent(cut[i + 1])
         dis_in, dis_out = (cut[i - 1].get("dis", 0) if i else 0) / 24, c.get("dis", 0) / 24
@@ -214,6 +227,18 @@ def main():
         if c["name"] not in lines and "level" in c:
             g *= amp(c["level"])
         seg *= g
+        if c["name"] in HUSH:
+            k = S(pre + HUSH[c["name"]])
+            seg[k:k + S(0.15)] *= ramp(S(0.15), False)
+            seg[k + S(0.15):] = 0
+        for wait, lvl in ECHO.get(c["name"], []):
+            for s, e in lines.get(c["name"], []):
+                p, q = max(0, S(s + shift - t0 + pre)), min(len(seg), S(e + shift + 0.1 - t0 + pre))
+                r = seg[p:q].copy()
+                r[:] = np.stack([np.convolve(r[:, k], np.ones(9) / 9, "same") for k in (0, 1)], 1)  # the far wall dulls it
+                r[-S(0.08):] *= ramp(S(0.08), False)
+                at = S(c["start"] - pre) + p + S(wait)
+                y[at:at + len(r)] += r[:max(0, total - at)] * amp(lvl)
         # crossfade: centred on the cut
         fi = S(min(pre, 0.8)) if "lead" in c else S(dis_in) if dis_in else S(2 * pre)
         fo = S(min(post, 0.55)) if "trail" in c else S(dis_out) if dis_out else S(2 * post)
@@ -224,15 +249,16 @@ def main():
         at = S(c["start"] - pre)
         seg = seg[max(0, -at):total - at]
         y[max(0, at):max(0, at) + len(seg)] += seg
-    for (src, s, e), first, last, level in BEDS:
+    for name, first, last, level in BEDS:
         if first not in by or last not in by:
             print("bed skipped:", first, last)
             continue
-        x = source(src)[S(s):S(e)]
+        x = dec(a.beds / f"{name}.mp3")
+        x = x[S(0.5):len(x) - S(0.5)]
         i0, i1 = by[first], by[last]
         lead = 0 if silent(cut[max(0, i0["i"] - 1)]) else 0.5
-        trail = 0 if i1["i"] + 1 < len(cut) and silent(cut[i1["i"] + 1]) else 0.5
-        p, q = S(i0["start"] - lead), S(i1["end"] + trail)
+        trail = 0.5
+        p, q = max(0, S(i0["start"] - lead)), S(i1["end"] + trail)
         b = bed_loop(x, q - p) * amp(level - db(x))
         n = S(1.0) if lead else S(0.25)
         b[:n] *= ramp(n)

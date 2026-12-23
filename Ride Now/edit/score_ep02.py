@@ -8,24 +8,40 @@ Cues are pinned to shots by name, so a re-cut only needs a new EP02_cut.json.
 Under speech the score dips gently (6 dB, 0.35 s ramps): Episode 1 taught that hard dips sound messy.
 Hard silence: a cut to black after "Ammar chithi".
 """
-import argparse, json, subprocess
+import argparse, json, os, subprocess
 import numpy as np
 
 SR = 48000
 
 # (cue, shot it starts on, offset into the shot, cue in, play until: shot name it ends with (end of that shot) or seconds,
 #  fade in, fade out, gain dB)
+# --score acoustic: real instruments only (24 Dec). Timed so the chase's last chord lands as the brothers ride out, and the
+# strings stop dead as the boulder goes. "@" = end the cue's given second exactly at the start of that shot.
+ACOUSTIC = [
+    ("m_recap_t1", "recap_poster", 0.0, 0.0, "GAP", 0.2, 1.0, -2),
+    ("e2_coldopen", "A1_rim_whistle", 0.0, 0.0, 11.2, 0.8, 2.6, -5),
+    ("m_far_t1", "B0_wrong_way", 0.3, 0.0, 14.0, 0.8, 1.5, -6),
+    ("m_recap_t2", "C1_posse_pours_in", -0.6, 0.3, 8.0, 0.4, 2.0, 0),    # low cello as the posse appears; hooves alone; then "Ride!"
+    ("m_strain_t1", "S4_boulder_falls", -24.6, 1.4, 24.95, 0.8, 0.28, 0),
+    ("m_recap_t2", "S4_boulder_falls", -0.5, 0.3, 8.0, 0.4, 3.0, -4),     # low cello takes over as the strings stop dead
+    ("m_recap_t1", "S6_posse_reins_in", 1.2, 0.3, 7.8, 0.8, 1.5, 0),
+    ("n_dust_t1", "D2_thank_me", 0.3, 0.0, 5.4, 0.1, 1.5, -5),
+    ("o5b_brother", "E4_you_left_him", 2.2, 0.0, 29.7, 2.5, 4.0, -7),
+    ("m_strain_t1", "G0a_spurs", -0.4, 15.6, 10.6, 1.5, 2.2, -8),
+    ("m_valley_t1", "G0_into_sun", 0.2, 6.9, 18.2, 1.5, 3.0, -4),        # the whistle enters as Udoy sees the riders
+    ("m_end_t2", "END", 0.1, 0.0, 7.5, 0.0, 1.0, -5),
+    ("m_recap_t2", "H_stinger", 0.8, 0.0, 7.2, 0.4, 0.8, -5),
+]
 CUES = [
     ("e2_recap", "recap_poster", 0.0, 0.0, "GAP", 0.3, 1.6, -2),
     ("e2_coldopen", "A1_rim_whistle", 0.0, 0.0, 11.2, 0.8, 2.2, -3),  # stop before its synth rumble (11.5 s on): it sounds like an engine
     ("e2_title", "B_gallop_in", 0.3, 0.0, 5.0, 0.0, 1.5, -3),  # the drum hit marks the return to the present
     ("e2_sayswho", "B0_wrong_way", 0.0, 0.0, "B3_fahim_looks_back", 1.0, 0.8, -4),
-    ("e2_chase", "C1_posse_pours_in", -1.2, 0.0, 16.0, 1.2, 3.0, 1),  # swells in under Fahim, hands over to the build
-    ("e2_pole", "D1_run_to_boulder", -0.3, 0.0, "D2_bismillah", 1.5, 0.5, 3),
+    ("e2_chase", "C1_posse_pours_in", -1.2, 0.0, 16.5, 1.2, 1.5, 1),  # swells in under Fahim, hands over to the build
+    ("m_strain_t1", "S4_boulder_falls", -18.6, 7.4, 18.95, 1.5, 0.28, 0),
     # S4: only wind as the boulder drops. The wall lands about 1.1 s into S5.
     ("e2_impact", "S5_wall_falls", 1.0, 0.45, 10.5, 0.0, 1.5, 0),
-    ("e2_impact", "D2_thank_me", 0.2, 12.3, 6.2, 0.2, 1.5, -3),  # its wry guitar phrase, on "Don't all thank me at once"
-    ("e2_escape", "U1_udoy_escapes", 0.0, 0.0, 6.0, 0.4, 2.2, 0),  # drums carry Udoy ahead of the dust
+    ("n_dust_t1", "D2_thank_me", 0.3, 0.0, 5.4, 0.1, 1.5, -5),  # its wry guitar phrase, on "Don't all thank me at once"
     ("e2_creek", "E1_spectacles", 0.0, 0.0, "E5_udoy_looks", 1.0, 1.5, -7),
     ("e2_coldopen", "E6_horses_drink", 0.0, 0.0, 11.3, 1.0, 2.0, -5),  # the harmonica from the gur scene comes back
     ("e2_farrim", "F1_udoy_looks_up", 0.0, 0.0, "F3_thats_family", 0.8, 1.0, -3),
@@ -58,13 +74,14 @@ def main():
     ap.add_argument("--cues", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--stem")
+    ap.add_argument("--score", default="current", choices=["current", "acoustic"])
     a = ap.parse_args()
     cut = {c["name"]: c for c in json.load(open(a.cut))}
     dia = decode(a.video)
     n = len(dia)
     mus = np.zeros_like(dia)
-    for name, shot, off, cin, until, fi, fo, g in CUES:
-        x = decode(f"{a.cues}/{name}.mp3")
+    for name, shot, off, cin, until, fi, fo, g in (ACOUSTIC if a.score == "acoustic" else CUES):
+        x = decode(next(f"{d}/{name}.mp3" for d in a.cues.split(":") if os.path.exists(f"{d}/{name}.mp3")))
         x *= 10 ** ((MUSIC_RMS - loud_rms(x) + g) / 20)
         t0 = cut[shot]["start"] + off
         t1 = cut[until]["end"] if isinstance(until, str) else t0 + until
@@ -102,6 +119,9 @@ def main():
     mix = a.out.rsplit(".", 1)[0] + "_AUDIO.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ac", "2", "-ar", str(SR), "-i", "-",
                     "-c:a", "pcm_s24le", mix], input=out.astype(np.float32).tobytes(), check=True)
+    if a.out.endswith(".wav"):  # sound only
+        print("peak", round(float(pk), 2), "->", mix)
+        return
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a.video, "-i", mix, "-map", "0:v", "-map", "1:a",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", a.out], check=True)
