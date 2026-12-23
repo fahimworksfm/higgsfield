@@ -47,3 +47,16 @@ Lift his face slightly in the grade in every shot.
 | F3 "Somebody has to close the book." | 20.2 – 23.3 | 21.0 – 22.2 | keep |
 | Saddlebag | 23.8 – 25.8 | | cutaway over Clip B 4.3 – 5.4 |
 | F4 the chestnut leaves | 26.4 – 27.8 | | keep; out before the frame is only rump |
+
+## Setup 5 · Fight two (30 s, 22 Dec 23:44): all keep
+
+| Script shot | In – out | Note |
+|---|---|---|
+| D1-1 the miss | 0.8 – 3.2 | sides right: Rakib LEFT, Cutter RIGHT |
+| D1-2 the lift | 4.3 – 8.4 | out while Rakib is in the air; the slam lands the blow |
+| D1-3 the slam | 9.0 – 10.3 | he lands face down; Setup 3 shot 1 rolls him onto his back. Keep it short, his hair reads cropped in the dark |
+| I2 hand claws the grass | 11.8 – 14.2 | gun beats go after this (Setup 9) |
+| D2-1 the fist | 15.2 – 17.2 | then "Enough." (Setup 1, 0.9 – 2.8) |
+| Cutter lowers the fist | 18.7 – 19.9 | |
+| D2-3 "Told you. Don't." | 22.2 – 24.4 | speech 22.5 and 23.8; lift his face slightly |
+| Cutter walks off, rubs his jaw | 24.8 – 28.4 | then his belt (Setup 9 shot 7) |
