@@ -49,3 +49,6 @@ Shot 7 (25–30s): Looking straight up the dark rock wall to the sunlit rim high
 Style: Roger Deakins natural light, 35mm film grain, realistic horse motion, keep both faces exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): shallow water, water dripping, horses blowing, leather creaking, a two-note human whistle with a long echo in shot 5, then only wind.
 ```
+
+## 1A cut times (generated 23 Dec 19:25 UTC)
+Camp wide 0.2–4.1 · trout holding 4.5–7.8 · tea into two cups 8.3–12.6 · trout gone 13.0–15.7 (they dart in the first half second) · "Fahim bhai" 16.1–20.0 · "That's a poor likeness." 20.4–25.2 · Fahim shakes out the cup and pockets it 25.5–28.6. Both lines still to be checked by ear.
