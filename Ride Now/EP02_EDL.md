@@ -91,3 +91,15 @@ About 2:38 as listed. The boulder goes over at about 1:12. To bring it to about 
 - **Re-records to collect:**
   - **Rakib:** "bis-MIL-lah!", plus "bhai" (R1) and the RA Bangla if any sounds off.
   - **Udoy:** "AHM-maar CHEE-tee" (G), if "Ammar" came out as "amar".
+
+## Setup 8 · canyon pick-ups (30 s, 23 Dec 13:07)
+
+| Beat | In – out | Use |
+|---|---|---|
+| Fahim hears the posse, looks back | 0.2 – 3.9 | keep; lift the shadows and warm the blue to match C_1 |
+| "RIDE!" and he rides out of frame | 4.2 – 7.7 | replaces C2; shout at about 6.2 – 7.0; same grade. The word needs the creator's ear |
+| horses drink | 8.2 – 11.7 | scale 140 %, anchored left: the third horse is not the paint and looks like Cutter's |
+| Fahim's private moment | 12.1 – 17.1 | after E4, "You left him."; scale 150 %, anchored top left, to lose three stray riders in the background; warm the grade |
+| Udoy wrings his gamchha | 17.5 – 20.6 | keep, breather; darken the skin slightly |
+| sugar shared | 21.2 – 24.5 | keep, breather; darken the skin slightly |
+| canteen | 24.8 – 29.9 | **do not use:** it is a steel hip flask and reads as liquor |
