@@ -11,13 +11,13 @@ It was shot first, before the 30-second method, the real heights, the no-hat rul
 |---|---|
 | A test viewer felt lost: who are these men? No names are spoken. | **New camp scene, 2 setups of 30 s.** Udoy, eyes on the page: "Fahim bhai." Fahim, later at the creek, looking up at the whistle: "Rakib." |
 | The title line is missing, so "I did. I said ride." answers nothing. | Fahim on camera, setting the cup down: "Leave the pot. Ride now." |
-| Fahim and Udoy only trade information. | Character: Udoy has poured **two cups** before the rider arrives; nobody explains it. Fahim drinks. "Still too sweet." |
+| Fahim and Udoy only trade information. | Character: Udoy pours **two cups** before the rider arrives; nobody explains it. Fahim drinks, "Still too sweet", and slips the cup inside his coat. |
 | Udoy's hair thins and his spectacles change in the creek. | **New creek scene, 1 setup of 30 s,** with real heights, wet clothes, the name, and one small laugh between them before the whistle. |
 | A bird of prey opens the rim shot (now against our own rule). | New rim opening: wind, a pine, Toofan's tail, then Rakib's back. |
 | 9 s empty creek; 4 s before Rakib speaks. | Trim. Put the canyon light shot there instead. |
 | The slowest minute is the first. | Test: open on 2 s of the poster burning, then 1887. Home river replaces part of the writing. |
 | Fahim's arrival has no tension. | Trout hold in clear water, then all vanish at once; a second later, hooves. |
-| The stinger is only "a hand takes a letter". | Keep Mizan's "Amma... Still sweet." Later, if there is time: Udoy's full cup, gone cold; he drinks it anyway. |
+| The stinger is only "a hand takes a letter". | Keep Mizan's "Amma... Still sweet." One cup by the fire where there were two. |
 
 **New clips** (`EP01_SETUPS.md`): 1A two cups · 1B the talk · 1C the creek and the look up · later 1D, ford pick-ups (Udoy's "Allah re" in round spectacles, the ledger slip) · plus canyon (L2) and home river (H1A).
 
@@ -44,8 +44,8 @@ Add: Cutter's horse alone; the rice field rhyme with "Bari ay!"; the far storm; 
 4. Episode 4 script, then its setups; P5 Apurbo.
 
 ## The fishing scene, rewritten (Ep 9, dawn on Rosa's creek, before the train)
-Right bait, wrong water. In Bengal, sweet ground bait (*char*) sits on the bottom of still water while carp gather. In a fast mountain creek it washes away. Udoy is not stupid; he is exact, at the wrong river.
-1. Udoy lines up equal balls of flour and gur on a flat rock, like coins. Rakib watches good sugar go to fish, appalled.
+Right bait, wrong water. In Bengal, ground bait (*char*) sits on the bottom of still water while carp gather. In a fast mountain creek it washes away. Udoy is not stupid; he is exact, at the wrong river.
+1. Udoy lines up equal balls of yesterday's tortilla on a flat rock, like coins. Rakib watches good bread go to fish, appalled.
 2. He drops one in. The current smokes it away; trout shadows bolt.
 3. The sun is on the grass now; he hasn't moved. A grasshopper leaps off his ledger into the water. One rise, gone. Laughter off screen.
 4. The page: "মাছ: ০" (fish: 0). A second grasshopper lands on it. His cupped hand closes over it, slowly.

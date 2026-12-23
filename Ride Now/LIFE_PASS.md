@@ -3,6 +3,8 @@
 More nature, more stillness, small scenes outside the plot, and light introductions, so the show is pleasant to be in. Set by the creator; reviewed twice by both critics' panels and the prompt crew.
 **Round 2 scores:** screenwriter 8.7 · director 8.7 · editor 8.4 · historian 8.5 · continuity 8.3 · Bengali teacher 8.7 · outlaw 8.8 · Western speaker 8.8 · Critics B 8.6. The editor's and continuity's fixes are applied below.
 
+**Objects, clothes and money:** see `BROTHERS.md`; it wins wherever this page disagrees.
+
 ## Rules
 1. **Amount.** Eps 1 to 3 (already shot): about 5 to 15 s more each, swapping where possible. From Ep 4, write it in: about 15 %.
 2. **One land moment and one habit per episode.** More only if the cut asks.
@@ -29,7 +31,7 @@ Once an episode, 3 to 4 s: an American view cuts to its twin in Bengal, unexplai
 ## Habits
 | Who | Habit | Return |
 |---|---|---|
-| **Rakib** | Works the last drops of mustard oil from a tiny glass vial into his hair and combs it with care by a rain pool; Toofan's muzzle breaks the water and blows it over him. (The vial is from home; the oil is from Abdul Chacha's wagon last year.) | Ep 3: fingers for a comb. Ep 6: a full bottle |
+| **Rakib** | Smells the empty hope in a tiny glass vial from the ship, then works its store-bought castor oil into his hair and combs it with care by a rain pool; Toofan's muzzle breaks the water and blows it over him. (The mustard oil from home ran out by 1888.) | Ep 3: fingers for a comb. Ep 6: two fingers of real mustard oil |
 | **Apurbo** | Pours water into a hollow in a rock for a stray dog, tosses scraps a few steps off; one ektara tune (Lalon, "খাঁচার ভিতর অচিন পাখি", added in the edit) that stops at the same note. "আস্তে খা। কেউ নেবে না।" ("Eat slowly. Nobody will take it.") | Finishes it in Ep 9 |
 | **Sumit** | First image of Ep 4: polishing good Western shoes on a mission step by lamplight; wind takes the shine. Later he squats flat on his heels to eat rice by hand | Leaves them dirty when he changes sides |
 | **Cutter** | Ep 4, by the fire, lip split: sews his torn oilskin with waxed thread and tiny stitches, silent | Ep 7 or 8, hands Rakib the needle: "Small stitches. It's not a saddle." |

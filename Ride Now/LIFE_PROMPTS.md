@@ -48,15 +48,15 @@ Sound (natural sound only, no music, no score, no musical tones): wind in dry gr
 Attach: `@char_rakib_v1`, `@prop_rakib-s-horse`, `@loc_canyon-rim`. For the Ep 2 cold open.
 ```
 @char_rakib_v1 is the man in his reference photos; keep his face EXACTLY as in the references in every shot: the same face shape, jaw, nose, eyes, ears, hairline, beard and moustache. His own thick short black hair, swept back, short on the sides, NO HAT. @prop_rakib-s-horse is his horse, the black-and-white paint, saddled and bridled, its two split leather reins hanging loose from the bit straight down to the ground. @loc_canyon-rim is the location. Only @char_rakib_v1 appears. He never looks at the camera. No dialogue; nobody speaks or murmurs. No music. No on-screen text.
-@char_rakib_v1 wears a black wool sack coat over a maroon shirt and maroon waistcoat, a short thin cotton gamchha with bold red-and-white checks knotted loosely at his neck, dark brown trousers, brown leather riding boots; no gun, no holster.
+@char_rakib_v1 wears an old, worn black wool sack coat with shiny elbows over a faded maroon shirt and faded maroon waistcoat, a short thin faded cotton gamchha with bold red-and-white checks knotted loosely at his neck, dark brown trousers, brown leather riding boots; no gun, no holster.
 Cinematic western, 1899 American frontier, late morning, hard white sun on a high rocky canyon rim, pines, wind. A shallow rain pool lies in a hollow of the bare rock. Seven separate shots with clean cuts, 30 seconds. Playful and tender, never slapstick.
 Shot 1 (0–4s): Wide: @char_rakib_v1 crouches on the RIGHT of the small rain pool, facing LEFT; his horse stands across it on the LEFT, facing RIGHT, both small against the sky.
-Shot 2 (4–8s): Insert, hands only: his brown hands tip a plain glass vial no longer than his thumb, almost empty; three thick yellow drops of hair oil fall into his open palm.
-Shot 3 (8–13s): Medium close-up, three-quarter, facing LEFT: @char_rakib_v1 draws a small wooden comb back through his oiled hair slowly and with great care, looking down toward the water.
-Shot 4 (13–17s): Close-up of the horse's head in profile, facing RIGHT: it watches him, ears forward, then slowly lowers its muzzle out of the bottom of the frame.
-Shot 5 (17–20s): Close shot of the pool's surface, only rippled light on it: the horse's pink-and-black muzzle comes down until its nostrils touch the water, then snorts hard; water sprays up.
-Shot 6 (20–26s): Medium two-shot at eye level: @char_rakib_v1 still crouching, a few water drops on his face, his hair still in place except one loose lock, the horse's dripping head close to his face on the LEFT. He shuts his eyes, stays very still, then slowly gives up and smiles.
-Shot 7 (26–30s): Insert, hands only: he pushes the cork back into the empty vial, folds it into a small square of cloth and tucks it carefully inside his black coat. Hold.
+Shot 2 (4–9s): Close-up, three-quarter, facing LEFT: @char_rakib_v1 holds a plain glass vial no longer than his thumb under his nose and breathes in slowly, eyes shut. He opens his eyes; whatever he hoped for isn't there.
+Shot 3 (9–12s): Insert, hands only: his scarred brown hands tip the vial; three thick yellow drops of hair oil fall into his open palm.
+Shot 4 (12–17s): Medium shot, three-quarter, facing LEFT: @char_rakib_v1 draws a small wooden comb back through his oiled hair slowly and with great care, looking down toward the water.
+Shot 5 (17–20s): Close-up of the horse's head in profile, facing RIGHT: it watches him, ears forward, then slowly lowers its muzzle out of the bottom of the frame.
+Shot 6 (20–23s): Close shot of the pool's surface, only rippled light on it: the horse's pink-and-black muzzle comes down until its nostrils touch the water, then snorts hard; water sprays up.
+Shot 7 (23–30s): Medium close two-shot at eye level: @char_rakib_v1 still crouching, a few water drops on his face, his hair still in place except one loose lock, the horse's dripping head close to his face on the LEFT. He shuts his eyes, stays very still, then slowly gives up and smiles. Hold.
 Style: Roger Deakins natural light, 35mm film grain, realistic horse motion, keep his face exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): wind across the rim, drops, a comb through hair, the horse blowing into water, a splash, leather creaking.
 ```
