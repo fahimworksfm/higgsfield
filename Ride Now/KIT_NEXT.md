@@ -42,3 +42,33 @@ A single handmade Bengali ektara, the one-string folk instrument of Bengal: a sm
 ```
 A single elegant 1890s black horse-drawn buggy: glossy black lacquered body with a thin gold line, folded-up black leather hood, tall thin spoked wheels, two polished brass side lamps, a dark green leather seat, one well-groomed bay horse in clean black harness. Three-quarter front view facing LEFT, the whole buggy and horse in frame, wheels lightly dusted, plain mid-grey background, soft even daylight. Nobody in it, no text, no logos. Photorealistic, 50mm lens.
 ```
+
+
+## Plates for Episodes 4 to 9 · Nano Banana, 16:9, nobody in them
+
+**1. Ranch at night** · attach `scene6_frames/scene6_ranch.png` · save as `@loc_rosa-ranch-night`
+```
+Keep this picture's place exactly the same: the same low adobe ranch house with a lamplit wooden porch on the LEFT, the same pole corral in front of it, the same big wooden barn on the RIGHT, the same pale river winding behind, the same dark mesas, the same camera position. Change only this: the rider and horse at the bottom, the person on the porch and the horses in the corral are all gone; widen the picture to 16:9 by adding more of the same land at both sides. Brighter moonlight, so the yard, the barn doors and the fence rails are clearly readable, with warm lamplight on the porch. Completely empty: no people, no animals, no text. Photorealistic film still, 35mm film grain.
+```
+
+**2. Ranch at first light** · attach the finished picture 1 · save as `@loc_rosa-ranch-dawn`
+```
+Image 1 is a ranch at night. Show exactly the same ranch from the same camera position at first light before sunrise: the same adobe house and wooden porch on the LEFT, the same pole corral, the same big wooden barn on the RIGHT, the same river and mesas. Pale grey-blue sky with a thin band of soft gold low on the horizon, a little mist over the river, porch lamps out, dry late-summer grass, pale packed dirt in the yard. Everything clearly readable. Completely empty: no people, no animals, no text. Photorealistic film still, 35mm film grain.
+```
+
+**3. The church at Red Creek** · no reference · save as `@loc_red-creek-church`
+```
+Inside a small abandoned adobe church in the American Southwest, 1899, at noon. Seen from just inside the open front door, eye level, looking straight down the middle to the far end. Rough cream plaster walls, cracked and flaking, dark wooden roof beams, some roof boards missing. Hard white shafts of sun fall through the broken roof and small deep windows, dust hanging in them. Four plain wooden pews on each side, grey with age, one tipped over; a wide clear aisle and open floor of old wooden boards in front of a plain bare wooden altar table at the far end. Empty walls, everything portable was carried away years ago. Completely empty: no people, no animals, no text. Photorealistic film still, 35mm film grain.
+```
+
+**4. The payroll train** · no reference · save as `@prop_payroll-train`
+```
+An American railroad train of the 1890s on a single track across an open dry-grass plain at noon, low blue hills far behind. Side view from about a hundred paces, eye level, wide flat empty grass between us and the track, travelling to the RIGHT, the whole train in frame: a black 4-6-0 steam locomotive with a tall straight smokestack, round headlamp and wooden pilot, its coal tender, two dark red wooden boxcars, each with an iron ladder on the side at the rear corner, facing us, and another on its rear end, a brake wheel above, and a flat wooden walkway along the roof, and LAST in line one dark green wooden express car with a sliding side door and iron-barred windows, a clear gap before it showing the iron coupler and one hanging rubber air hose. Grey smoke streams back to the LEFT. Hard noon sun, dust along the wheels. No people visible, no lettering, no numbers. Photorealistic film still, 35mm film grain.
+```
+
+**5. The Calcutta sack** · no reference · for Episode 4, slow push in the edit
+```
+Night, 1899, firelight from the LEFT. Close-up of one old empty jute sack lying folded over a rough wooden rail in the courtyard of an adobe mission, dark blurred adobe wall behind. Coarse brown twilled jute gunny weave, frayed seam, patched once, stained by years of use. Stencilled across its flat front face, the whole word in view, in worn black ink, uneven and half rubbed away but readable, is one word: CALCUTTA. No other writing. Warm flickering orange light on the weave, deep soft shadow on the RIGHT, everything readable. No people, no hands. Photorealistic film still, 85mm lens, 35mm film grain.
+```
+
+Outlaw's notes: the herd of forty belongs behind the long pole fence (Muse), not in this corral. Men board the train on a slow grade, by the side ladder; the roof fight stays on the boxcars. Still to make: Rosa's porch at eye level.
