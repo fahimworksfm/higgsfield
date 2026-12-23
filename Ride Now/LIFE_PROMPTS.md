@@ -60,3 +60,27 @@ Shot 7 (23–30s): Medium close two-shot at eye level: @char_rakib_v1 still crou
 Style: Roger Deakins natural light, 35mm film grain, realistic horse motion, keep his face exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): wind across the rim, drops, a comb through hair, the horse blowing into water, a splash, leather creaking.
 ```
+
+## Torn page · Nano Banana, 16:9, replaces `@prop_torn-page`
+Decided by the creator, 23 Dec: Udoy suspected ("?"), the railroad's receipt proves it, Mizan signed in Bangla. One torn page. The receipt is dated the day BEFORE the robbery.
+```
+A top-down close photograph of ONE torn ledger page from 1887 lying flat on dark worn wood, filling most of the frame. The page is old cream ruled account paper, creased from being folded small, its LEFT edge torn unevenly out of a book.
+At the top, in faded brown iron-gall ink, in a neat bookkeeper's hand, slightly uneven and clearly written with a dip pen, two things only: the Bengali date "৯ই নভেম্বর ১৮৮৭", and to its right one clear handwritten question mark "?", as tall as the date.
+Below it, one small rectangular printed receipt on pale buff paper is pasted onto the same page with old yellowed glue, slightly crooked, its edges lifting a little. It is a printed form with an 1880s letterpress heading in small capitals, "RAILROAD PAY OFFICE". Below the heading it reads exactly, in three lines: "Nov. 8, 1887" / "PAID TO MIZAN" / "$2,000". The words "PAID TO" and the "$" are printed; the date, the name and the sum are filled in by a clerk with a pen, in bold black ink, large and very clear. Under those lines is a thin printed signature rule, and on the rule, in dark blue-black ink, a confident flowing handwritten Bengali signature: "মিজান".
+Nothing else is written or printed anywhere. "PAID TO MIZAN" is the largest and clearest thing in the picture. Soft window light from the LEFT, sharp focus, photorealistic, natural paper texture, 35mm film grain.
+```
+
+## H1A · Home, cool morning (30 s, Seedance 2.6)
+Attach: `@loc_home-river`, `@loc_home-date-palm`, `@loc_home-pond`
+```
+Three places in rural Bengal around 1880, each EXACTLY as in its reference picture: @loc_home-river, @loc_home-date-palm and @loc_home-pond. A memory of home: quiet, ordinary, gentle. No people except one tiny far steersman on the boat, his face never visible. No dialogue; nobody speaks or murmurs. No music. No on-screen text. No modern objects.
+The camera is still in every shot. Six separate shots with clean cuts, 30 seconds.
+Shot 1 (0–6s): @loc_home-river, wide: the country boat with the patched square sail glides slowly to the LEFT, bow first, the steersman's long oar moving once; low mist slides over the brown water.
+Shot 2 (6–10s): @loc_home-river, close on the water's surface: slow silt-brown ripples spread and flatten, the pale dawn sky broken in them.
+Shot 3 (10–15s): @loc_home-date-palm, extreme close-up of only the spout tip and the pot's mouth: one amber drop swells at the tip of the split-bamboo spout, trembles and falls into the clay pot. Another begins to gather.
+Shot 4 (15–20s): @loc_home-date-palm, medium wide from further back: the trunk and its hanging pot small on one side of the frame, thin mist drifting across the bare field behind it, soft early sun from the LEFT.
+Shot 5 (20–25s): @loc_home-pond, medium wide: steady rain on the green pond, rings opening everywhere, rainwater running off the edge of the thatch, the hut's dark doorway empty.
+Shot 6 (25–30s): @loc_home-pond, close-up: rain drums on one broad banana leaf; it fills, tips, pours its water off the point and springs back. Hold.
+Style: Roger Deakins natural light, soft and cool, 35mm film grain, realistic water and rain.
+Sound (natural sound only, no music, no score, no musical tones): shots 1–2 an oar creaking and slow water; shots 3–4 one drop falling into a clay pot, a doyel (magpie-robin) singing once, far off; shots 5–6 steady rain on leaves and water.
+```
