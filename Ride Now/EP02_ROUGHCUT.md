@@ -94,3 +94,14 @@ New footage, all of it from 30-second coverage clips, cut in post:
 - **Y:** 14.8–18 (hooves) and 25.8–30 (empty narrows).
 
 **Lesson:** riders without a character Element get hats, so write "NO HAT" for every hatless brother.
+
+## Rough cut v8 (23 Dec): 2:57
+- **Recap:** it now plays as a memory (faded sepia, grain, a vignette), then 1.2 s of black and silence before the cold open in full colour. There's no card; Fahim found two RIDE NOW cards odd.
+- **Mizan's "আম্মা… Still sweet.":** the production sound is now only 3 dB down, not 8. The voice is band-limited like the production dialogue, with a short outdoor echo, so it no longer sounds recorded in a booth.
+- **Word fixes** (ElevenLabs v3, clone voices, spliced onto the lips):
+  - **E0:** "Udoy" (Rakib's EN clone).
+  - **E2:** only the word "Apurbo" (Rakib's EN clone). I took 0.17 s out of the pause before "Twelve years", so the rest of the line stays in sync.
+  - **G4:** "আম্মার চিঠি" (Udoy's BN clone, take 3, at 1.2× speed).
+
+## Voice test (23 Dec): keep the clones
+I tested ElevenLabs Voice Design for Rakib against his clone: three candidates, Bengali accent with a frontier drawl worn in. **Fahim chose to keep the clone.** The designed voice is saved but unused: "Rakib frontier (design)" `SxaGVhcEsF2ugBOS5zCn`. Remixing an existing clone isn't possible with the MCP tools.
