@@ -140,3 +140,29 @@ Sound (natural sound only, no music, no score, no musical tones): horses breathi
 
 ### M6789 cut times (23 Dec 20:11 UTC, Muse, 720p: upscale)
 Herd at first light 0.2–3.8, brighten (Ep 6) · **ears turn 5.4–7.8** (Ep 7) · winter mist 8.3–11.8, reads a little like smoke (Ep 7) · dry riverbed 12.3–17.4 (Ep 8) · two cups 18.5–22.5, **spare**: the tin cup has no handle and the mug looks filled with white; reshoot once 1A fixes the cup (Ep 8) · **boat on the sand 23.0–26.2** (Ep 8) · **train smoke 26.8–29.9** (Ep 9).
+
+## M457 · Coffee, the empty rope, bare feet (30 s, Muse Video 2.0, no pictures)
+Shots 1, 2: Moral, Ep 4 · 3, 5: Ep 7, the horses set free · 4, 7: Niloy, Ep 6 · 6: two cups retake, Ep 8. Checked by Crew 1 and the outlaw.
+```
+No faces anywhere in this clip; people appear only as one hand in shot 1, two bare feet in shot 4 and one hand in shot 6. No dialogue; nobody speaks or murmurs. No music. No on-screen text, and no writing on any object. Seven separate places in the American West in 1899, late summer, seven separate shots with clean cuts, 30 seconds. No modern objects anywhere. The camera is locked still in every shot, the light does not change within a shot, and every picture is clearly readable with visible detail in the shadows.
+Shot 1 (0–4s): Night, firelight from the LEFT. Close-up: black coffee is already hissing down the side of a soot-blackened enamel pot on glowing embers; a brown hand in a rolled faded grey sleeve lifts it off by its wire handle with a rag.
+Shot 2 (4–8s): Night, firelight from the LEFT. Close-up on a rough plank: a dented tin cup with a riveted handle, full of steaming black coffee; beside it a small plain brown paper bag tipped on its side, dark roasted coffee beans spilling out, and one short red-and-white striped peppermint stick lying among the beans.
+Shot 3 (8–13s): Pale grey dawn, thin mist. Wide, side-on: one very long rope lies slack along the bare trampled ground, still tied to the wooden post on the LEFT, its other end lying loose and uncut in the dirt beside the post on the RIGHT; hoofprints and wisps of hay all along it; the ground is empty; thin mist drifts past.
+Shot 4 (13–17s): Bright late morning, green leaf shade. Low angle up into a big cottonwood tree: two bare, dusty brown feet, ankles crossed, trouser legs of old dark brown wool, hang over a thick branch; the man is hidden by leaves; one foot swings slowly.
+Shot 5 (17–21s): Pale grey dawn. Very wide: about thirty bay, brown and sorrel horses with no saddles graze scattered and peaceful, small and far away on an open grass slope below low hills.
+Shot 6 (21–26s): Late afternoon. Close-up, side-on: one old chipped blue enamel mug with a rusty handle, half full of dark brown tea, stands on a flat stone; a very large brown hand in a worn, dusty brown canvas sleeve sets a dented tin cup with a riveted handle down beside it, close, so the two rims touch, and draws back.
+Shot 7 (26–30s): Late afternoon, warm low sun. Medium close-up, side-on: old dark brown wool trousers and a pair of worn boots hang from a branch over a slow green river, dripping; a dragonfly settles on one boot. Hold.
+Style: Roger Deakins natural light, 35mm film grain, realistic motion.
+Sound (natural sound only, no music, no score, no musical tones): embers and hissing coffee, light wind over bare ground, distant horses grazing, cottonwood leaves, a tin cup set on stone, slow river water.
+```
+
+## Niloy's new reference (Nano Banana)
+Oval lenses, not round, and no thread: those are Udoy's. Picture 1 with his old portrait attached; picture 2 with picture 1 attached. Save both as `@char_niloy_v1`.
+```
+Image 1 is a real man. Keep his face, age, skin, hair, beard and expression EXACTLY the same person. Change only his spectacles and his clothes. Spectacles: small narrow oval clear lenses in very thin plain steel wire, thin wire arms hooked behind the ears, 1890s, slightly bent. Clothes: a faded, collarless off-white cotton work shirt with the sleeves rolled, open at the neck, one dark cloth brace over one shoulder. Everything is old, worn soft and clean. His head and neck are bare.
+One head-and-shoulders portrait facing the camera, against a plain warm grey backdrop. Soft even daylight. Photorealistic, 50mm lens, sharp eyes, natural skin. No text.
+```
+```
+Image 1 is a real man. Keep his face, age, skin, hair, beard, spectacles and shirt EXACTLY as in Image 1. Spectacles: small narrow oval clear lenses in very thin plain steel wire. Clothes: the same faded, collarless off-white cotton work shirt with rolled sleeves, one dark cloth brace over one shoulder, old dark brown wool trousers patched at one knee, bare feet. His head and neck are bare.
+One full-body picture, standing relaxed, from head to bare feet, against a plain warm grey backdrop. Soft even daylight. Photorealistic, 50mm lens, natural skin. No text.
+```
