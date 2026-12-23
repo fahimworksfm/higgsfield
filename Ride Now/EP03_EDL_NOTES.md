@@ -110,3 +110,17 @@ Whisper confirmed by the creator's ear, 23 Dec: "Amma" is right. Use the clip's 
 | standoff side-on, Cutter mounts | 20.0 – 23.7 | keep the RIGHT half only (scale 200 %): the brothers on the left have no hats and no paint horse |
 | fist and flying hat | 23.95 – 24.8 | keep, short; after that the hat floats |
 | seed heads | 27.3 – 29.9 | keep, breather |
+
+## Setup 7 · Dusk: the photograph (30 s, 23 Dec 11:00)
+
+| Beat | In – out | Verdict |
+|---|---|---|
+| Fahim: "Udoy. Jash na." (sunset) | 0.2 – 3.9 | keep; eyes LEFT; replaces Setup 2, 16.2–18.8. Speech at about 0.5–1.0 and 1.5–2.0; the words still need the creator's ear |
+| Udoy rides away through the gap (sunset) | 4.2 – 9.6 | **keep, hero shot;** replaces Setup 6, 3.0–7.6. Rakib has full hair, the paint shows its dark tail |
+| two brothers alone, dusk | 9.9 – 13.7 | keep, breather |
+| oilcloth opens | 14.0 – 16.6 | keep, short; the photo itself is not seen inside, the next shot shows it |
+| thumb moves across the photograph | 17.0 – 21.4 | keep; faces hold still and match the reference |
+| Fahim looks down, then up to the RIGHT | 21.7 – 26.2 | keep; warm the grade slightly, the gamchha goes turquoise |
+| two riders leave | 26.5 – 29.9 | keep; lift the darks a little |
+
+**All Episode 3 setups are now shot.**
