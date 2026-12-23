@@ -32,58 +32,57 @@ SHOTS = [
     ("recap_rim", "R1", 0.3, 2.5, {}),
     ("recap_sleeve", EP1 + "F", 11.6, 14.0, {"vo": ("mizan", 0.05)}),  # Mizan: "Amma... Still sweet." (Ep 1, take 2)
     # A: cold open, Rakib and Toofan
-    ("A1_rim_whistle", "RA", 0.0, 2.9, {}),
-    ("A2_hoof", "RA", 3.4, 6.8, {"subs": [(1.1, 3.1, "Easy, Toofan. Easy.")]}),
+    ("A1_rim_whistle", "RA", 0.0, 2.85, {}),
+    ("A2_hoof", "RA", 3.4, 6.7, {"subs": [(1.1, 3.1, "Easy, Toofan. Easy.")]}),
     ("A3_gur", "RA", 6.8, 11.70, {"subs": [(2.35, 3.55, "Eat your gur."), (3.75, 4.88, "The brothers are coming today.")]}),  # RA cuts at 11.71
     ("A3b_toofan_ears", "I", 12.0, 14.5, {}),
-    ("A4_dust", "RA", 11.95, 16.0, {}),
+    ("A4_dust", "RA", 11.95, 15.0, {}),
     ("B_gallop_in", "S", 0.6, 3.6, {}),  # the narrows, hooves coming in (Ep 1's take had a bald Udoy)
     # B
-    ("B0_wrong_way", "R1", 6.8, 10.0, {}),  # raw already looks down-RIGHT: no flip
-    ("B1_says_who", "S", 3.7, 8.0, {}),  # Clip S shot 2: high angle past the boulder, "Says who?"
-    ("B2_thirty_riders", "R2", 3.6, 9.0, {}),
-    ("B3_fahim_looks_back", "B", 11.1, 15.0, {"flip": True}),
+    ("B0_wrong_way", "R1", 6.8, 9.4, {}),  # raw already looks down-RIGHT: no flip
+    ("B1_says_who", "S", 4.0, 7.2, {}),  # Clip S shot 2: high angle past the boulder, "Says who?"
+    ("B2_thirty_riders", "R2", 4.4, 8.3, {}),
+    ("B3_fahim_looks_back", "B", 11.2, 14.0, {"flip": True}),
     # C
-    ("C1_posse_pours_in", "W1", 1.5, 6.0, {}),
+    ("C1_posse_pours_in", "W1", 1.5, 5.3, {}),
     ("C1b_white_horse", "Y", 4.2, 7.3, {}),  # Clip Y shot 2: the white horse rides with the posse
-    ("C2_ride", "C", 5.0, 8.5, {}),
-    ("C3_gallop_out", "C", 8.5, 12.0, {}),
+    ("C2_ride", "C", 5.1, 8.5, {}),
+    ("C3_gallop_out", "C", 8.5, 10.8, {}),
     # D
-    ("D1_run_to_boulder", "RD1", 0.5, 7.0, {}),  # run and pole in one piece (Y's Udoy had a different face)
-    ("D1x_udoy_looks_back", "S", 8.2, 11.9, {}),  # Clip S shot 3: Udoy glances back
-    ("D1x_fahim_drives", "Y", 11.3, 14.6, {}),  # Clip Y shot 4
-    ("D1_come_on", "RD1", 7.0, 11.5, {}),
+    ("D1_run_to_boulder", "RD1", 0.5, 5.5, {}),  # run and pole in one piece (Y's Udoy had a different face)
+    ("D1x_udoy_looks_back", "S", 8.4, 11.4, {}),  # Clip S shot 3: Udoy glances back
+    ("D1x_fahim_drives", "Y", 11.3, 13.8, {}),  # Clip Y shot 4
+    ("D1_come_on", "RD1", 7.1, 10.6, {}),
     ("D1_crack", "I", 4.25, 6.8, {}),  # I cuts at 4.21
-    ("D1b_too_close", "Y", 0.0, 3.9, {}),  # Clip Y shot 1: the posse right behind them
-    ("D1_riders_below", "Y", 18.2, 21.4, {}),  # Clip Y shot 6: the high angle, riders clearly visible
-    ("D2_bismillah", "RD2", 0.0, 4.6, {"subs": [(0.1, 1.3, "In God's name!")]}),
-    ("S4_boulder_falls", "S", 12.1, 15.5, {}),  # over Rakib's shoulder: the boulder goes, the posse below
-    ("U1_udoy_escapes", "U1", 0.0, 5.0, {}),
+    ("D1_riders_below", "Y", 18.2, 20.6, {}),  # Clip Y shot 6: the high angle, riders clearly visible
+    ("D2_bismillah", "RD2", 0.0, 3.1, {"subs": [(0.1, 1.3, "In God's name!")]}),
+    ("S4_boulder_falls", "S", 13.2, 15.5, {}),  # over Rakib's shoulder: the boulder goes, the posse below
+    ("U1_udoy_escapes", "U1", 0.0, 4.0, {}),
     ("S5_wall_falls", "S", 15.7, 20.7, {}),  # the wall comes down BETWEEN the brothers and the posse
-    ("I3_hooves_skid", "I", 7.8, 10.5, {}),
-    ("S6_posse_reins_in", "S", 20.9, 25.7, {}),  # the posse reins in in the dust
-    ("S7_brothers_look_back", "S", 25.9, 30.0, {}),  # beyond the rubble, the two look back
-    ("D2_thank_me", "RD2", 9.7, 15.0, {}),
+    ("I3_hooves_skid", "I", 8.6, 10.5, {}),
+    ("S6_posse_reins_in", "S", 20.9, 24.4, {}),  # the posse reins in in the dust
+    ("S7_brothers_look_back", "S", 26.2, 29.4, {}),  # beyond the rubble, the two look back
+    ("D2_thank_me", "RD2", 9.8, 14.6, {}),
     # E
-    ("E0_the_way_down", "E0", 0.0, 8.04, {}),  # Rakib comes down; the three together ("OO-doy" at the very end)
+    ("E0_the_way_down", "E0", 2.7, 8.04, {}),  # Rakib comes down; the three together ("OO-doy" at the very end)
     ("E1_spectacles", "E", 0.0, 3.9, {}),
     ("E2_you_left_apurbo", "RC", 0.0, 4.2, {}),
-    ("E3_left_him_alive", "E", 9.2, 13.3, {}),
-    ("E4_you_left_him", "RC", 4.2, 8.0, {}),
+    ("E3_left_him_alive", "E", 10.0, 13.25, {}),
+    ("E4_you_left_him", "RC", 4.3, 7.6, {}),
     ("E5_udoy_looks", "E", 16.8, 19.5, {}),
     # F
-    ("F0_ride_on", "T", 0.2, 4.6, {}),  # Clip T shot 1: the three in single file, late light (no hats but Fahim)
+    ("F0_ride_on", "T", 1.2, 4.6, {}),  # Clip T shot 1: the three in single file, late light (no hats but Fahim)
     ("F0b_rakib_rides", "T", 4.8, 7.8, {}),  # Clip T shot 2: Rakib alone, after "You left him"
-    ("F1_udoy_looks_up", "F", 0.0, 3.8, {}),  # raw already looks up-RIGHT: no flip
+    ("F1_udoy_looks_up", "F", 0.0, 3.7, {}),  # raw already looks up-RIGHT: no flip
     ("F2_far_rim", "W2", 1.0, 5.5, {"aud": ("F", 5.0), "zoom": 1.15}),
-    ("F3_thats_family", "RC", 8.0, 14.0, {}),
+    ("F3_thats_family", "RC", 8.1, 12.8, {}),
     # G
-    ("G0_the_mouth", "T", 8.8, 12.7, {}),  # Clip T shot 3: the race to the gold opening
+    ("G0_the_mouth", "T", 9.0, 12.7, {}),  # Clip T shot 3: the race to the gold opening
     ("G0_into_sun", "T", 12.9, 16.0, {}),  # Clip T shot 4: through the mouth
-    ("G1_valley", "G", 0.0, 5.0, {}),
-    ("G2_white_horse", "G", 5.0, 9.8, {}),
+    ("G1_valley", "G", 0.0, 4.8, {}),
+    ("G2_white_horse", "G", 5.0, 9.0, {}),
     ("G3_letter", "Gremake", 10.4, 15.4, {"crush": True}),  # the white-horse rider, a silhouette, tucks the letter into his coat
-    ("G4_ammar_chithi", "G", 13.6, 16.3, {"subs": [(1.8, 2.85, "Amma's letter.")]}),  # cut to black on the last word
+    ("G4_ammar_chithi", "G", 13.7, 16.3, {"subs": [(1.7, 2.75, "Amma's letter.")]}),  # cut to black on the last word
     ("END", "card", 0, 4.0, {}),
     ("H_stinger", "H", 1.5, 8.0, {"crop": True, "aud": ("F", 0.0)}),
 ]
