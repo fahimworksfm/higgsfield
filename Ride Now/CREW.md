@@ -4,10 +4,17 @@ Set by the creator, 22 Dec 2026. Reviewers run when the director's session calls
 
 | Team | Seats | Checks | When |
 |---|---|---|---|
-| **Critics A** | screenwriter, director/DP, editor, continuity, Bengali historian | story and craft | every script, board and full set of takes |
-| **Critics B** | first-time viewer, showrunner, genre fan, devil's advocate | is it clear, do we care, is it too much; also checks Critics A for mistakes and over-asking | the same work, without seeing A's scores first |
+| **Critics A** | screenwriter, director/DP, editor, continuity, Bengali historian, **Bengali teacher, Wild West outlaw, Western speaker** | story and craft | every script, board and full set of takes |
+| **Critics B** | first-time viewer, showrunner, genre fan, devil's advocate, **Bengali teacher, Wild West outlaw, Western speaker** | is it clear, do we care, is it too much; also checks Critics A for mistakes and over-asking | the same work, without seeing A's scores first |
 | **Crew 1, before the shoot** | prompt technician, wardrobe and props, script supervisor, rule keeper | every prompt before the creator runs it | before any prompt is handed over |
 | **Crew 2, after the shoot** | take inspector, artefact hunter, assistant editor, sound notes | every take as it lands | after each render |
+
+## Prompts are reviewed before the creator sees them (23 Dec, creator's rule)
+No new or changed prompt goes to the creator until Crew 1 has passed it. Prompts with spoken lines also go to the Bengali teacher and the Western speaker; prompts with riding, fighting, guns or outlaw business also go to the outlaw.
+
+- **Bengali teacher:** is the Bangla correct, natural and right between these people; will the phonetic spelling give the right sounds.
+- **Wild West outlaw:** would a man of 1899 really ride, fight, hide, camp or threaten like that.
+- **Western speaker:** is the English of its time and right for each man, with no caricature.
 
 ## Crew 1 checklist
 1. 30 s, 6 or 7 shots of 3 to 8 s, one action per shot, timings add up.
