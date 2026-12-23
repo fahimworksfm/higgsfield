@@ -122,3 +122,18 @@ Canyon light 0.2–4.8, almost a still: use 2–3 s with a slow push and creek s
 
 ### M356 cut times (23 Dec 20:06 UTC, Muse, 720p: upscale)
 **Doe drinks, lifts her head, stares 0.2–4.3** (Ep 3) · **rice 4.7–6.0** or 8.0–8.7, avoid the odd spray at 6.2–7.8 (Ep 3) · **Fahim's hand on the flattened grass 9.3–12.5** (Ep 5) · **village smoke 13.0–17.4** (Ep 5) · **clay lamp 17.8–21.8** cut to **porch lantern 25.4–29.9** (Ep 6) · dog 22.9–25.1: drinks from the tin cup, not the rock, and it works (Ep 5).
+
+## M6789 · Land for Episodes 6 to 9 (30 s, Muse Video 2.0, no pictures)
+Shot 1: Ep 6 · 2, 3: Ep 7 · 4 cut to 6, and 5: Ep 8 · 7: Ep 9.
+```
+No faces anywhere in this clip; people appear only as one hand in shot 5. No dialogue; nobody speaks or murmurs. No music. No on-screen text. Seven separate places, seven separate shots with clean cuts, 30 seconds. Shots 1, 2, 4, 5 and 7 are the American West in 1899, late summer. Shots 3 and 6 are rural Bengal around 1880, ordinary and lived in. No modern objects anywhere. The camera is locked still in every shot, the light does not change within a shot, and every picture is clearly readable with visible detail in the shadows.
+Shot 1 (0–5s): American West. Wide, cold first light before sunrise: a herd of about forty loose ranch horses, bays, browns, sorrels and greys, stands close together behind a long pole fence in a grass valley, no saddles, no riders; only faint, thin wisps of breath at their nostrils; one shakes its mane.
+Shot 2 (5–9s): American West. Medium close-up, side-on, pale dawn mist: the heads of four brown and bay horses in a row, tied to a rope line, calm, drowsy; then all their ears turn to the LEFT together, and hold.
+Shot 3 (9–13s): Bengal. Wide, early winter morning, pale sun: thick white mist lies knee-deep over flat harvested rice fields with low earth ridges; a line of date palms and one mud-walled hut with a thick straw thatch roof stand out of it; the mist slides slowly to the RIGHT.
+Shot 4 (13–17s): American West. Very wide, hard white noon light, short shadows: a broad dry riverbed of pale stones and cracked mud between low cut banks, completely empty; heat shimmers above the stones; a little dust drifts to the RIGHT.
+Shot 5 (17–21s): American West. Close-up, side-on, late afternoon: one old chipped blue enamel mug with a rusty handle stands on a flat stone; a very large brown hand in a worn, dusty brown canvas sleeve sets a dented tin cup down beside it, close, so the two rims touch, and draws back.
+Shot 6 (21–25s): Bengal. Very wide, the same horizon height as shot 4, soft noon haze: a broad dry-season river of pale sand with one thin ribbon of water, and one old wooden country boat with a curved bamboo-mat hood resting tilted on the sand, nobody near it; a low far bank of bamboo clumps and palms.
+Shot 7 (25–30s): American West. Very wide, golden evening: one empty single railroad track, light rusty rails spiked to rough wooden ties on a low dirt bed, open sky above it, runs away to the RIGHT across a grass plain to low hills; the train is already gone; a long low trail of its grey smoke hangs above the rails and thins and drifts while wind moves in waves through the grass. Hold.
+Style: Roger Deakins natural light, 35mm film grain, realistic motion.
+Sound (natural sound only, no music, no score, no musical tones): horses breathing and shifting, a distant rooster in shot 3, dry wind over stones, a tin cup set on stone, a very far train fading in shot 7, evening insects.
+```
