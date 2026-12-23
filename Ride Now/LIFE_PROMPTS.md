@@ -101,3 +101,18 @@ Shot 7 (26–30s): Wide at a shallow river ford in the green valley of THE CAMP:
 Style: Roger Deakins natural light, 35mm film grain, realistic motion.
 Sound (natural sound only, no music, no score, no musical tones except the one plucked string in shot 5): creek water, wind in pines, a small fire, trotting hooves and splashes in shot 7, pine needles brushing dust in shot 6.
 ```
+
+## M356 · Doe, home at dusk, the lamps (30 s, Muse Video 2.0, no pictures)
+Replaces H1B and home stills 4 to 6. Shots 1, 2: Ep 3 · 3, 4, 6: Ep 5 · 5 and 7: Ep 6, cut lamp to lantern.
+```
+No faces anywhere in this clip; people appear only as one hand in shot 3 and one hand in shot 6. No dialogue; nobody speaks or murmurs. No music. No on-screen text. Seven separate places, seven separate shots with clean cuts, 30 seconds. Shots 1, 3, 6 and 7 are the American West in 1899, late summer. Shots 2, 4 and 5 are rural Bengal around 1880, ordinary and lived in. No modern objects anywhere. The camera is locked still in every shot, the light does not change within a shot, and every picture is clearly readable with visible detail in the shadows.
+Shot 1 (0–6s): American West. Medium wide at dusk, soft blue light and a last warm glow low on the RIGHT: one slim mule deer doe with large ears drinks at the edge of a shallow creek in a grass valley, facing RIGHT. She lifts her head, water dripping from her mouth, turns it back to the LEFT and stares past the camera, both ears cupped forward that way, body completely still. Hold.
+Shot 2 (6–10s): Bengal. Close shot at the height of the grain, shallow focus, late afternoon: heavy ripe golden rice heads bend toward the RIGHT in the wind, backlit by a low sun; a low earth ridge, more golden fields and a far line of palms and thatched roofs, soft behind.
+Shot 3 (10–14s): American West. Close shot from above, night, bright moonlight: a bed of flattened grass where someone has just been lying; the back of one very large brown hand in a worn brown canvas sleeve rests lightly on it, testing if it is warm, and stays.
+Shot 4 (14–18s): Bengal. Wide, dusk: a few small huts, all with plain mud walls and thick straw thatch roofs, among palms and banana plants at the edge of harvested fields; blue wood smoke seeps up through the thatch of one hut and lies flat in the still air. Last warm glow low on the RIGHT.
+Shot 5 (18–22s): Bengal. Close-up, nightfall: one small plain unglazed clay oil lamp, shaped like a little spouted pot with a twisted cotton wick in the spout, burns alone in a rough empty niche in a mud wall, its small flame leaning a little, soot on the wall above, deep blue evening beyond an open wooden doorway on the RIGHT.
+Shot 6 (22–26s): American West. Close shot at ground level, warm lantern light, night: a slim brown hand in a rolled faded blue sleeve draws an empty tin cup back out of frame from a hollow in a flat rock, now full of water; a moment later a thin sandy-coloured stray dog's muzzle comes in warily from the RIGHT and laps.
+Shot 7 (26–30s): American West. Close-up, the same size and framing as shot 5: one dented tin kerosene lantern with a glass chimney hangs from the post of a rough wooden ranch porch, its small flame leaning a little, deep blue evening and dark hills beyond on the RIGHT. Hold.
+Style: Roger Deakins natural light, 35mm film grain, realistic motion.
+Sound (natural sound only, no music, no score, no musical tones): creek water, wind in dry grain, crickets, soft evening insects, a dog lapping, a lantern creaking.
+```
