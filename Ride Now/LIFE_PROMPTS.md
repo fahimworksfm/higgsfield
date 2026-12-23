@@ -116,3 +116,6 @@ Shot 7 (26–30s): American West. Close-up, the same size and framing as shot 5:
 Style: Roger Deakins natural light, 35mm film grain, realistic motion.
 Sound (natural sound only, no music, no score, no musical tones): creek water, wind in dry grain, crickets, soft evening insects, a dog lapping, a lantern creaking.
 ```
+
+### M12 cut times (23 Dec 20:03 UTC, Muse, 720p: upscale)
+Canyon light 0.2–4.8, almost a still: use 2–3 s with a slow push and creek sound · **rim, pine and Toofan's tail 5.2–8.8** (Ep 1) · **lone cup, fire burning 9.2–13.3** (Ep 1 stinger) · **slide dust 13.7–18.4** (Ep 2) · ektara 18.9–22.3, no clear pluck: add the note in the edit, 2.5 s (Ep 2) · tracks swept, needles dropped 22.7–25.1 (Ep 2) · **riderless chestnut 25.5–27.9** (Ep 1) · second take of the needles 28.3–29.9, spare.
