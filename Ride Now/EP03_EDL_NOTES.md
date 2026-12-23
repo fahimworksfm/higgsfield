@@ -72,3 +72,15 @@ Lift his face slightly in the grade in every shot.
 | hat back on | 15.8 – 19.8 | |
 | C4 the tackle | 20.6 – 22.4 | darken Rakib's waist until 21.0; the horse alone 22.4 – 24.3 is a spare |
 | I1 Rakib comes up | 25.0 – 28.5 | then the miss (Setup 5, 0.8) |
+
+## Setup 9 · The guns (30 s, 23 Dec 02:54): six keeps, one not used
+
+| Beat | In – out | Where it goes |
+|---|---|---|
+| Cutter hangs his belt on the saddle horn | 0.2 – 3.4 | after "Don't." (Clip B, 14.5 – 16.8) |
+| Fahim's hand on his holster | 4.0 – 7.6 | after Rakib's hand claws the grass (Setup 5, 11.8 – 14.2) |
+| Mizan's raised finger | 8.7 – 11.6 | after Fahim starts forward (Setup 2, 0.0 – 2.0) |
+| the riders' horses step forward | 12.4 – 14.8 | straight after the finger |
+| Fahim's hand comes away | 15.8 – 18.9 | after Fahim stops (Setup 2, 2.0 – 4.0); then Cutter's fist (Setup 5, 15.2) |
+| four riders block the canyon | 20.0 – 24.4 | **do not use:** it reads as a cave, not the canyon mouth. Clip B 10.9 – 13.7 already covers it |
+| Cutter puts his belt back on | 24.8 – 28.0 | after he walks off (Setup 5, 24.8 – 28.4) |
