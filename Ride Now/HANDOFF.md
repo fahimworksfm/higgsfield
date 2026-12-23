@@ -42,3 +42,8 @@ Scene 5 "The Kid", Scene 6 "Rosa", Scene 7 "Dawn" prompts exist in `Ride Now/PRO
 - Clones now: Fahim, Udoy, Mizan, Sumit, Rakib (EN `bOGBUX3lkvpT4madHoNf`, BN `GhydCbWqpTH0VdcmfZ6k`). Apurbo has none. Rule: one clone per character for every language.
 
 - **Voices, settled 22 Dec 2026:** only Udoy is re-voiced (voice changer, Udoy EN clone, from the Higgsfield take or his own recording). Fahim and Rakib keep their Seedance voices. No text-to-speech for Udoy's lines. Udoy's "আল্লাহরে" stays the cut's own audio (lip sync).
+
+## ElevenLabs delivery settings (decided 23 Dec 2026)
+- **Rakib:** his EN clone `bOGBUX3lkvpT4madHoNf`, on `eleven_v3` with **stability 0.5 ("Natural")**. Emotion goes in audio tags, e.g. `[cold, quiet, accusing]`. Fahim compared four settings (v3 Creative, v3 Natural, multilingual v2 at style 0.60 and at 0.85) and picked Natural.
+- **Clones stay:** Fahim keeps the clones over designed voices. A designed "Rakib frontier" voice exists (`SxaGVhcEsF2ugBOS5zCn`) but isn't used.
+- **A more expressive clone** needs a better recording: 2–3 minutes of expressive, in-character English from the actor. The MCP tools can't remix an existing clone.
