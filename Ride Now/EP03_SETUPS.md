@@ -182,18 +182,18 @@ Sound (natural sound only, no music, no score, no musical tones): wind in the gr
 ```
 
 ## Setup 10 · Ship, 1886: the jacket (30 s)
-Attach: `@char_mizan-young`, `@char_udoy-young`, `@loc_ship-deck-1886`, `@prop_plate-camera`
+Attach: `@char_mizan-young_v2`, `@char_udoy-young_v2`, `@loc_ship-deck-1886`, `@prop_plate-camera`
 
 Goes inside Setup 7, after the thumb on the photograph (21.4 s). It shows why Udoy alone wears a jacket in the photo: it was Mizan's. The wanted poster was made from this picture.
 ```
-@char_mizan-young and @char_udoy-young are the young men in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_mizan-young has short black hair under a knotted plain grey cloth cap and a short neat black beard; he wears a loose dark charcoal cotton shirt with rolled sleeves and a plain grey lungi, barefoot. @char_udoy-young has thick black wavy hair, light stubble, a faint thin moustache and small round steel wire-rimmed spectacles, and wears a loose white collarless cotton shirt and pale cotton trousers, barefoot. One dark brown wool jacket passes between them. @prop_plate-camera is the wooden camera on its tripod. @loc_ship-deck-1886 is the location. Nobody looks at the camera. No dialogue except in shot 5, no music. No on-screen text or subtitles.
+@char_mizan-young_v2 and @char_udoy-young_v2 are the young men in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_mizan-young_v2 has short black hair under a knotted plain grey cloth cap and a short neat black beard; he wears a loose dark charcoal cotton shirt with rolled sleeves and a plain grey lungi, barefoot. @char_udoy-young_v2 has thick black wavy hair, light stubble, a faint thin moustache and small round steel wire-rimmed spectacles, and wears a loose white collarless cotton shirt and pale cotton trousers, barefoot. One dark brown wool jacket passes between them. @prop_plate-camera is the wooden camera on its tripod. @loc_ship-deck-1886 is the location. Nobody looks at the camera. No dialogue except in shot 5, no music. No on-screen text or subtitles.
 A warm memory, 1886, the open deck of a British steamship at sea, early morning, soft warm sunlight from the LEFT, pale blue sky, calm grey-green water. Seven separate shots with clean cuts, 30 seconds, all at eye level.
 Shot 1 (0–4s): Wide: the empty deck, thin smoke drifting from the funnel, @prop_plate-camera standing alone on the planks, the sea moving slowly behind the railing. No people.
-Shot 2 (4–9s): Medium two-shot side-on: on the LEFT @char_mizan-young, slightly the taller, slips his own dark brown jacket off his shoulders and holds it out to @char_udoy-young on the RIGHT, who is in his white shirt.
-Shot 3 (9–13s): Close-up of @char_udoy-young, in his white shirt, looking toward the LEFT. Silent. He looks down at the jacket, shakes his head a little, then gives in with a small smile.
+Shot 2 (4–9s): Medium two-shot side-on: on the LEFT @char_mizan-young_v2, slightly the taller, slips his own dark brown jacket off his shoulders and holds it out to @char_udoy-young_v2 on the RIGHT, who is in his white shirt.
+Shot 3 (9–13s): Close-up of @char_udoy-young_v2, in his white shirt, looking toward the LEFT. Silent. He looks down at the jacket, shakes his head a little, then gives in with a small smile.
 Shot 4 (13–17s): Insert, hands only: two brown hands in rolled charcoal cotton sleeves turn down the collar of the dark brown jacket, now worn over a white shirt, and smooth it flat.
-Shot 5 (17–22s): Close-up of @char_mizan-young, now in his charcoal shirt with no jacket, looking toward the RIGHT, pleased and fond. Low, warm and slow, in Bangladeshi Bengali, not Hindi, not Nepali: "ACK-hone TOO-ee keh-RAH-nee." (Bangla for "now you're a clerk"; never spoken in English)
-Shot 6 (22–26s): Medium close-up of @char_udoy-young wearing the dark brown jacket over his white shirt, looking toward the LEFT. Silent. He straightens his back, pushes his spectacles up with one finger and tries to look serious.
+Shot 5 (17–22s): Close-up of @char_mizan-young_v2, now in his charcoal shirt with no jacket, looking toward the RIGHT, pleased and fond. Low, warm and slow, in Bangladeshi Bengali, not Hindi, not Nepali: "ACK-hone TOO-ee keh-RAH-nee." (Bangla for "now you're a clerk"; never spoken in English)
+Shot 6 (22–26s): Medium close-up of @char_udoy-young_v2 wearing the dark brown jacket over his white shirt, looking toward the LEFT. Silent. He straightens his back, pushes his spectacles up with one finger and tries to look serious.
 Shot 7 (26–30s): Insert: a hand in a black sleeve with a white cuff takes the round cap off the brass lens of @prop_plate-camera and holds still. Hold.
 Style: Roger Deakins natural morning light, 35mm film grain, realistic motion, keep faces exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): sea against the hull, a slow engine beat far below, ropes creaking, cloth moving.
@@ -202,17 +202,17 @@ Sound (natural sound only, no music, no score, no musical tones): sea against th
 **Edit order (screenwriter, 8.6/10):** 10.2 to 10.6 · 11.3 to 11.6, holding the boy's hand a full 3 s · 11.7 from behind · 10.7 the lens cap · match cut to the front of the photograph (Setup 7) · Fahim lifts his eyes. About 25 to 30 s in all; 10.1, 11.1 and 11.2 are spare. If 11.7 fails, cut from the hand straight to the lens cap.
 
 ## Setup 11 · Ship, 1886: the boy (30 s)
-Attach: `@char_fahim-young`, `@char_apurbo-young`, `@prop_apurbo-s-ektara`, `@prop_plate-camera`, `@loc_ship-deck-1886`
+Attach: `@char_fahim-young_v2`, `@char_apurbo-young_v2`, `@prop_apurbo-s-ektara`, `@prop_plate-camera`, `@loc_ship-deck-1886`
 
 Fahim made the ektara for Apurbo on the ship. "Come. With us." is the promise he breaks when he leaves the boy with Mizan. Pays off in Episodes 4 and 5.
 ```
-@char_fahim-young and @char_apurbo-young are the young man and the boy in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_fahim-young is very tall and broad, in his early twenties, short black hair, light moustache, a loose off-white cotton shirt with rolled sleeves and a dark checked lungi, barefoot. @char_apurbo-young is a boy of 12, small, his head at the height of the man's chest, short black hair, a loose off-white cotton shirt and a plain pale lungi, barefoot. A lungi is a sewn tube of cloth knotted at the front of the waist, ankle length, no belt. @prop_apurbo-s-ektara is a small one-string instrument, newly made. @loc_ship-deck-1886 is the location. Nobody looks at the camera. No dialogue except in shot 5, no music; the instrument is never played. No on-screen text or subtitles.
+@char_fahim-young_v2 and @char_apurbo-young_v2 are the young man and the boy in their reference photos; keep both faces EXACTLY as in the references in every shot. @char_fahim-young_v2 is very tall and broad, in his early twenties, short black hair, light moustache, a loose off-white cotton shirt with rolled sleeves and a dark checked lungi, barefoot. @char_apurbo-young_v2 is a boy of 12, small, his head at the height of the man's chest, short black hair, a loose off-white cotton shirt and a plain pale lungi, barefoot. A lungi is a sewn tube of cloth knotted at the front of the waist, ankle length, no belt. @prop_apurbo-s-ektara is a small one-string instrument, newly made. @loc_ship-deck-1886 is the location. Nobody looks at the camera. No dialogue except in shot 5, no music; the instrument is never played. No on-screen text or subtitles.
 A warm memory, 1886, the open deck of a British steamship at sea, early morning, soft warm sunlight from the LEFT, pale blue sky, calm grey-green water. Seven separate shots with clean cuts, 30 seconds.
-Shot 1 (0–4s): Medium shot: @char_apurbo-young sits alone on a coil of rope by the white railing, his arms round his knees, looking out over the water toward the RIGHT, homesick.
-Shot 2 (4–8s): Close-up at eye level of @char_fahim-young, looking toward the RIGHT at the boy. Silent. His face softens.
+Shot 1 (0–4s): Medium shot: @char_apurbo-young_v2 sits alone on a coil of rope by the white railing, his arms round his knees, looking out over the water toward the RIGHT, homesick.
+Shot 2 (4–8s): Close-up at eye level of @char_fahim-young_v2, looking toward the RIGHT at the boy. Silent. His face softens.
 Shot 3 (8–12s): Insert, hands only: a young man's large brown hands finish @prop_apurbo-s-ektara, turning its one wooden peg until the single string is tight.
-Shot 4 (12–17s): Close-up at the boy's eye level: @char_apurbo-young already holding the ektara in both arms, looks up toward the LEFT and slowly smiles.
-Shot 5 (17–22s): Medium two-shot side-on: @char_fahim-young on the LEFT, bending down a little, puts his arm round the shoulders of @char_apurbo-young on the RIGHT, who hugs the ektara, and draws him close. Low and level, in Bangladeshi Bengali, not Hindi, not Nepali: "EYE. AH-mah-dehr SHAH-teh." (Bangla for "come, with us"; a crisp T, never an English "th"; never spoken in English)
+Shot 4 (12–17s): Close-up at the boy's eye level: @char_apurbo-young_v2 already holding the ektara in both arms, looks up toward the LEFT and slowly smiles.
+Shot 5 (17–22s): Medium two-shot side-on: @char_fahim-young_v2 on the LEFT, bending down a little, puts his arm round the shoulders of @char_apurbo-young_v2 on the RIGHT, who hugs the ektara, and draws him close. Low and level, in Bangladeshi Bengali, not Hindi, not Nepali: "EYE. AH-mah-dehr SHAH-teh." (Bangla for "come, with us"; a crisp T, never an English "th"; never spoken in English)
 Shot 6 (22–25s): Insert at the height of the boy's hand: his small hand takes hold of two of the man's fingers.
 Shot 7 (25–30s): Wide from behind, no faces: exactly six barefoot figures, hands empty, in cotton shirts stand in a close line on the deck with their backs to us, facing a photographer bent under a black cloth behind @prop_plate-camera, the wooden camera on its tripod. From LEFT to RIGHT: the small boy, the tallest man with his hand on the boy's shoulder, a man in a dark brown jacket and pale trousers with black wavy hair, a shorter man in a white shirt whose thick short hair is one solid, even black, crown included, a man in a white shirt and a knotted cloth cap, a tall man in a charcoal shirt and a knotted cloth cap. They hold very still. Hold.
 Style: Roger Deakins natural morning light, 35mm film grain, realistic motion, keep faces exactly as in the references.
@@ -222,32 +222,32 @@ Sound (natural sound only, no music, no score, no musical tones): sea against th
 ## Nano Banana · Young portraits, then the ship photo
 Make the six portraits first (3:4), then build the ship photo from them.
 
-**Fahim** · attach Fahim's Element photo · save as `@char_fahim-young`
+**Fahim** · attach Fahim's Element photo · save as `@char_fahim-young_v2`
 ```
 Image 1 is the man. Make him about 13 years younger, in his early twenties, and keep him clearly recognisable as the same person: the same eyes, nose, face shape, ears and skin tone, with smoother skin. A slightly slimmer face, short black hair, only a light moustache and short stubble. NO HAT. He is a Bengali ship's hand in 1886, wearing a loose, worn white cotton shirt open at the neck. Head-and-shoulders portrait, facing slightly to one side, calm expression, plain mid-grey background, soft even daylight, photorealistic, natural skin texture, 85mm lens. No text.
 ```
 
-**Udoy** · attach Image 1 = Udoy's Element photo, Image 2 = the wanted poster · save as `@char_udoy-young`
+**Udoy** · attach Image 1 = Udoy's Element photo, Image 2 = the wanted poster · save as `@char_udoy-young_v2`
 ```
 Image 1 is the man. Make him about 13 years younger, in his early twenties, and keep him clearly recognisable as the same person: the same eyes, nose, face shape, ears and skin tone, with smoother skin. A slightly slimmer face, thick black wavy hair, light stubble along the jaw and a faint thin moustache exactly as in Image 2, and small round steel wire-rimmed spectacles, always on. He must look like the same young man as the portrait in Image 2. NO HAT. He is a Bengali ship's hand in 1886, wearing a loose, worn white cotton shirt open at the neck. Head-and-shoulders portrait, facing slightly to one side, calm expression, plain mid-grey background, soft even daylight, photorealistic, natural skin texture, 85mm lens. No text.
 ```
 
-**Rakib** · attach a no-hat photo of Rakib · save as `@char_rakib-young`
+**Rakib** · attach a no-hat photo of Rakib · save as `@char_rakib-young_v2`
 ```
 Image 1 is the man. Make him about 13 years younger, in his early twenties, and keep him clearly recognisable as the same person: the same eyes, nose, face shape, ears and skin tone, with smoother skin. A slightly slimmer face, a full head of short black hair swept back, never bald, only a light moustache and short stubble. NO HAT. He is a Bengali ship's hand in 1886, wearing a loose, worn white cotton shirt open at the neck. Head-and-shoulders portrait, facing slightly to one side, calm expression, plain mid-grey background, soft even daylight, photorealistic, natural skin texture, 85mm lens. No text.
 ```
 
-**Mizan** · attach Mizan's Element photo · save as `@char_mizan-young`
+**Mizan** · attach Mizan's Element photo · save as `@char_mizan-young_v2`
 ```
 Image 1 is the man. Make him about 13 years younger, in his early twenties, and keep him clearly recognisable as the same person: the same eyes, nose, face shape, ears and skin tone, with smoother skin. A slightly slimmer face, short black hair, and a short, neat black beard, not a long one. NO HAT. He is a Bengali ship's hand in 1886, wearing a loose, worn white cotton shirt open at the neck. Head-and-shoulders portrait, facing slightly to one side, calm expression, plain mid-grey background, soft even daylight, photorealistic, natural skin texture, 85mm lens. No text.
 ```
 
-**Sumit** · attach Sumit's Element photo · save as `@char_sumit-young`
+**Sumit** · attach Sumit's Element photo · save as `@char_sumit-young_v2`
 ```
 Image 1 is the man. Make him about 13 years younger, in his early twenties, and keep him clearly recognisable as the same person: the same eyes, nose, face shape, ears and skin tone, with smoother skin. A slightly slimmer face, short black hair, only a light moustache and short stubble. NO HAT. He is a Bengali ship's hand in 1886, wearing a loose, worn white cotton shirt open at the neck. Head-and-shoulders portrait, facing slightly to one side, calm expression, plain mid-grey background, soft even daylight, photorealistic, natural skin texture, 85mm lens. No text.
 ```
 
-**Apurbo** · attach Apurbo's Element photo · save as `@char_apurbo-young`
+**Apurbo** · attach Apurbo's Element photo · save as `@char_apurbo-young_v2`
 ```
 Image 1 is the man. Make him a boy of about 12, and keep him clearly recognisable as the same person: the same eyes, nose, face shape, ears and skin tone, with smoother skin. A rounder child's face, short black hair, no facial hair at all. NO HAT. He is a Bengali ship's boy in 1886, wearing a loose, worn white cotton shirt open at the neck. Head-and-shoulders portrait, facing slightly to one side, a small shy half-smile, plain mid-grey background, soft even daylight, photorealistic, natural skin texture, 85mm lens. No text.
 ```
