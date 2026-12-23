@@ -167,3 +167,6 @@ Shot 7 (25–30s): Medium shot, the rain has stopped, bright moonlight: THE WHIT
 Style: Roger Deakins night look, deep blue moonlight and warm lamplight, 35mm film grain, realistic motion.
 Sound (natural sound only, no music, no score, no musical tones): heavy rain on dirt and puddles, water running off wood, a soft rag on leather, a horse blowing; in shot 7 only slow drips and crickets.
 ```
+
+### M4 cut times (keeper, 23 Dec 19:53 UTC, Muse, 720p: upscale)
+Rain on the yard 0.2–4.3 · puddle 4.7–7.8 · **polishing the boot 8.2–11.9** · roof beams dripping 12.3–18.2 · **hole in the sole 18.6–22.2** · **two horses behind the rain 22.6–26.3** · white horse 26.7–28.8 (cut before the big puff of breath).
