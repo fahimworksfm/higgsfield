@@ -170,3 +170,15 @@ Sound (natural sound only, no music, no score, no musical tones): heavy rain on 
 
 ### M4 cut times (keeper, 23 Dec 19:53 UTC, Muse, 720p: upscale)
 Rain on the yard 0.2–4.3 · puddle 4.7–7.8 · **polishing the boot 8.2–11.9** · roof beams dripping 12.3–18.2 · **hole in the sole 18.6–22.2** · **two horses behind the rain 22.6–26.3** · white horse 26.7–28.8 (cut before the big puff of breath).
+
+## Cut times: 4A (job ea2acc23-c2da-474e-a83e-c59adacd2e7a, 23 Dec)
+| Shot | Use (seconds) | Note |
+|---|---|---|
+| 1 Gate, sentry, shapes in the dark | 0.2–4.8 | the shapes are very faint; lift the shadows on the left a little |
+| 2 Rakib watching | 5.2–8.5 | |
+| 3 The takedown | 9.2–13.5 | |
+| 4 Fahim's hand takes the lantern | 14.0–16.5 | taken from the wall hook, reads well |
+| 5 Hat tipped, "Sleep well." | 17.0–21.6 | **must be cropped:** a second dark-haired man stands behind Fahim. Crop to the left 55% of the frame, top edge at 6% down: `crop=iw*0.55:ih*0.55:0:ih*0.06`. Only Rakib and the sentry remain |
+| 6 "Too many." | 22.0–25.3 | |
+| 7 Both at the arch, hand on the shoulder | 25.7–29.9 | |
+Checked by frames, not by ear.
