@@ -97,4 +97,4 @@ Lift his face slightly in the grade in every shot.
 | Udoy shuts his eyes and breathes | 21.9 – 25.4 | before he rides out |
 | whisper, "Ammar chithi" | 26.0 – 29.6 (speech 26.7 – 27.7) | **Episode 2, G4** |
 
-Listen: double M in "Ammar". If it says "amar", Udoy records the line; do not redo the clip.
+Whisper confirmed by the creator's ear, 23 Dec: "Amma" is right. Use the clip's own sound.
