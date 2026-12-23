@@ -15,7 +15,7 @@ More nature, more stillness, small scenes outside the plot, and light introducti
 9. Written text (the ledger, numerals in the dirt) is a Nano Banana still with a slow push in the edit.
 
 ## Home rhymes
-Once an episode, 3 to 4 s: an American view cuts to its twin in Bengal, unexplained, no faces. Same frame size, same horizon height, same direction of movement. **One sound key:** a doyel's song (magpie-robin; it sings all year, the koel only in spring and summer) starts about 1 s before the cut and runs into Bengal, every time. For night scenes add jackals far off, echoing the coyotes. In the last episode the cut does not come: this land is home now.
+Once an episode, 3 to 4 s: an American view cuts to its twin in Bengal, unexplained, no faces. Same frame size, same horizon height, same direction of movement. **One sound key:** a doyel's song (magpie-robin; a sound of memory, not of season) starts about 1 s before the cut and runs into Bengal, every time. For night scenes add jackals far off, echoing the coyotes. In the last episode the cut does not come: this land is home now.
 
 | Ep | From | To | Where |
 |---|---|---|---|
@@ -34,12 +34,12 @@ Once an episode, 3 to 4 s: an American view cuts to its twin in Bengal, unexplai
 | **Sumit** | First image of Ep 4: polishing good Western shoes on a mission step by lamplight; wind takes the shine. Later he squats flat on his heels to eat rice by hand | Leaves them dirty when he changes sides |
 | **Cutter** | Ep 4, by the fire, lip split: sews his torn oilskin with waxed thread and tiny stitches, silent | Ep 7 or 8, hands Rakib the needle: "Small stitches. It's not a saddle." |
 | **Luis** | His own sombrero, dried out of shape, brim over his eyes; touches a rosary when Mizan looks away | Ep 7, follows Cutter |
-| **Udoy** | Ep 4, captive: cupped hands, a prayer by breath only, blows into his palms, wipes them down his face. Ep 8: dough bait on a bent pin, the trout ignore him, the ledger says "মাছ: ০" (fish: 0) | Ep 9, last entry |
+| **Udoy** | Ep 4, captive: cupped hands, a prayer by breath only, blows into his palms, wipes them down his face. Ep 9, dawn: right bait, wrong water; the ledger says "মাছ: ০" (fish: 0), then he catches a grasshopper (see `ALL_EPISODES.md`) | Ep 9, last entry |
 | **Rakib, missing Udoy** | Ep 4: scratches ১ ২ ৩ in the dirt and gets one wrong | Ep 5: reads the date on the torn page |
 | **Together** | After they are reunited: rice and dal by hand; Rakib flicks pebbles at a dozing Udoy. "I'm counting those." | |
 
 ## Fahim and Mizan: traces only until Ep 4
-- **Fahim:** on watch, apart; hands sweeping out tracks with a pine branch on soft dirt; a tied bedroll nobody slept in; a rolled prayer cloth behind his saddle (Ep 7).
+- **Fahim:** on watch, apart; hands brushing out the few prints where they leave the trail for rock, then scattering needles over the marks; a tied bedroll nobody slept in; a rolled prayer cloth behind his saddle (Ep 7).
 - **Mizan:** the grey sleeve, the white horse. Ep 4: the horse on a picket rope at dawn, its saddle on the grass.
 - **Ep 4, the mirror cups:** Mizan pours a second cup of tea for nobody. Fahim, in a cold camp with no fire, pours water from the canteen into a second tin cup. Never remarked on. They meet in Ep 8.
 
