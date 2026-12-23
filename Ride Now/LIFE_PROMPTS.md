@@ -166,3 +166,8 @@ One head-and-shoulders portrait facing the camera, against a plain warm grey bac
 Image 1 is a real man. Keep his face, age, skin, hair, beard, spectacles and shirt EXACTLY as in Image 1. Spectacles: small narrow oval clear lenses in very thin plain steel wire. Clothes: the same faded, collarless off-white cotton work shirt with rolled sleeves, one dark cloth brace over one shoulder, old dark brown wool trousers patched at one knee, bare feet. His head and neck are bare.
 One full-body picture, standing relaxed, from head to bare feet, against a plain warm grey backdrop. Soft even daylight. Photorealistic, 50mm lens, natural skin. No text.
 ```
+
+### M457 cut times (job fbc2a419-2b61-4890-bcc7-8746484ad30b, 23 Dec 23:42 UTC, Muse, 720p: upscale)
+Coffee pot lifted off 0.2–3.8 (Ep 4) · peppermint and cup 4.5–8.1 (Ep 4) · untied rope 8.5–13.4 (Ep 7) · bare feet in the tree 13.8–18.2 (Ep 6) · loose horses 18.6–22.4 (Ep 7) · **two cups 22.8–26.2, approved retake, replaces M6789's** (Ep 8) · trousers and boots over the river 26.6–29.9 (Ep 6).
+
+Niloy's two pictures (23 Dec) approved: face, oval wire spectacles, bare feet.

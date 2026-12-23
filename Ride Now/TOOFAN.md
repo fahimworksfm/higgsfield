@@ -9,7 +9,7 @@ The hired men come at first light with torches (already in SEASON_1). The barn f
 3. Rakib cuts the last ones loose; blistered palms. A beam pins his leg. He whistles two notes, afraid.
 4. Toofan, safe, turns his ears and goes in.
 5. Rein round the bleeding fist; Toofan drags him out through the fire. One beam only (the one on Rakib) if the edit feels crowded; otherwise the lintel strikes Toofan and cuts on impact.
-6. On the grass Rakib laughs and cries: "পাগলা।" (Crazy one.) His hand comes away red. **Black. That is Ep 6's ending.**
+6. On the grass Rakib laughs and cries: "You mad Toofan." (English, creator, 24 Dec) His hand comes away red. **Black. That is Ep 6's ending.**
 
 ## Episode 7 opens with the long night (35 to 40 s)
 Water from a hat · Doc washes and stitches; wet rags · Rakib's red-and-white gamchha on the wound (one glimpse only, then covered) · mustard oil combed into the mane, not on the wound · Toofan's breath gets louder (the smoke) · Fahim holds the lantern until his arm shakes · Doc quietly puts his needle away; Rakib sees · dawn, Fahim prays a few yards off · Rakib breaks the gur in two; Toofan's lips only touch it: "দেখ… খাচ্ছে।" (See… he's eating.) Stillness. No music.
