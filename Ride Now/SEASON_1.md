@@ -41,7 +41,7 @@ Running joke: Rakib picks up Spanish words wrong; Rosa corrects his Bangla. A fe
 |---|---|---|---|---|
 | **@Fahim** (Chittagong) | Leader. Calm, few words. | Keep his people alive. | Where the money went. | Short sentences, never raised. |
 | **@Udoy** (Chittagong) | Bookkeeper; the ledger is his. | Close the book honestly. | He suspected Mizan all along. | Precise, dry, quietly funny. |
-| **@Rakib** (Dhaka) | Enforcer. Loyal, short fuse. | Fahim to stop running. | Blames Fahim for leaving Apurbo. | Blunt; calls everyone *bhai*. |
+| **@Rakib** (Chittagong) | Enforcer. Loyal, short fuse. | Fahim to stop running. | Blames Fahim for leaving Apurbo. | Blunt; calls everyone *bhai*. |
 | **@Apurbo** (Dhaka) | Youngest, left with Mizan as a boy. | To belong again. | Afraid they never wanted him. | Earnest, too honest. |
 | **@Sumit** (Dhaka) | Mizan's lawyer, secretly switching sides. | Undo what he helped bury. | Has the page. | Smooth, legal, ironic. |
 | **Rosa Delgado** | Mexican vaquera and horse trader; hides the gang. | Keep her family's land. | She and Fahim were almost something. | Sharp, warm, Spanish-English. |
