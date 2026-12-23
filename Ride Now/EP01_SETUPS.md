@@ -54,3 +54,6 @@ Sound (natural sound only, no music, no score, no musical tones): shallow water,
 Camp wide 0.2–4.1 · trout holding 4.5–7.8 · tea into two cups 8.3–12.6 · trout gone 13.0–15.7 (they dart in the first half second) · "Fahim bhai" 16.1–20.0 · "That's a poor likeness." 20.4–25.2 · Fahim shakes out the cup and pockets it 25.5–28.6. Both lines still to be checked by ear.
 
 **1A by ear (user):** "Fahim bhai" came out as "Fahim biye": Udoy's actor re-records it, head-down picture hides the lips. "That's a poor likeness" is good. **Never write "bh-eye" again:** use "bhai" ("ONE quick syllable, rhymes with 'my', like 'bye' with a breathy b").
+
+## 1B cut times (generated 23 Dec 20:38 UTC)
+"Good enough one" 0.2–3.4 · "That's from the ship" 3.8–8.4 · "I know. Riders." 8.8–12.9 · "Baro bochhor" 13.3–18.1 (lay the approved recording over it) · "Twelve years is a long time" 18.5–21.5 · **"Still too sweet" 23.9–25.5 only, cropped in to chest and face:** before that he drinks from the whole pot, and it stays in his hand low in the frame; then 1A 25.5–28.6, the cup into the coat · **"Leave the pot. Ride now." 26.0–29.9:** he looks down to the RIGHT; mirror the shot so he looks LEFT at Udoy.
