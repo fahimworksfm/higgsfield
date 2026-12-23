@@ -17,14 +17,15 @@ SR = 48000
 #  fade in, fade out, gain dB)
 CUES = [
     ("e2_recap", "recap_poster", 0.0, 0.0, "GAP", 0.3, 1.6, -2),
-    ("e2_coldopen", "A1_rim_whistle", 0.0, 0.0, "A4_dust", 0.8, 0.8, -3),
+    ("e2_coldopen", "A1_rim_whistle", 0.0, 0.0, 11.2, 0.8, 2.2, -3),  # stop before its synth rumble (11.5 s on): it sounds like an engine
     ("e2_title", "B_gallop_in", 0.3, 0.0, 5.0, 0.0, 1.5, -3),  # the drum hit marks the return to the present
     ("e2_sayswho", "B0_wrong_way", 0.0, 0.0, "B3_fahim_looks_back", 1.0, 0.8, -4),
-    ("e2_chase", "C1_posse_pours_in", -0.3, 0.0, "C3_gallop_out", 0.3, 1.0, -2),
-    ("e2_pole", "D1_run_to_boulder", -0.3, 0.0, "D2_bismillah", 0.6, 0.5, -2),
+    ("e2_chase", "C1_posse_pours_in", -1.2, 0.0, 16.0, 1.2, 3.0, 1),  # swells in under Fahim, hands over to the build
+    ("e2_pole", "D1_run_to_boulder", -0.3, 0.0, "D2_bismillah", 1.5, 0.5, 3),
     # S4: only wind as the boulder drops. The wall lands about 1.1 s into S5.
     ("e2_impact", "S5_wall_falls", 1.0, 0.45, 10.5, 0.0, 1.5, 0),
     ("e2_impact", "D2_thank_me", 0.2, 12.3, 6.2, 0.2, 1.5, -3),  # its wry guitar phrase, on "Don't all thank me at once"
+    ("e2_escape", "U1_udoy_escapes", 0.0, 0.0, 6.0, 0.4, 2.2, 0),  # drums carry Udoy ahead of the dust
     ("e2_creek", "E1_spectacles", 0.0, 0.0, "E5_udoy_looks", 1.0, 1.5, -7),
     ("e2_coldopen", "E6_horses_drink", 0.0, 0.0, 11.3, 1.0, 2.0, -5),  # the harmonica from the gur scene comes back
     ("e2_farrim", "F1_udoy_looks_up", 0.0, 0.0, "F3_thats_family", 0.8, 1.0, -3),

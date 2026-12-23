@@ -23,17 +23,26 @@ SR = 48000
 S = lambda t: int(round(t * SR))
 db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
 amp = lambda d: 10 ** (d / 20)
+# the mix, per shot: dB on shots without a line, so the score can lead the chase and the slide
+LEVEL = {"recap_lasso": -6, "C1_posse_pours_in": -3, "C1b_white_horse": -4, "C3_gallop_out": -4, "D1x_udoy_looks_back": -4,
+         "D1y_posse_hooves": -5, "D1x_fahim_drives": -4, "D1_riders_below": -3, "S5_wall_falls": -1.5, "U1_udoy_escapes": -5,
+         "I3_hooves_skid": -4, "S6_posse_reins_in": -5, "S7_brothers_look_back": -3, "G0a_spurs": -5, "G0_the_mouth": -4,
+         "G0_into_sun": -3}
+# sound leads and trails that differ from the picture list (seconds)
+OVER = {"E0_the_way_down": {"lead": 0.9, "trail": 0.5}, "G0a_spurs": {"lead": 0.9}, "G4_ammar_chithi": {"trail": 0.65},
+        "D2_thank_me": {"trail": 0.6}, "S7_brothers_look_back": {"trail": 0.6}}
 XF = 0.12          # default half-width of a crossfade
 # lines: (target level in dB, most change allowed)
-SHOUT = {"C2_ride": -15.5, "D1_come_on": -17.5, "D2_bismillah": -17.5, "B1_says_who": -19}
-SOFT = {"A2_hoof": -25, "A3_gur": -22.5, "G4_ammar_chithi": -23, "A4_dust": -21, "recap_sleeve": -21, "E0_the_way_down": -22}
+SHOUT = {"C2_ride": -15.5, "D1_come_on": -17.5, "D2_bismillah": -19.5, "B1_says_who": -19}
+SOFT = {"A2_hoof": -25, "A3_gur": -22.5, "G4_ammar_chithi": -23, "A4_dust": -21, "recap_sleeve": -21, "E0_the_way_down": -20.5}
 LINE = -20.5
 # beds: (source, from, to: a stretch without speech), first shot, last shot, level in dB
 BEDS = [
-    (("RA", 0.6, 2.8), "A1_rim_whistle", "A4_dust", -42),
+    (("RA", 12.0, 14.0), "A1_rim_whistle", "A4_dust", -44),   # not RA 0-3: it holds the two-note whistle, which would repeat
     (("S8", 0.6, 3.5), "B_gallop_in", "B3_fahim_looks_back", -40),
     (("Y", 4.2, 7.2), "C1_posse_pours_in", "D2_bismillah", -34),
-    (("S", 21.0, 24.4), "S4_boulder_falls", "S7_brothers_look_back", -33),
+    (("D3", 9.3, 11.8), "S4_boulder_falls", "S7_brothers_look_back", -35),   # dust hiss, no voices or horses to repeat
+    (("RD2", 9.75, 11.2), "D2_thank_me", "D2_thank_me", -40),
     (("S8", 8.5, 11.5), "E0_the_way_down", "F0b_rakib_rides", -40),
     (("RC", 12.4, 13.9), "F1_udoy_looks_up", "F3_thats_family", -43),
     (("G", 6.0, 9.4), "G1_valley", "G4_ammar_chithi", -43),
@@ -76,10 +85,11 @@ def prep(a):
     a.work.mkdir(parents=True, exist_ok=True)
     if not (a.work / "RC.wav").exists():     # "Apurbo" for the mispronounced word; "Twelve years" stays in sync
         y = dec(a.ep2 / "RC.mp4")
-        w = word(a.fix / "r_apurbo_take1.mp3", 1.16, 2.04, 1.5)
-        w *= amp(db(y[S(1.02):S(1.42)]) - db(w))
-        over = len(w) - S(0.42)
-        seg = join(join(join(y[:S(1.0)], w), y[S(1.42):S(2.45)]), y[S(2.45) + over:S(4.2)])
+        # take 2 was chosen by blind listening (listen.py): the only one heard right every time
+        w = word(a.fix / "r_apurbo_take2.mp3", 1.10, 2.02, 1.5)
+        w *= amp(db(y[S(1.02):S(1.42)]) - db(w) + 2.5)
+        over = max(0, len(w) - S(0.43))
+        seg = join(join(join(y[:S(0.99)], w), y[S(1.42):S(2.45)]), y[S(2.45) + over:S(4.2)])
         y[:len(seg)] = seg
         put(a.work / "RC.wav", y)
     if not (a.work / "E0.wav").exists():     # "Udoy", over the creek
@@ -88,10 +98,11 @@ def prep(a):
         ref = db(y[S(7.22):S(7.58)])
         amb = y[S(6.15):S(6.15) + j - i].copy()
         amb[:n] = y[i:i + n] * ramp(n, False) + amb[:n] * ramp(n)
-        w = word(a.fix / "r_udoy_take2.mp3", 0.20, 1.32, 1.25)
-        w *= amp(ref - db(w))
-        y = np.concatenate([y[:i], amb, np.repeat(amb[-S(0.3):][::-1], 1, 0)])
-        y[S(7.18):S(7.18) + len(w)] += w[:len(y) - S(7.18)]
+        # take 1 at its own speed: speeding it up made it sound like "Hridoy"
+        w = word(a.fix / "r_udoy_take1.mp3", 0.15, 1.60, 1.0)
+        w *= amp(ref + 2 - db(w))
+        y = np.concatenate([y[:i], amb, amb[-S(0.7):][::-1]])
+        y[S(6.75):S(6.75) + len(w)] += w[:len(y) - S(6.75)]
         put(a.work / "E0.wav", y)
     if not (a.work / "RD2.wav").exists():    # "Bismillah" 0.4 s later: it started on the very first frame
         y = dec(a.ep2 / "RD2.mp4")
@@ -124,6 +135,11 @@ def main():
     a = ap.parse_args()
     prep(a)
     cut = json.load(open(a.cut / "EP02_cut.json"))
+    for c in cut:
+        c.update(OVER.get(c["name"], {}))
+        c.pop("level", None)
+        if c["name"] in LEVEL:
+            c["level"] = LEVEL[c["name"]]
     by = {c["name"]: c for c in cut}
     cache = {}
 
@@ -199,8 +215,8 @@ def main():
             g *= amp(c["level"])
         seg *= g
         # crossfade: centred on the cut
-        fi = S(min(pre, 0.5)) if "lead" in c else S(dis_in) if dis_in else S(2 * pre)
-        fo = S(min(post, 0.35)) if "trail" in c else S(dis_out) if dis_out else S(2 * post)
+        fi = S(min(pre, 0.8)) if "lead" in c else S(dis_in) if dis_in else S(2 * pre)
+        fo = S(min(post, 0.55)) if "trail" in c else S(dis_out) if dis_out else S(2 * post)
         fi, fo = max(fi, S(0.02)), max(fo, S(0.02))
         fi, fo = min(fi, len(seg) // 2), min(fo, len(seg) // 2)
         seg[:fi] *= ramp(fi)

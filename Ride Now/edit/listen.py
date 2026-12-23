@@ -11,7 +11,10 @@ it hears a mono, reduced copy, so trust it on words, emotion and obvious faults,
 import argparse, base64, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 
 URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
-PRICE = {"gemini-3.6-flash": (0.75, 3.75)}  # $ per million tokens in / out until 31 Dec 2026; doubles on 1 Jan 2027
+# $ per million tokens in / out until 31 Dec 2026 (3.6 Flash doubles on 1 Jan 2027). The others are cautious guesses: no price page found.
+PRICE = {"gemini-3.6-flash": (0.75, 3.75), "gemini-4-hydrogen": (1.5, 7.5), "gemini-4-neon": (2.5, 12.0), "gemini-pro-latest": (2.5, 15.0)}
+# Blind test, 23 Dec 2026, on four known words (amar / Ammar, Run / Ride): hydrogen and neon 4 of 4 by sound, pro 3 of 4
+# and best on Bangla, 3.6 Flash 2 of 4 (fine for faults and choosing between takes).
 
 
 def clip(spec):
@@ -40,7 +43,7 @@ def ask(question, clips, model="gemini-3.6-flash", as_json=False, temperature=0.
             break
         except urllib.error.HTTPError as e:
             msg = e.read().decode()[:500]
-            if e.code not in (429, 500, 503) or n == 3:
+            if e.code not in (402, 429, 500, 503) or n == 3:  # 402 can be brief just after a top-up
                 sys.exit(f"HTTP {e.code}: {msg}")
             time.sleep(8 * (n + 1))
     u = d["usage"]
