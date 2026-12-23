@@ -123,4 +123,16 @@ Style: Roger Deakins natural light, shallow depth of field, 35mm film grain, rea
 Sound (natural sound only, no music, no score, no musical tones): paper landing, fire catching and crackling, the river, wind in the pines.
 ```
 
+**Poster setup shot (23 Dec 12:04), keep, no retake.** Cut times in the 30 s clip:
+
+| Beat | In – out | Verdict |
+|---|---|---|
+| hand drops the poster on the embers | 0.4 – 3.9 | keep |
+| whole poster, readable, edges start to burn | 4.2 – 10.5 | keep; spelling correct; also use 4.2 – 5.7 for the flash-forward and the Episode 2 recap |
+| the portrait, burning edge from the right | 10.8 – 15.3 | keep; matches the ship photo |
+| poster curls, smoke | 15.7 – 19.8 | keep |
+| the portrait burns away | 20.1 – 24.4 | keep |
+| scrap with one eye lifts off | 24.8 – 25.8 | optional; ends better on the portrait |
+| empty ash | 26.3 – 29.9 | breather, spare |
+
 **Cut order (Critics B):** shots 1 and 2, then "That's a poor likeness."; shot 3 on "That's from the ship. Six of us had that picture."; shots 4 to 6 only after that line and before the boot goes on the fire. If the floating scrap in shot 6 looks like magic, end on shot 5.
