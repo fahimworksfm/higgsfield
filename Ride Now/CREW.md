@@ -23,7 +23,7 @@ No new or changed prompt goes to the creator until Crew 1 has passed it. Prompts
 4. Hair and hats said outright: Rakib and Udoy "a full head of hair, NO HAT", never "bareheaded". Udoy's round steel spectacles.
 5. Left and right, eyelines, "never at the camera", sun position, light the same through the setup.
 6. Bangla phonetic, standard, "not Hindi, not Nepali". English lines short.
-7. No music, no on-screen text, no guns drawn, no blood, no close-up of a letter alone, no eagles or hawks.
+7. No music, no on-screen text, violence shown honestly (blood, cuts, pain; creator, 23 Dec), no close-up of a letter alone, no eagles or hawks.
 8. A breather, a bridge where the scene changes, and any outstanding fix that shares the people and light.
 9. Nothing already rendered or rendering in another session is asked for twice.
 

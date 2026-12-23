@@ -27,7 +27,7 @@ Running joke: Rakib picks up Spanish words wrong; Rosa corrects his Bangla. A fe
 
 ## Rules of the show
 - **Every episode has one action set-piece** (about 20–25 seconds): chases, brawls, stampedes, a train. Built for AI video: one action per 5-second clip, mostly wide and medium shots, every blow in three beats (swing, impact, reaction), sound effects sell the hit.
-- **Guns exist but stay holstered.** When a gun is drawn, cut at the draw: a hand on the holster, a crack on the soundtrack, then the aftermath. No blood, no wounds, no one shot on screen. (Test one wide-shot draw in Seedance Draft before relying on it.)
+- **Violence is shown (creator, 23 Dec 2026).** Blood, cuts, bruises, burns and real pain are on screen in the action scenes; nothing is hidden, and wounds stay visible in later scenes. Injuries come from what we see happen. This replaces the older "no blood, no wounds" rule. Guns stay rare.
 - **Every episode opens cold and ends on a hook.**
 - **No more than two clear faces in a dialogue shot.** Crowds and fights in wide shots; faces matter less in motion.
 - **The River People are not villains and not props.** Their conflict is with the railroad; they have their own leader, goals and suspicion of everyone, the Bengali outlaws included. A fictional band, no sacred regalia as costume.
