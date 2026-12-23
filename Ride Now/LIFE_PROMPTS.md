@@ -84,3 +84,20 @@ Shot 6 (25–30s): @loc_home-pond, close-up: rain drums on one broad banana leaf
 Style: Roger Deakins natural light, soft and cool, 35mm film grain, realistic water and rain.
 Sound (natural sound only, no music, no score, no musical tones): shots 1–2 an oar creaking and slow water; shots 3–4 one drop falling into a clay pot, a doyel (magpie-robin) singing once, far off; shots 5–6 steady rain on leaves and water.
 ```
+
+## M12 · Small missing shots for Episodes 1 and 2 (30 s, Muse Video 2.0)
+Pictures in order: 1 granite canyon, 2 canyon rim, 3 river camp, 4 Rakib's horse, 5 ektara. Replaces L2.
+Cuts in: 1 after the floating hat (Ep 1) · 2 replaces the hawk (Ep 1) · 3 the stinger (Ep 1) · 4 after "Don't all thank me" (Ep 2) · 5 after Udoy looks from one brother to the other (Ep 2) · 6 after Rakib rides (Ep 2) · 7 between the fall and the floating hat (Ep 1).
+```
+No faces anywhere in this clip; people appear only as hands in shots 5 and 6. THE CANYON is the place in image 1. THE RIM is the place in image 2. THE CAMP is the place in image 3. THE PAINT is the black-and-white horse from image 4. THE EKTARA is the one-string instrument from image 5. Copy only those places, that horse and that instrument, EXACTLY; ignore the backgrounds and light of images 4 and 5, and never use a picture as a frame. No dialogue; nobody speaks or murmurs. No music. No on-screen text.
+Cinematic western, 1899 American frontier, late summer, natural daylight, bright and clearly readable, visible detail in the shadows. The camera is locked still in every shot, and the light does not change within a shot. Seven separate shots with clean cuts, 30 seconds.
+Shot 1 (0–5s): Very wide: THE CANYON, empty; hard sun lights the tall rock columns on the LEFT while the creek below lies in cool shade, sliding quietly over stones.
+Shot 2 (5–9s): Medium shot on THE RIM: a pine branch tosses in the wind at the top RIGHT; below it, standing on the solid rock at the RIGHT edge of the frame, only the black-and-white hindquarters and long tail of THE PAINT; the tail flicks once. The canyon drops away, soft and deep, on the LEFT.
+Shot 3 (9–13s): Low close shot at THE CAMP, early afternoon, nobody there: one tin cup, still half full of tea, stands alone on the fallen grey log; behind it, soft, the small fire still burns in its ring of stones and the river glitters.
+Shot 4 (13–17s): Wide, inside THE CANYON: no rocks fall; pale dust hangs and turns slowly in one slanting shaft of sun above the empty creek. Nothing else moves but the water.
+Shot 5 (17–21s): Close-up, hand only, afternoon light by a cream adobe wall: a slim brown hand in a rolled faded blue sleeve holds THE EKTARA upright; one finger plucks its single string once, and the string trembles and goes still.
+Shot 6 (21–26s): Close shot at ground level, hands only: very large brown hands in worn brown canvas sleeves sweep a bushy green pine branch once across a few hoof prints in pale dust, from LEFT to RIGHT, leaving the ground smooth; then one hand scatters dry pine needles over the brushed place.
+Shot 7 (26–30s): Wide at a shallow river ford in the green valley of THE CAMP: a riderless chestnut horse with four white socks, saddled, trots along the near bank toward the RIGHT, its empty stirrups swinging; behind it the river runs empty.
+Style: Roger Deakins natural light, 35mm film grain, realistic motion.
+Sound (natural sound only, no music, no score, no musical tones except the one plucked string in shot 5): creek water, wind in pines, a small fire, trotting hooves and splashes in shot 7, pine needles brushing dust in shot 6.
+```
