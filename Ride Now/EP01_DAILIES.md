@@ -104,16 +104,23 @@ About 38 s of Seedance in total, all free on the website:
 ## New wanted poster (23 Dec, the user's choice)
 The new poster has a younger Udoy with a light beard. It replaces the old one everywhere. Shots with the old poster: B_2 13–20, the flash-forward still, and the Episode 2 recap (B_2 15–16.5). Retake them all with this setup; the rest of Clip B stays.
 
+### Poster picture, one edit first (Nano Banana, 4:5) · attach the new poster · then swap it into `@prop_wanted-poster`
+```
+Keep this poster exactly the same: the same words, lettering, portrait, stains, paper and layout. Change only the four corners: remove the four iron nails and leave a small torn, rust-stained nail hole in each place. Nothing else changes.
+```
+
 ### Poster setup (30 s) · first swap the picture in `@prop_wanted-poster` · attach `@prop_wanted-poster`, `@loc_river-camp`
 ```
-@prop_wanted-poster is the printed poster in its reference image; keep its portrait, its words and its layout EXACTLY as in the reference in every shot, with nothing added or respelled. @loc_river-camp is the location. No faces of living people anywhere; one hand appears in shot 1 only. No dialogue. No music. No added on-screen text or subtitles.
-Cinematic western, 1899 American frontier, bright late morning in a green mountain valley: a small campfire inside a ring of grey river stones, white and grey ash, a few low flames pale in the daylight; a fallen log just behind it, dark pine trees and a river beyond. Hard clear sun, crisp short shadows. Six separate shots with clean cuts, 30 seconds.
+@prop_wanted-poster is the printed poster in its reference image; keep its portrait, its words and its layout EXACTLY as in the reference in every shot, with nothing added or respelled; it reads "WANTED", "THE HINDOO BOOKKEEPER", "$500 REWARD", "PAYROLL ROBBERY · 1887". There are no nails in it. @loc_river-camp is the location. No faces of living people anywhere; one hand appears in shot 1 only. No dialogue. No music. No added on-screen text or subtitles.
+Cinematic western, 1899 American frontier, bright late morning in a green mountain valley: a small campfire inside a ring of grey river stones, white and grey ash, a few low flames pale in the daylight; a fallen log just behind it, grass and a wall of dark pine trees beyond, no river in view. The sun is behind the scene: deep contrast, dark shaded stones and log, small patches of hard light, rich dark tones, never bright or washed out. Six separate shots with clean cuts, 30 seconds.
 Shot 1 (0–4s): Medium close shot at ground level, side-on to the fire ring: a man's hand in a long brown duster sleeve reaches in from the RIGHT and drops the open yellowed poster. It lands face-up on the embers. The hand leaves.
 Shot 2 (4–11s): Close-up from directly above: the whole poster lies flat and face-up on the embers, fully readable, still for two seconds; then small flames creep in from its edges and the paper browns and blackens slowly from the outside. The portrait stays untouched.
-Shot 3 (11–16s): Extreme close-up of the printed portrait only: the young man's face and his small round spectacles. Orange firelight flickers across the paper and a black burning edge creeps in from the RIGHT, stopping before it reaches his face.
-Shot 4 (16–20s): Low side-on shot at the height of the stones: the burning poster curls upward, thin smoke rising, the river sparkling out of focus behind.
+Shot 3 (11–16s): Extreme close-up of the printed portrait only: the young man's face and his small round spectacles. Heat shimmer wavers over the paper, thin smoke drifts across it, and a black burning edge creeps in from the RIGHT, stopping before it reaches his face.
+Shot 4 (16–20s): Low side-on shot at the height of the stones: the burning poster curls upward, thin smoke rising, the dark log and pines out of focus behind.
 Shot 5 (20–25s): Close-up from above: only the middle of the poster is left, the portrait; the flames close in on it from every side and the paper turns black.
 Shot 6 (25–30s): Extreme close-up of the ash: one small scorched scrap is left, showing only the printed eyes behind round spectacles. A breath of wind lifts it out of the frame. Hold on the empty ash.
 Style: Roger Deakins natural light, shallow depth of field, 35mm film grain, realistic fire and paper.
 Sound (natural sound only, no music, no score, no musical tones): paper landing, fire catching and crackling, the river, wind in the pines.
 ```
+
+**Cut order (Critics B):** shots 1 and 2, then "That's a poor likeness."; shot 3 on "That's from the ship. Six of us had that picture."; shots 4 to 6 only after that line and before the boot goes on the fire. If the floating scrap in shot 6 looks like magic, end on shot 5.
