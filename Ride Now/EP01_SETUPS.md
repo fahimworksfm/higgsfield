@@ -26,7 +26,7 @@ Cinematic western, 1899 American frontier, bright late morning, a green mountain
 Shot 1 (0–4s): Medium close-up of @char_fahim_v1 from a slightly low angle, pines behind him, looking down to the LEFT. Flat and quiet: "It's a good enough one."
 Shot 2 (4–9s): Close-up of @char_udoy_v1, the smile gone, looking down at the fire on the lower RIGHT, faint firelight on his face. Quietly: "That's from the ship. Six of us had that picture."
 Shot 3 (9–13s): Medium shot of @char_fahim_v1, lifting his eyes to the far ridge on the LEFT. Low, a clear stop after "I know": "I know. Riders. An hour behind me."
-Shot 4 (13–18s): Three-quarter close-up of @char_udoy_v1, his head bowed, taking it in. Quietly, in Bangladeshi Bengali with a soft standard Bangladeshi pronunciation, not Hindi, not Nepali: "BAH-roh BAW-chhor, bh-eye. BAH-roh BAW-chhor KEH-oo AH-sheh-nee." ("bh-eye" is one short breathy syllable; "KEH-oo" is one quick gliding syllable)
+Shot 4 (13–18s): Three-quarter close-up of @char_udoy_v1, his head bowed, taking it in. Quietly, in Bangladeshi Bengali with a soft standard Bangladeshi pronunciation, not Hindi, not Nepali: "BAH-roh BAW-chhor. BAH-roh BAW-chhor KEH-oo AH-sheh-nee." ("KEH-oo" is one quick gliding syllable)
 Shot 5 (18–22s): Close-up of @char_fahim_v1 under the hat brim, looking down to the LEFT. Gently: "Twelve years is a long time to be lucky."
 Shot 6 (22–26s): Full-length shot of @char_fahim_v1 standing by the log: he takes one swallow from the second tin cup and lowers it, one eye half closed at the taste. Dry: "Still too sweet."
 Shot 7 (26–30s): Low medium close-up of @char_fahim_v1, already turning to go to the RIGHT, looking back down to the LEFT. Quiet, an order, a full second between the two sentences, the second lower and firmer: "Leave the pot. Ride now." Hold.
@@ -52,3 +52,5 @@ Sound (natural sound only, no music, no score, no musical tones): shallow water,
 
 ## 1A cut times (generated 23 Dec 19:25 UTC)
 Camp wide 0.2–4.1 · trout holding 4.5–7.8 · tea into two cups 8.3–12.6 · trout gone 13.0–15.7 (they dart in the first half second) · "Fahim bhai" 16.1–20.0 · "That's a poor likeness." 20.4–25.2 · Fahim shakes out the cup and pockets it 25.5–28.6. Both lines still to be checked by ear.
+
+**1A by ear (user):** "Fahim bhai" came out as "Fahim biye": Udoy's actor re-records it, head-down picture hides the lips. "That's a poor likeness" is good. **Never write "bh-eye" again:** use "bhai" ("ONE quick syllable, rhymes with 'my', like 'bye' with a breathy b").
