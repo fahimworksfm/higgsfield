@@ -36,3 +36,8 @@ One blow a shot, then 2 to 3 s of what it cost. Messy, tired, holding on to each
 
 ## Setups (30 s each)
 B1 the fire · B2 the whistle · B3 night to dawn. Muse: smouldering barn, empty stall with a cut rope, burnt bridle on a fence, far horses in smoke. Shot lists follow when Ep 6 is written.
+
+## Teaching the whistle (24 Dec)
+Two notes, the second lower; the edit lays the same recording everywhere. He always comes, and only for Rakib.
+Ep 1, 1C: echo, Fahim knows it · Ep 2, P2 shot 1: Rakib doesn't look up, Toofan comes · Ep 4, Muse, 4 s, night: Toofan rock-still, reins on the ground; the notes off screen; head up, he goes · Ep 6, supper: Rakib "Two notes. He'd come through a wall." Niloy whistles them perfectly; Toofan doesn't raise his head; Rakib grins, no line · Ep 6, fire: he comes · Ep 9: nothing comes.
+**Rakib crying:** after the fire he laughs and one tear cuts through the soot; all night dry red eyes, hands never still; dawn, forehead to forehead, shoulders shake once, no sound; then he stands up to dig.
