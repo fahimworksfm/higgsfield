@@ -124,3 +124,17 @@ Whisper confirmed by the creator's ear, 23 Dec: "Amma" is right. Use the clip's 
 | two riders leave | 26.5 – 29.9 | keep; lift the darks a little |
 
 **All Episode 3 setups are now shot.**
+
+## Setup 10 · Ship, 1886: the jacket (30 s, 23 Dec 14:26)
+
+Goes inside Setup 7, after 21.4 s. All shots keep, no retake.
+
+| Beat | In – out | Verdict |
+|---|---|---|
+| empty deck | 0.2 – 3.7 | spare; the plate camera is missing from it. Use 1.5 s only if the jump to 1886 needs help |
+| Mizan takes off his jacket and offers it | 4.0 – 8.6 | keep; trim to 5.0 – 8.6 if long |
+| Udoy looks at it, gives in, smiles | 9.0 – 12.8 | keep |
+| Mizan's hands on the collar | 13.1 – 16.7 | keep |
+| Mizan: "Ekhon tui kerani." | 17.6 – 21.5 | keep; speech at about 18.7 – 20.0; the words need the creator's ear |
+| Udoy pushes his spectacles up | 21.8 – 25.5 | keep |
+| lens cap comes off | 26.0 – 29.9 | keep; last shot of the flashback, match cut to the photograph |
