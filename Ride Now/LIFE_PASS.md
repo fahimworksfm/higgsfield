@@ -15,7 +15,7 @@ More nature, more stillness, small scenes outside the plot, and light introducti
 9. Written text (the ledger, numerals in the dirt) is a Nano Banana still with a slow push in the edit.
 
 ## Home rhymes
-Once an episode, 3 to 4 s: an American view cuts to its twin in Bengal, unexplained, no faces. Same frame size, same horizon height, same direction of movement. **One sound key:** a koel's call starts about 1 s before the cut and runs into Bengal, every time. In the last episode the cut does not come: this land is home now.
+Once an episode, 3 to 4 s: an American view cuts to its twin in Bengal, unexplained, no faces. Same frame size, same horizon height, same direction of movement. **One sound key:** a doyel's song (magpie-robin; it sings all year, the koel only in spring and summer) starts about 1 s before the cut and runs into Bengal, every time. For night scenes add jackals far off, echoing the coyotes. In the last episode the cut does not come: this land is home now.
 
 | Ep | From | To | Where |
 |---|---|---|---|

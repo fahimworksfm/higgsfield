@@ -1,0 +1,45 @@
+# Life pass prompts
+
+Reviewed by Crew 1 and the historian, 23 Dec 2026; their fixes are applied. Thunder for L3 is added in the edit.
+
+## Home stills (Nano Banana, 16:9, no reference)
+**1 · River** · save as `@loc_home-river`
+```
+Rural Bengal around 1880, dawn. Wide shot, the horizon one third down from the top of the frame: a very wide, slow, silt-brown river, low mist on the water, a flat far bank of bamboo clumps, palms and a few thatched huts. In the middle distance one wooden country boat with a curved woven bamboo-mat hood and a patched square cloth sail, seen side-on, pointing to the RIGHT. Cold blue light just turning gold. Ordinary and working, a little untidy, not a postcard. One tiny steersman at the stern, half hidden by the hood, face not visible, and nobody else; no modern objects, no brick, no tin roofs, no temples, no text. Photorealistic, natural light, 35mm film grain.
+```
+**2 · Date palm** · save as `@loc_home-date-palm`
+```
+Rural Bengal around 1880, early winter morning. Close-up: a round unglazed clay pot tied with jute rope under a fresh V-shaped cut in the rough trunk of a date palm, a short split-bamboo spout leading from the cut, one amber drop of sap hanging from its tip. The pot is in the centre of the frame, thin white mist and a bare field soft behind. Early sun from the LEFT. No people, no modern objects, no text. Photorealistic, natural light, 85mm lens, 35mm film grain.
+```
+**3 · Pond in rain** · save as `@loc_home-pond`
+```
+Rural Bengal around 1880, monsoon morning, soft grey light. Medium wide shot at the edge of a small still pond in steady rain, rain rings all over the green water, broad banana leaves dripping on the LEFT, a few worn, uneven mud steps going down to the water, a mud-walled hut with a thick straw thatch roof behind. Ordinary and lived in. No people, no brick, no tin roofs, no modern objects, no lotus, no text. Photorealistic, 35mm film grain.
+```
+**4 · Rice field** · save as `@loc_home-rice-field`
+```
+Rural Bengal around 1880, early winter, late afternoon. Close shot at the height of the grain, shallow focus: heavy ripe golden rice heads bending toward the RIGHT in the wind, backlit by a low sun, a low earth ridge and more golden fields soft behind, a line of palms and thatch far away. A few husks in the light. No people, no modern objects, no text. Photorealistic, natural light, 85mm lens, 35mm film grain.
+```
+**5 · Kitchen smoke** · save as `@loc_home-village-smoke`
+```
+Rural Bengal around 1880, dusk. Wide shot: a few mud-walled huts with thick straw thatch roofs among palms and banana plants at the edge of harvested fields, blue wood smoke seeping up through the thatch of one hut and lying flat in the still air. Last warm glow low on the RIGHT, the rest blue. Ordinary and lived in. No people, no brick, no tin roofs, no temples, no power lines, no modern objects, no text. Photorealistic, 35mm film grain.
+```
+**6 · Lamp** · save as `@loc_home-lamp`
+```
+Rural Bengal around 1880, nightfall. Close-up: one small unglazed clay oil lamp, shaped like a little spouted pot with a twisted cotton wick, burning alone in a rough niche in a mud wall beside an open wooden doorway, its small flame leaning a little, soot on the wall above, deep blue evening outside the door on the RIGHT. No people, no plants, no flowers, no decoration, no painted patterns, no modern objects, no text. Photorealistic, natural light, 85mm lens, 35mm film grain.
+```
+
+## L3 · The valley at dusk (30 s, Seedance 2.6)
+Attach: `@prop_fahim-s-horse`, `@prop_rakib-s-horse`. No location Element.
+```
+No people anywhere in this clip; no riders. @prop_fahim-s-horse is the very dark horse; @prop_rakib-s-horse is the black-and-white paint; both are saddled and bridled and stand quietly. No dialogue; nobody speaks or murmurs. No music. No on-screen text.
+Cinematic western, 1899 American frontier, late summer, a wide empty grass valley at dusk just after sunset: deep blue light, one last orange glow low on the RIGHT horizon, the grass gone grey-gold. The camera is still in every shot. Seven separate shots with clean cuts, 30 seconds.
+Shot 1 (0–5s): Very wide: the empty valley, no horses in frame, long waves of wind moving through the grass from LEFT to RIGHT, the glow low on the RIGHT.
+Shot 2 (5–9s): Close shot at ground level: a wide patch of trampled, flattened grass and scuffed dirt with hoof prints; a few bent stems slowly lift again.
+Shot 3 (9–14s): Very wide, looking the other way, away from the sunset, only cold blue light, no orange glow and no horses in frame: far off over low dark hills, one heavy grey cloud trails a slanting curtain of rain. No lightning. Nothing else moves but the grass in front.
+Shot 4 (14–18s): Medium close-up of the heads of the very dark horse and the paint side by side, calm; then both pairs of ears turn sharply the same way, and hold.
+Shot 5 (18–22s): Low close shot: tall seed heads, black against the last orange glow, swaying.
+Shot 6 (22–26s): Medium shot from above: two canvas bedrolls on the grass, one opened and slept in, the other still rolled tight and tied; one tin cup on the grass between them.
+Shot 7 (26–30s): Wide: the very dark horse stands apart on a low rise, facing RIGHT, the paint grazing far behind it. Hold.
+Style: Roger Deakins natural dusk light, 35mm film grain, realistic motion.
+Sound (natural sound only, no music, no score, no musical tones): wind in dry grass, crickets, a horse blowing softly, leather creaking.
+```
