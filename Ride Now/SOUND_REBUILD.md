@@ -27,3 +27,12 @@ Ep 1: new preferred in most windows, ridge 4 of 4. Ep 2: new preferred in most w
 ## The "12 years" line (Ep 1, 1:14)
 The old version was Udoy's first memo sped up 15% and put through a noise remover and the voice changer: boxy, higher than his other lines (111-120 Hz against 97-102). He re-recorded it on 23 Dec: clean, the right length at its own pace, 95-98 Hz. Fahim chose that recording through Udoy's EN clone (option 2), with 0.3 s more air between the sentences (`edit/ep01_twelve_years.py`). Finals are at -15.5 LUFS, true peak about -1.4 dB.
 Gemini's speech voices work through the OpenAI-style address (`chat/completions`, `modalities: ["audio"]`, lowercase voice names), but not its native address with our key. Not tried yet: the credit ran out. The dollar figures in `listen.py` for the hydrogen, neon and pro models are guesses and came out too low.
+
+## Episode 1 V6 (24 Dec): re-cut around 1A, 1B, 1C and the Muse clip M12
+Built by `edit/ep01_recut_v6.py` (shot list, colour, voices, beds and music in one place). 3:07.
+- **In:** trout, second cup, trout gone, "Fahim bhai", 1B's camp talk with "Leave the pot. Ride now.", cup into the coat, riderless horse, canyon light, all of 1C, Toofan's tail, lone cup before the letter.
+- **Out:** V4's camp close-ups, kicked dirt over the fire, long empty creek, falling stones, old creek talk, the rider on the skyline.
+- **Kept from V4 on purpose:** "Still too sweet" (in 1B he drinks from the pot).
+- **Voices:** Udoy's new lines go through his English clone; "Baro bochhor" is the approved recording; "Fahim bhai" is his Bangla clone until he records it.
+- **1A, 0-8 s, has a steady synth tone (196 and 393 Hz):** its sound is not used there.
+- **Whistle:** 1C's own. Episode 2's opening whistle has not been matched to it.

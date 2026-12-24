@@ -28,26 +28,27 @@ CUES = [("m_far_t1", 8.6, 0.0, 9.0, 0.6, 3.0, -5), ("s1_dawn", 16.0, 0.0, 19.9, 
 def main():
     ap = argparse.ArgumentParser()
     for k in ("voices", "beds", "cues", "speech", "sweet", "foley", "out"):
-        ap.add_argument(f"--{k}", required=True)
+        ap.add_argument(f"--{k}", required=k != "sweet")  # no --sweet: the two V4 repairs below are already in the track
     ap.add_argument("--stems")
     ap.add_argument("--gain", type=float, default=2.0)
     a = ap.parse_args()
     y = dec(a.voices)
-    # "Still too sweet" was chopped at the picture cut (1:25.9): the end of the word comes back from its own clip (C2_t2, 10.94 s = 84.9)
-    w = dec(a.sweet)[S(11.90 + 0.0416):S(12.36)].copy()
-    k = S(0.02)
-    w[:k] *= ramp(k); w[-S(0.12):] *= ramp(S(0.12), False)
-    y[S(85.90) + k:S(86.02)] *= amp(-12)
-    y[S(85.90):S(85.90) + k] *= ramp(k, False)
-    y[S(85.90):S(85.90) + len(w)] += w
-    # a wail in one clip's own sound, heard as a siren (1:11.6-1:14.3): only its low, soft part stays, the camp bed covers it
-    p, q = S(71.65), S(74.40)
-    lo = dec(a.voices, af="lowpass=f=170,lowpass=f=170")[p:q] * 0.6
-    k = S(0.15)
-    mid = lo.copy()
-    mid[:k] = y[p:p + k] * ramp(k, False) + lo[:k] * ramp(k)
-    mid[-k:] = lo[-k:] * ramp(k, False) + y[q - k:q] * ramp(k)
-    y[p:q] = mid
+    if a.sweet:
+        # "Still too sweet" was chopped at the picture cut (1:25.9): the end of the word comes back from its own clip (C2_t2, 10.94 s = 84.9)
+        w = dec(a.sweet)[S(11.90 + 0.0416):S(12.36)].copy()
+        k = S(0.02)
+        w[:k] *= ramp(k); w[-S(0.12):] *= ramp(S(0.12), False)
+        y[S(85.90) + k:S(86.02)] *= amp(-12)
+        y[S(85.90):S(85.90) + k] *= ramp(k, False)
+        y[S(85.90):S(85.90) + len(w)] += w
+        # a wail in one clip's own sound, heard as a siren (1:11.6-1:14.3): only its low, soft part stays, the camp bed covers it
+        p, q = S(71.65), S(74.40)
+        lo = dec(a.voices, af="lowpass=f=170,lowpass=f=170")[p:q] * 0.6
+        k = S(0.15)
+        mid = lo.copy()
+        mid[:k] = y[p:p + k] * ramp(k, False) + lo[:k] * ramp(k)
+        mid[-k:] = lo[-k:] * ramp(k, False) + y[q - k:q] * ramp(k)
+        y[p:q] = mid
     for s, e, f, at, lv, fo in FOLEY:
         k, p, q = S(0.12), S(s), S(e)
         new = np.zeros((q - p, 2), np.float32)
