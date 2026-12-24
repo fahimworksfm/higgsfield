@@ -74,4 +74,4 @@ Music stays. No credits without asking.
 
 ## Episode 2 v15 (24 Dec 2026)
 - v14 with one line changed: "No. That's family." (2:29.8) is the same new read as in trailer v3 (`--family` in `edit/ep02_sound.py`). Picture identical, sound identical outside 2:29 to 2:33, -16.5 LUFS.
-- Rakib's other English lines in the episode also score low on the speaker check ("Says thirty riders", "Come on", "Don't all thank me", "You left Apurbo", "You left him"). Not changed; the creator decides.
+- Rakib's other English lines in the episode also score low on the speaker check ("Says thirty riders", "Come on", "Don't all thank me", "You left Apurbo", "You left him"). Creator, 24 Dec: "Keep Episode 2 as is". v15 stands; do not change it unless asked.
