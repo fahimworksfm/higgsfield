@@ -68,3 +68,25 @@ Sound (natural sound only, no music, no score, no musical tones): bodies hitting
 ```
 
 **9B (the fight) checked at 4 fps, all seven usable:** letters burst up 0.2-3.6 · through the pew 3.9-5.7 (then only dust until 7.9; trim) · Mizan's face 8.0-9.6 (short: after that his eyes look a little glassy; pull the red down in his mouth) · the pin, he pushes up 11.8-15.5 · the throw 15.8-19.6 · the fist that doesn't come 20.5-24.5 (the best shot) · on their knees 24.8-29.9. Fahim's cut and bruise are on his RIGHT side, correct. His hat is still on in shot 2; the Muse shot of the grey hat rolling (MH 17.1-18.8) covers the change.
+
+## 9C · Same hand
+Attach: `@char_mizan-no-hat_v1`, `@char_fahim-no-hat_v1`, `@char_agnes_v1`, `@char_sumit_v1`, `@loc_red-creek-church`
+```
+Keep every face EXACTLY as in its reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or seen. The only spoken words are the lines written below, in English, low and plain; the men with a slight old western accent.
+@char_mizan-no-hat_v1: long full black beard, thick straight black hair fallen over his forehead, full to the crown, NO HAT; dusty pale grey frock coat torn at his own RIGHT shoulder, black waistcoat, string tie hanging loose, dried blood on his lower lip; both his hands are bare, plain brown skin. He kneels.
+@char_fahim-no-hat_v1: very tall and broad, a thick mass of loose black curls full of dust, NO HAT; long worn brown canvas duster, grey waistcoat, his neck bare, a cut over his own RIGHT eyebrow with blood on that side of his face, a red bruise on his own RIGHT cheekbone. He kneels.
+@char_agnes_v1: a white woman in her late 30s, auburn hair pinned up under a small brimmed hat, dark green wool travelling suit, high-necked white blouse, short cape, dark gloves, a small plain badge on her lapel.
+@char_sumit_v1: old black three-piece suit, white wing collar, black tie, his black bowler hat, dusty, on his head in every shot.
+Cinematic western, 1899 American frontier. Inside the small abandoned adobe church of @loc_red-creek-church: the same walls, roof beams and floor, hard white shafts of sun through the broken roof, dust hanging, letters all over the floorboards. @char_mizan-no-hat_v1 is on the LEFT and faces RIGHT; @char_fahim-no-hat_v1 is on the RIGHT and faces LEFT; the plain wooden altar table is far behind them. The open door is behind the camera, and the camera always stays on that side. Seven separate shots with clean cuts, 30 seconds. The fight is over: everything is still, and the camera hardly moves.
+Shot 1 (0–4s): Wide, low, from just inside the door: the two men on their knees a yard apart among the letters, @char_mizan-no-hat_v1 on the LEFT, @char_fahim-no-hat_v1 on the RIGHT, the altar table far behind them. The dark green skirt of a woman and the black trouser legs of a man step into the near foreground, out of focus, and stop. Both kneeling men look up. The voice of @char_agnes_v1, off screen, a dry, quick Chicago voice, no western accent: "Pinkerton Agency. Don't get up."
+Shot 2 (4–10s): Medium close-up: @char_sumit_v1, looking LEFT and down, ashamed. He says: "I was never a lawyer, MEE-zahn bhai. I only kept the papers." (bhai is one quick syllable with a breathy B and a long I vowel)
+Shot 3 (10–13s): Medium close-up: @char_agnes_v1, down on one knee between the two men, looking LEFT, steady, without triumph; at the bottom edge of the frame two old papers lie side by side on the floorboards, only a pale blur. She says in the same dry Chicago voice: "Same hand wrote both."
+Shot 4 (13–16s): Close-up: @char_mizan-no-hat_v1, looking RIGHT and down at the papers. He knows them. His lips stay closed.
+Shot 5 (16–21s): Close-up: @char_fahim-no-hat_v1, looking down to the LEFT at the papers, not angry any more. He says quietly: "He wrote us down as brothers. Then he sold us."
+Shot 6 (21–25s): Medium two-shot, side-on, both on their knees: @char_mizan-no-hat_v1 on the LEFT stares at the floor; @char_fahim-no-hat_v1 on the RIGHT lifts his eyes to him and says gently: "She says eat."
+Shot 7 (25–30s): Very tight close-up: @char_mizan-no-hat_v1. His breath stops. His chin trembles inside the beard; his natural dark brown eyes fill, the whites clear; he lowers his eyes and can't raise them again.
+Style: Roger Deakins colours, deep shadow, shallow focus, 35mm film grain, natural skin, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): wind in the broken roof, one board creaking, paper on wood, breath.
+```
+
+Reviewed: Crew 1 9 with swaps, screenwriter about 9 with fixes, Western speaker pass; all merged. Edit: after "Same hand wrote both." cut to a still of the two matching signatures for 2 seconds. No other names readable. The arrest comes in 9D.
