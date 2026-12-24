@@ -1,6 +1,6 @@
 # MAKORSHA BOY
 
-*An animated short film, about 26½ minutes. A five-year-old spider hero in Jamaica, Queens.*
+*An animated short film, about 27½ minutes. A five-year-old spider hero in Jamaica, Queens.*
 
 Pre-production is written. **No images, voices or video have been made yet.**
 
