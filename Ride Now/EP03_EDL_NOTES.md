@@ -27,7 +27,7 @@ Times are seconds in each source file, measured by Crew 2 on 22 Dec 2026. Every 
 |---|---|---|---|
 | D2-2 "Enough." | 0.9 – 2.8 | 1.5 – 2.0 | |
 | "Bring me the book, Udoy. You come with it." | 4.7 – 7.8 | 5.5 – 7.4 | cut the long silent head |
-| E1-2 "Then nobody's going anywhere, Fahim…" | 9.2 – 13.6 | 9.7 – 11.3, 12.0 – 13.2 | start at 8.2: the silent smile plays under the end of Fahim's line |
+| E1-2 "Then nobody's going anywhere, Fahim…" | 9.2 – 13.6 | 9.7 – 11.3, 12.0 – 13.2 | start at 8.0: the silent smile plays under the end of Fahim's line |
 | E1-3 letter comes out | 13.8 – 16.4 | | |
 | E2-1 reads aloud | 17.2 – 21.4 | 19.2 – 21.1 | the Bangla shows through the paper, mirrored: right for a sheet seen from behind |
 | E2-3 "Twelve years. Same door. Same Amma." | 22.2 – 26.4 | 22.4 – 23.1, 24.0 – 24.6, 25.5 – 26.1 | keep the pauses |
@@ -41,7 +41,7 @@ Lift his face slightly in the grade in every shot.
 |---|---|---|---|
 | Fahim and Udoy watch the fight | 0.0 – 4.0 | | keep. A bonus two-shot. Split at 2.0 around the ridge and gun inserts |
 | E2-2 Udoy hears his letter, silent | 4.2 – 7.5 | | keep. Lay Mizan's reading (Setup 1, 19.2 – 21.1) over it |
-| E1-1 "He's not going anywhere with you." | 8.9 – 10.66 | 9.6 – 10.62 | **Creator's cut:** picture 8.9 – 10.1 only, then Mizan's silent smile (Setup 1 from 8.2) running on into his line. Fahim's voice carries over it and stops at 10.66 (0.03 s fade). Never let "Mizan" (10.72 – 11.24) be heard |
+| E1-1 "He's not going anywhere with you." | 8.9 – 10.1 | 9.6 – 10.80 | **Creator's cut:** picture 8.9 – 10.1 only, then Mizan's silent smile (Setup 1 from 8.0) running on into his line. Fahim's voice carries over it and stops at 10.80 ("you" is 10.70 – 10.80). Play 10.735 – 10.805 at half speed, pitch kept, with a 0.055 s fade, so "you" isn't clipped. Never let "Mizan" (10.81 – 11.24) be heard |
 | F1 "I'll go." | 13.4 – 15.6 | 14.5 – 15.0 | keep; the silent head is good |
 | F2 "Udoy. Jash na." | 16.2 – 19.1 | 17.0, 18.0 – 18.6 | **eyes look right, away from Udoy.** Retake is Setup 7 shot 1. Until then use 16.2 – 18.8 |
 | F3 "Somebody has to close the book." | 20.2 – 23.3 | 21.0 – 22.2 | keep |
