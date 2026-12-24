@@ -41,7 +41,7 @@ Lift his face slightly in the grade in every shot.
 |---|---|---|---|
 | Fahim and Udoy watch the fight | 0.0 – 4.0 | | keep. A bonus two-shot. Split at 2.0 around the ridge and gun inserts |
 | E2-2 Udoy hears his letter, silent | 4.2 – 7.5 | | keep. Lay Mizan's reading (Setup 1, 19.2 – 21.1) over it |
-| E1-1 "He's not going anywhere with you." | 8.9 – 10.1 | 9.6 – 10.80 | **Creator's cut:** picture 8.9 – 10.1 only, then Mizan's silent smile (Setup 1 from 8.0) running on into his line. Fahim's voice carries over it and stops at 10.80 ("you" is 10.70 – 10.80). Play 10.735 – 10.805 at half speed, pitch kept, with a 0.055 s fade, so "you" isn't clipped. Never let "Mizan" (10.81 – 11.24) be heard |
+| E1-1 "He's not going anywhere with you." | 8.9 – 10.1 | 9.6 – 10.80 | **Creator's cut, APPROVED 24 Dec (test clip v2):** picture 8.9 – 10.1 only, then Mizan's silent smile (Setup 1 from 8.0) running on into his line. Fahim's voice carries over it and stops at 10.80 ("you" is 10.70 – 10.80). Play 10.735 – 10.805 at half speed, pitch kept, with a 0.055 s fade, so "you" isn't clipped. Never let "Mizan" (10.81 – 11.24) be heard |
 | F1 "I'll go." | 13.4 – 15.6 | 14.5 – 15.0 | keep; the silent head is good |
 | F2 "Udoy. Jash na." | 16.2 – 19.1 | 17.0, 18.0 – 18.6 | **eyes look right, away from Udoy.** Retake is Setup 7 shot 1. Until then use 16.2 – 18.8 |
 | F3 "Somebody has to close the book." | 20.2 – 23.3 | 21.0 – 22.2 | keep |
