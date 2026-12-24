@@ -148,4 +148,4 @@ Sound (natural sound only, no music, no score, no musical tones): water running 
 
 Between 6A and 6D. Crew 1 8.7, screenwriter 8.6. Edit: lay Fahim's "Niloy?" over shot 2 and the recorded whistle over shot 6. Don't cut the Muse shot of his trousers drying on a branch next to this; he wears them here.
 
-**Idea, not approved:** a better Fahim moment at the fire (he comes out of the smoke dragging two frightened horses by their halters, coughing, and looks back for Rakib) in one extra clip of fast pieces, with embers in the manes.
+**Creator, 24 Dec: leave Fahim out of the fire.** No replacement shot and no extra fire clip.
