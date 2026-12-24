@@ -182,3 +182,8 @@ Rain on the yard 0.2–4.3 · puddle 4.7–7.8 · **polishing the boot 8.2–11.
 | 6 "Too many." | 22.0–25.3 | |
 | 7 Both at the arch, hand on the shoulder | 25.7–29.9 | |
 Checked by frames, not by ear.
+
+## Cut times: 4B (job f074ba96-3b99-44c2-b76f-51d51e1349a4, 24 Dec)
+By frames, not by ear. All seven shots usable; faces, wounds and spectacles hold.
+Wide 0.2–3.8 · "It was never about the book." 4.2–7.5 · "It's about Fahim." 7.9–11.6 (the best shot; Udoy looks almost into the lens, trim if it bothers) · "Fahim comes back for his people…" 12.0–17.6 · Udoy glances at the gate 18.0–21.0 · tea into the blue mug, handle turned 21.4–25.4 · Mizan, smile fades 25.8–29.9.
+The blue mug looks newer than in M457: grade it darker so it reads as the same one. The ground is dry here; no puddle shots straight next to it.
