@@ -90,3 +90,5 @@ Sound (natural sound only, no music, no score, no musical tones): wind in the br
 ```
 
 Reviewed: Crew 1 9 with swaps, screenwriter about 9 with fixes, Western speaker pass; all merged. Edit: after "Same hand wrote both." cut to a still of the two matching signatures for 2 seconds. No other names readable. The arrest comes in 9D.
+
+**9C (same hand) checked at 4 fps, all seven usable:** Agnes and Sumit step in 0.2-4.1 ("Pinkerton Agency" 2.1, "Don't get up" 3.5) · Sumit 4.3-9.9 (5.3-9.3; the sky behind him is very white, pull it down) · "Same hand wrote both." 10.1-12.3 (10.5-11.6) · Mizan looks 12.5-15.4 · Fahim 15.6-20.7 (17.0-20.4) · "She says eat." 20.9-24.7 (23.5-24.3) · Mizan cries 24.9-29.9. The reverse shot behind Agnes puts the two men the other way round, which is right for that side. The signature still goes after Agnes's line.

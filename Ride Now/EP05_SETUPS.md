@@ -115,3 +115,5 @@ Sound (natural sound only, no music, no score, no musical tones): two horses wal
 ```
 
 Crew 1 8.8, screenwriter 8.8, Bengali teacher pass, all with these swaps. Shot 4 is তোদের আম্মা বলেছেন: এক ছেলে টাকা পাঠায়, নাম দেয় না। ওকে খেতে বলিস। Subtitle: "Your Amma says: one son sends money and gives no name. Tell him to eat." Lay Amma's kitchen clip (MJ) under his voice.
+
+**5E (the dawn road) checked at 4 fps, all seven usable:** wide 0.0-2.6 · "Why'd he keep you?" 2.8-6.9 (words 5.6-6.4) · "On the paper, I'm his." 7.0-10.6 (from 8.3) · Chacha 10.8-18.6 (Bangla, needs an ear) · Fahim shakes his head 18.7-20.0 (after that his breath looks like a grey beard) · Apurbo 21.9-26.2 (words 21.9-25.8) · "Then we need Rosa." 26.4-29.9 (from 27.5; the software heard it as something else: check by ear, lift the shadows on his face).
