@@ -221,6 +221,25 @@ def clone_lines(a):
         (a.work / f"{clip}_clone.ok").touch()
 
 
+def family_line(a):
+    """v15: "No. That's family." read afresh by Rakib's clone. The voice changer kept the generator's delivery and the creator didn't hear Rakib in it."""
+    if (a.work / "RC_family.ok").exists():
+        return
+    import trailer_v3_rakib as T
+    y, t0, t1, k = dec(a.work / "RC.wav"), 9.30, 12.40, S(0.06)
+    zero = 9.287                                                  # clip time of the line file's 0.0
+    w, _ = T.line(dec(a.family, af=T.TONE)); n = S(t1) - S(t0)
+    w = w[S(t0 - zero):][:n].copy(); w = np.concatenate([w, np.zeros((n - len(w), 2), np.float32)])
+    w *= amp(db(y[S(11.0):S(11.75)]) - db(w[S(11.0 - t0):S(11.75 - t0)]))
+    w[:k] *= ramp(k); w[-S(.3):] *= ramp(S(.3), False)
+    b = bed_loop(y[S(12.6):S(13.9)], n)
+    b[:k] = y[S(t0):S(t0) + k] * ramp(k, False) + b[:k] * ramp(k)
+    b[-k:] = b[-k:] * ramp(k, False) + y[S(t1) - k:S(t1)] * ramp(k)
+    y[S(t0):S(t1)] = b + w
+    put(a.work / "RC.wav", y)
+    (a.work / "RC_family.ok").touch()
+
+
 def bed_loop(x, n):
     """A seamless loop of a short stretch, long enough for n samples."""
     k = min(S(2.5), len(x) // 3)
@@ -235,9 +254,12 @@ def main():
     for k in ("ep2", "ep1", "cut", "fix", "udoy", "mizan", "beds", "sts", "name", "foley", "whistle", "work"):
         ap.add_argument(f"--{k}", required=True, type=Path)
     ap.add_argument("--clones", type=Path, help="folder with rakib.mp3 and fahim.mp3 (see CLONES)")
+    ap.add_argument("--family", type=Path, help="Rakib's clone reading \"No. That's family.\" (v15)")
     a = ap.parse_args()
     prep(a)
     prep_new(a)
+    if a.family:
+        family_line(a)
     if a.clones:
         clone_lines(a)
     cut = json.load(open(a.cut / "EP02_cut.json"))
