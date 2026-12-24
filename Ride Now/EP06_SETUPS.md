@@ -73,3 +73,7 @@ Crew 1 8.8, director 8.6 and outlaw 8.4 before their fixes, now in. **If the fil
 **6F checked at 4 fps, all seven usable:** in the grass 0.5-2.0 (keep it short) · Toofan's head comes down 4.3-7.6 · smile and tear 8.0-12.6 · foreheads together 13.7-16.4 · "You mad Toofan" 17.4-21.0, words 18.8-19.9 · bloody hand 21.4-24.6 · he looks at his hand, then at Toofan 25.0-29.9.
 The last shot came out as a medium shot: cut from the medium at about 27.0 to a 200% crop of his face, black at about 29.5.
 Grade: it is grey daylight, the rescue is blue dawn. Bring 6F down and bluer to match 6E.
+
+**6G checked at 4 fps: six of seven shots usable, much stronger than 6E:** sprint, the beam hits 0.3-4.1 (hit at 3.0) · straining 4.4-7.9 (best 6.7-7.9) · gallop 8.1-12.0 · bursts in 12.7-15.6 (best 12.7-14.2) · rope snaps tight 15.8-20.1 (best 16.4-17.7) · timber hits Toofan 21.3-23.0 (hit at 21.9), up again 23.8-24.5.
+Not needed: 24.7-29.9. He walks out head first and calmly, the roof doesn't fall, Rakib is small and unclear. Use 6E 25.2-29.8 for the exit.
+**Rough cut that works, 25 s (clip start+length):** 6E 0.3+1.2 · 6G 0.8+3.0 · 6G 6.7+1.2 · 6E 8.5+1.6 · 6E 12.9+1.3 · 6G 8.3+1.3 · 6G 4.6+0.8 · 6E 16.0+1.2 · 6G 12.7+1.5 · 6G 15.0+0.6 · 6E 20.9+1.4 · 6G 16.4+1.3 · 6G 21.3+1.7 · 6G 23.8+0.7 · 6E 23.2+1.4 · 6E 25.2+4.6.
