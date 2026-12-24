@@ -37,7 +37,7 @@ Scene 5 "The Kid", Scene 6 "Rosa", Scene 7 "Dawn" prompts exist in `Ride Now/PRO
 - Repo `fahimworksfm/higgsfield` is public; never commit voice recordings. Commits to main are made with a temporary index + commit-tree + push (see earlier sessions); give the user 3-step push commands.
 
 ## Parked decisions (21 Dec 2026)
-- **Fahim's voice: settled 21 Dec 2026.** Fahim keeps his Higgsfield/Seedance voice in every episode; do not clone him.
+- **Fahim's voice: settled 21 Dec 2026.** Fahim keeps his Higgsfield/Seedance voice in every episode; do not clone him. **Changed 24 Dec 2026:** the user approved a clone for one line of his in Episode 2 v14, "I left him alive". "Says who?" and "Ride!" stay Seedance: through the clone they lost their words or their shout.
 - **Niloy** (clones Niloy EN `WPgudTbQHa0LYxsVvMyZ`, Niloy BN `hZP1qbxXZ5XN39Nr6lIW`): not in the cast yet. Discuss his role **when work starts on Episode 3**. Ignore until then.
 - Clones now: Fahim, Udoy, Mizan, Sumit, Rakib (EN `bOGBUX3lkvpT4madHoNf`, BN `GhydCbWqpTH0VdcmfZ6k`). Apurbo has none. Rule: one clone per character for every language.
 

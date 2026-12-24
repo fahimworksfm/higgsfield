@@ -51,3 +51,10 @@ Music stays. No credits without asking.
 - **Episode 1 v7** is v6 with one picture change the creator asked for: after Udoy's laugh (2:37-2:39) the two of them look up in the same clip (1C 17.25-19.875, `look_up`), then the ridge as before. Sound and length are the same as v6. The creator called everything else perfect.
 - **Trailer for TikTok / Reels** (1080x1920, 1:46, same shots, frames and sound): `trailer_vertical.py`. Every shot is framed by hand (`X`), the poster and the eight riders are shown whole (`FIT`). High-bitrate master of the wide one: `SEG_CRF=5 OUT_CRF=11 trailer.py --picture-only`, muxed with the locked sound.
 - **Episode 1 v7 is LOCKED** (creator: "Yes, lock Episode 1 v7. It is perfect."). File `RideNow_S1E1_1080p_v7.mp4`, 3:13, 4630 frames; `_MASTER` is the same film at a higher bitrate. Don't change it unless the creator asks.
+
+## Episode 2 v14 (24 Dec 2026)
+- Same cut and length as v13 (4819 frames, 3:20.8). Only 78 frames of picture change (908 to 985, 0:37.8 to 0:41): Fahim's leather-coat shot is now 43 frames of clip 1C in the tan coat, and the posse shot starts 1.46 s earlier. `edit/ep02_picture_v14.sh`.
+- Three lines moved to the brothers' clones, voice changer on the same take: Rakib "Says thirty riders. And a white horse." and "Don't all thank me at once, bhai.", Fahim "I left him alive." `--clones` in `edit/ep02_sound.py`.
+- After five reviews: a 6 ms tick taken out before "I left him alive", that line made a little darker, "horse" +3.5 dB, 160 Hz -2.5 dB under "thank me", early hooves +3 dB.
+- Tried and dropped: clones for "Says who?" and "Ride!", and recolouring the leather coat (it looked flat). The leather coat stays for "Ride!" (0:47.5 to 0:50); no tan-coat take of that line exists.
+- -16.5 LUFS, -1.6 dBTP. ElevenLabs credits used: about 166. Higgsfield: 0.

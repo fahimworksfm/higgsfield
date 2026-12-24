@@ -30,7 +30,8 @@ LEVEL = {"recap_lasso": -6, "C1_posse_pours_in": -3, "C1b_white_horse": -4, "C3_
          "I3_hooves_skid": -5, "S6_posse_reins_in": -7, "S7_brothers_look_back": -3, "G0a_spurs": -9, "G0_the_mouth": -10,
          "G0_into_sun": -7}
 # sound leads and trails that differ from the picture list (seconds)
-OVER = {"E0_the_way_down": {"lead": 0.9, "trail": 0.5}, "G0a_spurs": {"lead": 0.9}, "G4_ammar_chithi": {"trail": 0.4}, "B_gallop_in": {"lead": 0.9}, "H_stinger": {"lead": 0.5, "trail": 1.2},
+OVER = {"C1_posse_pours_in": {"lead": 1.4, "swell": 3},      # v14: the posse is on screen 1.46 s before its place in the cut list (ep02_picture_v14.sh)
+        "E0_the_way_down": {"lead": 0.9, "trail": 0.5}, "G0a_spurs": {"lead": 0.9}, "G4_ammar_chithi": {"trail": 0.4}, "B_gallop_in": {"lead": 0.9}, "H_stinger": {"lead": 0.5, "trail": 1.2},
         "D2_thank_me": {"trail": 0.6}, "S7_brothers_look_back": {"trail": 0.6}}
 # shouts across the canyon come back off the far wall: (delay s, level dB)
 ECHO = {"B0_wrong_way": [(0.31, -15), (0.66, -21)], "B1_says_who": [(0.24, -15), (0.55, -21)], "B2_thirty_riders": [(0.33, -19)],
@@ -156,6 +157,70 @@ def prep_new(a):
         put(a.work / "P2.wav", y)
 
 
+# 24 Dec, v14: lines still in the generator's own voice go to the brothers' clones (voice changer on the same take, so
+# the timing stays). clip: [(who, start in the clone file, from, to, clean air from, to, [speech from, to], ...)], clip time
+CLONES = {
+    "R2": [("rakib", 3.75, 4.95, 8.0, (6.25, 7.0), [(5.12, 6.14), (7.06, 7.84)])],      # "Says thirty riders. And a white horse."
+    "RD2": [("rakib", 7.55, 12.75, 14.5, (14.3, 14.95), [(12.90, 14.22)])],             # "Don't all thank me at once, bhai."
+    "E": [("fahim", 0.30, 12.02, 13.15, (11.3, 12.0), [(12.10, 12.96)])],               # "I left him alive."
+    # Fahim's "Says who?" and "Ride!" stay as they were: through the clone the first turned to mush and the shout lost its shout
+}
+
+
+VOICE_EQ = "highpass=f=85,equalizer=f=320:t=q:w=1:g=-2,equalizer=f=3000:t=q:w=1.2:g=2.5,lowpass=f=12000"
+# after the five reviews: (clip, from, to, filter, dB) on the clone only, clip time
+TOUCH = [("R2", 7.46, 7.86, None, 3.5),                                        # "horse" fell away
+         ("RD2", 12.75, 14.5, "equalizer=f=160:t=q:w=1:g=-2.5", 0),             # a little boomy
+         ("E", 12.02, 13.15, "equalizer=f=3400:t=q:w=1.2:g=-4,treble=f=5000:g=-4", 0)]   # sat too bright beside Rakib
+CLICK = {"E": (12.02, 12.20)}      # a 6 ms tick as "I left him alive" starts
+
+
+def declick(w, t0, lo, hi):
+    """Dip everything above 2.5 kHz by 15 dB for the 20 ms round the loudest tick."""
+    m = 97
+    h = np.sinc(2 * 2500 / SR * (np.arange(m) - m // 2)) * np.hanning(m); h /= h.sum()
+    top = w - np.stack([np.convolve(w[:, c], h, "same") for c in (0, 1)], 1)
+    p, q = S(lo - t0), S(hi - t0)
+    at = p + int(np.argmax(np.abs(top[p:q]).max(1)))
+    g = np.zeros(len(w)); g[max(0, at - S(.010)):at + S(.010)] = 1
+    k = S(.003); g = np.convolve(g, np.ones(k) / k, "same")[:, None]
+    print("tick at", round(t0 + at / SR, 3), "peak", round(float(np.abs(top[at]).max()), 3))
+    return w - top * g * (1 - amp(-15))
+
+
+def clone_lines(a):
+    for clip, items in CLONES.items():
+        out = a.work / f"{clip}.wav"
+        if (a.work / f"{clip}_clone.ok").exists():
+            continue
+        y = dec(out if out.exists() else a.ep2 / f"{clip}.mp4")
+        for who, at, t0, t1, air, talk in items:
+            v = dec(a.clones / f"{who}.mp3", af=VOICE_EQ)
+            n, k = S(t1) - S(t0), S(0.04)
+            level = lambda x, off: 10 * np.log10(np.mean([np.mean(x[S(p - off):S(q - off)] ** 2) for p, q in talk]) + 1e-12)
+            want = level(y, 0)
+            b = bed_loop(y[S(air[0]):S(air[1])], n)
+            b[:k] = y[S(t0):S(t0) + k] * ramp(k, False) + b[:k] * ramp(k)
+            b[-k:] = b[-k:] * ramp(k, False) + y[S(t1) - k:S(t1)] * ramp(k)
+            w = v[S(at):S(at) + n].copy()
+            for nm, p, q, af, up in TOUCH:
+                if nm == clip and af:
+                    w = dec(a.clones / f"{who}.mp3", af=VOICE_EQ + "," + af)[S(at):S(at) + n].copy()
+            if clip in CLICK:
+                w = declick(w, t0, *CLICK[clip])
+            w *= amp(want - level(w, t0))
+            for nm, p, q, af, up in TOUCH:
+                if nm == clip and up:
+                    e = np.zeros(len(w)); e[S(p - t0):S(q - t0)] = up
+                    w *= amp(np.convolve(e, np.ones(S(.03)) / S(.03), "same"))[:, None]
+            w[:k] *= ramp(k)
+            w[-k:] *= ramp(k, False)
+            b[:len(w)] += w
+            y[S(t0):S(t1)] = b
+        put(out, y)
+        (a.work / f"{clip}_clone.ok").touch()
+
+
 def bed_loop(x, n):
     """A seamless loop of a short stretch, long enough for n samples."""
     k = min(S(2.5), len(x) // 3)
@@ -169,9 +234,12 @@ def main():
     ap = argparse.ArgumentParser()
     for k in ("ep2", "ep1", "cut", "fix", "udoy", "mizan", "beds", "sts", "name", "foley", "whistle", "work"):
         ap.add_argument(f"--{k}", required=True, type=Path)
+    ap.add_argument("--clones", type=Path, help="folder with rakib.mp3 and fahim.mp3 (see CLONES)")
     a = ap.parse_args()
     prep(a)
     prep_new(a)
+    if a.clones:
+        clone_lines(a)
     cut = json.load(open(a.cut / "EP02_cut.json"))
     for c in cut:
         c.update(OVER.get(c["name"], {}))
@@ -246,6 +314,9 @@ def main():
         # ease a loud silent shot towards its scene
         if c["name"] not in lines and "level" in c:
             g *= amp(c["level"])
+        if "swell" in c:      # lift the lead, back to 0 by half a second into the shot
+            t = np.arange(len(seg)) / SR
+            g *= amp(c["swell"] * np.interp(t, [0, pre - .1, pre + .5], [1, 1, 0]))[:, None]
         seg *= g
         if c["name"] in HUSH:
             k = S(pre + HUSH[c["name"]])
