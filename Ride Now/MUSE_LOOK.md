@@ -12,3 +12,10 @@ Amma's clip is approved as it is: no grade without asking.
 **Keep to two seconds or less:** the white horse at night, Rosa's ranch from above, the barn on fire from the front.
 
 **From now on Muse is for close-ups, hands and objects only.** No wide landscapes, trains or whole animals in daylight. Every Muse prompt names low amber sun or one flame, shallow focus, dry olive and brown grass.
+
+## The train: Seedance only (creator, 24 Dec)
+No Muse train shot is used. Remake these inside the Ep 10 Seedance setups:
+- **From MC:** driving wheels starting to turn · Apurbo's hand on the air-pipe handle at the coupling.
+- **From MI:** the train crossing the plain · coal into the firebox · the train's shadow over the grass · the express car grinding to a stop.
+
+MI's coins, the eight far riders and the envelope have no train in them and may stay. Ep 10 gets two train clips, like the barn rescue: one for the story, one of fast close pieces to cut into it.
