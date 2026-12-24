@@ -29,7 +29,7 @@ LEVEL = {"recap_lasso": -6, "C1_posse_pours_in": -3, "C1b_white_horse": -4, "C3_
          "I3_hooves_skid": -5, "S6_posse_reins_in": -7, "S7_brothers_look_back": -3, "G0a_spurs": -9, "G0_the_mouth": -10,
          "G0_into_sun": -7}
 # sound leads and trails that differ from the picture list (seconds)
-OVER = {"E0_the_way_down": {"lead": 0.9, "trail": 0.5}, "G0a_spurs": {"lead": 0.9}, "G4_ammar_chithi": {"trail": 0.4}, "B_gallop_in": {"lead": 0.9},
+OVER = {"A1_rim_whistle": {"lead": 0.03}, "E0_the_way_down": {"lead": 0.9, "trail": 0.5}, "G0a_spurs": {"lead": 0.9}, "G4_ammar_chithi": {"trail": 0.4}, "B_gallop_in": {"lead": 0.9},
         "D2_thank_me": {"trail": 0.6}, "S7_brothers_look_back": {"trail": 0.6}}
 # shouts across the canyon come back off the far wall: (delay s, level dB)
 ECHO = {"B0_wrong_way": [(0.31, -15), (0.66, -21)], "B1_says_who": [(0.24, -15), (0.55, -21)], "B2_thirty_riders": [(0.33, -19)],
@@ -46,7 +46,7 @@ LINE = -20.5
 # beds: (source, from, to: a stretch without speech), first shot, last shot, level in dB
 BEDS = [  # 30 s outdoor recordings (--beds folder), so nothing repeats: a short looped creek was heard at once
     ("b_prairie", "recap_poster", "GAP", -42),
-    ("b_rimwind", "A1_rim_whistle", "A4_dust", -42),
+    ("b_rimwind", "P1_whistle_toofan_comes", "A4_dust", -42),
     ("b_creek", "B_gallop_in", "B3_fahim_looks_back", -43),
     ("b_rimwind", "C1_posse_pours_in", "D2_bismillah", -44),
     ("b_dust", "S4_boulder_falls", "S7_brothers_look_back", -38),
@@ -137,6 +137,24 @@ def prep(a):
         put(a.work / "F.wav", dec(a.work / "F_udoy.mov"))
 
 
+def prep_new(a):
+    """24 Dec: the Toofan clip with the season's whistle, and the clay pot."""
+    if not (a.work / "P2.wav").exists():
+        y = dec(a.ep2 / "P2.mp4", af="highpass=f=170,highpass=f=170,equalizer=f=233:t=q:w=8:g=-15,lowpass=f=11000")  # out: its hum and pad
+        i, j, n = S(1.25), S(2.25), S(0.08)
+        air = y[S(0.2):S(1.2)][::-1].copy()          # its own whistle becomes air
+        air[:n] = y[i:i + n] * ramp(n, False) + air[:n] * ramp(n)
+        air[-n:] = air[-n:] * ramp(n, False) + y[j - n:j] * ramp(n)
+        y[i:j] = air
+        w = dec(a.whistle)
+        w *= amp(-19 - db(w[:S(0.6)]))
+        y[S(1.45):S(1.45) + len(w)] += w
+        y[S(22.3):S(23.6)] *= amp(-3)
+        put(a.work / "P2.wav", y)
+    if not (a.work / "HOME.wav").exists():
+        put(a.work / "HOME.wav", dec(a.ep2 / "HOME.mp4", af="highpass=f=300"))
+
+
 def bed_loop(x, n):
     """A seamless loop of a short stretch, long enough for n samples."""
     k = min(S(2.5), len(x) // 3)
@@ -148,10 +166,11 @@ def bed_loop(x, n):
 
 def main():
     ap = argparse.ArgumentParser()
-    for k in ("ep2", "ep1", "cut", "fix", "udoy", "mizan", "beds", "sts", "name", "foley", "work"):
+    for k in ("ep2", "ep1", "cut", "fix", "udoy", "mizan", "beds", "sts", "name", "foley", "whistle", "work"):
         ap.add_argument(f"--{k}", required=True, type=Path)
     a = ap.parse_args()
     prep(a)
+    prep_new(a)
     cut = json.load(open(a.cut / "EP02_cut.json"))
     for c in cut:
         c.update(OVER.get(c["name"], {}))

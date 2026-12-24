@@ -39,3 +39,14 @@ Built by `edit/ep01_recut_v6.py` (shot list, colour, voices, beds and music in o
 - **Season whistle:** two notes, about 2050 then 1480 Hz, with canyon echo, taken from 1C 18.12-20.0 (the script writes `rakib_whistle_season.wav`). Not yet put into Episode 2's opening.
 - **1887 to 1899:** undecided; the history card still sits between them.
 - **Free line check:** sherpa-onnx with the whisper-turbo model from its GitHub releases runs locally, no credits.
+
+## Episode 2, v12 (24 Dec)
+
+v11 plus additions; 193.5 s became 206.75 s.
+- Cold open: Rakib and Toofan (P2) before the rim shot. Its own whistle is replaced by the season's two-note recording
+  (`--whistle`), at 0:10. The rim shot now starts after its old whistle, so there is only one.
+- Clay pot drop (H1A) after the gur is shared, 2.4 s.
+- Argument scene: the three wall colours (blue, green, olive) are graded to one grey: WIDE, WALL, QUARREL, EVENING.
+- Already in v11, unchanged: Setup 8 "Ride!", horses drinking, Fahim alone, sharing the gur, Udoy's whisper.
+- Left out for pace: wringing the gamchha, the canteen, all of M12.
+- Still waiting: Rakib's own "Bismillah" (D2, 1:23).

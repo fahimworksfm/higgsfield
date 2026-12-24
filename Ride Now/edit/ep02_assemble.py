@@ -31,7 +31,11 @@ SHADE = "curves=all='0/0.02 0.2/0.30 0.5/0.64 1/1',hue=s=0.65,colorbalance=rm=.0
 COOL = "colorbalance=rm=-.05:gm=.01:bm=.05:rs=-.02:bs=.03,eq=saturation=0.92"                  # W1 leans purple-brown
 WARM = "selectivecolor=greens=0 .25 .1 .1:yellows=0 .08 -.05 .06,colorbalance=rm=.03:bm=-.03:rh=.03:bh=-.03,eq=saturation=0.9"                  # late gold, less green
 HANDS = "selectivecolor=reds=0 .06 .10 .28:yellows=0 .04 .08 .22,eq=gamma=0.94,colorbalance=rm=.02:bm=-.03"
-QUARREL = "curves=all='0/0 0.5/0.45 1/0.95',hue=s=0.78,colorbalance=rm=-.06:gm=.005:bm=.05:rs=-.02:bs=.03"      # Rakib to match Fahim
+QUARREL = ("curves=all='0/0 0.5/0.43 1/0.90',selectivecolor=yellows=.08 .02 -.34 .08:greens=.08 .1 -.35 .08:neutrals=.02 0 -.03 0,"
+           "eq=saturation=.92,colorbalance=rm=-.02:bm=.015")   # Rakib: olive wall to grey
+WALL = "selectivecolor=yellows=.05 .06 -.42 .14:greens=0 .15 -.35 .1:cyans=-.25 0 0 .05:whites=0 0 -.1 .05,eq=saturation=.93:gamma=1.03"  # Fahim, Udoy: green wall to grey
+WIDE = "huesaturation=colors=c+b:saturation=-0.45:strength=2,eq=saturation=.9,colorbalance=rm=.01:bm=-.02"   # the wide: blue wall to grey
+EVENING = "selectivecolor=greens=0 .15 -.35 .05:yellows=0 .05 -.2 .05"
 DUSK = "curves=all='0/0 0.5/0.38 1/0.82',colorbalance=rh=.04:bs=.05:bm=.04"                    # Udoy looks up, at dusk
 SLIDE = "curves=all='0/0 0.5/0.43 1/0.88',colorbalance=rm=-.03:bm=.04"                         # U1 darker and bluer
 RIM = "curves=all='0/0 0.6/0.57 1/0.9'"                                                        # B0's sky down to B2's
@@ -50,7 +54,13 @@ SHOTS = [
     ("recap_sleeve", EP1 + "F", 11.6, 14.4, {"vo": ("mizan", 0.35), "memory": True, "fout": 8, "trail": 0.4}),
     ("GAP", "black", 0, 1.0, {}),
     # A: cold open, Rakib and Toofan
-    ("A1_rim_whistle", "RA", 0.0, 2.85, {"fin": 10, "lead": 0.6}),
+    # P2 (24 Dec): he whistles, Toofan comes; Episode 6 needs this. The whistle is the season's one recording (ep02_sound.py)
+    ("P1_whistle_toofan_comes", "P2", 0.2, 5.0, {"fin": 10, "lead": 0.6}),
+    ("P2_comb", "P2", 13.6, 15.4, {}),
+    ("P3_toofan_watches", "P2", 17.8, 19.4, {}),
+    ("P4_muzzle_splash", "P2", 21.4, 22.95, {"trail": 0.6}),  # the splash runs on over his wet face
+    ("P5_wet_smile", "P2", 26.0, 29.0, {}),
+    ("A1_rim_whistle", "RA", 1.45, 2.85, {}),                 # after its old whistle
     ("A2_hoof", "RA", 3.4, 6.7, {"subs": [(1.1, 3.1, "Easy, Toofan. Easy.")]}),
     ("A3_gur", "RA", 6.8, 11.62, {"subs": [(2.35, 3.55, "Eat your gur."), (3.75, 4.75, "The brothers are coming today.")]}),
     ("A3b_toofan_ears", "I", 12.0, 13.9, {"lead": 0.4}),
@@ -83,22 +93,23 @@ SHOTS = [
     ("S7_brothers_look_back", "S", 25.9, 29.6, {}),
     ("D2_thank_me", "RD2", 9.8, 14.95, {}),
     # E: the creek
-    ("E0_the_way_down", "E0", 0.1, 8.04, {"lead": 0.5}),      # opens on the two of them waiting below
-    ("E1_spectacles", "E", 0.0, 3.85, {}),
+    ("E0_the_way_down", "E0", 0.1, 8.04, {"lead": 0.5, "grade": WIDE}),      # opens on the two of them waiting below
+    ("E1_spectacles", "E", 0.0, 3.85, {"grade": WALL}),
     ("E2_you_left_apurbo", "RC", 0.2, 2.6, {"grade": QUARREL, "trail": 1.1}),  # "Twelve years." over Fahim
-    ("E3_left_him_alive", "E", 10.5, 13.2, {}),
+    ("E3_left_him_alive", "E", 10.5, 13.2, {"grade": WALL}),
     ("E4_you_left_him", "RC", 4.6, 7.7, {"grade": QUARREL}),
-    ("E3b_fahim_takes_it", "E", 9.25, 10.95, {}),
-    ("E5_udoy_looks", "E", 16.8, 19.8, {"dis": 14}),
+    ("E3b_fahim_takes_it", "E", 9.25, 10.95, {"grade": WALL}),
+    ("E5_udoy_looks", "E", 16.8, 19.8, {"dis": 14, "grade": WALL}),
     ("E6_horses_drink", "S8", 8.3, 11.4, {"zoom": 1.4, "anchor": "l", "grade": WARM, "lead": 0.5}),
     ("E4b_fahim_alone", "S8", 12.2, 15.8, {"zoom": 1.5, "anchor": "tl", "grade": WARM}),
     ("E7_sugar_shared", "S8", 21.1, 24.6, {"grade": HANDS, "dis": 8}),  # the gur is in Udoy's hand before it dissolves
+    ("E8_clay_pot", "HOME", 12.2, 14.6, {"dis": 10}),          # where the gur comes from: the drop falls at 13.2
     # F: dusk
     ("F0_ride_on", "T", 0.6, 4.6, {}),
     ("F0b_rakib_rides", "T", 4.8, 8.0, {}),
     ("F1_udoy_looks_up", "F", 0.0, 3.7, {"grade": DUSK}),
     ("F2_far_rim", "W2", 1.0, 5.5, {"aud": ("F", 5.0), "zoom": 1.15}),
-    ("F3_thats_family", "RC", 8.1, 12.7, {}),
+    ("F3_thats_family", "RC", 8.1, 12.7, {"grade": EVENING}),
     # G: the valley
     ("G0a_spurs", "X", 23.2, 24.4, {"lead": 0.5}),
     ("G0_the_mouth", "T", 9.2, 12.7, {}),
