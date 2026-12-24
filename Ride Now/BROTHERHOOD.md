@@ -10,7 +10,7 @@
 
 **DECIDED by the creator: Amma is alive.** Reviewers: alive 23, dead 1.
 
-**REMINDER, seventh brother:** ask the creator for his name, height, home district and one line about him when the Episode 8 setups are written, because the register is made then. Not before.
+**Seventh brother (creator, 24 Dec):** shoot the crossed-out name scene (Ep 10 ending) LAST, after every other clip. He will give the name by then; ask when it is the only clip left. Until then no shot may show seven names or the crossed-out line: in Ep 9 the register stays at an angle, a hand over the lower half.
 
 | Ep | Beat |
 |---|---|
