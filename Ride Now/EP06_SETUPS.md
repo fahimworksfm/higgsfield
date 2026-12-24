@@ -125,3 +125,25 @@ Goes before the fire (6D). Crew 1 8.8. Edit: if Rakib's lips move on Rosa's line
 **6D checked at 4 fps, all seven usable:** riders with torches 0.6-4.3 · torch into the hay 4.6-6.6 · Cutter, his face hardens, the light goes out of it as the torch falls 8.8-11.6 · he pulls out the bar, horses go 12.3-15.5 · horses burst out of the doors 16.4-18.9 · Fahim and the panicked horse, only 19.7-21.3 then 23.0-24.2 (he has his back to the horse, so keep him short) · Rakib runs in 25.0-29.5.
 **No embers show in the manes.** Cutter's coat is brown in shot 3 and greyer in shot 4: match in the grade. Sky slightly bluer and brighter than 6E.
 **Order:** riders, torch, Cutter, bars, horses out, Fahim, Rakib runs in, then the rescue cut (6E with 6G).
+
+## 6C · Niloy at the creek (after supper, before the fire)
+Attach: `@char_niloy_v1`, `@char_rakib_v1`, `@char_fahim_v1`, `@prop_rakib-s-horse`
+```
+Keep every man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is seen. The only spoken words are the lines written below, in English, low and natural, with a slight old western accent.
+@char_niloy_v1: thick wavy black hair, full black beard, both dripping wet, narrow oval thin steel spectacles with drops on them, collarless off-white work shirt and patched dark brown wool trousers, soaked through, one dark brace, bare feet. Completely at ease.
+@char_rakib_v1: thick short black hair, NO HAT, old black wool coat, maroon shirt and waistcoat, faded gamchha with bold red-and-white checks at his neck; no gun, no holster.
+@char_fahim_v1: very tall and broad, brown canvas duster, old black flat-brim hat, grey waistcoat, blue-and-white checked gamchha; much the taller of the two.
+@prop_rakib-s-horse, a black-and-white paint, exactly as in its picture: the same patches, the same white blaze, wearing its old dark brown leather saddle and plain bridle, the reins looped loosely over the saddle horn.
+Cinematic western, 1899 American frontier, night, bright blue moonlight, a slow creek under cottonwood trees near a ranch, one lantern burning on a flat stone. The creek and @char_niloy_v1 are on the LEFT, looking RIGHT; @char_rakib_v1 and @char_fahim_v1 stand on the bank on the RIGHT, looking LEFT. Seven separate shots with clean cuts, 30 seconds. Dry, straight-faced comedy: nobody smiles until shot 7.
+Shot 1 (0–4s): Medium shot from the bank: the dark water breaks and @char_niloy_v1 stands up out of the creek, waist-deep, streaming water, hugging a big black iron cooking pot to his chest.
+Shot 2 (4–8s): Medium two-shot of @char_rakib_v1 and, taller beside him, @char_fahim_v1, staring LEFT. @char_rakib_v1 says, baffled: "NEE-loy?" @char_fahim_v1 only mouths it. Then each slowly turns his head and stares at the other.
+Shot 3 (8–12s): Medium close-up of @char_niloy_v1, blinking through wet spectacles, pleased to see them. He tips the pot; creek water pours out of it. "Evening."
+Shot 4 (12–16s): Close-up of @char_rakib_v1, looking from the pot to the man. Flat: "That's Rosa's bean pot."
+Shot 5 (16–20s): Medium shot of @char_fahim_v1, looking away to the RIGHT, patient and annoyed, holding out a full tin plate toward the LEFT without a word; the plate is drawn smoothly out of his hand and out of the frame to the LEFT by someone unseen.
+Shot 6 (20–25s): Medium close-up of @char_niloy_v1, sitting on the stone by the lantern, the plate of beans on his knees. He holds out a piece of tortilla toward the paint horse on the RIGHT and whistles two soft clear notes, the second lower, perfectly. He waits, hopeful.
+Shot 7 (25–30s): Medium shot: @prop_rakib-s-horse grazes on the RIGHT, side-on, and does not raise its head; in front of it, on the LEFT, @char_rakib_v1 folds his arms and grins, very proud.
+Style: Roger Deakins look, deep blue moonlight and one warm lantern, shallow focus, 35mm film grain, realistic motion, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): water running and pouring, crickets, frogs, a fork on tin, two soft whistled notes, a horse pulling grass.
+```
+
+Between 6A and 6D. Crew 1 8.7, screenwriter 8.6. Edit: lay Fahim's "Niloy?" over shot 2 and the recorded whistle over shot 6. Don't cut the Muse shot of his trousers drying on a branch next to this; he wears them here.
