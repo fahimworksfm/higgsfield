@@ -66,3 +66,6 @@ Sound (natural sound only, no music, no score, no musical tones): cloth strainin
 ```
 
 Crew 1 8.9 with swaps, Rakib's seat 8.8. In boli khela, a back flat on the earth ends it. He heard one breath fail all night. Carry forward: Rakib muddy and soaked; Udoy's spectacles crooked; Sumit's bowler crushed.
+
+**8A (gang breaks) checked at 4 fps, all seven usable:** Udoy 0.6-4.8 (words 0.9-2.1, 3.1-4.0) · Mizan closes 5.0-8.0 · Cutter 8.7-13.6 (line about 11.6-13.4) · "Thought so." over Mizan 13.8-17.3, his lips stay shut · Cutter walks 17.5-20.0 · Luis tears loose 20.3-24.3 · ledger to Mizan's face 24.5-29.9, Mateo runs past at 26.2-27.0.
+Grade: too bright and warm for first light; bring down and cooler, or the jump from 7E's night is hard. Udoy's gamchha is much longer than before; crop from the chest in shot 1.
