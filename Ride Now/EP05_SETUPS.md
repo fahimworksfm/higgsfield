@@ -42,6 +42,8 @@ Style: Roger Deakins night look, warm torch flame against cold blue moonlight, 3
 Sound (natural sound only, no music, no score, no musical tones): a torch fluttering, a soft brush on felt, one slow breath, crickets.
 ```
 
+**Muse clip checked at 4 fps, all five usable (all fingers right, hair full, hat matches its picture):** hat on the palms 0.2-6.1 · dust 6.4-11.4 · hat goes on 12.8-19.6 · brim down 19.9-25.0 (from 22.5 the face is hidden, best part) · torch 25.3-29.9.
+
 ## 5C · The ridge fight (MUST)
 Pain, not gore: one blow a shot, then what it cost. Both hired men are seen alive.
 Attach: `@char_fahim_v1`, `@char_rakib_v1`, `@char_apurbo_v1`, `@prop_apurbo-s-ektara`, `@loc_mission-ridge-night`
@@ -64,6 +66,8 @@ Style: Roger Deakins night look, one warm torch flame against cold blue moonligh
 Sound (natural sound only, no music, no score, no musical tones): boots and hands scraping on wet rock, hard breathing, torches fluttering, a heavy fall and the air knocked out of a man, one short tearing of cloth, a cry of pain, a long slide of stones, then only two people breathing.
 ```
 **If the filter refuses shot 4:** `the blade opens it. The black sleeve splits, dark red blood runs down to his wrist; he cries out` -> `the man's arm strikes across it. The black sleeve is torn open, a dark red stain spreads through the cloth; he cries out`. And `The only weapon in this clip is one short knife, in shot 4.` -> `No weapon is seen.`, `slashes with a short knife` -> `swings hard at him`.
+
+**5C checked at 4 fps, usable:** climb 0.1-2.4 (then his head leaves the frame) · two torches 3.7-8.1 · Fahim drops 8.3-9.6 only (after that the fallen man's hat stands up like a wheel and Fahim looks near the lens) · the cut 12.1-14.6 (stop before the torch reaches his hair; the bloody hand is his right, gripping the cut left arm, so it matches 5A) · the push 16.8-19.0 (very dark: lift the shadows a little) · the grip 20.9-24.6 · [ME cap falls 11.3-13.5] · holds on 24.8-29.9. He never lets go of Fahim's arm; cut away while he still holds.
 
 ## 5B · The page (MUST)
 The readable page (date, "?", receipt, signature) is a **still**, laid between shots 3 and 4. In the clip paper is never readable.
