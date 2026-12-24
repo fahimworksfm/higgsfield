@@ -68,3 +68,4 @@ Music stays. No credits without asking.
 - The accent still reads as mostly American. Only Udoy's recording fixes that.
 - Waiting for: clips T1 and T2. Udoy's recording is now optional.
 - Barn fire added at 1:02 to 1:08 from f1399b0b (beam 2.75, face 7.0, horse back to the barn 11.05, horse bursts in 13.2, dragged by the rope 17.08). Four filler shots came out; the length is the same. Keep out of the trailer: f1399b0b 21.0 to 24.5 (the timber hits Toofan), all of 09d81168 (blood on the shoulder) and 444eeb3c (the Doc): together they give away Toofan's death. All three are for the barn episode.
+- Creator: "I like the last version", two words to fix. `edit/trailer_v3_words.py`: the "mm" of the opening "Amma" is 0.14 s longer at the same pitch; "wait up" had no stop before the t, so it now has the clear t of "plate" from the same take, with 0.04 s of silence before it and 0.03 s after. No new recording.
