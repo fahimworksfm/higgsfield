@@ -1,5 +1,5 @@
 # Season 1 and Season 2: what goes where (24 Dec 2026)
-The creator: not everything has to fit in one season. Reviewed by the screenwriter, Critics B (9 with these cuts), the editor and the throughput specialist. **Proposed; the creator has not yet confirmed ten episodes or where Moral's fire goes.**
+The creator: not everything has to fit in one season. Reviewed by the screenwriter, Critics B (9 with these cuts), the editor and the throughput specialist. **LOCKED by the creator, 24 Dec: ten episodes; Moral's fire opens Season 2. Where this file and `SEASON_1.md` differ, this file wins.**
 
 ## Season 1, ten episodes (Ep 7 split in two)
 | Ep | The one story | Must hold |
@@ -12,10 +12,11 @@ The creator: not everything has to fit in one season. Reviewed by the screenwrit
 | 9 Red Creek | brother against brother | the fight; register and receipt; "She says eat."; the two cups |
 | 10 The Last Ride | they pay back 1887 | train (roof fight two beats), Niloy asleep on it, last entry |
 Never two papers in one scene. One prepared hook at the end of each; two at most in the finale.
-**Ending, proposed:** Mizan holds the knot: "Morol." Moral's cheroot stops halfway to his mouth. Then the seventh name (or the older poster under Pierce's new one).
+**Ending:** Mizan holds the knot: "Morol." Moral's cheroot stops halfway to his mouth. Then the seventh name, last. Pierce's poster opens Season 2.
+**Continuity:** Udoy is Mizan's prisoner from the end of Ep 3 until Ep 8. He is not at Rosa's in Ep 6 or beside Toofan in Ep 7.
 
 ## Season 2
-Moral's exposure, fire and flight as the fast, funny opening (Critics B 5 of 7; the screenwriter wants it in Season 1, Red Creek, because the creator asked for it there) · Moral as inside man · Niloy's bigger and naked scenes · Udoy burns the ledger · Mizan's money to Amma in full · Rosa and Fahim's twelve years · the seventh brother · a foal for Rakib · Eid in the snow as cold open (Critics B would rather keep 15 s of it in the finale).
+Moral's exposure, fire and flight as the fast, funny opening · Moral as inside man · Niloy's bigger and naked scenes · Udoy burns the ledger · Mizan's money to Amma in full · Rosa and Fahim's twelve years · the seventh brother · a foal for Rakib · Eid in the snow, early in the season.
 **Engine:** Pierce puts $25,000 on them and every job tightens the hunt; Mizan, held by the Pinkertons, knows the rest of 1887; the man crossed off the register rides back in.
 
 ## Dropped for now

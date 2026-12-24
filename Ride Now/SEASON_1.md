@@ -162,6 +162,8 @@ Each episode, about 2:00 (flexible): cold open (10–15 s) · story (40–45 s) 
 - **ACTION: the silent takedown.** Outside the wall, Fahim and Rakib creep up on the gate sentry. Rakib's arm around his neck, a hand over his mouth, the man lowered limp to the ground. **FAHIM** (whispering): "Quiet." Through an archway they see Udoy and thirty men: too many. They pull back.
 - **Hook:** On the ridge, Fahim and Rakib look down at the fire. Behind them, a stone rolls in the dark.
 
+> **24 Dec: Season 1 now has ten episodes. `SEASON_SPLIT.md` replaces the order and numbering below from Ep 5 on; see also `TOOFAN.md`, `NILOY_AND_MORAL.md`, `BROTHERHOOD.md`.**
+
 ### Ep 5: "The Kid"
 - **Cold open:** Apurbo slipping out of the mission past sleeping men, a page in his fist; a guard sees him.
 - **ACTION: the fight on the ridge.** Apurbo scrambles up the rocks in the dark, two of Mizan's men climbing after him with torches. Fahim drops off a boulder onto the first. Rakib and the second roll among the rocks; the man tumbles down the slope in a slide of stones. Fahim pulls Apurbo up by the hand.

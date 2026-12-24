@@ -1,4 +1,4 @@
-# Niloy and Moral, and the season's losses (version 2, 23 Dec 2026)
+# Niloy and Moral (episode numbers follow SEASON_SPLIT.md: ten episodes), and the season's losses (version 2, 23 Dec 2026)
 Creator's decisions are marked **[creator]**; the rest is the reviewers' and still open.
 
 ## Comedy rules
@@ -15,17 +15,17 @@ One bit an episode, 4 to 8 s. Never inside a chase or standoff, within 20 s of a
 | 4 | Drops a pan in the silent yard; Mizan slowly buttons his collar. Apurbo tries to teach him a sailor's slip knot, one tug and it opens; he makes a mess of it. Apurbo: "Peace?" with half a roti. Moral, snatching it, mouth full: "I don't like peace. I want problems." |
 | 5 | "Come with me." "He fed me." Counts to a hundred with his back turned; at eleven his pistol drops and goes off, off screen; the camp wakes |
 | 6 | Mizan questions him: "It wasn't me." Mizan pours him tea |
-| 7 | **[creator: no confession]** Dawn: Mizan's men run out carrying saddles. The long picket rope lies on the ground, not cut, untied; the horses graze half a mile off. Mateo tied it last and gets the blame. Moral, before anyone has asked: "It wasn't me." The white horse was tied apart, so Mizan alone rides away. The audience can guess; nobody on screen does |
-| 8 | **[creator: later exposure, small, he flees]** Outside the church, holding Mizan's horse, bored, he ties the same knot one-handed, perfectly. He looks up: Mizan is watching his hands. "Morol." He bolts, kicks over a lantern, the grass catches |
-| 9 | open: found, or a Season 2 question |
+| 8 | **[creator: no confession]** Dawn: Mizan's men run out carrying saddles. The long picket rope lies on the ground, not cut, untied; the horses graze half a mile off. Mateo tied it last and gets the blame. Moral, before anyone has asked: "It wasn't me." The white horse was tied apart, so Mizan alone rides away. The audience can guess; nobody on screen does |
+| 10 | Mizan, held by Agnes, turns the knot in his fingers: "Morol." The cheroot stops halfway to his mouth. Cut |
+| S2 | He bolts, kicks over a lantern, the grass catches |
 
 ## Niloy
 - **[creator]** Glasses: 1890s, small narrow oval lenses, thin steel wire, slightly bent (round ones and the thread belong to Udoy). Ordinary period trousers. One or two fully naked comic scenes, always covered by a tree, hat or object, nothing shown. Main run is Season 2; one small scene each in 6, 7, 9.
 | Ep | Scene |
 |---|---|
-| 6 | The three each say "Niloy?" and stare at one another. He comes out of the river behind Toofan, holding a pot in front of him. Rakib: "That's the rice pot." Fahim, not looking, holds out a plate of food |
+| 6 | Rakib and Fahim both say "Niloy?" and stare at each other. He comes out of the river holding a pot in front of him. Rakib: "That's the rice pot." Fahim, not looking, holds out a plate of food. (Udoy is a prisoner, not here.) |
 | 7 | Night, waterline. "You could just stop, you know." Fahim: "I know." |
-| 9 | Asleep on the train roof. "Is this the one to San Francisco?" "No." |
+| 10 | Asleep on the train roof. "Is this the one to San Francisco?" "No." |
 
 ## The loss
 **[creator, 23 Dec]** Toofan dies saving Rakib. See `TOOFAN.md`. The ledger burning (Ep 8) and Abdul Chacha's death are ideas the creator has not chosen.
