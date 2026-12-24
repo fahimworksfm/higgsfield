@@ -45,3 +45,5 @@ Shot 7 (25–30s): Low and wide: both men have dropped back onto their knees a y
 Style: raw handheld energy, Roger Deakins colours, deep shadow, shallow focus, fast shutter, never slow motion, 35mm film grain, real weight and pain, the faces exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): bodies hitting, wood breaking, boots on boards, paper tearing, floorboards cracking, two men's ragged breath.
 ```
+
+**9A (the box) checked at 4 fps, all seven usable:** door bursts open 0.1-2.2 · the lid, dust, his hand 3.7-5.5 (it reads as him pulling up the box lid, not a floorboard) · the letters, his smile stops 5.8-8.9 · "Read them." 9.1-12.6 (sound at 11.4; the software heard "reading", so listen; Fahim's face is dark, lift the shadows) · the letter 13.4-20.4 (every word heard) · "Forty-one." 20.6-23.6 (22.7-23.2) · "That was ours." 23.9-28.0 (26.8-27.5; the software missed "ours", so listen). Hands and faces good.
