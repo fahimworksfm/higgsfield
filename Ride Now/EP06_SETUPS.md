@@ -99,3 +99,25 @@ Sound (natural sound only, no music, no score, no musical tones): hooves poundin
 ```
 
 Goes before 6E. Crew 1 8.8, outlaw 8 before the fixes, now in. **If the filter refuses:** shot 2 `swings his torch and hurls it into the hay; fire runs up the dry wall in one breath` -> `lets go of his torch; it falls into loose hay, and orange light leaps up the wall` · shot 5 `sparks and small flames caught in two of the manes` -> `glowing embers caught in two of the manes`.
+
+## 6A · Supper at Rosa's
+Attach: `@char_rosa_v1`, `@char_fahim_v1`, `@char_rakib_v1`, `@char_apurbo_v1`, `@loc_rosa-kitchen`
+```
+Keep every person's face EXACTLY as in the reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is seen. The only spoken words are the lines written below, in English, low and natural.
+@char_rosa_v1: a woman in her early 30s, black braid, faded red blouse with the sleeves pushed up, brown leather vest, dark split skirt, small silver cross; no hat indoors. A light Mexican accent.
+@char_fahim_v1: very tall and broad, brown canvas duster, grey waistcoat, blue-and-white checked gamchha, his black flat-brim hat on the bench beside him, his own dark hair. A slight old western accent.
+@char_rakib_v1: thick short black hair, NO HAT, his black coat off, maroon shirt and waistcoat, faded gamchha with bold red-and-white checks at his neck, left sleeve rolled over a clean pale bandage on his left forearm. A slight old western accent.
+@char_apurbo_v1: a grown man of about 25, short, his own thick black hair, full from forehead to crown, messy, falling over his forehead, faded blue shirt, brown braces, strips of pale cloth round both palms.
+Cinematic western, 1899 American frontier, night, inside @loc_rosa-kitchen, warm lamplight, blue night in the small window. @char_rosa_v1 stands on the LEFT, by the stove, looking RIGHT. The men sit on the RIGHT side of the long table, looking LEFT. On the table: plain tin plates, tin cups, a pot of beans, a small bowl of red chile sauce, a stack of corn tortillas under a cloth. Seven separate shots with clean cuts, 30 seconds. Warm and tired; everyone's hands are always busy.
+Shot 1 (0–3s): Medium shot: @char_rakib_v1 and, beside him and clearly shorter, @char_apurbo_v1, both eating fast, heads low, like men who haven't sat at a table for days; steam from the plates.
+Shot 2 (3–7s): Medium close-up of @char_rosa_v1, setting a full plate down hard on the table. "Twelve years, fah-HEEM. You could have written."
+Shot 3 (7–11s): Close-up of @char_fahim_v1, looking up LEFT at her, a tortilla forgotten in his hand; almost a smile. "I'm not much for writing."
+Shot 4 (11–16s): Tight close-up of @char_rosa_v1; she looks at him one breath too long, then away. Softer: "No. That's your friend with the glasses."
+Shot 5 (16–19s): Close shot, no faces: one clean, empty tin plate on the table in front of an empty place on the bench; the back of a very large brown hand in a worn brown canvas sleeve sets a full tin cup of water squarely beside it, then lets go and leaves the frame. The cup stays.
+Shot 6 (19–24s): Tight close-up of @char_rakib_v1, chewing, looking down, a torn piece of tortilla in the fingertips of his right hand. The voice of @char_rosa_v1, unseen, from the LEFT, amused and warm: "Did your mother teach you that?" His lips stay closed while she speaks. He stops chewing. Then he says quietly: "She fed us."
+Shot 7 (24–30s): Medium two-shot from across the table: @char_rakib_v1 and, beside him and clearly shorter, @char_apurbo_v1. @char_rakib_v1 whistles two soft notes toward the window, the second lower; outside, a horse whinnies back at once. He grins, proud: "Two notes. He'd come through a wall."
+Style: Roger Deakins look, warm lamplight against deep shadow, shallow focus, 35mm film grain, realistic motion, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): fire ticking in the iron stove, spoons on tin, a full cup set down on wood, crickets outside, two soft whistled notes, a horse whinnying once outside.
+```
+
+Goes before the fire (6D). Crew 1 8.8. Edit: if Rakib's lips move on Rosa's line in shot 6, play it over shot 5 and cut in on "She fed us." Lay the recorded two-note whistle over shot 7. Season 1's only look between Fahim and Rosa is shot 4.
