@@ -22,6 +22,7 @@ UP = "scale=1920:1080:flags=lanczos,unsharp=5:5:0.5"
 # it has synth in it, or a voice we replace); amb: loop this quiet stretch of the clip instead
 SEG = [
     ("open", "V4", 0, 36.792, {}),
+    ("home_river", "HOME", 0.50, 3.10, {"vf": "hflip", "own": None}),          # what he sees when he looks up from the letter
     ("trout", "1A", 4.60, 7.20, {"vf": LIFT, "own": None}),                    # 1A 0-8 s has a synth tone (196/393 Hz)
     ("two_cups", "1A", 9.30, 12.60, {"vf": LIFT, "own": 2}),
     ("rider", "V4", 36.792, 40.50, {}),
@@ -39,10 +40,10 @@ SEG = [
                                           "sub2": [(0.55, 1.95, "Twelve years, brother."), (2.75, 4.60, "Twelve years nobody came.")]}),
     ("portrait_burns", "V4", 78.583, 80.417, {}),
     ("lucky", "1B", 18.90, 21.62, {"vf": LIFT, "own": -9}),
-    ("sweet", "V4", 82.875, 85.917, {"own": 2.5, "vf": "eq=saturation=.65:gamma=1.02,colorbalance=rm=-.05:bm=.02"}),                             # V4 keeps this shot: 1B has him drink from the pot
+    ("sweet", "1B", 23.95, 25.625, {"vf": "crop=480:270:905:42,scale=1920:1080:flags=lanczos,unsharp=7:7:0.7," + LIFT, "own": -9}),  # cropped above the pot
     ("cup_away", "1A", 25.60, 28.50, {"vf": LIFT, "own": 0}),
     ("ride_now", "1B", 26.30, 29.60, {"vf": "hflip," + LIFT, "own": -10}),     # mirrored, so he looks at Udoy
-    ("stone", "V4", 85.917, 88.75, {"own": None, "amb": (86.4, 88.7)}),        # its first 0.1 s is the end of "sweet"
+    ("stone", "V4", 85.917, 88.75, {"own": None, "amb": (86.4, 88.7)}),        # its first 0.1 s is the end of V4's "sweet"
     ("chase", "V4", 90.458, 117.583, {}),                                      # the kicked dirt (88.75-90.46) is out
     ("riderless", "M12", 25.35, 27.95, {"vf": UP + ",eq=saturation=.8", "own": None}),
     ("hat", "V4", 117.583, 120.958, {}),
@@ -52,7 +53,7 @@ SEG = [
     ("river_joke", "1C", 5.50, 8.46, {"vf": CANYON, "own": None, "amb": (4.2, 6.2)}),
     ("i_said_ride", "1C", 8.75, 12.40, {"vf": CANYON, "own": 0}),
     ("laugh", "1C", 13.40, 17.00, {"vf": CANYON, "own": 2}),
-    ("whistle", "1C", 17.30, 20.70, {"vf": CANYON, "own": 2}),
+    ("whistle", "1C", 17.30, 20.70, {"vf": CANYON, "own": None, "amb": (14.95, 16.9)}),
     ("rakib_name", "1C", 21.90, 24.42, {"vf": CANYON, "own": 3}),
     ("empty_rim", "1C", 24.75, 27.75, {"vf": SKY, "own": None}),
     ("toofan_tail", "M12", 5.40, 7.90, {"vf": UP, "own": None}),
@@ -73,13 +74,13 @@ def layout():
 
 
 def picture(W, L, total):
-    src = {"V4": f"{W}/new23/E1-V4_new_poster.mp4", **{k: f"{W}/new24/{k}.mp4" for k in ("1A", "1B", "1C", "M12")}}
+    src = {"V4": f"{W}/new23/E1-V4_new_poster.mp4", **{k: f"{W}/new24/{k}.mp4" for k in ("1A", "1B", "1C", "M12", "HOME")}}
     os.makedirs(f"{W}/new24/seg", exist_ok=True)
     font = f"{os.path.dirname(os.path.abspath(__file__))}/fonts/SourceSerif4.ttf"
 
     def one(i_n):
         i, n = i_n
-        s, p = L[n], f"{W}/new24/seg/{i_n[0]:02d}.mkv"
+        s, p = L[n], f"{W}/new24/seg/{n}.mkv"
         if s["src"] is None:
             inp, vf = ["-f", "lavfi", "-i", "color=black:s=1920x1080:r=24"], "null"
         else:
@@ -100,7 +101,7 @@ def picture(W, L, total):
     with ThreadPoolExecutor(4) as ex:
         for n, e in ex.map(one, enumerate(L)):
             if e: print(n, e)
-    open(f"{W}/new24/seg/list.txt", "w").write("".join(f"file '{i:02d}.mkv'\n" for i in range(len(L))))
+    open(f"{W}/new24/seg/list.txt", "w").write("".join(f"file '{n}.mkv'\n" for n in L))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{W}/new24/seg/list.txt", "-c", "copy", f"{W}/new24/V6_picture.mkv"], check=True)
 
 
@@ -119,7 +120,7 @@ def effects(W, L, total):
                     "--sweet", f"{W}/clips_raw/C2_t2.mp4", "--foley", f"{W}/foley", "--out", fx, "--gain", "0"]
         V5.main()
         V5.BEDS, V5.CUES = keep
-    A = {"V4": dec(fx), **{k: dec(f"{W}/new24/{k}.mp4") for k in ("1A", "1B", "1C", "M12")}}
+    A = {"V4": dec(fx), **{k: dec(f"{W}/new24/{k}.mp4") for k in ("1A", "1B", "1C", "M12", "HOME")}}
     y = np.zeros((S(total / FPS) + S(1), 2), np.float32)
     k = S(0.04)
     for n, s in L.items():
@@ -155,11 +156,15 @@ def effects(W, L, total):
            (at("river_joke", 6.60), U[S(14.10):S(15.80)], -21), (at("fahim_bhai", 19.27), F, -23),
            (at("twelve_years", 13.88), v7[S(74.70):S(76.05)], None), (at("twelve_years", 16.08), v7[S(76.27):S(77.95)], None)]
     for t, x, g in say: lay(x, t, g)
-    # the end of "sweet" rings over the cut, as approved
     fo = lambda f, a, b, lv: dec(f"{W}/foley/{f}.mp3")[S(a):S(b)] * amp(lv - db(dec(f"{W}/foley/{f}.mp3")))
+    # the season's whistle: two notes, the second lower (about 2050 then 1480 Hz), with its canyon echo; 1C's own, without the slide before it
+    w = dec(f"{W}/new24/1C.mp4", af="highpass=f=1000,highpass=f=1000,lowpass=f=5000")[S(18.12):S(20.0)]
+    w[-S(.8):] *= ramp(S(.8), False)
+    put(f"{W}/new24/rakib_whistle_season.wav", w * (0.5 / np.abs(w).max()))
+    lay(w * amp(3), at("whistle", 18.02))
     lay(fo("walkoff", 1.0, 3.6, -34), L["riderless"]["at"])
     sp = [(t, t + len(x) / 48000) for t, x, g in say]
-    for n, a, b in (("good_enough", .95, 1.75), ("riders", 9.6, 12.95), ("lucky", 19.45, 21.15), ("ride_now", 26.85, 28.7), ("i_said_ride", 9.95, 11.95), ("rakib_name", 22.95, 23.65)):
+    for n, a, b in (("good_enough", .95, 1.75), ("riders", 9.6, 12.95), ("lucky", 19.45, 21.15), ("sweet", 24.95, 25.65), ("ride_now", 26.85, 28.7), ("i_said_ride", 9.95, 11.95), ("rakib_name", 22.95, 23.65)):
         sp.append((at(n, a), at(n, b)))
     for a, b in json.load(open(f"{W}/v3r/speech_v3_mizan.json")):
         for n, s in L.items():
@@ -172,7 +177,7 @@ def tables(L):
     a = lambda n, d=0: L[n]["at"] + d
     e = lambda n, d=0: L[n]["end"] + d
     ch = a("chase") - 90.458  # V4 time to new time inside the chase
-    V5.BEDS = [("b_camp", 14.6, a("trout"), -40, 2.5, 1.0), ("b_creek", 35.0, e("two_cups", .8), -40, 1.5, 1.2), ("b_camp", a("two_cups"), a("chase", 1.5), -38, 1.0, 2.0),
+    V5.BEDS = [("b_camp", 14.6, a("home_river", .5), -40, 2.5, 1.0), ("b_creek", 35.0, e("two_cups", .8), -41, 1.5, 1.2), ("b_camp", a("two_cups"), a("chase", 1.5), -38, 1.0, 2.0),
                ("b_creek", a("trout_gone", -.2), e("trout_gone", .6), -41, .3, .8), ("b_prairie", a("chase", -.8), a("chase", 4.5), -38, .8, 1.0),
                ("b_creek2", ch + 106.6, a("arrive", 1), -43, .5, 2.5), ("b_creek", a("canyon_light", -1), e("rakib_name", .8), -43, 1.5, 1.2),
                ("b_prairie", a("empty_rim", -.4), e("wrong_way", .25), -38, .8, .3), ("b_camp", a("lone_cup", -.2), e("letter", -2.7), -40, .5, 1.5)]
