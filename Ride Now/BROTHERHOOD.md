@@ -16,9 +16,10 @@
 |---|---|
 | 4 | Mizan smells the CALCUTTA sack, then has it burned. No explanation. |
 | 5 | Apurbo to Rakib: "On the paper, I'm his." The receipt's signature seen large, with one odd hooked stroke. |
-| 6 | Rosa: "Your mother?" Udoy: "She fed us." Abdul Chacha brings her message: one of my sons sends money and no name; tell him to eat (ওকে খেতে বলিস।). All look at Fahim; he shakes his head. Nobody says who. |
-| 8 | Agnes lays the register beside the receipt. "Same hand." Fahim: "He wrote us brothers. Then he sold us." Only after that: "She says eat." Mizan can't look up. |
-| 9 | Udoy turns the register over: seven names, one crossed out. |
+| 5 (moved from 6) | Abdul Chacha, on the dawn road, brings her message: one of my sons sends money and no name; tell him to eat (ওকে খেতে বলিস।). Rakib looks at Fahim; he shakes his head. Nobody says who. |
+| 6 | Rosa: "Your mother?" Rakib: "She fed us." (Udoy is a prisoner until Ep 8.) |
+| 9 | Agnes lays the register beside the receipt. "Same hand." Fahim: "He wrote us brothers. Then he sold us." Only after that: "She says eat." Mizan can't look up. |
+| 10 | Udoy turns the register over: seven names, one crossed out. |
 
 **Rules:** the betrayal comes first, the kindness second. Mizan never says sorry, never says he did it for her, never says they were not real brothers. Episode 8 is crowded: cut something to make room. One line at most about the 1876 storm.
 **History:** men of all three districts sailed together from Calcutta (sourced). A widow cooking at a lodging house, and Mizan writing in the broker's register, are plausible guesses with no source.
