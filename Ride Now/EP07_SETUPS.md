@@ -118,3 +118,6 @@ Grade: grave shots too bright and green, bring down to 7B; a red sunset line beh
 
 **7D (Fahim and Niloy at the water) checked at 4 fps, all seven usable:** hands 0.1-3.6 · plate laid down 3.8-7.5 · "You could just stop, you know." 7.8-11.5 (words 9.6-10.6) · the breath and the look back 13.5-18.2 (starts 11.8, trim the front) · Rakib alone 18.5-20.7 · "I know." 21.0-24.6 (lips about 23.0; hold the silence before it) · Fahim sits by Rakib 24.9-29.9, let it run.
 Grade: in the Rakib shot the far light is a hard white dot, like a lamp; tint it orange and soften it to match the last shot.
+
+**7E (standoff) checked at 4 fps, all seven usable:** Fahim walks in 0.2-3.8 · "You came alone." 4.2-6.9 (words 5.4-6.0) · "Never alone." 7.2-10.3 (words about 8.7-9.5) · Fahim's accusation 10.6-16.6 (words 12.0-14.4, 15.3-16.4) · Sumit 16.9-21.6 (words 17.7-18.6, 19.0-19.7, 20.4-21.4) · Mizan's smile dies, "You knew." 21.9-26.1 (words 25.2-25.6) · Udoy 26.3-29.9.
+Shot 3: the figure in the lit arch behind Udoy wears a HAT, so it does not read as Rakib. Darken that arch (soft mask), or cut to Mizan's face under "Never alone." Also a spare crate by the fire on the right in shots 1 and 3; harmless.
