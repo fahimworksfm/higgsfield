@@ -43,3 +43,6 @@ Sound (natural sound only, no music, no score, no musical tones): a far fire, co
 ```
 
 Crew 1 passed it, 9/10; Rakib's seat 8.6 before the fixes. **If the filter refuses shot 6:** `wet with dark red blood` -> `wet and dark red`; `dark red spreads through the white hair` -> `a dark stain spreads through the white hair`.
+
+**6E checked at 4 fps, all seven usable:** opens the stall 0.0-3.9 · the beam 4.0-7.4 · whistle 7.8-11.6 (the generated whistle is at 8.7-9.2 but rises at the end: lay the recorded two notes there) · Toofan turns 11.7-14.6 · runs in 15.2-18.6 · the rope and the pull 19.6-24.8 (tighter: 21.0-24.5) · dragged out 24.9-29.9.
+Differs from the prompt: Toofan wears his saddle throughout; a hemp rope, not the rein, joins his bit to Rakib's wrist, and it is already on the wrist in the beam shot (read it as a lead rope from the stalls). Rakib's hands are too red: take the red down in 4.0-7.4 and 19.6-24.8 so the blood in 6F reads as Toofan's.
