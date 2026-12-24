@@ -32,3 +32,17 @@ Sound (natural sound only, no music, no score, no musical tones): night crickets
 ```
 
 If Muse refuses shot 3: "glowing embers caught in the ends of their manes and tails, thin smoke trailing behind them". Editor lays the two-note whistle over shot 1.
+
+## Made on 24 Dec: checked by frames, not by ear
+All four barn plates approved: the same barn, day and night, before and during the fire.
+
+**M67 cut times** (Muse, 720p, job 86bf62e6-a754-4dd4-99ee-98813145675e)
+| Shot | Use (seconds) | Note |
+|---|---|---|
+| 1 Toofan hears the whistle at night, walks out RIGHT | 0.2–4.3 | Ep 4, the ridge |
+| 2 The barn burns | 4.7–8.3 | matches the plate |
+| 3 Burning manes, horses gallop RIGHT | 9.0–11.8 | the building behind has already partly fallen and isn't our barn: keep it to 2 or 3 fast seconds, never straight after a clear view of the barn |
+| 4 Toofan's ears go forward | 14.5–18.6, best 17.0–18.6 | his black neck looks grey, like ash: darken the blacks |
+| 5 The burned barn | 19.0–21.8 | Ep 7 |
+| 6 The bridle on the fence | 22.2–24.9 | Ep 7, only after his death; never before |
+| 7 The saved horses by the river | 25.3–29.9 | Ep 7; Toofan is not among them |
