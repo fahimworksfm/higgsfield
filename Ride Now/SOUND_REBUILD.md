@@ -63,4 +63,7 @@ Music stays. No credits without asking.
 - Asked for after two friends saw v2: "I didn't understand what's going on", "what makes it a trailer is missing: looted money, betrayal, torture". Udoy narrates a letter to Amma. The words are the creator's choice (`TRAILER_V3_KIT.md`); a longer version that explained the plot was dropped ("this narration says everything").
 - The narrator is a free local computer voice until Udoy records. No credits used.
 - `edit/trailer.py` got optional settings (`opts`, and `ramp` and `tail` on a music cue). A plan without them builds as before.
-- Waiting for: clips T1 and T2, and Udoy's recording.
+- The stand-in had "no feeling, expression, depth", so the narrator is now Udoy's own clone on `eleven_v4`, whole script in one go so the emotion carries from line to line. Nine takes, three blind listens by Gemini (as an LLM step in the ElevenLabs flow, sound inside a labelled video; about 200 credits each, although it shows a hold of over 3,000).
+- In the cut: Udoy BN (`JkebPv80i506ElpnA8cv`), "[strong Bengali accent] [low, weary, cinematic storyteller]" and one feeling per line; Amma as /ˈamːa/, Fahim as /ˈfaːɦim/. Runner-up: the same words with Udoy EN, more grit. Stage directions such as sighs and breaths were judged overacted.
+- The accent still reads as mostly American. Only Udoy's recording fixes that.
+- Waiting for: clips T1 and T2. Udoy's recording is now optional.
