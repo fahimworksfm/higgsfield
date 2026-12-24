@@ -67,5 +67,9 @@ Style: raw handheld energy, Roger Deakins colours, orange fire against cold grey
 Sound (natural sound only, no music, no score, no musical tones): fire roaring very loud, timber crashing, hooves pounding, a horse squealing and grunting, harsh breathing, a man crying out with effort, then a huge collapse.
 ```
 
-Crew 1 8.8, director 8.6 and outlaw 8.4 before their fixes, now in. **If the filter refuses shot 6:** `drops and strikes its far shoulder in a burst of sparks; it squeals, buckles, and flings itself backward even harder` -> `crashes down against its far side in a burst of sparks; it staggers and keeps pulling`. The wound is on Toofan's RIGHT shoulder from here on, Ep 7 included.
+Crew 1 8.8, director 8.6 and outlaw 8.4 before their fixes, now in. **If the filter refuses shot 6:** `drops and strikes its far shoulder in a burst of sparks; it squeals, buckles, and flings itself backward even harder` -> `crashes down against its far side in a burst of sparks; it staggers and keeps pulling`. The wound is on Toofan's LEFT shoulder near the neck from here on, Ep 7 included (that is where 6F shows it).
 **Cut order, about 24 s (director; adjust 6G times once it exists):** 6E 0.5-1.75 stall · 6G sprint and beam 2 s · 6G straining 1.5 s · 6E 7.8-9.5 face, whistle · 6E 11.75-13 he hears · 6G gallop 1.5 s · 6E 15.25-16.25 wide · 6G bursts in 1.5 s · 6G rope snaps tight 1.5 s · 6G timber hits 2 s · 6G out backward, roof falls 4 s · 6E 26-29.75 stillness.
+
+**6F checked at 4 fps, all seven usable:** in the grass 0.5-2.0 (keep it short) · Toofan's head comes down 4.3-7.6 · smile and tear 8.0-12.6 · foreheads together 13.7-16.4 · "You mad Toofan" 17.4-21.0, words 18.8-19.9 · bloody hand 21.4-24.6 · he looks at his hand, then at Toofan 25.0-29.9.
+The last shot came out as a medium shot: cut from the medium at about 27.0 to a 200% crop of his face, black at about 29.5.
+Grade: it is grey daylight, the rescue is blue dawn. Bring 6F down and bluer to match 6E.
