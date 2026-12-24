@@ -54,7 +54,7 @@ def lvl(x):
 
 def sound(D, p):
     n = S(sum(s["frames"] for s in p["shots"]) / 24)
-    z = lambda: np.zeros((n, 2), np.float32); voice, fx, bed, mus = z(), z(), z(), z()
+    z = lambda: np.zeros((n, 2), np.float32); voice, fx, bed, mus, tail = z(), z(), z(), z(), z(); o = p.get("opts", {})   # opts: new settings of trailer v3; without them the locked v2 mix is unchanged
 
     def lay(t, x, at):
         q = S(at)
@@ -78,15 +78,20 @@ def sound(D, p):
     for e in p["music"]:
         raw = dec(e["src"]); x = raw[S(e["cue_in"]):S(e["cue_in"] + e["length"])].copy()
         r = np.array([db(raw[i:i + 4800]) for i in range(0, len(raw) - 4800, 4800)]); x *= amp(-20 - np.percentile(r, 80) + e["gain_db"])
-        a, b = max(.02, e["fade_in"]), max(.05, e["fade_out"]); x[:S(a)] *= ramp(S(a)); x[-S(b):] *= ramp(S(b), False); lay(mus, x, e["at"])
+        a, b = max(.02, e["fade_in"]), max(.05, e["fade_out"]); x[:S(a)] *= ramp(S(a)); x[-S(b):] *= ramp(S(b), False)
+        if e.get("ramp"): x *= amp(np.interp(np.arange(len(x)) / SR, *zip(*e["ramp"])))[:, None].astype(np.float32)   # [[seconds into the cue, dB], ...]
+        lay(mus, x, e["at"])
+        if e.get("tail"):   # the last second rings on after a hard stop
+            y = np.concatenate([x[-S(1.2):], np.zeros((S(2.5), 2), np.float32)]); y[:S(.6)] *= ramp(S(.6)); lay(tail, C.reverb(y, "canyon") * amp(e["tail"]), e["at"] + len(x) / SR - 1.2)
     g = np.ones(n, np.float32)
     for a, b in p["silences"]:
         k = np.interp(np.arange(n) / SR, [a - .08, a, b, b + .05], [1, 0, 0, 1]); g = np.minimum(g, k)
     mus *= g[:, None]
     mus = C.eq(mus, [(20, -12), (40, 0), (1500, 0), (2500, -2), (5000, -4), (20000, -7)])
-    mus = C.make_room(mus, voice, lines, want=11, most=16, ease=.4)
+    mus = C.make_room(mus, voice, lines, want=11, most=o.get("duck", 16), ease=o.get("ease", .4)) + tail
+    if "limit" in o: voice = C.limiter(voice, o["limit"], release=.12)[0]; fx = C.limiter(fx, o["limit"], release=.25)[0]
     fb = C.make_room(fx + bed, voice, lines, want=11, most=14, ease=.3)
-    out, rep = C.final_bus(voice + fb + mus, -14.5, -1.5, 5.0); print(rep)
+    out, rep = C.final_bus(voice + fb + mus, o.get("lufs", -14.5), -1.5, o.get("most", 5.0)); print(rep)
     put(f"{D}/mix.wav", out)
     for t, x in (("voice", voice), ("fx", fx), ("bed", bed), ("music", mus)): put(f"{D}/stem_{t}.wav", x)
     json.dump(lines, open(f"{D}/lines.json", "w"))

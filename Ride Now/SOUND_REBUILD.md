@@ -58,3 +58,9 @@ Music stays. No credits without asking.
 - After five reviews: a 6 ms tick taken out before "I left him alive", that line made a little darker, "horse" +3.5 dB, 160 Hz -2.5 dB under "thank me", early hooves +3 dB.
 - Tried and dropped: clones for "Says who?" and "Ride!", and recolouring the leather coat (it looked flat). The leather coat stays for "Ride!" (0:47.5 to 0:50); no tan-coat take of that line exists.
 - -16.5 LUFS, -1.6 dBTP. ElevenLabs credits used: about 166. Higgsfield: 0.
+
+## Trailer v3, narrated (work in progress, 24 Dec 2026)
+- Asked for after two friends saw v2: "I didn't understand what's going on", "what makes it a trailer is missing: looted money, betrayal, torture". Udoy narrates a letter to Amma. The words are the creator's choice (`TRAILER_V3_KIT.md`); a longer version that explained the plot was dropped ("this narration says everything").
+- The narrator is a free local computer voice until Udoy records. No credits used.
+- `edit/trailer.py` got optional settings (`opts`, and `ramp` and `tail` on a music cue). A plan without them builds as before.
+- Waiting for: clips T1 and T2, and Udoy's recording.
