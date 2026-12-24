@@ -22,3 +22,24 @@ Sound (natural sound only, no music, no score, no musical tones): fire roaring, 
 
 **If the filter refuses:** shot 2 `cries out and falls back` -> `falls back, exhausted` · shot 6 `one bleeding fist` -> `one fist` · shot 7 `dragging @char_rakib_v1 by the rein` -> `@char_rakib_v1 holding on to the rein, sliding behind it`.
 **Next setup:** the grass outside, "You mad Toofan", the red hand, black.
+
+## 6F · "You mad Toofan" (Ep 6's ending; cut to black after shot 7)
+Attach: `@char_rakib_v1`, `@prop_rakib-s-horse`, `@loc_rosa-barn-fire`
+```
+Keep the man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is seen. One spoken line only, in shot 5.
+@char_rakib_v1: thick short black hair swept back, NO HAT, an old black wool coat over a maroon shirt and maroon waistcoat, a thin faded gamchha with bold red-and-white checks at his neck; no gun, no holster. From behind, the back and crown of his head are one solid, even black of thick short hair. Soot on his face, sweat, his palms blistered and black with soot.
+@prop_rakib-s-horse is his horse, a black-and-white paint, exactly as in its picture: the same patches, the same white blaze, in a plain dark bridle with long leather reins, no saddle. Soot on its coat, the ends of its mane singed.
+Soot, sweat, his blistered palms and the singed mane are the only changes from the reference photos. In shots 1 to 5 its coat is whole, marked only by soot.
+Cinematic western, 1899 American frontier, first grey light before sunrise, on dry olive-brown grass at the edge of the packed dirt yard, well away from the fire. Far behind, soft and out of focus, the barn of @loc_rosa-barn-fire burns orange. @char_rakib_v1 is always on the LEFT, facing RIGHT; the horse is always on the RIGHT, facing LEFT. Only one man and one horse; no other people. Seven separate shots with clean cuts, 30 seconds. Relief first, then very still.
+Shot 1 (0–4s): Medium wide, low, side-on: @char_rakib_v1 lies on his back in the grass, his head toward the RIGHT, coughing, the rein still wrapped round his fist; the legs of the horse stand beside him on the RIGHT.
+Shot 2 (4–8s): Close shot, side-on: the head of @prop_rakib-s-horse comes down from the RIGHT and breathes out hard over his face; his hair stirs.
+Shot 3 (8–13s): Close-up of @char_rakib_v1 lying in the grass, looking up to the RIGHT. A laugh breaks out of him through the coughing. One tear cuts a clean line through the soot.
+Shot 4 (13–17s): Tight medium two-shot, side-on: @char_rakib_v1 has dragged himself up onto one knee, his hurt leg stretched out stiffly. He presses his forehead against the lowered forehead of @prop_rakib-s-horse, one hand reaching past its neck to its far shoulder, out of sight. The back of the horse is out of the frame. Both breathe hard.
+Shot 5 (17–21s): Close-up of @char_rakib_v1 in profile, facing RIGHT, his forehead still against the white blaze, eyes shut, jaw tight, the laugh cracking in the middle, hardly a voice, as praise, not a question: "You mad too-FAHN." (Toofan is the name of the horse: soft T, too-FAHN)
+Shot 6 (21–25s): Insert, hand only: one open brown hand, palm toward us, a thumb and four fingers spread, comes slowly away from the horse's black-and-white shoulder. The sooty palm is now wet with dark red blood, and behind it dark red spreads through the white hair. The hand trembles slightly.
+Shot 7 (25–30s): Close-up of @char_rakib_v1, facing RIGHT, looking down at his own hand below the frame. The laugh is still on his face; slowly it goes out. He doesn't breathe. Hold.
+Style: Roger Deakins look, distant orange fire against cold grey dawn, soft lens, shallow focus, 35mm film grain, realistic motion, the face exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): a far fire, coughing, a horse breathing with a rough catch in it, a cracked laugh, then in the last shot everything quiet except the horse's breath.
+```
+
+Crew 1 passed it, 9/10; Rakib's seat 8.6 before the fixes. **If the filter refuses shot 6:** `wet with dark red blood` -> `wet and dark red`; `dark red spreads through the white hair` -> `a dark stain spreads through the white hair`.
