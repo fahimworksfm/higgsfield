@@ -68,3 +68,46 @@ Sound (natural sound only, no music, no score, no musical tones): a shovel bitin
 ```
 
 Crew 1 8.8, Rakib's seat 8.6, outlaw 8.3 before the fixes, now in. Muse MB 25.2-29.9 (the grave, four shovels) goes between shots 2 and 3. From shot 6 on Rakib wears the blue-and-white gamchha and Fahim's neck is bare.
+
+## 7D · Fahim and Niloy at the water
+Attach: `@char_fahim_v1`, `@char_niloy_v1`, `@char_rakib_v1`
+```
+Keep every man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is seen. The only spoken words are the two lines written below, in English, very quiet, with a slight old western accent.
+@char_fahim_v1: very tall and broad, long worn brown canvas duster with the sleeves pushed up, grey waistcoat, his neck bare, his old black flat-brim hat on the stone beside him in shots 1 to 6, his own dark hair, brown earth still ground into his knuckles, nails and the creases of his hands, tired eyes.
+@char_niloy_v1: thick wavy black hair, full black beard, narrow oval thin steel spectacles, collarless off-white work shirt, patched dark brown wool trousers, one dark brace, bare feet. Gentle, unhurried.
+@char_rakib_v1: thick short black hair, NO HAT, old black wool coat, a blue-and-white checked gamchha at his neck, both palms wrapped in dirty strips of pale cloth, the fingers free, a thin braid of black horsehair tied round his left wrist; no gun, no holster.
+Cinematic western, 1899 American frontier, deep night, bright blue moonlight, a still pool among big dark boulders, no fire, no lantern; one small orange glow far off on the RIGHT. @char_fahim_v1 is on the RIGHT, facing LEFT toward the water; @char_niloy_v1 is on the LEFT, facing RIGHT. Seven separate shots with clean cuts, 30 seconds. Very quiet and plain; the frames come closer; every face is serious and tired.
+Shot 1 (0–4s): Close shot, no faces: from above, two very large brown hands, worn brown canvas sleeves pushed up, go slowly into the still moonlit water, palms down, fingers spread; brown earth lifts off them and clouds it.
+Shot 2 (4–8s): Medium wide, side-on: @char_fahim_v1 crouches on the RIGHT, scrubbing his knuckles; on the LEFT @char_niloy_v1 sits down on a stone and lays a clean, empty tin plate on the rock between them.
+Shot 3 (8–12s): Close-up of @char_niloy_v1, looking RIGHT at the man just outside the frame, kind, no smile: "You could just stop, you know."
+Shot 4 (12–18s): Tight close-up of @char_fahim_v1, looking down at the water. One long breath; his shoulders come down, his eyes close. Then he opens them and looks back over his shoulder to the RIGHT.
+Shot 5 (18–21s): Medium shot, what he sees: @char_rakib_v1 sits alone against a boulder, awake, facing RIGHT, his wrapped hand turning the braid on his wrist; beyond him, small in the dark, the far orange glow.
+Shot 6 (21–25s): Tight close-up of @char_fahim_v1, still looking to the RIGHT. Barely aloud: "I know."
+Shot 7 (25–30s): Medium wide from behind @char_niloy_v1, seated on the LEFT beside the tin plate: @char_fahim_v1, at his full height, his hat in his hand, walks away to the RIGHT and lowers himself down against the boulder beside @char_rakib_v1. Neither man looks at the other. Hold.
+Style: Roger Deakins look, blue moonlight, deep shadow, soft lens, shallow focus, 35mm film grain, realistic motion, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): water moving and dripping, crickets, a tin plate set on stone, a slow breath, boots on gravel.
+```
+
+Crew 1 9, Fahim's seat 8.2 before the fixes, now in. Leave a breath after 7C.
+
+## 7E · The standoff (Ep 7's ending, "You knew.")
+Attach: `@char_fahim_v1`, `@char_mizan_v1`, `@char_sumit_v1`, `@char_udoy_v1`, `@loc_mission-courtyard-night`
+```
+Keep every man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or seen. The only spoken words are the lines written below, in English, low, with a slight old western accent.
+@char_fahim_v1: very tall and broad, long worn brown canvas duster buttoned, old black flat-brim hat, grey waistcoat, his neck bare.
+@char_mizan_v1: long full black beard, pale grey frock coat, black waistcoat, string tie, light grey wide-brim hat; both his hands are bare, plain brown skin, in every shot; no gun.
+@char_sumit_v1: old black three-piece suit, white wing collar, black tie, black bowler hat.
+@char_udoy_v1: thick black wavy hair full to the crown, NO HAT, big black beard, small ROUND steel spectacles, old dark brown tweed suit, green-and-white checked gamchha over his LEFT shoulder, a healing split lip, a fading bruise on his own RIGHT cheekbone.
+Cinematic western, 1899 American frontier, the last hour of night, @loc_mission-courtyard-night, one fire burning low in the middle. The gate is on the LEFT: @char_fahim_v1 comes from there and always looks RIGHT. @char_mizan_v1 is on the RIGHT, looking LEFT; @char_sumit_v1 stands behind his shoulder. The one wooden crate has been moved to the LEFT of the fire, and @char_udoy_v1 sits on it, looking RIGHT; there is no crate on the RIGHT. Seven separate shots with clean cuts, 30 seconds. Nobody moves fast; from shot 4 on, every frame is tighter than the last, and nobody blinks first.
+Shot 1 (0–4s): Low, wide, from behind the boots of @char_fahim_v1 in the gateway, walking in toward the RIGHT; across the fire, small, @char_mizan_v1 already on his feet, waiting.
+Shot 2 (4–7s): Medium close-up of @char_mizan_v1, looking LEFT, almost pleased: "You came alone."
+Shot 3 (7–11s): Medium wide, side-on across the low fire: @char_fahim_v1 stops on the LEFT, @char_mizan_v1 stands on the RIGHT. Far behind @char_fahim_v1, out of focus at the LEFT edge, the gate arch is open to pale blue moonlight; in it stands the solid black outline of a second man, shorter, hatless, quite still. @char_fahim_v1: "Never alone."
+Shot 4 (11–17s): Close-up of @char_fahim_v1, a vein standing in his neck, his voice held down: "Twelve years ago, the law was waiting for us. Somebody told them where."
+Shot 5 (17–22s): Close-up of @char_sumit_v1, looking LEFT, the shoulder of @char_mizan_v1 a pale blur in front of him; pale, his throat moving: "Two thousand dollars, from the railroad. He sold every one of us."
+Shot 6 (22–26s): Extreme close-up of @char_mizan_v1. He doesn't turn to the man behind him; his small, patient smile stays exactly where it was. Then his eyes move to the LEFT and down, to the man on the crate, and the smile goes out. Very quiet, more hurt than angry: "You knew."
+Shot 7 (26–30s): Extreme close-up of @char_udoy_v1, two small fires in his round spectacles, looking up to the RIGHT. He is afraid, and he does not look away.
+Style: Roger Deakins look, one low fire in deep blue night, hard shadows, shallow focus, 35mm film grain, realistic motion, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): fire ticking, boots on packed earth that stop, a horse shifting, a rope creaking; after "You knew." only the fire.
+```
+
+Crew 1 9; Mizan's seat 8.3 and screenwriter 8.4 before the fixes, now in. The outline in shot 3 is Rakib. Udoy's answer ("I kept the numbers. They never added up.") and Sumit's "I filed the receipt." can open Ep 8.
