@@ -47,3 +47,24 @@ Rakib's sleeves are rolled after all and his Ep 5 cut isn't visible; minor.
 
 **7B checked at 4 fps, all six usable:** dawn, Rakib with Toofan, Fahim praying behind 0.2-4.4 · the sugar 4.7-7.5 (barely moves, keep it short; darken the lump to match Muse MB) · Rakib's line 10.4-14.3 (words 12.0-12.3 and 13.2-13.7; an extra sound at 14.6-15.1, cut before it) · Fahim says nothing 15.3-19.0 · forehead to forehead, the hand stops 19.3-24.8 · from behind 25.0-29.9 (the shoulders don't visibly shake; the stillness works).
 Grade: it is bright white morning, bring it down and bluer, the grass less green. A tear is on his cheek at 11.8-14.5.
+
+## 7C · The grave and the ride
+Attach: `@char_rakib_v1`, `@char_fahim_v1`, `@prop_fahim-s-horse`
+```
+Keep both men's faces EXACTLY as in their reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is seen. Nobody speaks; only breath and effort.
+@char_rakib_v1: thick short black hair, NO HAT, dry red eyes, maroon shirt with the cuffs buttoned and a maroon waistcoat, his old black wool coat off in shots 1 to 3 and on from shot 4, his neck bare in shots 1 to 5, both palms wrapped in dirty strips of pale cloth, the fingers free, a thin braid of black horsehair tied round his left wrist; he limps; no gun, no holster. From behind, the back and crown of his head are one solid, even black of thick short hair.
+@char_fahim_v1: very tall and broad, much the taller of the two, long worn brown canvas duster, old black flat-brim hat, grey waistcoat, blue-and-white checked gamchha at his neck in shots 1 to 5, his neck bare after he gives it away in shot 6.
+@prop_fahim-s-horse is the very dark horse of @char_fahim_v1. @char_rakib_v1 rides a plain bay horse, all brown with a black mane.
+Cinematic western, 1899 American frontier. Shots 1 to 3: a grey overcast morning on wet green grass near a river. Shots 4 and 5: deep blue dusk on open grassland. Shots 6 and 7: night, among big dark boulders on open ground, blue moonlight, one small orange glow of firelight far off on the RIGHT. Inside each shot the light never changes. The men ride toward the RIGHT and look RIGHT. Seven separate shots with clean cuts, 30 seconds. Raw and physical; grief that works with its hands and then rides hard.
+Shot 1 (0–4s): Low, from the edge of a wide pit: @char_rakib_v1, waist-deep, a pickaxe standing in the broken earth behind him, drives a long-handled shovel into the loosened brown earth and heaves it out past the camera, fast, breath tearing; red shows through the cloth on his palms.
+Shot 2 (4–9s): Handheld medium: @char_fahim_v1, beside him in the pit, reaches for the shovel's handle. @char_rakib_v1 pulls it free without looking at him and digs on. @char_fahim_v1 drops to his knees and digs beside him with his bare hands.
+Shot 3 (9–12s): Close shot from above, no faces: a mound of fresh brown earth, long and broad as a wagon; a left hand wrapped in pale cloth, a thin braid of black horsehair round its wrist, is laid flat on the earth, palm down, fingers spread, and stays.
+Shot 4 (12–16s): Medium shot, side-on: @char_rakib_v1 stands at the shoulder of the bay horse, one hand on the saddle. The horse turns its head and sniffs the braid on his wrist. He goes still and lets it, jaw tight, then sets his foot in the stirrup.
+Shot 5 (16–20s): Low, racing alongside: @char_rakib_v1 on the bay horse and @char_fahim_v1 on @prop_fahim-s-horse at a flat-out gallop toward the RIGHT, coats flying, dirt thrown at the lens.
+Shot 6 (20–25s): Close two-shot, both crouched low behind a big boulder in deep blue shadow: @char_fahim_v1 on the RIGHT has taken off his own blue-and-white checked gamchha and pulls it snug round the neck of @char_rakib_v1 on the LEFT, his big hand resting there one moment, like an older brother. @char_rakib_v1 looks down and lets him.
+Shot 7 (25–30s): Tight close-up of @char_rakib_v1, the blue-and-white gamchha at his neck; he breathes in the cloth, then lifts his eyes to the RIGHT. A thin edge of far firelight finds them. The grief goes hard.
+Style: raw handheld energy, Roger Deakins colours, shallow focus, fast shutter, 35mm film grain, realistic weight and speed, never slow motion, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): a shovel biting earth, hard breathing, wind in grass, a horse blowing, leather creaking, two horses galloping, then crickets and cloth.
+```
+
+Crew 1 8.8, Rakib's seat 8.6, outlaw 8.3 before the fixes, now in. Muse MB 25.2-29.9 (the grave, four shovels) goes between shots 2 and 3. From shot 6 on Rakib wears the blue-and-white gamchha and Fahim's neck is bare.
