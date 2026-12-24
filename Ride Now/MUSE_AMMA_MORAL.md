@@ -29,6 +29,7 @@ Sound (natural sound only, no music, no score, no musical tones): an iron pan cl
 ```
 
 ## Cut times (24 Dec, checked at 4 frames a second, not by ear)
+**Decision, 24 Dec: the creator likes the whole Amma clip as it is. Use it uncropped; the crops and the bangle fault below no longer apply.**
 **MJ Amma (job a5b6d1ad-1d76-4a33-a952-754384de0c30).** Hands correct. **Fault: red and white bangles on her wrist, the sign of a married Hindu woman; Amma is a Muslim widow. The two hand shots must always be cropped.**
 Boats 0.2-5.0 · rice pot 5.5-10.1 · washing rice 10.5-16.0 **crop** `crop=iw*0.84:ih*0.84:iw*0.08:ih*0.16` · covered plate 16.3-22.0 · coins and blank paper 22.4-25.4 **same crop** · Amma from behind 25.8-29.9 **crop** `crop=iw*0.8:ih*0.8:iw*0.02:0` (her garment ends at the knee).
 **MK Moral (job 7dae86a8-e5bf-4d03-9333-f205da543aed).** Eps 4 and 5 only.

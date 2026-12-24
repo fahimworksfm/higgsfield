@@ -212,3 +212,8 @@ Buggy 0.2-4.7 · Pierce's glove on the rail 5.0-7.8 · Mizan, hat on, 8.0-8.7, t
 ## Cut times: Muse MR, hand fixes (job 96a9f517-da4e-4002-a85d-1b0438320c5d, 24 Dec)
 Sumit's hand on the ledger 0.3-7.4 and the page coming out 7.9-13.0: thumb and four fingers, correct. These replace 4C shot 4 and ME shot 1. The hands look older and paler than Sumit: grade them darker and browner, keep them short. End at 13.0; after that the hand leaves and the page stays behind.
 Do not use: the water (two small buckets, not cups); the envelope hand (old, only two fingers and a thumb in view). For the envelope keep MI 22.5-23.8.
+
+## Cut times: 4F (job 86c9b27f-faac-460f-97b1-b44be586c1ab, 24 Dec)
+Checked at 4 frames a second, not by ear. All seven shots work; Mizan's hands are bare.
+Lapel and hat 0.2-4.6 (goes at the end of the 4E scene) · Luis brings the bowl 6.0-9.0 · two coins 9.4-12.6 · Udoy's prayer 12.9-16.1 · Mizan smells the sack 16.4-21.7 · hands it over 21.9-24.6 · the sack burns 24.9-29.9.
+Coins: the bowl is still full, so Udoy pays before he eats; it works. The coins show Lincoln (first minted 1909): no push in, soften or darken the faces.
