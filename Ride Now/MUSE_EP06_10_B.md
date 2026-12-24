@@ -61,3 +61,10 @@ Shot 7 (25–30s): Grey early morning. Close-up at the foot of a plain old woode
 Style: Roger Deakins natural light, 35mm film grain, realistic motion.
 Sound (natural sound only, no music, no score, no musical tones): a rail humming, steam and iron wheels, coal and fire, wind, brakes, an envelope on wood, one far rooster.
 ```
+
+## Cut times, 24 Dec (Muse, 720p: upscale; by frames, not by ear)
+**MD retake** (098b4731-e8df-4f6a-a4ff-df79bf566fa6): all six work. Hat with water 0.3–5.0 (he is still standing: use it before he lies down) · peg turned, string slack 5.6–9.0 · "stay", the dog sits 9.6–14.8 · the dog waits 15.4–19.1 · the comb 19.8–23.8 (reads as tail as much as mane: keep it short) · the dog at dawn 25.1–29.8.
+**MH church** (cb2eac3b-53b4-4446-8d91-582044ae28cd): all seven. Church 0.3–4.0 · the two horses 4.6–8.2, best 6.5–8.2 · letters 8.8–11.8 · sparrow 12.4–16.5 · hat tips over 17.1–19.8 · two drops 20.4–23.2 · two cups 23.9–29.8 (the tin cup shows no handle).
+**MI train** (fb6aae8e-ee49-4763-9fd6-0b477003a44e): all seven. Coins 0.3–4.0 · train 4.6–8.2 · firebox 8.8–12.2 · shadow 12.9–17.5 · eight riders (counted) 18.1–22.1 · envelope 22.6–23.8 and 27.0–29.8, best 27.0–29.0 · express car 24.3–26.5.
+**MG chase** (29f472f1-8e27-4b83-9254-2d4797643583): six work, one needs a crop. **Shot 1 runs LEFT: flip it**, 0.3–4.0 · shale 5.2–8.3 · shadows 8.9–11.5: the lower horse has no rider, so crop to the upper shadow (about the top half) · dust 13.2–18.1, turn the yellow down · dark horse walks 18.8–23.2, no saddle seen: crop to the legs · broken rail 23.8–26.0 · empty dust 26.6–29.8.
+MF was still generating at 05:32 UTC.
