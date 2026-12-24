@@ -40,3 +40,10 @@ Music stays. No credits without asking.
 - Ep 2: `ep02_assemble.py`, `ep02_sound.py`, `score_ep02.py`, then `cinematic.final_bus`; the title card holds 8 s.
 - `--new-clips` / `RIDE_NEW_CLIPS=1` builds the unused alternatives.
 - Crew's advice for the spare clips: one short step back per episode at most, at a moment of loss, entered on a matching object. First to try: Episode 4, the second cup.
+
+## Later the same day: Episode 1 v6 and trailer v2 (asked for by the creator)
+
+- **Episode 1 v6** (3:13) is v5 plus only what the creator named: the fish and Udoy pouring coffee, "Fahim bhai", "Riders. An hour behind me.", "Leave the pot. Ride now.", Udoy laughing and fixing his glasses after "I said ride", and the pot at the empty camp before the hand takes the letter. `ep01_recut_v7.py` builds it (`--locked` still builds v5), `ep01_sound_v7.py` the sound. No other new clips go into Episodes 1 or 2 unless the creator asks.
+- `fire_out.py` takes the flames out of the pot shot (Fahim has stamped the fire out by then); `luts/mklaugh.py` makes the grade that brings the laugh into the creek's colours.
+- **Trailer v2**: courtyard in rain, hand on the book, dog and bread are out. In their place, same number of frames: the mission fire from afar, Udoy and Sumit at the fire, Fahim's jump on the torch man, Udoy's prayer. Score and line times did not move.
+- All eight trailer lines are the brothers' clones (isolator, then voice changer on the existing take, so timing stays): `trailer_voices.py`, then `trailer.py`. The isolator needs at least 4.6 s of sound: join short lines into one file.

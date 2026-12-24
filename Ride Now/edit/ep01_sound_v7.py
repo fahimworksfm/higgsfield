@@ -1,4 +1,4 @@
-"""Ride Now, Episode 1 V7: sound and score. Called by ep01_recut_v7.py. All times are V4 film times unless noted; m() moves them to the new cut.
+"""Ride Now, Episode 1: sound and score. Called by ep01_recut_v7.py. All times are V4 film times unless noted; m() moves them to the new cut.
 
 The voices are never processed. Everything around them goes through cinematic.py: dark calm beds, softened spikes, low end, canyon air.
 """
@@ -37,13 +37,14 @@ def lvl(x):
     return float(np.median(d[d > d.max() - 12]))
 
 
-def score(W, m, E, total, y, lines):
+def score(W, m, E, total, y, lines, E0):
     CUES = [  # cue, at (new time), cue-in, length, fade in, fade out, dB, EQ, hall
-        ("m_far_t1", 8.60, 0.0, 8.40, .6, 2.4, -5, DARK, -14), ("s1_dawn", 17.63 if m(40) > 40.5 else 16.0, 0.0, 24.40, 1.5, 1.8, -5, HARM, -18),
+        ("m_far_t1", 8.60, 0.0, 8.40, .6, 2.4, -5, DARK, -14), ("s1_dawn", 16.0, 0.0, 24.40, 1.5, 1.8, -5, HARM, -18),
         ("m_far_t1", m(50.90), 0.0, 14.6, .6, 2.5, -8, DARK, -14), ("m_recap_t1", m(78.30), .3, 7.0, .8, 3.0, -14.5, DARK, -14),
         ("m_strain_t1", m(91.75), 1.4, 25.05, 1.0, .45, 0, STR, -22), ("m_recap_t2", m(116.0), .3, 7.4, .6, 3.0, -8, DARK, -14),
-        ("m_valley_t1", m(144.015), 10.9, 6.88, .12, .5, -4, WHIS, -14), ("m_recap_t1", E - .2, 0.0, 7.0, .5, 3.2, -6, DARK, -14),
+        ("m_valley_t1", m(144.015), 10.9, 6.88, .12, .5, -4, WHIS, -14), ("m_recap_t1", E0 - .2, 0.0, 7.0 if E0 == E else 8.9, .5, 3.2, -6, DARK, -14),
         ("n_sting_t1", E + 3.23, 0.0, 3.5, .15, .7, -6, DARK, -14),
+        *([("m_recap_t2", m(36.85), .3, 8.0, .8, 3.5, -9, DARK, -14)] if E0 != E else []),   # under the rider, after the fish bolt
         ("m_valley_t1", E + 9.75, 17.85, 8.19, .04, 1.2, -3, WHIS + [(1250, -2.5, .7)], -11)]  # the title: second half of the theme, home on the held card
     mus = np.zeros((S(total), 2)); IR = hall()
     for cue, at, cin, ln, fi, fo, g, bands, send in CUES:
@@ -67,7 +68,7 @@ def score(W, m, E, total, y, lines):
 
 def sound(W, L, total, name="V7"):
     O = f"{W}/new27"; n = S(total); FX = dec(f"{W}/new24/v4_fx.wav"); A1 = dec(f"{W}/new24/1A.mp4")
-    E = L["ending"]["at"]; new = "trout" in L
+    E = L["ending"]["at"]; new = "fish" in L; E0 = L["pot"]["at"] if new else E
     v4 = [(s["in"], s["in"] + s["nf"] / 24, s["at"]) for s in L.values() if s["src"] == "V4"] + [(156.208, 170, E)]
 
     def m(t):  # inside a kept piece: exact. In a gap: the join.
@@ -83,10 +84,14 @@ def sound(W, L, total, name="V7"):
         x[:2 * k] *= ramp(2 * k); r = S(fo) if fo else 2 * k; x[-r:] *= ramp(r, False)
         if q < 0: x, q = x[-q:], 0
         x = x[:n - q]; y[q:q + len(x)] += x
+    if new:
+        B1, C1 = dec(f"{W}/new24/1B.mp4"), dec(f"{W}/new24/1C.mp4")
+        OWN = {"fish": (A1, -4, 14.6), "pour": (A1, 5, 8.458), "scatter": (A1, -8, 12.875), "fahim_bhai": (A1, -2, 15.0),   # fish: a quiet stretch, the clip's own has a synth tone
+               "riders": (B1, -10, 8.708), "leave_the_pot": (B1, -9.5, 26.292), "laugh": (C1, 4, 13.875)}
+    else: OWN = {}
     for nm, s in L.items():
         if s["src"] == "V4": seg(FX, s["in"], s["at"], s["nf"] / 24)
-        elif nm == "trout_gone": seg(A1, s["in"], s["at"], s["nf"] / 24, -8)
-        elif nm == "trout": seg(A1, 12.92, s["at"], s["nf"] / 24, -15)  # the clip's own second has a synth tone in it
+        elif nm in OWN: src, g, at0 = OWN[nm]; seg(src, at0, s["at"], s["nf"] / 24, g)
         elif nm == "ending": seg(FX, 156.208, s["at"], 6.6, 0, .8)
 
     lines = [(m(a), m(b)) for a, b in json.load(open(f"{W}/v3r/speech_v3_mizan.json")) if has(a)]
@@ -94,33 +99,31 @@ def sound(W, L, total, name="V7"):
     def say(x, at, level):
         x = x * amp(level - lvl(x)); x[:S(.03)] *= ramp(S(.03)); x[-S(.06):] *= ramp(S(.06), False)
         y[S(at):S(at) + len(x)] += x; lines.append((at, at + len(x) / SR))
-    if new: say(dec(f"{W}/new24/vo/fb1.mp3", af="highpass=f=80"), L["fahim_bhai"]["at"] + 1.77, -23)
-    if new: say(dec(f"{W}/vo/ridenow/Fahim_Leave_the_pot_Ride_now_DRY.wav"), m(86.62), -21.5)
+    if new:
+        say(dec(f"{W}/new24/vo/fb1.mp3", af="highpass=f=80"), L["fahim_bhai"]["at"] + 1.353, -23)
+        for nm, p, q in (("riders", 9.45, 12.85), ("leave_the_pot", 26.7, 28.7)): d = L[nm]["at"] - L[nm]["in"]; lines.append((p + d, q + d))
     lines.sort(); hold = (m(ALLAH[0]), m(ALLAH[1])); safe = lines + [hold]
     raw = y.copy(); keep = C.protect(n, safe)
     y = C.calm(C.weight(C.deharsh(y, keep), keep), keep)
     low = np.zeros_like(y)
     for a, b, l, f in [(94.2, 103.0, -6, 62), (106.9, 113.8, -7, 62), (121.0, 126.4, -7, 60)]: low += C.thumps(y, m(a), m(b), l, f)[0]
     low *= (1 - keep)[:, None]
-    # Rakib's season whistle, off screen, from the rim: two notes with the canyon's answer
-    w = dec(f"{W}/new24/rakib_whistle_season.wav"); w = w * amp(-30 - db(w)); wh = np.zeros_like(y); a = S(m(142.05)); wh[a:a + len(w)] += w[:n - a]
-    wh = (wh * .7 + C.reverb(wh, "canyon") * amp(-3)) * new
     bg = low + sum(C.space(y, keep, kd, l, [(m(p), m(q))]) for kd, p, q, l in [("valley", 17, 90.4, -20), ("open", 92, 104, -15), ("canyon", 106.3, 155.4, -15)])
 
     def lay(x, s, e, fi, fo):
         x = x[:min(n, S(e)) - S(s)].copy(); x[:S(fi)] *= ramp(S(fi)); x[-S(fo):] *= ramp(S(fo), False); bg[S(s):S(s) + len(x)] += x
-    T = L["trout"]["at"] if new else 36.79; C0 = L["camp"]["at"] if new else 45.375; cache = {}
+    T = L["scatter"]["at"] if new else 36.79; C0 = m(45.375); cache = {}
     for nm, s, e, lv, fi, fo, far in [
-            ("b_camp", 13.6, T + 2, -39, 4, 4, -14), ("b_creek", T - 3, C0 + 6, -41, 4, 5, -12), ("b_camp", T + 3, m(92.5), -38, 4, 3.5, -14),
+            ("b_camp", 13.6, T + 2, -39, 4, 4, -14), ("b_creek", 33.79, C0 + 6, -41, 4, 5, -12), ("b_camp", T + 3, m(92.5), -38, 4, 3.5, -14),
             ("b_prairie", m(88), m(97), -37, 2.5, 3.5, -14), ("b_creek2", m(104), m(132), -41, 3, 5, -10), ("b_creek", m(123), m(150), -41, 5, 4.5, -8),
-            ("b_rimwind", m(144.5), E + 1.5, -39, 4, 3.5, -12), ("b_camp", E - 2.0, E + 10.2, -39, 2.5, 5, -14), ("b_rimwind", E + 3, total - .3, -41, 4, 5, -12)]:
+            ("b_rimwind", m(144.5), E0 + 1.5, -39, 4, 3.5, -12), ("b_camp", E0 - 2.0, E + 10.2, -39, 2.5, 5, -14), ("b_rimwind", E + 3, total - .3, -41, 4, 5, -12)]:
         if (nm, far) not in cache: cache[nm, far] = C.treat_bed(dec(f"{W}/new_beds/{nm}.mp3")[S(.5):-S(.5)], far=far)
         x = cache[nm, far]; lay(bed_loop(x, S(e) - S(s)) * amp(lv - C.lufs(x)), s, e, fi, fo)
     for i, (kd, s, e, lv, fi, fo) in enumerate([("valley", 13.6, T + 2, -42, 4, 4), ("fire", T + 8, m(90.5), -43, 4, 3), ("canyon", m(100), E + 1, -38, 6, 4), ("canyon", E, total - .2, -41, 3, 5)]):
         x = C.air_low(S(e) - S(s), kd, 7 + i); lay(x * amp(lv - C.db(x)), s, e, fi, fo)
-    bg = C.make_room(bg, y, safe) + wh
+    bg = C.make_room(bg, y, safe)
     print("voices untouched:", all(np.array_equal(y[S(p):S(q)], raw[S(p):S(q)]) for p, q in safe))
-    mus = score(W, m, E, total, y, lines)[:n]
+    mus = score(W, m, E, total, y, lines, E0)[:n]
     json.dump([(round(a, 3), round(b, 3)) for a, b in lines], open(f"{O}/{name}_speech.json", "w"))
     for tag, x in (("score", y + bg + mus), ("nomusic", y + bg)):
         out, rep = C.final_bus(x, -16, -1.5, 5.0, hold=[hold]); put(f"{O}/{name}_{tag}.wav", out); print(tag, rep)

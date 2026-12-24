@@ -1,86 +1,72 @@
 #!/usr/bin/env python3
-"""Ride Now, Episode 1 V7 (sent as v5): the approved V4 picture again, with four short new inserts, crew grades and a real ending.
+"""Ride Now, Episode 1: the approved picture with the creator's additions (sent as v6), or --locked for the approved picture alone (v5).
 
-    python3 ep01_recut_v7.py --work SCRATCH [--sound-only]
+    python3 ep01_recut_v7.py --work SCRATCH [--sound-only | --picture-only] [--locked]
 
-"V4" is new23/E1-V4_new_poster.mp4 (the version the creator loved). Grades: ep01_v7_grades.json, by V4 time. Out in V7: the home river,
-new camp talk, riderless horse, canyon light and all of 1C. Rakib's name is first said in Episode 2.
+"V4" is new23/E1-V4_new_poster.mp4 (the version the creator loved; its shots are never regraded). 1A, 1B, 1C and M12 are the later clips.
+Added at the creator's request: the fish, Udoy pouring, "Fahim bhai", "I know. Riders. An hour behind me.", "Leave the pot. Ride now.",
+Udoy's laugh, and the camp with the coffee pot before the hand takes the letter.
 """
-import json, os, subprocess
+import os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FPS = 24
 RGB, OUT = "format=gbrp10le,", ",scale=out_color_matrix=bt709:out_range=tv,format=yuv420p"  # never eq=saturation/gamma here: it tints green
 LIFT = RGB + "curves=master='0/0 .06/.09 .2/.267 .5/.566 .8/.833 1/1'" + OUT
-PUSH = "scale=3840:2160:flags=lanczos,zoompan=z='1+0.14*on/69':x='(iw-iw/zoom)*0.30':y='(ih-ih/zoom)*0.42':d=1:s=1920x1080:fps=24"
-SEG = [  # name, source, in, out
-    ("open", "V4", 0, 36.792), ("trout", "1A", 4.60, 6.20), ("rider", "V4", 36.792, 40.00), ("trout_gone", "1A", 12.92, 14.42),
-    ("fahim_bhai", "1A", 17.50, 20.17), ("camp", "V4", 45.375, 88.75), ("chase", "V4", 90.458, 126.45), ("pebbles", "V4", 131.20, 132.80),
-    ("creek_rim", "V4", 133.458, 155.50), ("black", None, 0, 0.75), ("ending", "END", 0, 431 / 24)]  # titles/ep01_titles.py endA: hand, coat, slow fade, a breath of black, RIDE NOW
-LOCKED = [("camp", "V4", 0, 156.208), ("ending", "END", 0, 431 / 24)]  # the default: every shot as the creator approved it; new sound and ending only
-MIRROR = (103.083, 111.792)   # the brothers gallop right all the way through
-SUB = {"fahim_bhai": (1.75, 2.62, "Brother Fahim.")}
+WARM = RGB + "curves=master='0/0 .06/.082 .2/.265 .5/.575 .8/.84 1/1',colorbalance=rm=.035:bm=-.03:rh=.01:bh=-.015" + OUT  # Fahim in 1B, towards V4's sun
+SEG = [  # name, source, in, out, look, mirrored
+    ("open", "V4", 0, 36.792), ("fish", "1A", 4.5, 7.5, LIFT), ("pour", "1A", 8.458, 12.125, LIFT), ("scatter", "1A", 12.875, 14.5, LIFT),
+    ("rider", "V4", 36.792, 41.667), ("fahim_bhai", "1A", 17.917, 20.167, LIFT), ("looks_up", "V4", 43.083, 45.375), ("camp", "V4", 45.375, 67.167),
+    ("riders", "1B", 8.708, 13.042, WARM), ("turn", "V4", 70.583, 71.667), ("ridge", "V4", 71.667, 85.917), ("stone", "V4", 85.917, 88.292),
+    ("leave_the_pot", "1B", 26.292, 28.958, WARM, True), ("chase", "V4", 88.75, 138.417), ("i_said_ride", "V4", 138.417, 141.417),
+    ("laugh", "1C", 13.875, 17.0, "LAUGH"), ("rim", "V4", 141.542, 156.208), ("pot", "POT", 0, 3.5, "POT"), ("ending", "END", 0, 431 / 24)]
+LOCKED = [("camp", "V4", 0, 156.208), ("ending", "END", 0, 431 / 24)]
+SUB = {"fahim_bhai": (1.30, 2.95, "Brother Fahim."), "looks_up": (-.95, .70, "Brother Fahim.")}   # one subtitle across the cut
 f = lambda t: round(t * FPS)
 
 
-def layout(SEG=SEG):
+def layout(SEG):
     t, out = 0, {}
-    for n, s, a, b in SEG:
+    for n, s, a, b, *_ in SEG:
         out[n] = {"src": s, "in": f(a) / FPS, "nf": f(b) - f(a), "at": t / FPS, "end": (t + f(b) - f(a)) / FPS}
         t += f(b) - f(a)
     return out, t
 
 
-def pieces():
-    """The segments, cut again wherever a grade or the mirror begins or ends."""
-    G = json.load(open(f"{HERE}/ep01_v7_grades.json"))["grades"]
-    for n, s, a, b in SEG:
-        marks = {f(a), f(b)}
-        if s == "V4":
-            marks |= {f(x) for g in G for x in (g["in"], g["out"]) if f(a) < f(x) < f(b)} | {f(x) for x in MIRROR if f(a) < f(x) < f(b)}
-        m = sorted(marks)
-        for i, (p, q) in enumerate(zip(m, m[1:])):
-            vf = []
-            if s == "V4":
-                if f(MIRROR[0]) <= p < f(MIRROR[1]): vf.append("hflip")
-                g = next((g for g in G if f(g["in"]) <= p < f(g["out"])), None)
-                if g and g["name"] == "rim_silhouette": vf.append(PUSH)
-                if g: vf.append(g["vf"])
-            elif s == "1A": vf.append(LIFT)
-            yield f"{n}_{i:02d}", n, s, p, q - p, ",".join(vf) or "null"
+def picture(W, SEG, out):
+    src = {"V4": f"{W}/new23/E1-V4_new_poster.mp4", "END": f"{W}/crew5/design/endA.mp4", **{k: f"{W}/new24/{k}.mp4" for k in ("1A", "1B", "1C")}, "POT": f"{W}/new27/M12_pot.mkv"}
+    D = f"{W}/new27/seg8"; os.makedirs(D, exist_ok=True)
+    subprocess.run([sys.executable, f"{HERE}/luts/mklaugh.py", D], check=True)
+    subprocess.run([sys.executable, f"{HERE}/fire_out.py", f"{W}/new24/M12.mp4", "9.25", "84", src["POT"]], check=True)
+    blob = lambda x, y, rx, ry: f"color=black:s=1920x1080:r=24,format=gray,geq=lum='255*clip(1.6-1.6*hypot((X-{x})/{rx},(Y-{y})/{ry}),0,1)',trim=end_frame=1,loop=-1:1"
 
-
-def picture(W):
-    src = {"V4": f"{W}/new23/E1-V4_new_poster.mp4", "1A": f"{W}/new24/1A.mp4", "END": f"{W}/crew5/design/endA.mp4"}
-    D = f"{W}/new27/seg"; os.makedirs(D, exist_ok=True)
-    font = f"{HERE}/fonts/SourceSerif4.ttf"
-    P = list(pieces())
-
-    def one(x):
-        name, seg, s, p, nf, vf = x
-        o = f"{D}/{name}.mkv"
-        if seg in SUB:
-            a, b, t = SUB[seg]; open(o + ".txt", "w").write(t)
-            al = f"if(lt(t,{a}),0,if(lt(t,{a}+.2),(t-{a})/.2,if(lt(t,{b}-.2),1,if(lt(t,{b}),({b}-t)/.2,0))))"
-            vf += f",drawtext=fontfile='{font}':textfile='{o}.txt':fontsize=54:fontcolor=white:borderw=1:bordercolor=black@.45:shadowx=2:shadowy=2:shadowcolor=black@.6:x=(w-tw)/2:y=952:alpha='{al}'"
-        inp = ["-ss", f"{max(0, p / FPS - .004):.4f}", "-i", src[s]] if s else ["-f", "lavfi", "-i", "color=black:s=1920x1080:r=24"]
-        key = repr((inp, vf, nf))
-        if os.path.exists(o) and os.path.exists(o + ".key") and open(o + ".key").read() == key: return
-        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-threads", "2", *inp, "-an", "-vf", f"{vf},setsar=1,format=yuv420p", "-frames:v", str(nf), "-r", "24",
-                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "10", "-g", "24", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", o], check=True)
-        open(o + ".key", "w").write(key)
-    with ThreadPoolExecutor(3) as ex: list(ex.map(one, P))
-    open(f"{D}/list.txt", "w").write("".join(f"file '{x[0]}.mkv'\n" for x in P))
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{D}/list.txt", "-c", "copy", f"{W}/new27/V7_picture.mkv"], check=True)
+    def one(j):
+        i, (n, s, a, b, *o) = j; look, mir = (o + ["null", False][len(o):])[:2]; nf = f(b) - f(a); dst = f"{D}/{i:02d}.mkv"
+        if look == "LAUGH": g = f"[0:v]{RGB}lut3d=file={D}/laugh.cube:interp=tetrahedral,curves=master='0/0 .1/.118 .3/.345 .6/.64 1/1'{OUT}"
+        elif look == "POT":  # Fahim stamped the fire out: no flame, only smoke; and a little more light on the pot
+            g = (f"[0:v]scale=1920:1080:flags=lanczos,unsharp=5:5:.5,format=gbrp,split[x][z];[z]curves=master='0/0 .1/.17 .3/.4 1/1'[z];"
+                 f"{blob(325, 580, 170, 160)},format=gbrp[m];[x][z][m]maskedmerge,format=gbrp10le{OUT}")
+        else: g = "[0:v]" + ("hflip," if mir else "") + look
+        if n in SUB:
+            p, q, t = SUB[n]; open(dst + ".txt", "w").write(t)
+            al = f"if(lt(t,{p}),0,if(lt(t,{p}+.2),(t-({p}))/.2,if(lt(t,{q}-.2),1,if(lt(t,{q}),({q}-t)/.2,0))))"
+            g += f",drawtext=fontfile='{HERE}/fonts/SourceSerif4.ttf':textfile='{dst}.txt':fontsize=54:fontcolor=white:borderw=1:bordercolor=black@.45:shadowx=2:shadowy=2:shadowcolor=black@.6:x=(w-tw)/2:y=952:alpha='{al}'"
+        cmd = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-threads", "2", "-ss", f"{max(0, f(a) / FPS - .004):.4f}", "-i", src[s], "-an", "-filter_complex", g + ",setsar=1,format=yuv420p[v]", "-map", "[v]",
+               "-frames:v", str(nf), "-r", "24", "-c:v", "libx264", "-threads", "2", "-preset", "veryfast", "-crf", "10", "-g", "24", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", dst]
+        if os.path.exists(dst) and os.path.exists(dst + ".key") and open(dst + ".key").read() == repr(cmd): return
+        subprocess.run(cmd, check=True); open(dst + ".key", "w").write(repr(cmd))
+    with ThreadPoolExecutor(3) as ex: list(ex.map(one, enumerate(SEG)))
+    open(f"{D}/list.txt", "w").write("".join(f"file '{i:02d}.mkv'\n" for i in range(len(SEG))))
+    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{D}/list.txt", "-vf", "setpts=N/24/TB", "-fps_mode", "passthrough",  # count frames: joined files leave gaps
+                    "-c:v", "libx264", "-preset", "fast", "-crf", "15", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", out], check=True)
 
 
 if __name__ == "__main__":
-    import sys
     from ep01_sound_v7 import sound
-    W = sys.argv[sys.argv.index("--work") + 1]
-    locked = "--new-clips" not in sys.argv
-    L, t = layout(LOCKED if locked else SEG)
+    W = sys.argv[sys.argv.index("--work") + 1]; locked = "--locked" in sys.argv
+    S, nm = (LOCKED, "V2L") if locked else (SEG, "V8")
+    L, t = layout(S)
     for n, s in L.items(): print(f"{s['at']:7.2f}-{s['end']:7.2f} {n}")
-    if "--picture-only" not in sys.argv: sound(W, L, t / FPS, "V2L" if locked else "V7")
-    if "--sound-only" not in sys.argv and not locked: picture(W)  # locked: V4's file up to frame 3749, then endA
+    if "--picture-only" not in sys.argv: sound(W, L, t / FPS, nm)
+    if "--sound-only" not in sys.argv: picture(W, S, f"{W}/new27/{nm}_picture.mkv")
