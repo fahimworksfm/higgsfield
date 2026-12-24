@@ -57,3 +57,16 @@ Camp wide 0.2–4.1 · trout holding 4.5–7.8 · tea into two cups 8.3–12.6 �
 
 ## 1B cut times (generated 23 Dec 20:38 UTC)
 "Good enough one" 0.2–3.4 · "That's from the ship" 3.8–8.4 · "I know. Riders." 8.8–12.9 · "Baro bochhor" 13.3–18.1 (lay the approved recording over it) · "Twelve years is a long time" 18.5–21.5 · **"Still too sweet" 23.9–25.5 only, cropped in to chest and face:** before that he drinks from the whole pot, and it stays in his hand low in the frame; then 1A 25.5–28.6, the cup into the coat · **"Leave the pot. Ride now." 26.0–29.9:** he looks down to the RIGHT; mirror the shot so he looks LEFT at Udoy.
+
+### 1C cut times (job 851d4cf7-f138-492a-9416-8fc923eea2cc, 24 Dec)
+All seven shots are usable; faces, hair and round spectacles hold.
+| Shot | Use (seconds) | Note |
+|---|---|---|
+| 1 Riders in the canyon | 0.2–3.8 | they ride toward us, not to the right; the sky is warm gold, cool it to match early afternoon |
+| 2 "You could have warned me about the river." | 4.1–8.3 | |
+| 3 "I did. I said ride." | 8.7–12.5 | |
+| 4 Udoy laughs, straightens his spectacles | 12.9–16.9 | the best shot in the clip |
+| 5 The whistle, both look up | 17.2–20.7 | lay the season's two-note whistle here, second note lower |
+| 6 "Rakib." | 21.0–24.4 | |
+| 7 The rim, one pine | 24.7–29.9 | same warm sky; cool it |
+Checked by frames, not by ear. **Episode 1 has every planned clip now.**
