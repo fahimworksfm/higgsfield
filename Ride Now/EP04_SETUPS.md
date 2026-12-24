@@ -193,3 +193,9 @@ By frames, not by ear. Faces and wounds hold.
 "You have beautiful handwriting" 0.2–4.1 · "And you're still his lawyer." 4.5–8.0 · "Somebody has to be." 8.5–12.0 · hands on the ledger 13.0–15.8 (the page only starts to lift, and the writing isn't Bengali: cut on the lift, 1.5 s, straight to the candle) · Sumit by the candle, slip from the hat 16.2–20.7 · rice and the paper 21.2–25.3 **crop** `crop=iw*0.8:ih*0.8:iw*0.16:ih*0.2` · Apurbo understands 25.8–29.9 **crop** `crop=iw*0.8:ih*0.8:iw*0.2:ih*0.05`.
 **Why the crops:** Apurbo's ektara came out as a six-string instrument with a wooden body, because its picture wasn't attached. From now on attach `@prop_apurbo-s-ektara` in every setup where he carries it.
 Pick-up, free, Muse: hands only, the page coming away from the ledger.
+
+## Cut times: 4D (job fc13f85a-8182-49ef-a07f-e7f11057b72e, 24 Dec)
+By frames, not by ear. All seven shots usable; faces, hats and heights hold. **The clip is dark: lift it (gamma about 1.4)** and keep the blue.
+From behind, the fire far below 0.2–3.6 · the second cup, water 4.5–8.8 · "He's not here, bhai." 9.3–12.4 · "I know." 12.9–16.4 · the two of them, the cup moved 16.9–21.1 · the stone ticks the cup 21.6–24.5 · both heads turn, Fahim's hand: wait 24.9–29.9 (last image of the episode).
+The cup stands on the rock in the two-shots and on the ground in the insert: keep the insert short.
+Pick-up for 4C, the page coming out: Muse clip ME, 1.0–5.0.
