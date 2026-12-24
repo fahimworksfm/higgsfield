@@ -115,3 +115,6 @@ Crew 1 9; Mizan's seat 8.3 and screenwriter 8.4 before the fixes, now in. The ou
 **7C (grave and ride) checked at 4 fps:** digging 0.1-3.7 · Fahim kneels and digs by hand 3.9-8.3 (long; cut 5.2-7.2 if needed) · [Muse MB four shovels, 25.2-29.9] · hand on the mound 8.9-11.9 (thumb and four fingers) · bay horse sniffs the braid, foot to stirrup 12.1-15.6 · gallop 18.3-20.1, the fastest-looking part (Rakib sits too upright before that) · blue gamchha 20.3-24.6 · close-up 24.8-26.8 ONLY.
 **Do not use 26.9-30.0 as it is:** the firelight made his irises glow red. A plain red desaturation doesn't cure it; it needs a tracked mask on each eye. End on the lowered eyes breathing in the cloth.
 Grade: grave shots too bright and green, bring down to 7B; a red sunset line behind the boulders in shot 6, darken toward 7D's night.
+
+**7D (Fahim and Niloy at the water) checked at 4 fps, all seven usable:** hands 0.1-3.6 · plate laid down 3.8-7.5 · "You could just stop, you know." 7.8-11.5 (words 9.6-10.6) · the breath and the look back 13.5-18.2 (starts 11.8, trim the front) · Rakib alone 18.5-20.7 · "I know." 21.0-24.6 (lips about 23.0; hold the silence before it) · Fahim sits by Rakib 24.9-29.9, let it run.
+Grade: in the Rakib shot the far light is a hard white dot, like a lamp; tint it orange and soften it to match the last shot.
