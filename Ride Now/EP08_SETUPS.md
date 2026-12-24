@@ -92,3 +92,6 @@ Crew 1 8.9 and outlaw 9.2 with swaps. The saved church Element shows the INSIDE,
 
 **8B (brawl) checked at 4 fps:** Mateo's tackle 0.2-3.2 · embers and the punch 4.3-7.0 (after 7.0 Cutter's mouth is an odd glowing red; cut or desaturate) · Rakib charges and ducks 8.2-11.9 · trough 13.0-15.7 (splash 14.4) · Fahim takes the punch, throws him off 16.1-19.0 · Cutter slings Mateo 20.3-23.2 (the wheel stays up) · Rakib rises 27.4-29.9, CROPPED IN about 1.6x so the crown of his head is out of frame: the soaked hair looks like a painted cap.
 Rule: never write "wet/soaked hair" for Rakib. Say damp, rough, standing up in tufts, exactly the cut in his photo.
+
+**8C (Rakib and Kalu) checked at 4 fps, all seven usable:** collision 0.0-3.2 · heads locked 4.0-7.6 · boots 8.1-11.4 · bear hug and lift 12.0-15.8 · fall 16.0-17.4 (then only dust until 19.6; trim) · Udoy and Sumit 20.0-24.2 · Rakib lets go 24.5-29.9. Hair right in every shot.
+Continuity: here the split eyebrow is on Rakib's own RIGHT side; in 8B's last shot it is on his LEFT. MIRROR 8B 27.4-29.0 in the edit. From now on: split RIGHT eyebrow. Sumit's bowler stayed whole, so it is NOT crushed in later scenes.
