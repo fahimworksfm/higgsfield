@@ -90,3 +90,5 @@ Shot 7 (25–30s): Medium close-up of @char_rakib_v1, looking LEFT: he flinches,
 Style: Roger Deakins night look, one warm torch flame against cold blue moonlight, 35mm film grain, realistic motion, faces exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): torch flame fluttering, old paper unfolding, crickets, a breath held and let go, near silence under the lines.
 ```
+
+**5B checked at 4 fps, all seven usable, right hat throughout:** "Sumit bhai gave it to me" 0.5-4.4 · opens the page 5.0-8.8 · finger 10.0-11.1 or 11.3-12.4, never across both (a drop of blood vanishes and returns) · "one day before" 12.6-17.8 · Fahim's jaw 18.1-21.0 · "never knew I took it" 21.3-24.6 · Rakib flinches 24.9-29.9. The bandage sits near the elbow with the cut above it.
