@@ -41,3 +41,6 @@ Sound (natural sound only, no music, no score, no musical tones): a horse's slow
 ```
 
 Crew 1 9, Rakib's seat 8.9, Bengali teacher 8 before the fixes, now in. Rakib says তুমি to Fahim (দেখো). In the edit: Muse MB comb and sugar before shot 2, the grave after shot 6. If the horse breathes on after its last breath, cut there or freeze it.
+
+**7A checked at 4 fps, all six usable:** pressing the wound 0.2-3.9 (Toofan rears at 1.7) · Doc works 4.2-7.9 · Fahim holds the lantern 8.2-11.5 (the arm hardly trembles; a small shake or flicker can be added) · oil in the forelock 12.4-15.9 · Doc listens, his eyes close 17.5-21.6 · Rakib understands, says no, goes back to work 21.8-28.0.
+Rakib's sleeves are rolled after all and his Ep 5 cut isn't visible; minor.
