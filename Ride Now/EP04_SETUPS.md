@@ -132,21 +132,21 @@ Sound (natural sound only, no music, no score, no musical tones): buggy wheels o
 ```
 
 ## 4F · Two cents, and the sack (SHOULD)
-Character. First you pity Mizan; then you don't. The CALCUTTA stencil is a still.
+Character. First you pity Mizan; then you don't. The CALCUTTA stencil is a still, laid where he stops and looks (shot 5). Shot 1 repairs 4E shot 7: the edit moves it to the end of the Pierce scene.
 Attach: `@char_udoy_v1`, `@char_luis_v1`, `@char_mizan_v1`, `@prop_mizan-s-horse`, `@loc_mission-courtyard-night`
 ```
 Keep every named man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or raised. No dialogue; nobody speaks or murmurs.
 @char_udoy_v1: thick black wavy hair, full to the crown, NO HAT, a big black beard, small round steel wire-rimmed spectacles with round lenses, an old dark brown tweed three-piece suit, a cream collarless shirt, a short thin faded cotton gamchha with bold green-and-white checks over his LEFT shoulder. His lower lip is split, clearly visible above the beard, with dried dark blood at the corner of his mouth, and there is a fresh dark bruise on his own right cheekbone, the one nearest the camera, just below his spectacles, in every shot. These wounds are the only change from his reference photos.
 @char_luis_v1: a young man with a bruised cheek, a tan cotton shirt still damp, a brown waistcoat, a red bandana, a straw sombrero; no gun.
-@char_mizan_v1: a long full black beard, a tailored pale grey frock coat, black waistcoat, white shirt, black string tie, a light grey wide-brim hat, very clean and well kept; no gun, no holster.
+@char_mizan_v1: a long full black beard, a tailored pale grey frock coat, black waistcoat, white shirt, black string tie, a light grey wide-brim hat, very clean and well kept; both his hands are bare, plain brown skin, in every shot; no gun, no holster.
 @prop_mizan-s-horse is the pure white horse. Lettering on the sack stays faded and unreadable.
 Cinematic western, 1899 American frontier, a mild night after rain: damp packed dirt, a few shallow puddles. @loc_mission-courtyard-night is the location. The fire is in the middle. The one wooden crate has been moved to the LEFT of the fire, and @char_udoy_v1 sits on it, looking RIGHT; there is no crate on the RIGHT. The horses stand along the wall on the RIGHT. Seven separate shots with clean cuts, 30 seconds. Nothing is explained.
-Shot 1 (0–4s): Medium two-shot: @char_luis_v1 comes in from the RIGHT, sets a tin bowl of beans on the crate beside @char_udoy_v1 on the LEFT, and can't look at him.
-Shot 2 (4–8s): Insert, hands only: beside the same tin bowl, now empty and wiped clean, brown fingers stained with ink square two small copper coins neatly, edge to edge; a hand in a tan sleeve hesitates over them, then leaves them.
-Shot 3 (8–12s): Close-up of @char_udoy_v1, eyes closed, palms cupped before his face, lips barely moving without sound; he draws his palms down over his face and beard.
-Shot 4 (12–16s): Medium shot by the horses: @char_mizan_v1, beside his white horse on the RIGHT, lifts an empty old jute sack and stops, looking at it.
-Shot 5 (16–21s): Close-up of @char_mizan_v1: he raises the rough jute to his face and breathes in, eyes shut, his face homesick and hopeful. Then his eyes open.
-Shot 6 (21–25s): Medium two-shot: @char_mizan_v1 on the RIGHT finds @char_luis_v1 watching from the LEFT. He smiles, holds out the sack, and tips his head toward the fire.
+Shot 1 (0–6s): Medium shot of @char_mizan_v1 alone on the RIGHT, looking LEFT, his light grey hat held low in one bare hand: with the bare fingers of the other he slowly wipes his own lapel once, as if something dirty had touched it, then puts the hat back on.
+Shot 2 (6–9s): Medium two-shot, only these two men: @char_luis_v1 comes in from the RIGHT, sets a tin bowl of beans on the crate beside @char_udoy_v1 on the LEFT, and can't look at him.
+Shot 3 (9–13s): Insert from directly above: beside the same tin bowl, now empty and wiped clean, two small copper coins lie neatly edge to edge on the crate; one brown hand, a thumb and four fingers, ink on the fingertips, rests flat beside them, then draws back out of the frame.
+Shot 4 (13–16s): Close-up of @char_udoy_v1, eyes closed, palms cupped before his face, lips barely moving without sound; he draws his palms down over his face and beard.
+Shot 5 (16–22s): Medium close-up of @char_mizan_v1 beside his white horse on the RIGHT: he lifts an empty old jute sack in his bare hands and stops, looking at it; then he raises it to his face and breathes in, eyes shut, homesick and hopeful. Then his eyes open.
+Shot 6 (22–25s): Medium two-shot: @char_mizan_v1 on the RIGHT finds @char_luis_v1 watching from the LEFT. He smiles, holds out the sack, and tips his head toward the fire.
 Shot 7 (25–30s): Low wide across the flames: @char_luis_v1 lays the sack on the fire; it catches at once. Beyond the flames @char_mizan_v1 watches it burn, no longer smiling. Hold.
 Style: Roger Deakins night look, firelight against deep blue moonlight, 35mm film grain, realistic motion, faces exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): fire, a tin bowl on wood, two coins, a horse blowing, jute rustling, the sack catching with a soft rush.
