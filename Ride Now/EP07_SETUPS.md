@@ -44,3 +44,6 @@ Crew 1 9, Rakib's seat 8.9, Bengali teacher 8 before the fixes, now in. Rakib sa
 
 **7A checked at 4 fps, all six usable:** pressing the wound 0.2-3.9 (Toofan rears at 1.7) · Doc works 4.2-7.9 · Fahim holds the lantern 8.2-11.5 (the arm hardly trembles; a small shake or flicker can be added) · oil in the forelock 12.4-15.9 · Doc listens, his eyes close 17.5-21.6 · Rakib understands, says no, goes back to work 21.8-28.0.
 Rakib's sleeves are rolled after all and his Ep 5 cut isn't visible; minor.
+
+**7B checked at 4 fps, all six usable:** dawn, Rakib with Toofan, Fahim praying behind 0.2-4.4 · the sugar 4.7-7.5 (barely moves, keep it short; darken the lump to match Muse MB) · Rakib's line 10.4-14.3 (words 12.0-12.3 and 13.2-13.7; an extra sound at 14.6-15.1, cut before it) · Fahim says nothing 15.3-19.0 · forehead to forehead, the hand stops 19.3-24.8 · from behind 25.0-29.9 (the shoulders don't visibly shake; the stillness works).
+Grade: it is bright white morning, bring it down and bluer, the grass less green. A tear is on his cheek at 11.8-14.5.
