@@ -299,7 +299,66 @@ June stops, waits for a cough. No cough comes. They laugh harder. No one speaks.
 ```
 **Sound:** Laughter. No cough
 
-## 22-02d · Warm · Medium close · 5 s in the edit · Kling 4.0
+## 22-02d · Warm · Close insert · 5 s in the edit · Happy Wan
+
+**References:** `L16`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. The kitchen doorway, a tall stack of empty plates sliding out of the amber light, then an enormous steel pot of golden biriyani sliding after it, steam pouring off the rice.  Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. No people; several hands. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+The pot slides into the room; many hands stop in mid-air. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** The pot scrapes. The whole room goes quiet
+
+## 22-02e · Warm · Close · 5 s in the edit · Kling 4.0
+
+**References:** `C01_ozil_home`, `L16`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Ozil's face lit gold by the steam, mouth wide open in joy. OZIL, exactly as designed in his character sheet, a small 5-year-old boy, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+He stares, breathes in, and shouts with both arms up. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "BIRIYANI!" → `S22-02e_ozil.mp3` · lip-sync  
+**Sound:** ONE proud spoon tap. The room roars
+
+## 22-02f · Warm · Medium, child's eye height · 8 s in the edit · Kling 4.0
+
+**References:** `C01_ozil_home`, `L16`, `P13_dog`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, child's eye height shot. Just inside the green front door the tiny fluffy white dog in a blue knitted coat stands shivering; Ozil kneels, leaning as far away as he can, holding out a saucer of plain rice at the full length of his arm. OZIL, exactly as designed in his character sheet, a small 5-year-old boy, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Prop: a very small fluffy white dog with round shiny black eyes and a slight underbite, wearing a tiny blue knitted coat. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+His arm shakes. The dog eats, then licks his hand. He freezes, then slowly smiles. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "It's okay. I'm scared too." → `S22-02f_ozil.mp3` · lip-sync  
+**Sound:** Party noise far away. Tiny tongue
+
+## 22-02g · Warm · Medium · 8 s in the edit · Happy Wan
+
+**References:** `C05_suraya`, `L16`
+
+**Still**
+```
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Suraya in the middle of the feast telling a joke with both hands, already helpless with laughter, glasses sliding down her nose. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+She gets halfway, collapses laughing, and waves her hands: she cannot go on. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SURAYA:** "So the pigeon goes to the doctor, and the doctor says..." → `S22-02g_suraya.mp3` · lip-sync  
+**Sound:** Her high laugh, then the whole room laughing with her. Nobody ever hears the end
+
+## 22-02h · Warm · Medium close · 5 s in the edit · Kling 4.0
 
 **References:** `C05_suraya`, `L16`
 
@@ -312,20 +371,6 @@ Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated f
 She breathes out, and for the first time in the film her shoulders drop. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
 **Sound:** Noise softens to the flute theme
-
-## 22-02e · Warm · Close insert · 5 s in the edit · Happy Wan
-
-**References:** `L16`
-
-**Still**
-```
-Image 1 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. The kitchen doorway, a tall stack of empty plates sliding out of the amber light, then a fresh full tray of sweets sliding after it.  Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. No people; several hands. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
-```
-**Motion** (generate 5 s)
-```
-The tray slides into the room; many hands reach for it. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
-```
-**Sound:** ONE proud spoon tap. A cheer
 
 ## 22-03 · Warm · Wide, overhead · 7 s in the edit · Happy Wan
 

@@ -565,7 +565,7 @@ Image 1 is the design of Suraya; image 2 is the location; image 3 is the prop. S
 She plants her slippers and heaves. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
 **SURAYA:** "PULL!" → `S19-11_suraya.mp3` · lip-sync  
-**Sound:** Full music
+**Sound:** The loudest voice in Queens goes down the whole hill. Full music
 
 ## 19-12 · The catch · Close insert, tracking · 7 s in the edit · Kling 4.0
 

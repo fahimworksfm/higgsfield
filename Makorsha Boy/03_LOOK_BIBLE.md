@@ -3,7 +3,7 @@
 **In one line:** a hand-painted storybook lit like a real film.
 
 ## Format
-16:9, 24 fps, stylised 3D animation: smooth, rounded, real volume, with a subtle hand-painted texture. **Ozil's approved face (`C00`) sets the finish; everything else matches it.** This replaces the usual photoreal 9:16: it is a cinema film, it's about a child, and an invented design holds together across 282 shots better than a realistic child would.
+16:9, 24 fps, stylised 3D animation: smooth, rounded, real volume, with a subtle hand-painted texture. **Ozil's approved face (`C00`) sets the finish; everything else matches it.** This replaces the usual photoreal 9:16: it is a cinema film, it's about a child, and an invented design holds together across 292 shots better than a realistic child would.
 
 ## Colour is the plot
 | Colour | Belongs to | Rule |

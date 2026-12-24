@@ -60,6 +60,7 @@ PROPS = {
 "P10_belt":"a worn brown leather tool belt with a hammer, two screwdrivers and a roll of silver tape",
 "P11_snowman":"a gigantic three-storey inflatable snowman with stick arms, a carrot-orange nose, a long blue scarf and a cheerful stitched smile, slightly wrinkled where it is losing air",
 "P12_pigeon":"a fat grey pigeon with one feather sticking up and a permanently offended expression",
+"P13_dog":"a very small fluffy white dog with round shiny black eyes and a slight underbite, wearing a tiny blue knitted coat",
 "P02_mask":"a homemade mask of red-and-white checked cotton gamcha cloth with two round eye holes",
 "P03_tiffin":"a three-tier round stainless steel tiffin box with a wire handle and one small dent",
 "P04_matchbox":"a small plain wooden matchbox tray lined with a scrap of red-and-white checked cloth",

@@ -1,13 +1,13 @@
 # Sound: voices, music, effects
 
 ## Voices (ElevenLabs, recorded before any video)
-95 lines. **Only 76 shots need lip-sync, about 7½ minutes**, because the hero's mask hides his mouth. That fits the ~742 s Starter allowance in the playbook, with room for about two-thirds of them to be redone once. Check the current limit first.
+106 lines. **Only 84 shots need lip-sync, about 8½ minutes**, because the hero's mask hides his mouth. That fits the ~742 s Starter allowance in the playbook, with room for a little under half of them to be redone once. Check the current limit first.
 
 | Character | Voice | Direction |
 |---|---|---|
-| Ozil | A **designed or library** child voice, or an adult who does children's voices. Don't clone a real child | Plain, not cute. Hero voice = the same child trying to sound forty |
+| Ozil | **Decided: an invented AI child voice.** Never a clone of a real child | Plain, not cute. Hero voice = the same child trying to sound forty |
 | Fahim | Your clone (**Fahim EN: still to record**, playbook §9) | Low, slow, warm. Stability ~60%; 35% for 16-10 |
-| Suraya | Designed: mid-20s, Queens accent with Bangla warmth | Fast when frightened. 15-02 needs a real Bangla speaker |
+| Suraya | Designed: mid-20s, **high-pitched and very loud**, Queens accent with Bangla warmth | Laughs before she can finish anything funny; record long real-sounding laughs separately. Quiet only three times: 09A-02a, 15-03, 15-06. That is why they hurt. Fast when frightened. 15-02 needs a real Bangla speaker |
 | Safura | Designed or library toddler voice; don't clone a real child | Eight tiny lines, one or two words each. Unclear consonants, total confidence. "Up?" in 15A is the sad one; the final "Bhai...ya" is slow and careful |
 | Nana | Designed: 70s, Bangladeshi accent, soft | Every line is half a thought |
 | Pruitt | Designed: 60, gentle, educated | **Never** nasty. Kindness is the scary part |
@@ -15,7 +15,7 @@
 | June | Designed or library child voice | Matter-of-fact |
 | Mrs. Chen, Teacher, Radio | Library | One line each |
 
-**Say it like this:** Ozil "OH-zil" · Pushpee "PUSH-pee" · Aiya "EYE-yah" · Bhaiya "BHAI-yah" · Khala "KHAH-lah" · Nini "NEE-nee" · khichuri "KHI-chu-ri" · Aat "aaht" · Makorsha "MAH-kor-sha" · Koi chhili "koy CHHI-lee"
+**Say it like this:** Ozil "OH-zil" · Pushpee "PUSH-pee" · Aiya "EYE-yah" · Bhaiya "BHAI-yah" · Khala "KHAH-lah" · Nini "NEE-nee" · khichuri "KHI-chu-ri" · biriyani "BEE-ree-ya-nee" · Aat "aaht" · Makorsha "MAH-kor-sha" · Koi chhili "koy CHHI-lee"
 
 Record scene 16 in one sitting, both parts, then cut it into lines.
 
@@ -29,6 +29,7 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S02-03_suraya.mp3` | Suraya | Fifty-one degrees. Day nine. | 6 s | yes |
 | `S02-04_ozil.mp3` | Ozil | Nini! Is there more? | 5 s | yes |
 | `S02-05_ozil.mp3` | Ozil | Nini says yes! | 4 s | yes |
+| `S02-05a_ozil.mp3` | Ozil | And tomorrow, biriyani? | 5 s | yes |
 | `S02-06a_fahim.mp3` | Fahim | I fix every heater on this street. You locked the boiler room. | 7 s | yes |
 | `S02-07_suraya.mp3` | Suraya | Mr. Pruitt. There are two children here. | 5 s | yes |
 | `S02-08_pruitt.mp3` | Pruitt | Not my problem. | 5 s | yes |
@@ -53,11 +54,16 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S06A-10_ozil.mp3` | Ozil | AGAIN! | 6 s | no, off screen |
 | `S06A-11_fahim.mp3` | Fahim | Small ones, hands. Big ones, sneeze. Got it. | 7 s | yes |
 | `S07-00_suraya.mp3` | Suraya | Hood. Zip. Pat, pat. Perfect. | 6 s | yes |
+| `S07-00a_suraya.mp3` | Suraya | So the pigeon goes to the doctor, and the doctor says... the doctor says... | 9 s | yes |
+| `S07-00b_ozil_1.mp3` | Ozil | You didn't finish. | 5 s | yes |
+| `S07-00b_suraya_2.mp3` | Suraya | I KNOW! | 5 s | no, off screen |
 | `S07-01_june.mp3` | June | What's that? | 5 s | yes |
 | `S07-02_ozil.mp3` | Ozil | Khichuri. My Nini made it. | 5 s | yes |
 | `S07-04_june.mp3` | June | We sleep in different places now. Mr. Pruitt changed our key. | 7 s | yes |
 | `S07-06_teacher_1.mp3` | Teacher | Ozil, who's picking you up? | 5 s | no, off screen |
 | `S07-06_ozil_2.mp3` | Ozil | Mama. | 5 s | yes |
+| `S07-09_ozil_1.mp3` | Ozil | Mama. Dog. | 7 s | yes |
+| `S07-09_fahim_2.mp3` | Fahim | That's a slipper with legs. | 7 s | no, off screen |
 | `S08-03_ozil.mp3` | Ozil | Mama! Watch this! | 5 s | yes |
 | `S08-04_fahim.mp3` | Fahim | Later, Pushpee. | 5 s | yes |
 | `S08-05_ozil.mp3` | Ozil | Mama. Mama. | 5 s | yes |
@@ -69,6 +75,8 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S09-04_suraya.mp3` | Suraya | What do the police say? | 5 s | no, off screen |
 | `S09-05_fahim.mp3` | Fahim | They say maybe. Maybe is not a van. Some guy. Yellow hat. | 9 s | yes |
 | `S09A-02_fahim.mp3` | Fahim | No, no. I can't this week. Maybe next week. Maybe spring. | 8 s | yes |
+| `S09A-02a_suraya.mp3` | Suraya | So the pigeon goes to the doctor, and the doctor... I forget. | 8 s | yes |
+| `S11-04b_ozil.mp3` | Ozil | Nice dog. Good dog. Go home, dog. | 5 s | no, masked |
 | `S11A-03_ozil.mp3` | Ozil | ...Whoa. | 4 s | no, masked |
 | `S11A-14_nana.mp3` | Nana | Very bad landing. | 5 s | yes |
 | `S11A-15_radio_1.mp3` | Radio | A masked child destroyed a snowman! | 7 s | no, off screen |
@@ -79,7 +87,7 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S11B-07_ozil.mp3` | Ozil | Hi, Khala. | 6 s | yes |
 | `S12-01a_safura.mp3` | Safura | Aiya! Up! | 4 s | yes |
 | `S12-03_pruitt.mp3` | Pruitt | Damage. Late rent. Seven people. Out by the first. | 9 s | yes |
-| `S14-03_suraya.mp3` | Suraya | Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of the dark. | 10 s | yes |
+| `S14-03_suraya.mp3` | Suraya | Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of dogs. He's afraid of the dark. | 10 s | yes |
 | `S14-04_ozil.mp3` | Ozil | Go home, ma'am. He's coming. | 7 s | no, masked |
 | `S15-02_suraya.mp3` | Suraya | KOI CHHILI?! | 5 s | yes |
 | `S15-03_suraya.mp3` | Suraya | Where were you?! I looked everywhere, I... | 7 s | yes |
@@ -111,6 +119,9 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S21-07_fahim.mp3` | Fahim | I know a guy. | 4 s | yes |
 | `S21-09_ozil.mp3` | Ozil | Are you cold too? | 5 s | yes |
 | `S21A-02_fahim.mp3` | Fahim | Quarter turn. Now wait. She likes to be asked nicely. | 7 s | yes |
+| `S22-02e_ozil.mp3` | Ozil | BIRIYANI! | 5 s | yes |
+| `S22-02f_ozil.mp3` | Ozil | It's okay. I'm scared too. | 8 s | yes |
+| `S22-02g_suraya.mp3` | Suraya | So the pigeon goes to the doctor, and the doctor says... | 8 s | yes |
 | `S22-07_ozil_1.mp3` | Ozil | This is the best night ever. | 9 s | yes |
 | `S22-07_all_2.mp3` | All | Yes. Best one. Go to sleep, Ozilla. | 9 s | no, off screen |
 | `S23-03_ozil.mp3` | Ozil | Eight minutes. | 6 s | yes |
@@ -134,7 +145,7 @@ One tune, **Aat's theme**: five notes on a bamboo flute. It is incomplete until 
 | **M4 In the dark** | 15-06, 16-01 | `solo cello, long low notes, very sparse, wide silence between phrases, intimate, 50 BPM, instrumental` |
 | **M5 Give me half** | 16-12 to 16-14 | `bamboo flute lullaby melody over cello and tanpura, gentle, forgiving, slowly blooming, 60 BPM, instrumental` |
 | **M6 The catch** | 19-01 to 19-19 | `epic orchestral build with huge dhol drums and tabla, low brass, wordless choir, one held string note stretching to breaking point, then a triumphant release, 130 BPM, instrumental` |
-| **M6a The feast** | 22-02a to 22-02d | `warm acoustic folk celebration, dotara, dhol, handclaps, accordion, family party in a small room, 108 BPM, instrumental` |
+| **M6a The feast** | 22-02a to 22-02h | `warm acoustic folk celebration, dotara, dhol, handclaps, accordion, family party in a small room, 108 BPM, instrumental` |
 | **M6b The last swing** | 23A | `triumphant full orchestra playing a simple five-note lullaby melody, dhol and tabla, soaring strings, wordless choir, drops to solo flute for eight seconds, then a fast joyful finish, 126 BPM, instrumental` |
 | **M7 Credits** | 24 | `joyful Bengali folk fusion, dotara, dhol, handclaps, children's wordless la-la chorus, warm brass, 118 BPM` |
 

@@ -5,6 +5,9 @@ Animated short film. December, Jamaica, Queens.
 **Nini's rule:** Ozil's grandmother is never seen and never speaks. She answers from the kitchen: **one spoon tap = yes, two = no**. Bangles jingle. Things she wants you to have simply appear.
 **The household (seven):** Baba, Maa, Nana, Nini, Fahim Mama, Ozil (5) and his little sister SAFURA (2½). **Suraya Khala**, cousin to Maa and Fahim, lives around the corner. She is a second mother to both children; Ozil grew up in her hands.
 **The hands:** Suraya has a ritual with Ozil: *hood, zip, pat, pat.* Her hands know him, even when her eyes don't.
+**The voice:** Suraya is very loud and very high. She laughs before she can finish anything funny, so nobody has ever heard the end of her pigeon joke. Her noise is the sound of the house being all right.
+**The dog:** Ozil is scared of dogs, above all one the size of a slipper, Mr. Baptiste's.
+**The biriyani:** Nini's, his favorite food in the world. She makes it on good days. There hasn't been one.
 **The running joke:** Safura sees everything and knows everything, but she is only just learning to talk. She has about six words. **"Up!"** means *my brother is on the ceiling*. Every adult thinks it means *pick me up*.
 **Her small journey:** she can't say *Bhaiya* (big brother). It comes out *"Aiya."* The last word of the film is the first time she gets it right.
 **Fahim Mama** is the neighborhood handyman: yellow van, ladder on the roof, tool belt. He has fixed something in every house, so he knows everyone.
@@ -56,7 +59,9 @@ SURAYA KHALA, glasses fogged white by the rice, reads a thermometer and writes i
 
 *One spoon tap from the glowing kitchen.*
 
-> **OZIL:** Nini says yes!
+> **OZIL:** Nini says yes! *(pushing his luck)* And tomorrow, biriyani?
+
+*Two taps.* No. Nini's biriyani is for good days. His finger goes down.
 
 The front door opens without a knock. MR. PRUITT, the landlord, always smiling.
 
@@ -161,7 +166,13 @@ Try one: he swings like a dropped spoon and ends up in a washing line, wearing N
 **7. INT. HALLWAY – MORNING, THEN CLASSROOM**
 Suraya gets him ready for school, the way she has every morning of his life.
 
-> **SURAYA:** Hood. Zip. Pat, pat. Perfect.
+> **SURAYA:** Hood. Zip. Pat, pat. Perfect. *(already laughing)* So the pigeon goes to the doctor, and the doctor says... the doctor says...
+
+She folds in half. A cup rattles on the shelf.
+
+> **OZIL:** You didn't finish.
+>
+> **SURAYA** *(off, still laughing)*: I KNOW!
 
 **The classroom.**
 JUNE, 5, small yellow pom-pom hat, a cough. She looks at Ozil's lunch.
@@ -181,6 +192,12 @@ Ozil doesn't know what to say, so he gives her the rest.
 > **OZIL:** Mama.
 
 Fahim ducks through the tiny door, filling it. Behind him, waiting for June, a tired man in a big yellow pom-pom hat: TEDDY, her dad.
+
+On the way home, a tiny white dog in a knitted coat sits on the pavement. Ozil goes behind Fahim's leg.
+
+> **OZIL:** Mama. Dog.
+>
+> **FAHIM** *(off)*: That's a slipper with legs.
 
 **BREATHER.** A sewing machine runs red cloth. Streetlights blink on.
 
@@ -231,13 +248,17 @@ Fahim tries to mend Ozil's toy train with one hand. The screw rolls away. The ph
 
 > **FAHIM:** No, no. I can't this week. Maybe next week. *(beat)* Maybe spring.
 
-His tool belt hangs on a hook, swinging slower and slower. In the hallway, Ozil has heard.
+Suraya sits down beside him and tries.
+
+> **SURAYA:** So the pigeon goes to the doctor, and the doctor... *(nothing comes)* I forget.
+
+She doesn't laugh. His tool belt hangs on a hook, swinging slower and slower. In the hallway, Ozil has heard.
 
 **10. INT. BEDROOM – NIGHT**
 Under his bed, on the pale wall, Ozil draws one thick **black** charcoal line. He picks up a red crayon, and waits for something good to put next to it.
 
 **11. MONTAGE – MAKING UP FOR IT**
-An umbrella flies off BABA's halal cart; a thread catches it. Heavy shopping bags float up a stoop behind old MR. BAPTISTE. A string of lights, broken, is tied together across the street. Always, a block behind: a tall man with one arm in a cast, pretending to look at his phone. Red marks. More red marks. Ozil rubs at the black one with his sleeve. It stays.
+An umbrella flies off BABA's halal cart; a thread catches it. Heavy shopping bags float up a stoop behind old MR. BAPTISTE. A string of lights, broken, is tied together across the street. He lands in a perfect crouch, nose to nose with **the dog**. Yip. He is at the top of a street lamp. ("Nice dog. Good dog. Go home, dog.") Always, a block behind: a tall man with one arm in a cast, pretending to look at his phone. Red marks. More red marks. Ozil rubs at the black one with his sleeve. It stays.
 
 **11A. EXT. HILLSIDE AVENUE – NIGHT. THE SNOWMAN**
 A three-storey inflatable snowman breaks its rope and bounces down the avenue, smiling.
@@ -306,7 +327,7 @@ On his back is a warm tiffin that Nini left by the door. He sets it on the hood,
 **14. EXT. HILLSIDE AVENUE – RAIN**
 Suraya, in house slippers, glasses streaming, stopping strangers. She was the one minding him tonight. A tiny masked shape lands in front of her.
 
-> **SURAYA:** Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of the dark.
+> **SURAYA:** Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of dogs. He's afraid of the dark.
 >
 > **OZIL** *(deep voice, cracking)*: Go home, ma'am. He's coming.
 
@@ -392,6 +413,8 @@ Then a hand in a teal sleeve: Suraya, slippers, glasses iced solid white. Then N
 
 > **SURAYA:** PULL!
 
+All film long she has been too loud. Tonight the whole hill hears her.
+
 The van stops an inch from Baba's cart. A ketchup bottle wobbles. Falls. Rolls.
 
 From a dark window, one spoon tap, and the whole street breathes out.
@@ -452,7 +475,23 @@ The inspector holds the metal door open. Teddy kneels at the old boiler, **weari
 **22. INT. LIVING ROOM – NIGHT**
 A radiator hisses. Cheers. Coats fly on to hooks.
 
-**The feast.** The whole block is on the living room floor. The same overhead frame as the first cold dinner, but now with fourteen pairs of hands and everybody's food. Fahim dances, one arm in a cast, Safura standing on his feet. June stops laughing to cough, and no cough comes. Suraya watches them all, and her shoulders finally come down. An empty stack of plates slides out of the kitchen; a full tray of sweets slides out after it. *One proud tap.*
+**The feast.** The whole block is on the living room floor. The same overhead frame as the first cold dinner, but now with fourteen pairs of hands and everybody's food. Fahim dances, one arm in a cast, Safura standing on his feet. June stops laughing to cough, and no cough comes. 
+
+An empty stack of plates slides out of the kitchen. After it, an enormous steaming pot. The room goes quiet.
+
+> **OZIL:** BIRIYANI!
+
+*One proud tap.*
+
+By the front door, Mr. Baptiste's tiny dog is shivering. Ozil sees it. He kneels, leaning as far away as he can, and holds out a saucer of plain rice at the very end of his arm.
+
+> **OZIL:** It's okay. I'm scared too.
+
+It eats. It licks his hand. He freezes. Then he smiles.
+
+> **SURAYA:** *(to the whole room)* So the pigeon goes to the doctor, and the doctor says...
+
+She's gone, helpless, and everyone goes with her. Nobody ever hears the end. When she gets her breath back she looks at them all, and her shoulders finally come down.
 
 Later, the neighbors go home. The family says goodnight and goes to a real bed. Ozil lies alone in the big warm room.
 

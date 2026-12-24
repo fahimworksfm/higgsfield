@@ -12,7 +12,7 @@
 | **Trouble** | 12–17½ | Eviction, the rain chase, Suraya in the rain, "No more up," the confession | The lowest point, then the turn |
 | **Big action** | 17½–20 | The runaway van. One small boy. One whole street | The climax |
 | **Resolution** | 20½–22½ | Teddy says sorry. The landlord loses. The boiler is lit | Everything put right |
-| **Happy ending** | 22½–25½ | The feast, everyone asleep together, one last swing, and Safura says *Bhaiya* | Pure joy |
+| **Happy ending** | 22½–26½ | The feast, everyone asleep together, one last swing, and Safura says *Bhaiya* | Pure joy |
 
 **Bookends:** he introduces himself twice. First: "I have a very big secret." Last: "But now? I know a guy." He starts the film alone and ends it with a neighborhood.
 
@@ -36,9 +36,9 @@
 | The city protects him | A wall of turned backs |
 
 ## Who's who
-- **Ozil**, 5. *Ozilla* at home, *Pushpee* only to Fahim. **Wants** to undo one bad thing. **Needs** to stop carrying it alone.
+- **Ozil**, 5. *Ozilla* at home, *Pushpee* only to Fahim. **Wants** to undo one bad thing. **Needs** to stop carrying it alone. Scared of dogs, even tiny ones. Loves Nini's biriyani, which only comes on good days.
 - **Fahim Mama**, 6'2", neighborhood handyman, knows everyone, and knows the secret. He fixes every heater on the street except his own, because the landlord keeps the boiler room locked. A broken arm means no work at all. **Flaw:** "later."
-- **Suraya Khala**, cousin to Maa and Fahim, and a second mother to both children. Ozil literally grew up in her hands. Lives around the corner. Her ritual, *hood, zip, pat, pat*, returns in the rain and after the catch: her hands recognise him before she does. Fear comes out as anger, anger ends as a hug. She is also the one who beats the landlord, with a thermometer and a notebook.
+- **Suraya Khala**, very loud, very high voice, laughs before she can finish her own joke. Cousin to Maa and Fahim, and a second mother to both children. Ozil literally grew up in her hands. Lives around the corner. Her ritual, *hood, zip, pat, pat*, returns in the rain and after the catch: her hands recognise him before she does. Fear comes out as anger, anger ends as a hug. She is also the one who beats the landlord, with a thermometer and a notebook.
 - **Safura**, 2½, Ozil's little sister. Sees everything, knows everything, and has about six words: *Up. Aiya. No. Bye-bye.* "Up!" means *my brother is on the ceiling*; every adult picks her up instead. Mr. Pruitt is the first grown-up who actually looks where she points, and it costs the family the house. The last word of the film is her first proper *Bhaiya*.
 - **Nana**, in the window. Sees everything, says little.
 - **Nini**, the kitchen. Never seen, never heard. One tap yes, two taps no.
@@ -69,6 +69,6 @@
 - **Suraya Khala lives nearby**, not in the house. That keeps the household at exactly seven.
 - Safura is learning to say **Bhaiya** (big brother). Swap in her real word for him if it is different.
 - The family's **religion is not stated**.
-- **Ozil and Fahim use their real likenesses, as cartoons.** Everyone else is an original design. Ozil's parents have said yes (reported by the director, Dec 22, 2026). Show them the cartoon face and the finished film before it goes public. His photo stays out of this public repository.
+- **Ozil and Fahim use their real likenesses, as cartoons.** Everyone else, **including Suraya and Safura**, is an original design (confirmed). Ozil's parents have said yes (reported by the director, Dec 22, 2026). Show them the cartoon face and the finished film before it goes public. His photo stays out of this public repository.
 - **Look:** hand-painted 3D, confirmed.
 - The hero is **Makorsha Boy**. "Spider-Man" is Marvel's, so the name and suit don't appear in the film or the prompts.

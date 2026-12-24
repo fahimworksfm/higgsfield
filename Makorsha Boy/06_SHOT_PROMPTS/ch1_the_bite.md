@@ -220,6 +220,21 @@ Quick small move: he spins round grinning. Ozil speaks, mouth moving naturally, 
 **OZIL:** "Nini says yes!" → `S02-05_ozil.mp3` · lip-sync  
 **Sound:** Bangles
 
+## 02-05a · Dinner · Medium close · 5 s in the edit · Happy Wan
+
+**References:** `C01_ozil_home`, `L02`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Ozil leans forward on his knees, one finger raised, trying his luck, looking toward the right of the frame. OZIL, exactly as designed in his character sheet, a small 5-year-old boy, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: a small crowded living room in an old rented house, seen toward the front; anchors: a green front door on the left, a wide frosted three-part window with an arched top and a wooden armchair on the right, a cast-iron radiator under the window, a low lamp on a stool, peeling pale blue walls. Light: cold blue window light with one small warm lamp. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+He asks, waits, listens; his finger slowly goes down and his shoulders drop. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "And tomorrow, biriyani?" → `S02-05a_ozil.mp3` · lip-sync  
+**Sound:** TWO spoon taps. A sad little pause
+
 ## 02-06 · Dinner · Wide, low · 6 s in the edit · Happy Wan
 
 **References:** `C08_pruitt`, `L02`

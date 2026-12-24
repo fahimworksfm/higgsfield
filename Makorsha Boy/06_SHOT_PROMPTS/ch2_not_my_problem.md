@@ -359,6 +359,37 @@ Her hands tuck the hood, zip the zip, then pat his cheeks twice. Suraya speaks, 
 **SURAYA:** "Hood. Zip. Pat, pat. Perfect." → `S07-00_suraya.mp3` · lip-sync  
 **Sound:** Zip. Two soft pats
 
+## 07-00a · Lunch with June · Medium · 9 s in the edit · Happy Wan
+
+**References:** `C05_suraya`, `L12`
+
+**Still**
+```
+Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. Suraya standing with one hand on the wall, already shaking with laughter, eyes squeezed shut behind her big glasses. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Location: a narrow hallway with a long mirror, a row of shoes, a small metal bin, the inside of the green front door with a round brass doorknob. Light: dim blue, amber glow from the kitchen end. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+She tries to tell it, starts laughing, tries again, folds in half laughing. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SURAYA:** "So the pigeon goes to the doctor, and the doctor says... the doctor says..." → `S07-00a_suraya.mp3` · lip-sync  
+**Sound:** High, loud, unstoppable laughter. A cup rattles on a shelf
+
+## 07-00b · Lunch with June · Close · 5 s in the edit · Happy Wan
+
+**References:** `C01_ozil_home`, `L12`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close shot. Ozil, hood tight round his face, looking up toward the left of the frame, completely unimpressed. OZIL, exactly as designed in his character sheet, a small 5-year-old boy, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow and dark blue jeans. Location: a narrow hallway with a long mirror, a row of shoes, a small metal bin, the inside of the green front door with a round brass doorknob. Light: dim blue, amber glow from the kitchen end. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Locked-off. He waits. He blinks. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "You didn't finish." → `S07-00b_ozil_1.mp3` · lip-sync  
+**SURAYA (off screen):** "I KNOW!" → `S07-00b_suraya_2.mp3`  
+**Sound:** Still laughing, going away down the hall
+
 ## 07-01 · Lunch with June · Medium, child's eye height · 5 s in the edit · Happy Wan
 
 **References:** `C01_ozil_home`, `C10_june`, `L08`, `P03_tiffin`
@@ -473,6 +504,22 @@ Image 1 is the design of Teddy; image 2 is the location. Stylised 3D animated fe
 He finds a smile and holds out his hand. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
 **Sound:** June's cough
+
+## 07-09 · Lunch with June · Medium, child's eye height · 7 s in the edit · Happy Wan
+
+**References:** `C01_ozil_home`, `L09R`, `P13_dog`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, child's eye height shot. On the pavement Ozil hides behind the leg of a very tall man in charcoal trousers, peeping round it at a tiny fluffy white dog in a blue knitted coat, who sits looking at him politely. OZIL, exactly as designed in his character sheet, a small 5-year-old boy, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow and dark blue jeans. Prop: a very small fluffy white dog with round shiny black eyes and a slight underbite, wearing a tiny blue knitted coat. Location: looking out from the front steps across the steep street to the houses opposite: white iron railing in the near foreground, a tall plain black steel street lamp with a curved arm, stucco and pastel-sided Queens houses with a few lit windows. Light: blue dusk, warm porch light falling from behind camera. Only Ozil and the legs of one tall man. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Ozil slides further behind the leg. The dog tilts its head. Ozil speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "Mama. Dog." → `S07-09_ozil_1.mp3` · lip-sync  
+**FAHIM (off screen):** "That's a slipper with legs." → `S07-09_fahim_2.mp3`  
+**Sound:** One very small yip
 
 ## B2-01 · Breather: dusk · Close insert · 4 s in the edit · Happy Wan
 

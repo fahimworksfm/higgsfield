@@ -286,6 +286,10 @@ Stylised 3D animated feature film still, smooth rendered forms with real volume,
 ```
 Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: a fat grey pigeon with one feather sticking up and a permanently offended expression. No people, no hands. No text, no letters, no logos, no watermark.
 ```
+### `P13_dog`
+```
+Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: a very small fluffy white dog with round shiny black eyes and a slight underbite, wearing a tiny blue knitted coat. No people, no hands. No text, no letters, no logos, no watermark.
+```
 ### `P02_mask`
 ```
 Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: a homemade mask of red-and-white checked cotton gamcha cloth with two round eye holes. No people, no hands. No text, no letters, no logos, no watermark.

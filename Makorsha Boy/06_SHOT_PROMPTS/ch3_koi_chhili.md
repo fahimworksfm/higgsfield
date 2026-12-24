@@ -31,6 +31,21 @@ Slow push-in. Fahim speaks, mouth moving naturally, minimal head movement; no on
 ```
 **FAHIM:** "No, no. I can't this week. Maybe next week. Maybe spring." → `S09A-02_fahim.mp3` · lip-sync  
 
+## 09A-02a · The toolbox · Medium · 8 s in the edit · Happy Wan
+
+**References:** `C05_suraya`, `C04_fahim_cast`, `L03`
+
+**Still**
+```
+Image 1 is the design of Suraya; image 2 is the design of Fahim; image 3 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium shot. On the left Suraya leans in, trying to smile, both hands raised to tell a joke; on the right Fahim sits looking at the floor. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers, his LEFT forearm in a plain white plaster cast held in a pale blue sling. Location: the same small living room seen the other way; anchors: an open kitchen doorway on the right glowing deep amber with drifting steam and no one visible inside, a brown sofa, a wall of coats on hooks, peeling pale blue walls. Light: cold blue room, strong amber light spilling from the kitchen doorway. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+She starts brightly, slows, and lets her hands fall. She does not laugh. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**SURAYA:** "So the pigeon goes to the doctor, and the doctor... I forget." → `S09A-02a_suraya.mp3` · lip-sync  
+**Sound:** No laughter. The clock
+
 ## 09A-03 · The toolbox · Close insert · 5 s in the edit · Happy Wan
 
 **References:** `L12`, `P10_belt`
@@ -142,6 +157,35 @@ Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D ani
 He joins the ends; the whole string lights up along the avenue. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
 **Sound:** A buzz, then a glow swell
+
+## 11-04a · Making up for it · Medium wide, low · 5 s in the edit · Kling 4.0
+
+**References:** `C02_ozil_hero`, `L10`, `P13_dog`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium wide, low shot. The masked boy lands on the pavement in a perfect hero crouch, nose to nose with a tiny fluffy white dog in a blue knitted coat. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, his own brown eyes visible through the holes, plain woven checks only with no web lines and no large white eye shapes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a very small fluffy white dog with round shiny black eyes and a slight underbite, wearing a tiny blue knitted coat. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+A long beat. The dog opens its mouth. The boy shoots straight up out of the frame on a glowing thread. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Music stops. Yip. FFT!
+
+## 11-04b · Making up for it · Wide · 5 s in the edit · Happy Wan
+
+**References:** `C02_ozil_hero`, `L10`, `P13_dog`
+
+**Still**
+```
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide shot. The masked boy clings to the very top of a tall black steel street lamp; far below the tiny fluffy white dog sits and wags its tail. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, his own brown eyes visible through the holes, plain woven checks only with no web lines and no large white eye shapes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a very small fluffy white dog with round shiny black eyes and a slight underbite, wearing a tiny blue knitted coat. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+Locked-off. He hugs the lamp tighter. The tail wags faster. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**OZIL:** "Nice dog. Good dog. Go home, dog." → `S11-04b_ozil.mp3`  
+**Sound:** A siren somewhere, ignored
 
 ## 11-05 · Making up for it · Medium · 4 s in the edit · Happy Wan
 
@@ -901,7 +945,7 @@ Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated f
 ```
 Slow push-in, minimal head movement. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SURAYA:** "Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of the dark." → `S14-03_suraya.mp3` · lip-sync  
+**SURAYA:** "Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of dogs. He's afraid of the dark." → `S14-03_suraya.mp3` · lip-sync  
 
 ## 14-04 · Suraya in the rain · Extreme close · 7 s in the edit · Happy Wan
 

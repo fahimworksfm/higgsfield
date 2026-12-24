@@ -44,6 +44,9 @@ Make 6 extra faceless shots, 4 seconds each, tier B, for covering cuts: steam fr
 - **"I know a guy":** Fahim in 6A and 21, then **Ozil** in 23A. It becomes his line.
 - **The pigeon:** 6A, 15A, 23A. Rude, worried, racing.
 - **Nana the landing judge:** 11A.
+- **The dog:** 7 (hides), 11 (up a lamp post), 22 (feeds it anyway: "I'm scared too").
+- **The pigeon joke:** 7 (can't finish for laughing), 9A (can't finish for sadness), 22 (the whole room laughs). Nobody ever hears the end.
+- **Biriyani:** 2 (two taps, no), 22 (one proud tap).
 - **Home by eight:** 6, 23, 23A.
 
 ## Cut pattern
