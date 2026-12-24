@@ -8,7 +8,7 @@
 - The generator put music into some clips; those shots take their sound from a clean stretch elsewhere ("aud").
 - One title card, at the end. Subtitles only on Bangla.
 """
-import argparse, json, subprocess, sys
+import argparse, json, shutil, sys
 from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -35,12 +35,12 @@ SHOTS = [
     ("A3_greeting", "622c4d8c", 17.8, 22.8, {"grade": FACE, "subs": [(1.1, 2.75, "Peace be upon you, Udoy."), (3.7, 4.9, "How have you been?")]}),
     ("U1_no_answer", "74bacf13", 0.0, 2.0, {"grade": GOLD}),
     ("A4_sums", "622c4d8c", 25.6, 28.9, {"grade": FACE}),
-    ("B1_somebody_had_to", "74bacf13", 2.1, 3.6, {"grade": GOLD}),
+    ("B1_somebody_had_to", "74bacf13", 2.0, 3.5, {"grade": GOLD}),
     ("B2_of_mine_a", "74bacf13", 3.65, 4.75, {"grade": GOLD, "zoom": 1.08, "anchor": "tr"}),
     ("B2x_saddlebag", "42e27597", 23.9, 25.0, {"aud": ("74bacf13", 4.75)}),
     ("B2_of_mine_b", "74bacf13", 5.85, 9.9, {"grade": GOLD, "zoom": 1.08, "anchor": "tr"}),
     ("B3_mouth_blocked", "74bacf13", 10.9, 13.8, {"grade": GOLD}),
-    ("B4_dont", "74bacf13", 14.7, 17.0, {"grade": GOLD}),
+    ("B4_dont", "74bacf13", 14.6, 16.9, {"grade": GOLD}),
     ("G1_belt_off", "cef22f07", 0.5, 3.4, {}),
     ("B5_rakib_reins", "49864a79", 0.7, 3.4, {"grade": LIFT, "aud": ("74bacf13", 17.2)}),
     # the fight: no music until "Enough"
@@ -256,6 +256,7 @@ def main():
     for k in ("src", "mizan", "beds", "out"): ap.add_argument(f"--{k}", type=Path, required=True)
     ap.add_argument("--cues", required=True); a = ap.parse_args()
     if a.what in ("all", "picture"):
+        shutil.rmtree(a.out / "shots", ignore_errors=True)   # else changed shots would keep their old copy
         A.SHOTS, A.src_path = SHOTS, lambda _, n: a.src / f"{n.replace('HP', '')}.mp4"
         sys.argv = ["x", "--ep2", str(a.src), "--ep1", str(a.src), "--out", str(a.out)]; A.main()
     if a.what in ("all", "sound"): sound(a)
