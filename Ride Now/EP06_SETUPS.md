@@ -121,3 +121,7 @@ Sound (natural sound only, no music, no score, no musical tones): fire ticking i
 ```
 
 Goes before the fire (6D). Crew 1 8.8. Edit: if Rakib's lips move on Rosa's line in shot 6, play it over shot 5 and cut in on "She fed us." Lay the recorded two-note whistle over shot 7. Season 1's only look between Fahim and Rosa is shot 4.
+
+**6D checked at 4 fps, all seven usable:** riders with torches 0.6-4.3 · torch into the hay 4.6-6.6 · Cutter, his face hardens, the light goes out of it as the torch falls 8.8-11.6 · he pulls out the bar, horses go 12.3-15.5 · horses burst out of the doors 16.4-18.9 · Fahim and the panicked horse, only 19.7-21.3 then 23.0-24.2 (he has his back to the horse, so keep him short) · Rakib runs in 25.0-29.5.
+**No embers show in the manes.** Cutter's coat is brown in shot 3 and greyer in shot 4: match in the grade. Sky slightly bluer and brighter than 6E.
+**Order:** riders, torch, Cutter, bars, horses out, Fahim, Rakib runs in, then the rescue cut (6E with 6G).
