@@ -24,3 +24,6 @@ Action is motion; serious talk is stillness getting closer. Bodies still, frames
 
 Never a camera that floats or flies. One move a shot. Quiet scenes stay quiet, so that these hit.
 **Next uses:** Ep 8 brawl and chase · Ep 9 the brothers' fight · Ep 10 the train, two clips.
+
+## Niloy's camera (creator, 24 Dec: funny camera moves and framings for him)
+The camera treats him like the most solemn moment of an old western while he does something silly: low angles, still frames, one slow push in on his face, one sudden fast push for the punchline, a huge foreground animal that ignores him. Nobody on screen knows it is funny. The quiet Ep 7 talk with Fahim at the water stays plain. Avoid gun words in the prompt.
