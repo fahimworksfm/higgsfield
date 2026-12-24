@@ -16,7 +16,7 @@ Never two papers in one scene. One prepared hook at the end of each; two at most
 **Continuity:** Udoy is Mizan's prisoner from the end of Ep 3 until Ep 8. He is not at Rosa's in Ep 6 or beside Toofan in Ep 7.
 
 ## Season 2
-Moral's exposure, fire and flight as the fast, funny opening · Moral as inside man · Niloy's bigger and naked scenes · Udoy burns the ledger · Mizan's money to Amma in full · Rosa and Fahim's twelve years · the seventh brother · a foal for Rakib · Eid in the snow, early in the season.
+Moral's exposure, fire and flight as the fast, funny opening · Moral as inside man · Niloy's bigger and naked scenes · Udoy burns the ledger · Mizan's money to Amma in full · Rosa and Fahim's twelve years · the seventh brother · a foal for Rakib · Eid in the snow, early in the season · the 1887 train robbery shown in full (creator, 24 Dec: later seasons; Season 1 keeps only the envelope in the rain and the finale's "For 1887").
 **Engine:** Pierce puts $25,000 on them and every job tightens the hunt; Mizan, held by the Pinkertons, knows the rest of 1887; the man crossed off the register rides back in.
 
 ## Dropped for now

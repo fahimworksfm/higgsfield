@@ -48,3 +48,51 @@ Sound (natural sound only, no music, no score, no musical tones): a horse blowin
 ## Notes
 Checked by Crew 1 and the fisher and hunter. Toofan has burns **and** a bleeding gash from the falling lintel (hence blood, needle, bandage). MC shot 4 does not replace Apurbo pulling the coupling pin in Ep 10.
 If MB is refused: shot 2 "is rusty brown" for "is dark red"; shot 3 "a dark damp patch slowly spreads" for "a dark red stain slowly spreads".
+
+## Cut times (24 Dec, by frames, not by ear; 720p, upscale)
+**MB, the long night** (job ba80ad54-99bb-44bf-a306-4a00e3d15ceb)
+| Shot | Use (seconds) | Note |
+|---|---|---|
+| 1 water from the hat | retake | the hat is the wrong way up, so it can't hold water. Emergency: 0.2–2.0 cropped to Toofan's head |
+| 2 wringing the cloth, red water | 4.8–8.2 | strong |
+| 3 the red-and-white cloth, the stain | 8.8–11.5 | |
+| 4 the needle folded away | 13.0–17.4 | the best shot |
+| 5 combing the mane | 18.5–20.5 | the sleeve is tan, not Rakib's: crop to the mane and hand |
+| 6 breaking the gur | 22.4–24.6 | the hands look a little pale: grade darker |
+| 7 the grave, shovels | 25.2–29.9 | strong |
+
+**MA, the dog, the bells, the supper** (job 3bfd44da-6547-4462-abaa-db733e687d69)
+| Shot | Use (seconds) | Note |
+|---|---|---|
+| 1 the string goes slack | retake | the hand never clearly turns the peg; not our ektara |
+| 2 the dog wakes and stands | 4.6–9.1 | strong; the dog's frame at 8.2 becomes `prop_camp-dog` |
+| 3 the dog sits before the hand | retake | palm up says "come", not "stay". Usable: 13.0–14.2, the dog sitting alone, cropped LEFT |
+| 4 mule bells | 14.7–18.2 | |
+| 5 the last stitch | 18.9–23.5 | |
+| 6 Toofan eats and ignores everyone | 24.1–27.3 | comes before the supper in this clip |
+| 7 tortilla and rice | 27.8–29.9 | |
+
+**MC, the train and the fishing** (job 8659f777-8aa0-49ab-8622-93cacd72428a)
+| Shot | Use (seconds) | Note |
+|---|---|---|
+| 1 the led horse | 0.2–3.7 | |
+| 2 the still bell | 4.3–8.0 | |
+| 3 the driving wheels | 8.6–12.4 | strong |
+| 4 the hand on the air pipe | 13.0–17.5 | strong |
+| 5 the row of bread | 18.1–21.5 | small rolls, not dough balls; the joke still reads |
+| 6 the grasshopper on the ledger | 22.0–24.2 | keep it short: the writing isn't Bengali |
+| 7 the trout takes it | 24.8–29.9 | strong |
+
+## MD · Retakes and the dog (30 s, Muse), draft for Crew 1
+Pictures: 1 Toofan (`prop_rakib-s-horse`), 2 the ektara (`prop_apurbo-s-ektara`), 3 the dog (`prop_camp-dog`)
+```
+THE PAINT is the black-and-white paint horse from image 1. THE EKTARA is the one-string instrument from image 2. THE DOG is the dog from image 3. No human faces anywhere in this clip; people appear only as hands and arms. Nobody speaks. No music. No on-screen text. Six separate shots with clean cuts, 30 seconds. The American West in 1899, late summer. No modern objects. The camera is locked still in every shot and every picture is clearly readable.
+Shot 1 (0–6s): Night, one lantern from the LEFT. Close-up, low: the head of THE PAINT, no bridle, only a rope halter, rests on straw on the LEFT. On the RIGHT two very large brown hands hold an old black hat like a bowl: its open side faces up to the sky, its crown hangs down inside the hands, and it is full of water. The horse's lips touch the water once and ripples spread inside the hat.
+Shot 2 (6–10s): Night, low firelight from the LEFT. Extreme close-up of the top of THE EKTARA: slim brown fingers turn its one wooden peg, and the tight string above it sags loose.
+Shot 3 (10–15s): Night, bright blue moonlight. Medium close-up, side-on: THE DOG stands on the LEFT, facing RIGHT. On the RIGHT an arm in a rolled faded blue sleeve is raised, the hand upright like a stop sign, its flat palm facing THE DOG. THE DOG slowly sits down.
+Shot 4 (15–19s): Same moonlight. Medium shot from behind THE DOG: it sits alone on the pale ground, ears up, watching the empty dark hillside.
+Shot 5 (19–24s): Cold blue first light. Extreme close-up: a brown hand wrapped in a strip of white cloth, black wool sleeve at the wrist, draws a small wooden comb once, slowly, down through a long black mane.
+Shot 6 (24–30s): Grey dawn. Medium shot: THE DOG lies in the same place, its chin on its paws, eyes open, looking to the RIGHT. Hold.
+Style: Roger Deakins natural light, 35mm film grain, realistic motion.
+Sound (natural sound only, no music, no score, no musical tones): a horse's slow breathing, water, a wooden peg creaking, crickets, a dog breathing, a comb through hair, first birds far away.
+```
