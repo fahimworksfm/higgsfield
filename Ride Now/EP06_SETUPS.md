@@ -149,3 +149,6 @@ Sound (natural sound only, no music, no score, no musical tones): water running 
 Between 6A and 6D. Crew 1 8.7, screenwriter 8.6. Edit: lay Fahim's "Niloy?" over shot 2 and the recorded whistle over shot 6. Don't cut the Muse shot of his trousers drying on a branch next to this; he wears them here.
 
 **Creator, 24 Dec: leave Fahim out of the fire.** No replacement shot and no extra fire clip.
+
+**6A checked at 4 fps, all seven usable:** Rakib and Apurbo eating 0.1-2.9 · Rosa "Twelve years..." 3.2-6.9 (words from 4.5) · Fahim "I'm not much for writing" 7.5-10.7 (words 8.9-10.0) · Rosa looks, then away 11.1-15.6 (the line ends as she turns her back) · the full cup at the empty place 16.0-18.6 · "Did your mother teach you that?" / "She fed us." 18.9-23.5 (her line 19.6-20.6, his 22.7-23.5; his lips stay closed on hers) · whistle, grin, "Two notes..." 23.8-29.9 (he turns to the window 24.0-26.2, line 27.6-29.5; lay the recorded whistle and Toofan's whinny here).
+Rosa sets down tortillas, not a plate. Apurbo doesn't read as shorter when seated.
