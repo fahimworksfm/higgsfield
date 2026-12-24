@@ -113,3 +113,5 @@ Sound (natural sound only, no music, no score, no musical tones): water into tin
 ```
 
 Reviewed: Crew 1 9 with swaps, screenwriter about 9 with fixes, Western speaker pass; all merged. Fahim's cut is over his LEFT eye in 9C (RIGHT in 9B), so 9D follows 9C; leave 9B on its last wide shot. After 9D close on MH's mug and cup.
+
+**9D (two cups) checked at 4 fps, all seven usable:** "He comes with me." 0.2-3.6 (2.5-3.2) · "After he eats." 3.8-7.3 (6.1-6.9; the sun turns the top of his hair white: pull the highlights down so it reads black, or start at 5.8) · the cups 7.5-10.6 · Mizan eats 10.8-14.9 · "Fridays, she burned the rice." 15.2-18.0, "We ate it anyway." 19.6-21.2 · the laugh 21.9-24.0 · handcuffs and Agnes's line 25.3-29.5 (25.4-28.6). Mizan is half hidden behind the pew in the last shot: hold it only for her line. Then MH's mug and cup.
