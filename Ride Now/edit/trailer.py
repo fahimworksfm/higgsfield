@@ -39,7 +39,8 @@ def picture(D, p, subs):
         open(o + ".key", "w").write(key)
     with ThreadPoolExecutor(3) as ex: list(ex.map(one, jobs))
     open(f"{D}/seg/list.txt", "w").write("".join(f"file '{i:02d}.mkv'\n" for i in range(len(jobs))))
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{D}/seg/list.txt", "-c", "copy", f"{D}/picture.mkv"], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{D}/seg/list.txt", "-vf", "setpts=N/24/TB", "-fps_mode", "passthrough",   # joined segments leave small gaps that drift out of sync: count frames instead
+                    "-c:v", "libx264", "-preset", "fast", "-crf", "15", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", f"{D}/picture.mkv"], check=True)
 
 
 def piece(e, a, b, fi=.03, fo=.06):
