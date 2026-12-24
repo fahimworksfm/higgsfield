@@ -69,3 +69,23 @@ Crew 1 8.9 with swaps, Rakib's seat 8.8. In boli khela, a back flat on the earth
 
 **8A (gang breaks) checked at 4 fps, all seven usable:** Udoy 0.6-4.8 (words 0.9-2.1, 3.1-4.0) · Mizan closes 5.0-8.0 · Cutter 8.7-13.6 (line about 11.6-13.4) · "Thought so." over Mizan 13.8-17.3, his lips stay shut · Cutter walks 17.5-20.0 · Luis tears loose 20.3-24.3 · ledger to Mizan's face 24.5-29.9, Mateo runs past at 26.2-27.0.
 Grade: too bright and warm for first light; bring down and cooler, or the jump from 7E's night is hard. Udoy's gamchha is much longer than before; crop from the chest in shot 1.
+
+## 8E · The chase (closes Ep 8)
+Attach: `@char_mizan_v1`, `@prop_mizan-s-horse`, `@char_fahim_v1`, `@prop_fahim-s-horse`
+```
+Keep both men's faces EXACTLY as in their reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or seen. Nobody speaks; only breath and effort.
+@char_mizan_v1: long full black beard, pale grey frock coat, black waistcoat, string tie, light grey wide-brim hat; both his hands are bare, plain brown skin; a thick worn brown leather ledger is jammed inside his buttoned coat, its top edge showing at his chest. He rides @prop_mizan-s-horse, the white horse.
+@char_fahim_v1: very tall and broad, long worn brown canvas duster, old black flat-brim hat, grey waistcoat, his neck bare, a fresh red bruise on his own RIGHT cheekbone. He rides @prop_fahim-s-horse, the very dark horse.
+Cinematic western, 1899 American frontier, cold early morning, the sun just under the horizon, pale blue-grey sky, dry olive grass, red earth, low scattered rocks. Both men always ride toward the LEFT: the white horse in front on the LEFT, the dark horse behind on the RIGHT, and the gap is smaller in every shot. Only these two horses, always clearly two separate animals. Both men ride like hard riders, never sitting upright: standing in the stirrups, knees bent, hips just clear of the saddle, back flat and pitched far forward, chest down close to the horse's neck, hands low and moving with the horse's head, coat tails streaming behind; their hats stay on. Seven separate shots with clean cuts, 30 seconds. Fast, close and dangerous; every shot starts at a full gallop and ends before the move is finished; dirt and grass are thrown at the lens.
+Shot 1 (0–4s): Low and still in an open adobe gateway, facing in: the white horse with @char_mizan_v1 comes straight at the lens at a full gallop, fills the frame and bursts past on the LEFT, dust swallowing everything.
+Shot 2 (4–8s): Racing at knee height beside it: the dark horse with @char_fahim_v1 explodes out of that dust toward the LEFT, hooves hammering, dirt thrown at the lens.
+Shot 3 (8–13s): Long lens, side-on, both in one frame: the white horse ahead on the LEFT, the dark horse three lengths behind on the RIGHT, both stretched flat out, both riders crouched low over the necks, the gap closing.
+Shot 4 (13–17s): Close, shaking, riding just ahead of him at a three-quarter angle: @char_fahim_v1, chest down on the dark mane, teeth bared, natural dark brown eyes narrowed against the wind and fixed to the LEFT on the man in front.
+Shot 5 (17–21s): Ground level in a dry creek bed, looking up: the white horse leaps over the lens toward the LEFT and is gone; for a moment only empty sky and falling earth; then the dark horse alone leaps the same spot and lands short, the bank crumbling under its hind legs, @char_fahim_v1 thrown forward onto its neck as it scrambles up and on.
+Shot 6 (21–25s): Medium close-up, riding just behind his shoulder: @char_mizan_v1, bent low, the ledger's edge at his chest, hat brim bent by the wind, looks back over his shoulder to the RIGHT. For one moment he is almost proud. Then he turns and drives the white horse harder.
+Shot 7 (25–30s): High and wide from a rocky rise: the two horses, white and dark, one length apart, both riders bent low, race toward the LEFT, a long trail of dust behind them; far ahead at the LEFT edge, small on the empty plain, a lonely cream adobe church with a broken roof, seen only in this shot.
+Style: raw handheld energy, Roger Deakins colours, cold blue morning, shallow focus, fast shutter, never slow motion, 35mm film grain, real weight and speed, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): two horses at a hard gallop, leather, hard breath, wind, stones scattering.
+```
+
+Crew 1 8.9 and outlaw 9.2 with swaps. The saved church Element shows the INSIDE, so don't attach it. Start Ep 9 at the church door. 8D (untied horses, "It wasn't me.") waits for Moral's photos.
