@@ -66,3 +66,5 @@ Shot 7 (25–30s): Low and wide: both men have dropped back onto their knees a y
 Style: raw handheld energy, Roger Deakins colours, deep shadow, shallow focus, fast shutter, never slow motion, 35mm film grain, real weight and pain, the faces exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): bodies hitting, wood breaking, boots on boards, paper tearing, floorboards cracking, two men's ragged breath.
 ```
+
+**9B (the fight) checked at 4 fps, all seven usable:** letters burst up 0.2-3.6 · through the pew 3.9-5.7 (then only dust until 7.9; trim) · Mizan's face 8.0-9.6 (short: after that his eyes look a little glassy; pull the red down in his mouth) · the pin, he pushes up 11.8-15.5 · the throw 15.8-19.6 · the fist that doesn't come 20.5-24.5 (the best shot) · on their knees 24.8-29.9. Fahim's cut and bruise are on his RIGHT side, correct. His hat is still on in shot 2; the Muse shot of the grey hat rolling (MH 17.1-18.8) covers the change.
