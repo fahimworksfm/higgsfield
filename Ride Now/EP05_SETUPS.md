@@ -92,3 +92,26 @@ Sound (natural sound only, no music, no score, no musical tones): torch flame fl
 ```
 
 **5B checked at 4 fps, all seven usable, right hat throughout:** "Sumit bhai gave it to me" 0.5-4.4 · opens the page 5.0-8.8 · finger 10.0-11.1 or 11.3-12.4, never across both (a drop of blood vanishes and returns) · "one day before" 12.6-17.8 · Fahim's jaw 18.1-21.0 · "never knew I took it" 21.3-24.6 · Rakib flinches 24.9-29.9. The bandage sits near the elbow with the cut above it.
+
+## 5E · The dawn road (closes Ep 5)
+Attach: `@char_rakib_v1`, `@char_apurbo_v1`, `@char_fahim_v1`, `@char_abdul-chacha`, `@prop_rakib-s-horse`
+```
+Keep every man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or seen. The only spoken words are the lines written below, low and plain; English with a slight old western accent, Bangla in Bangladeshi Bengali, not Hindi, not Nepali.
+@char_rakib_v1: his own thick short black hair, exactly the cut in his reference photo, full to the crown, NO HAT; old black wool coat, maroon waistcoat, red-and-white checked gamchha at his neck, a thin grey scarf, stained with dried blood, tied tight over the coat sleeve of his own LEFT forearm, near the elbow.
+@char_apurbo_v1: about 25, a short man, faded blue shirt with rolled sleeves, brown braces, an old crushed dark brown felt hat with a wide limp brim, far too big for him, pushed back so his eyes are clear, his collar open, his neck uncovered, both palms wrapped in strips of pale cloth, dirt on his cheek.
+@char_fahim_v1: very tall and broad, long worn brown canvas duster, buttoned, old black flat-brim hat, grey waistcoat, blue-and-white checked gamchha at his neck, on a very dark horse.
+@char_abdul-chacha: an old Bengali peddler, exactly as in his reference photo, sitting on the driver's bench of a small old wooden wagon with a patched canvas cover and one brown mule.
+@prop_rakib-s-horse is the black-and-white paint horse; @char_rakib_v1 rides in front, @char_apurbo_v1 sits close behind him on the same horse, just behind the saddle, holding on to the back of his coat; two men, one horse, four legs.
+Cinematic western, 1899 American frontier, first light before sunrise on a narrow empty dirt road with two wagon ruts: cold blue air turning to soft peach, dry olive grass, ground mist. The three riders travel toward the RIGHT and look RIGHT; the wagon stands on the RIGHT, facing LEFT. The riders are moving in shots 1 to 3; from shot 5 their horses stand still beside the wagon. Seven separate shots with clean cuts, 30 seconds. Quiet and tired; the frames grow tighter as the talk goes on.
+Shot 1 (0–3s): Wide, moving beside them: the paint horse with two riders and the very dark horse with one walk toward the RIGHT through the mist, breath smoking.
+Shot 2 (3–7s): Medium close-up from the front quarter: @char_rakib_v1 in front, eyes on the road, @char_apurbo_v1 a soft blur under a hat behind his shoulder. Without turning, @char_rakib_v1 says: "Why'd he keep you?"
+Shot 3 (7–11s): Close-up: @char_apurbo_v1, under the brim of the old hat, looking down. He says: "On the paper, I'm his."
+Shot 4 (11–19s): Medium shot: @char_abdul-chacha on the wagon bench, looking LEFT. He says gently, once, in Bangladeshi Bengali: "TOH-dehr AHM-mah BOH-leh-chhehn: ACK CHHEH-leh TAH-kah PAH-tie, NAHM DAY NAH. OH-keh KHEH-teh BOH-leesh."
+Shot 5 (19–22s): Close-up: @char_fahim_v1, the black coat shoulder of the man beside him a blur at the edge of the frame, turned toward him. @char_fahim_v1 keeps his eyes to the RIGHT and shakes his head once, very slightly. His lips stay closed.
+Shot 6 (22–26s): Close-up: @char_apurbo_v1, looking up at last. He says: "The railroad wants the river valley. They ride tomorrow."
+Shot 7 (26–30s): Tight close-up: @char_fahim_v1, the first sun on his cheek, his eyes natural dark brown. He says: "Then we need Rosa."
+Style: Roger Deakins colours, soft low light, shallow focus, 35mm film grain, natural skin, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): two horses walking, leather, a mule bell once, first birds, wind in grass.
+```
+
+Crew 1 8.8, screenwriter 8.8, Bengali teacher pass, all with these swaps. Shot 4 is তোদের আম্মা বলেছেন: এক ছেলে টাকা পাঠায়, নাম দেয় না। ওকে খেতে বলিস। Subtitle: "Your Amma says: one son sends money and gives no name. Tell him to eat." Lay Amma's kitchen clip (MJ) under his voice.
