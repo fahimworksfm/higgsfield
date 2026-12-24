@@ -171,3 +171,8 @@ One full-body picture, standing relaxed, from head to bare feet, against a plain
 Coffee pot lifted off 0.2–3.8 (Ep 4) · peppermint and cup 4.5–8.1 (Ep 4) · untied rope 8.5–13.4 (Ep 7) · bare feet in the tree 13.8–18.2 (Ep 6) · loose horses 18.6–22.4 (Ep 7) · **two cups 22.8–26.2, approved retake, replaces M6789's** (Ep 8) · trousers and boots over the river 26.6–29.9 (Ep 6).
 
 Niloy's two pictures (23 Dec) approved: face, oval wire spectacles, bare feet.
+
+### P2 cut times (job 94fa37a2-53d7-445a-8395-a1919fad191d, Seedance, 24 Dec, Ep 2)
+By frames, not by ear. All seven shots usable; face, hair and Toofan hold.
+Whistle, Toofan comes 0.2–5.6 · smelling the oil 7.9–9.9 (earlier the vial touches his mouth and looks like a drink) · oil in the palm 10.4–12.7 · the comb 13.2–16.7 · Toofan watches, lowers his head 17.2–19.8 · muzzle to the water 20.2–22.8 · wet, then the smile 23.2–29.9.
+**Short version, about 12 s:** 0.2–5.0 · 13.6–15.4 · 17.8–19.4 · 21.2–22.6 · 26.0–29.0. Lay the season's one two-note whistle over shot 1.
