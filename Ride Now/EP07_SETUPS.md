@@ -21,3 +21,23 @@ Sound (natural sound only, no music, no score, no musical tones): a horse's fast
 ```
 
 Crew 1 9, Rakib's seat 8.5 and the hunter 8.1 before their fixes, now in. In the edit, after shot 5 use Muse MB 13.0-17.4 (the needle put away), then shot 6. **If the filter refuses shot 1:** `a dark red stain` -> `a dark stain`.
+
+## 7B · Dawn (Toofan dies)
+Attach: `@char_rakib_v1`, `@char_fahim_v1`, `@prop_rakib-s-horse`
+```
+Keep every named man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is seen. One spoken line only, in shot 3, in Bangladeshi Bengali, not Hindi, not Nepali.
+@char_rakib_v1: thick short black hair, NO HAT, coat off, maroon shirt with the cuffs buttoned at the wrist and a maroon waistcoat, his neck bare, both palms wrapped in strips of pale cloth, the fingers free, soot and sweat on his face; no gun. From behind, the back and crown of his head are one solid, even black of thick short hair.
+@char_fahim_v1: brown canvas duster, grey waistcoat, blue-and-white checked gamchha, tired eyes, soot on his face, in shot 4 his old black flat-brim hat held low in his hand; the taller of the two.
+@prop_rakib-s-horse, a black-and-white paint, exactly as in its picture: the same patches, the same white blaze. It lies on its right side on straw, its head toward the LEFT, resting heavily across the thigh of @char_rakib_v1, wearing only a rope halter, a folded faded gamchha with bold red-and-white checks laid over its left shoulder. Its breathing is very slow. Its legs are toward us and its back is away from us.
+Cinematic western, 1899 American frontier, first pale light, cold, mist on the grass, under an open pole lean-to on a ranch, a dead lantern on the ground. @char_rakib_v1 is always on the LEFT at the horse's head; @char_fahim_v1 is on the RIGHT, behind. Six separate shots with clean cuts, 30 seconds. Very still. Each frame is closer than the last until the end.
+Shot 1 (0–5s): Wide, low: in front, @char_rakib_v1 sits on the ground, his hurt leg stretched out stiffly, the horse's head across his other thigh, one wrapped hand moving slowly along its neck; far behind him in the mist, small and out of focus, on the RIGHT, one tall man with dark hair and a long brown coat, no hat, barefoot, sits back on his folded legs on a plain cloth in Muslim prayer, his back to us, facing the pale light, head bowed, his open hands resting on his thighs, never clasped.
+Shot 2 (5–10s): Close shot, side-on, no human face: bare fingertips hold half of a small broken lump of dark brown sugar to the lips of the horse; the lips touch it once and do not take it.
+Shot 3 (10–15s): Close-up of @char_rakib_v1, looking down to the RIGHT, dry red eyes, a small smile that asks to be believed. Quietly, to the man behind him: "DACK-hoh... KAHCH-chheh." (Bangla for "see... he's eating"; DACK as in "back", soft D with the tongue on the teeth; KAHCH with the long "a" of "father" and a puff of breath after the K; last sound "eh" as in "get"; never spoken in English)
+Shot 4 (15–19s): Close-up of @char_fahim_v1, standing, looking down to the LEFT. He knows. He says nothing. He nods once.
+Shot 5 (19–25s): Tight close shot, side-on: @char_rakib_v1 lays his forehead against the white blaze, eyes shut, his fingers slowly stroking its cheek. One thin breath leaves the nostrils of the horse, faint in the cold air; then the nostrils stay still, and the fingers stop.
+Shot 6 (25–30s): Medium shot from behind @char_rakib_v1 at shoulder height, his thick black hair full and dark, still bent over the horse's head, the horse motionless: his shoulders shake once, without a sound, and then they are still. Mist moves. Hold.
+Style: Roger Deakins look, pale grey-blue dawn, soft lens, shallow focus, 35mm film grain, realistic motion, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): a horse's slow breath, longer and longer apart, a few far birds, cloth, wind in grass; then in shot 5 the breath stops, and only the wind is left.
+```
+
+Crew 1 9, Rakib's seat 8.9, Bengali teacher 8 before the fixes, now in. Rakib says তুমি to Fahim (দেখো). In the edit: Muse MB comb and sugar before shot 2, the grave after shot 6. If the horse breathes on after its last breath, cut there or freeze it.
