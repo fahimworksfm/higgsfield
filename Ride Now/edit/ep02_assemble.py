@@ -163,7 +163,7 @@ def render(a, tmp, i, shot, out):
     if src == "black":
         run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-t", d, "-i", f"color=black:s={W}x{H}:r={FPS}",
              "-f", "lavfi", "-t", d, "-i", "anullsrc=r=48000:cl=stereo", "-vf", "format=yuv420p",
-             "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-c:a", "pcm_s16le", "-shortest", out])
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", os.environ.get("SEG_CRF", "15"), "-c:a", "pcm_s16le", "-shortest", out])
         return
     if src == "card":
         png = tmp / f"{name}.png"
@@ -171,7 +171,7 @@ def render(a, tmp, i, shot, out):
         run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", FPS, "-t", d, "-i", png,
              "-f", "lavfi", "-t", d, "-i", "anullsrc=r=48000:cl=stereo",
              "-vf", f"fade=t=in:d=1.0,fade=t=out:st={d - 1.4}:d=1.4,format=yuv420p",
-             "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-c:a", "pcm_s16le", "-shortest", out])
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", os.environ.get("SEG_CRF", "15"), "-c:a", "pcm_s16le", "-shortest", out])
         return
     vf = [f"scale={W}:{H}"]
     if o.get("crop"):
@@ -224,7 +224,7 @@ def render(a, tmp, i, shot, out):
                         f"aecho=0.85:0.55:38|83:0.22|0.12,volume=8dB,adelay={ms}|{ms}[vo];"
                         f"[bed][vo]amix=inputs=2:duration=first:normalize=0[a]")
     cmd += ["-filter_complex", fc, "-map", f"[{last}]", "-map", "[a]", "-frames:v", nf,
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-c:a", "pcm_s16le", out]
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", os.environ.get("SEG_CRF", "16"), "-c:a", "pcm_s16le", out]
     run(cmd)
 
 
@@ -279,7 +279,7 @@ def main():
                 fc += f"[{last}][{k}:v]xfade=transition=fade:duration={g[k - 1][2] / FPS}:offset={off / FPS}[x{k}];"
                 last = f"x{k}"
         run(cmd + ["-filter_complex", fc.rstrip(";"), "-map", f"[{last}]", "-an", "-r", FPS, "-c:v", "libx264", "-preset",
-                   "veryfast", "-crf", "15", "-pix_fmt", "yuv420p", f])
+                   "veryfast", "-crf", os.environ.get("SEG_CRF", "15"), "-pix_fmt", "yuv420p", f])
         return f
 
     with ThreadPoolExecutor(3) as ex:
