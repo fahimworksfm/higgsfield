@@ -45,6 +45,7 @@ Make 6 extra faceless shots, 4 seconds each, tier B, for covering cuts: steam fr
 - **The pigeon:** 6A, 15A, 23A. Rude, worried, racing.
 - **Nana the landing judge:** 11A.
 - **The dog:** 7 (hides), 11 (up a lamp post), 22 (feeds it anyway: "I'm scared too").
+- **The quarter turn:** 2 (doorknob), 7 (classroom hinge), 9A (he can't), B5 (Ozil holds, Fahim turns), 21A ("Quarter turn", and Teddy's hands do it). Never point at it with dialogue before 21A.
 - **The pigeon joke:** 7 (can't finish for laughing), 9A (can't finish for sadness), 22 (the whole room laughs). Nobody ever hears the end.
 - **Biriyani:** 2 (two taps, no), 22 (one proud tap).
 - **Home by eight:** 6, 23, 23A.

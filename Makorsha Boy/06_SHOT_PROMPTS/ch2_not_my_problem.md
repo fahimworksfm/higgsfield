@@ -491,6 +491,20 @@ He ducks through, straightens, and his head leaves the top of the frame. No one 
 ```
 **Sound:** Door creak. Tabla button
 
+## 07-07a · Lunch with June · Close insert · 4 s in the edit · Happy Wan
+
+**References:** `L08`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. The hinge of a tiny low wooden classroom door; a large hand in a camel-brown parka sleeve turns its loose screw with a small screwdriver.  Location: a kindergarten classroom with very small tables and chairs, paper snowflakes in the window, a tiny low wooden door. Light: soft bounced winter daylight. Only one man's hand. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+One quarter turn, a pat on the door, and the hand is gone. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Tick. The door stops squeaking
+
 ## 07-08 · Lunch with June · Medium · 5 s in the edit · Happy Wan
 
 **References:** `C09_teddy`, `L08`

@@ -48,7 +48,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);padding:1
 const T=[["boards","Storyboards"],["cast","Characters"],["places","Places"],["props","Props"],["shots","Shots"],["read","Script and plan"]];
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const main=$("#main");let D,texts=[];
-const pre={p0:0,p1:1,C00_ozil_face:1,F00_fahim_face:1,H01_photo:1,H01_sketch:1};
+const pre={p0:0,p1:1,C00_ozil_face:1,F00_fahim_face:1,H01_photo:1,H01_sketch:1,H01_house:1};
 let mem={};try{mem=JSON.parse(localStorage.getItem("mb-done"))||{}}catch(e){}
 let pick={};try{pick=JSON.parse(localStorage.getItem("mb-pick"))||{}}catch(e){}
 const isDone=i=>i in mem?mem[i]:!!pre[i];

@@ -139,7 +139,7 @@ Attach the latest house picture only. Restyling a photo directly keeps its photo
 Redraw image 1 as a simple cartoon line drawing for an animated film background. Clean black outlines on white paper only: no colour, no shading, no texture. Keep the same layout and camera angle, and the same doors, windows, porch, steps, gate and tree. Simplify and exaggerate everything: fat rounded shapes, slightly crooked walls, oversized windows and doors with only a few thick panes, a big puffy porch roof, roofs with only a few large wavy shingles, stone walls with only about thirty big round stones, fences with fewer, thicker bars, a chunky curling tree, three thick drooping wires. The middle house leans a little and is the star. Remove small clutter: electric meters, pipes, flowers, bushes, bins and background trees. No people, no cars. No text. 16:9.
 ```
 ### `H01_house`: step 3, the cartoon house (the master; make this before `L01`)
-**Version of Dec 22, 2026 recommended for lock; waiting for the director's yes.** If it's approved, don't regenerate it.
+**LOCKED by the director, Dec 24, 2026. Don't regenerate it.** The full-size original is the master. The prompt below is only the record.
 
 Attach `H01_sketch` as image 1 and `C00_ozil_face` as image 2. **Don't attach any earlier house picture.**
 ```

@@ -37,7 +37,7 @@
 
 ## Who's who
 - **Ozil**, 5. *Ozilla* at home, *Pushpee* only to Fahim. **Wants** to undo one bad thing. **Needs** to stop carrying it alone. Scared of dogs, even tiny ones. Loves Nini's biriyani, which only comes on good days.
-- **Fahim Mama**, 6'2", neighborhood handyman, knows everyone, and knows the secret. He fixes every heater on the street except his own, because the landlord keeps the boiler room locked. A broken arm means no work at all. **Flaw:** "later."
+- **Fahim Mama**, 6'2", neighborhood handyman, knows everyone, and knows the secret. He fixes every heater on the street except his own, because the landlord keeps the boiler room locked. A broken arm means no work at all. **Habit:** tightens every loose screw he passes. **Flaw:** "later."
 - **Suraya Khala**, very loud, very high voice, laughs before she can finish her own joke. Cousin to Maa and Fahim, and a second mother to both children. Ozil literally grew up in her hands. Lives around the corner. Her ritual, *hood, zip, pat, pat*, returns in the rain and after the catch: her hands recognise him before she does. Fear comes out as anger, anger ends as a hug. She is also the one who beats the landlord, with a thermometer and a notebook.
 - **Safura**, 2½, Ozil's little sister. Sees everything, knows everything, and has about six words: *Up. Aiya. No. Bye-bye.* "Up!" means *my brother is on the ceiling*; every adult picks her up instead. Mr. Pruitt is the first grown-up who actually looks where she points, and it costs the family the house. The last word of the film is her first proper *Bhaiya*.
 - **Nana**, in the window. Sees everything, says little.

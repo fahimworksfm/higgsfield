@@ -31,6 +31,20 @@ Locked-off. Meltwater drips. No one speaks. One continuous shot, 5 seconds. Keep
 ```
 **Sound:** Drip. Drip
 
+## B5-03 · Breather: the morning after · Medium close · 9 s in the edit · Kling 4.0
+
+**References:** `C01_ozil_home`, `C04_fahim_cast`, `L15`
+
+**Still**
+```
+Image 1 is the design of Ozil; image 2 is the design of Fahim; image 3 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium close shot. Side by side on the top step in the sunrise: on the left Ozil holds a small wooden toy train perfectly still with both hands; on the right Fahim, one arm in a cast, turns its tiny screw with a screwdriver in his good right hand. OZIL, exactly as designed in his character sheet, a small 5-year-old boy, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and navy blue rain boots. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers, his LEFT forearm in a plain white plaster cast held in a pale blue sling. Location: the same four stone steps with white iron railings, the green left door and white-grilled right door under the peaked porch, peach-cream stucco, everything coated in glittering ice. Light: low golden winter sunrise, long shadows, blue shade. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+One quarter turn. Ozil flicks the wheel; it spins and spins. Neither of them looks up. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Tick. A small wheel, whirring
+
 ## 21-01 · I know a guy · Wide · 6 s in the edit · Kling 4.0
 
 **References:** `L15`

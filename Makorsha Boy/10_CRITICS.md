@@ -44,7 +44,7 @@ Three panels, three AI critics each, read **draft 1** (`build/screenplay_draft1.
 | It'll look like clips, not cinema | Colour rules, lens rules, eight rhyming pairs |
 | Text will garble | All paper blank; text added in the edit |
 | A child near a moving car may be refused | June's face is never in a moving-vehicle shot |
-| **Aim for 14–15 minutes** | **Not fully taken.** The full version is now about 27½, by the director's choice. The animatic decides |
+| **Aim for 14–15 minutes** | **Not fully taken.** The full version is now about 28, by the director's choice. The animatic decides |
 
 ## Changed after the critics
 The director confirmed that **Safura is Ozil's 2½-year-old sister**. The aunt is Suraya Khala again: a cousin to Maa and Fahim, living nearby. Safura gained three short lines and Suraya gained the moment where she puts her keys down and stays. The critics have not seen these, nor the full-length expansion: first flight, the snowman, the ceiling comedy, the rain chase, "No more up", the boiler room, the last swing, the breathers, the cold open and the feast. Fahim also became a handyman, which answers the culture panel's note about stacked cab-and-cart clichés.

@@ -31,6 +31,7 @@ S("02-07","Medium close","L03","S","Suraya standing now in a puffy plum coat ove
 S("02-08","Medium close, slightly low","L02","P","Mr. Pruitt looks kindly down toward the right of the frame, head tilted","Slow push-in, pleasant smile never changes",5,[D("PRUITT","Not my problem.")],"The lamp hums")
 S("02-09","Close, child's eye height","L02","O_HOME","Ozil watches the open door, lips just parted, trying out words","Slow push-in",5,[D("OZIL","Not my problem.")],"Wind through the open door")
 S("02-10","Medium","L02","F N","On the left Fahim pushes the green door closed with one hand; on the right Nana sits in the armchair with a glass of tea, watching something low and out of frame","Fahim closes the door. Nana's eyes stay on the boy out of frame",6,snd="Door shuts. Silence, then the spoon starts again")
+S("02-10a","Close insert","L12","","The round brass doorknob on the inside of the green front door; a large hand in a camel-brown parka sleeve holds a small screwdriver to its loose screw","Without hurry the hand gives the screw one quarter turn, tests the knob, and is gone",4,snd="Tick. The knob stops rattling",ppl="Only one man's hand.")
 # ---- 3
 S("03-01","Extreme close, macro","L02","AAT","On the peeling pale blue wall the tiny silver spider clings and glows, legs tucked in tight","Macro, locked-off. The spider trembles; its glow flickers",5,snd="A tiny glassy shimmer",ppl="No people.")
 S("03-02","Close","L02","O_HOME","Ozil's face very near the wall, lit from below by a faint blue-white glow, eyes wide with tenderness","Slow push-in. His breath fogs",5,[D("OZIL","He's cold too.")])
@@ -92,6 +93,7 @@ S("07-04","Close","L08","J","June looks down at the spoon, quiet, then up toward
 S("07-05","Medium","L08","O_SCHOOL J","Ozil on the left slides the whole tiffin across the table to June on the right, not looking at her","He pushes it across. She looks at it, then at him",5,snd="Steel sliding on wood",props=[TIF])
 S("07-06","Close","L08","O_SCHOOL","Ozil looks up toward the top left of the frame, matter-of-fact","Locked-off",5,[D("TEACHER","Ozil, who's picking you up?",True),D("OZIL","Mama.")])
 S("07-07","Wide, very low","L08","F","Fahim bends almost double to fit through the tiny classroom door, filling it entirely","He ducks through, straightens, and his head leaves the top of the frame",5,snd="Door creak. Tabla button",tier="A")
+S("07-07a","Close insert","L08","","The hinge of a tiny low wooden classroom door; a large hand in a camel-brown parka sleeve turns its loose screw with a small screwdriver","One quarter turn, a pat on the door, and the hand is gone",4,snd="Tick. The door stops squeaking",ppl="Only one man's hand.")
 S("07-08","Medium","L08","T","Teddy waits just outside the tiny doorway, tired, holding out one hand toward someone small out of frame","He finds a smile and holds out his hand",5,snd="June's cough")
 S("07-09","Medium, child's eye height","L09R","O_SCHOOL","On the pavement Ozil hides behind the leg of a very tall man in charcoal trousers, peeping round it at a tiny fluffy white dog in a blue knitted coat, who sits looking at him politely","Ozil slides further behind the leg. The dog tilts its head",7,[D("OZIL","Mama. Dog."),D("FAHIM","That's a slipper with legs.",True)],"One very small yip",props=["P13_dog"],ppl="Only Ozil and the legs of one tall man.")
 # ---- breather 2
@@ -282,6 +284,7 @@ S("20-06","Wide","L14","F_CAST O_STEP","Fahim shifts along the step toward the r
 # ---- breather 5
 S("B5-01","Extreme wide","L21","","Dawn over the frozen rooftops, chimneys smoking, not one light on","Slow drift. Sun touches the first roof",7,snd="Nothing. Then one bird",tier="A",ppl="No people.")
 S("B5-02","Close insert","L15","","Four pairs of boots drying in a row on the porch: huge, medium, small and very small","Locked-off. Meltwater drips",5,snd="Drip. Drip",ppl="No people.")
+S("B5-03","Medium close","L15","O_STEP F_CAST","Side by side on the top step in the sunrise: on the left Ozil holds a small wooden toy train perfectly still with both hands; on the right Fahim, one arm in a cast, turns its tiny screw with a screwdriver in his good right hand","One quarter turn. Ozil flicks the wheel; it spins and spins. Neither of them looks up",9,snd="Tick. A small wheel, whirring",tier="A")
 # ---- 21
 S("21-01","Wide","L15","","The street in blazing sunrise, every branch and wire a prism","Slow pan down from the glittering tree to the steps",6,snd="Dripping, birds",tier="A",ppl="No people.")
 S("21-02","Medium","L15R","P","Mr. Pruitt at the foot of the steps, smiling up toward the left of the frame","He tips his head pleasantly",4,snd="Shoes on salt")

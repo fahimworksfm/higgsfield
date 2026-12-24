@@ -11,6 +11,7 @@ Animated short film. December, Jamaica, Queens.
 **The running joke:** Safura sees everything and knows everything, but she is only just learning to talk. She has about six words. **"Up!"** means *my brother is on the ceiling*. Every adult thinks it means *pick me up*.
 **Her small journey:** she can't say *Bhaiya* (big brother). It comes out *"Aiya."* The last word of the film is the first time she gets it right.
 **Fahim Mama** is the neighborhood handyman: yellow van, ladder on the roof, tool belt. He has fixed something in every house, so he knows everyone.
+**Fahim's hands:** he tightens every loose screw he passes, one quarter turn, without looking and without a word. When his arm breaks, he can't.
 **How the webs work:** small ones come from his hands. Big ones still need a sneeze.
 **Names:** Ozil at school. Ozilla at home. Pushpee only from Fahim. Makorsha (spider) Boy to the neighborhood.
 
@@ -75,7 +76,7 @@ He goes, and leaves the door open. Ozil tries the words on, quietly, like a new 
 
 > **OZIL:** Not my problem.
 
-Fahim, six foot two, shuts the door. NANA, in the window with his tea, has heard the boy.
+Fahim, six foot two, shuts the door. The knob is loose. Without thinking, he gives its screw a quarter turn. NANA, in the window with his tea, has heard the boy.
 
 **3. LATER**
 A tiny silver spider on the wall, glowing faintly, shivering.
@@ -191,7 +192,7 @@ Ozil doesn't know what to say, so he gives her the rest.
 >
 > **OZIL:** Mama.
 
-Fahim ducks through the tiny door, filling it. Behind him, waiting for June, a tired man in a big yellow pom-pom hat: TEDDY, her dad.
+Fahim ducks through the tiny door, filling it. On his way, one quarter turn on its squeaky hinge. Behind him, waiting for June, a tired man in a big yellow pom-pom hat: TEDDY, her dad.
 
 On the way home, a tiny white dog in a knitted coat sits on the pavement. Ozil goes behind Fahim's leg.
 
@@ -444,7 +445,7 @@ Nana, at the window, lowers his cup. Fahim moves over on the step. Room for two 
 
 ## CHAPTER FIVE: EIGHT
 
-**BREATHER.** Dawn on frozen roofs. Four pairs of boots drying in a row, from huge to very small.
+**BREATHER.** Dawn on frozen roofs. Four pairs of boots drying in a row, from huge to very small. On the top step, Ozil and the broken toy train. Ozil holds it still. Fahim turns the screw with his good hand. *One quarter turn.* The wheel spins. Half each, and nobody says it.
 
 **21. EXT. FRONT STEPS – MORNING**
 Sun on ice. Pruitt and his smile. Suraya has her notebook, twenty days of temperatures, and a CITY INSPECTOR beside her.
