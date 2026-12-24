@@ -18,6 +18,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import ep02_assemble as A
+import cinematic as C
 
 SR = 48000
 S = lambda t: int(round(t * SR))
@@ -29,11 +30,11 @@ LEVEL = {"recap_lasso": -6, "C1_posse_pours_in": -3, "C1b_white_horse": -4, "C3_
          "I3_hooves_skid": -5, "S6_posse_reins_in": -7, "S7_brothers_look_back": -3, "G0a_spurs": -9, "G0_the_mouth": -10,
          "G0_into_sun": -7}
 # sound leads and trails that differ from the picture list (seconds)
-OVER = {"A1_rim_whistle": {"lead": 0.03}, "E0_the_way_down": {"lead": 0.9, "trail": 0.5}, "G0a_spurs": {"lead": 0.9}, "G4_ammar_chithi": {"trail": 0.4}, "B_gallop_in": {"lead": 0.9},
+OVER = {"E0_the_way_down": {"lead": 0.9, "trail": 0.5}, "G0a_spurs": {"lead": 0.9}, "G4_ammar_chithi": {"trail": 0.4}, "B_gallop_in": {"lead": 0.9}, "H_stinger": {"lead": 0.5, "trail": 1.2},
         "D2_thank_me": {"trail": 0.6}, "S7_brothers_look_back": {"trail": 0.6}}
 # shouts across the canyon come back off the far wall: (delay s, level dB)
 ECHO = {"B0_wrong_way": [(0.31, -15), (0.66, -21)], "B1_says_who": [(0.24, -15), (0.55, -21)], "B2_thirty_riders": [(0.33, -19)],
-        "C2_ride": [(0.21, -14), (0.46, -19)], "D2_bismillah": [(0.29, -14), (0.63, -20)], "D2_thank_me": [(0.35, -22)],
+        "B_rakib_name": [(0.34, -20)], "C2_ride": [(0.21, -14), (0.46, -19)], "D2_bismillah": [(0.29, -14), (0.63, -20)], "D2_thank_me": [(0.35, -22)],
         "E0_the_way_down": [(0.12, -15), (0.27, -20)]}
 # the video generator put its own synth music into these clips' sound; they get real effects instead (--foley folder)
 FOLEY = {"recap_rim": ("ridge", 0.3, -34), "H_stinger": ("boots", 1.0, -38)}   # file, start, level
@@ -44,17 +45,20 @@ SHOUT = {"C2_ride": -15.5, "D1_come_on": -17.5, "D2_bismillah": -19.5, "B1_says_
 SOFT = {"A2_hoof": -25, "A3_gur": -22.5, "G4_ammar_chithi": -23, "A4_dust": -21, "recap_sleeve": -21, "E0_the_way_down": -20.5}
 LINE = -20.5
 # beds: (source, from, to: a stretch without speech), first shot, last shot, level in dB
-BEDS = [  # 30 s outdoor recordings (--beds folder), so nothing repeats: a short looped creek was heard at once
-    ("b_prairie", "recap_poster", "GAP", -42),
-    ("b_rimwind", "P1_whistle_toofan_comes", "A4_dust", -42),
-    ("b_creek", "B_gallop_in", "B3_fahim_looks_back", -43),
-    ("b_rimwind", "C1_posse_pours_in", "D2_bismillah", -44),
-    ("b_dust", "S4_boulder_falls", "S7_brothers_look_back", -38),
-    ("b_rimwind", "D2_thank_me", "D2_thank_me", -42),
-    ("b_creek", "E0_the_way_down", "F0b_rakib_rides", -47),
-    ("b_creek2", "F1_udoy_looks_up", "F3_thats_family", -45),
-    ("b_prairie", "G1_valley", "H_stinger", -36),
+BEDS = [  # 30 s outdoor recordings (--beds folder), made dark and calm by cinematic.treat_bed; levels in LUFS
+    ("b_prairie", "recap_poster", "GAP", -40),
+    ("b_rimwind", "A1_rim_whistle", "A4_dust", -40),
+    ("b_creek", "B_gallop_in", "B3_fahim_looks_back", -41),
+    ("b_rimwind", "C1_posse_pours_in", "D2_bismillah", -40),
+    ("b_dust", "S4_boulder_falls", "S7_brothers_look_back", -36),
+    ("b_rimwind", "D2_thank_me", "D2_thank_me", -40),
+    ("b_creek", "E0_the_way_down", "F0b_rakib_rides", -43),
+    ("b_creek2", "F1_udoy_looks_up", "F3_thats_family", -42),
+    ("b_prairie", "G1_valley", "BLACK3", -36),
 ]
+# the low breath of each place (made, not recorded): kind, first shot, last shot, dB
+LOWS = [("canyon", "A1_rim_whistle", "D2_thank_me", -39), ("canyon", "E0_the_way_down", "F3_thats_family", -42), ("valley", "G1_valley", "BLACK3", -40)]
+THUMPS = ["B_gallop_in", "C1_posse_pours_in", "C3_gallop_out", "D1_riders_below", "U1_udoy_escapes"]   # hooves get weight
 
 
 def dec(p, *pre, af=None):
@@ -138,7 +142,7 @@ def prep(a):
 
 
 def prep_new(a):
-    """24 Dec: the Toofan clip with the season's whistle, and the clay pot."""
+    """24 Dec: the clip of Rakib whistling and Toofan coming, with the season's one whistle instead of the clip's own."""
     if not (a.work / "P2.wav").exists():
         y = dec(a.ep2 / "P2.mp4", af="highpass=f=170,highpass=f=170,equalizer=f=233:t=q:w=8:g=-15,lowpass=f=11000")  # out: its hum and pad
         i, j, n = S(1.25), S(2.25), S(0.08)
@@ -147,12 +151,9 @@ def prep_new(a):
         air[-n:] = air[-n:] * ramp(n, False) + y[j - n:j] * ramp(n)
         y[i:j] = air
         w = dec(a.whistle)
-        w *= amp(-19 - db(w[:S(0.6)]))
-        y[S(1.45):S(1.45) + len(w)] += w
-        y[S(22.3):S(23.6)] *= amp(-3)
+        w *= amp(-20 - db(w[:S(0.6)]))
+        y[S(0.45):S(0.45) + len(w)] += w             # early in the shot, so Toofan answers it
         put(a.work / "P2.wav", y)
-    if not (a.work / "HOME.wav").exists():
-        put(a.work / "HOME.wav", dec(a.ep2 / "HOME.mp4", af="highpass=f=300"))
 
 
 def bed_loop(x, n):
@@ -268,22 +269,6 @@ def main():
         at = S(c["start"] - pre)
         seg = seg[max(0, -at):total - at]
         y[max(0, at):max(0, at) + len(seg)] += seg
-    for name, first, last, level in BEDS:
-        if first not in by or last not in by:
-            print("bed skipped:", first, last)
-            continue
-        x = dec(a.beds / f"{name}.mp3")
-        x = x[S(0.5):len(x) - S(0.5)]
-        i0, i1 = by[first], by[last]
-        lead = 0 if silent(cut[max(0, i0["i"] - 1)]) else 0.5
-        trail = 0.5
-        p, q = max(0, S(i0["start"] - lead)), S(i1["end"] + trail)
-        b = bed_loop(x, q - p) * amp(level - db(x))
-        n = S(1.0) if lead else S(0.25)
-        b[:n] *= ramp(n)
-        n = S(1.0) if trail else S(0.02)
-        b[-n:] *= ramp(n, False)
-        y[p:q] += b[:total - p]
     # Mizan's voice-over in the recap
     c = by["recap_sleeve"]
     v = dec(a.mizan, af="highpass=f=160,lowpass=f=6000,equalizer=f=3000:t=q:w=1.2:g=-3,aecho=0.85:0.55:38|83:0.22|0.12")
@@ -292,6 +277,39 @@ def main():
     room = S(c["end"]) - p + (S(1.0) if cut[c["i"] + 1]["src"] == "black" else 0)
     v = v[:room]
     y[p:p + len(v)] += v
+    # everything around the voices: spikes softened, more body, dark beds, low air (cinematic.py). The lines and the whistle stay as they are.
+    new = "B_rakib_name" in by      # not in the locked cut, which keeps the clip's first whistle
+    w0 = by["A1_rim_whistle"]["start"] + (0.25 if new else 0.0)
+    safe = [x[:2] for x in sorted(speech)] + [(w0, w0 + 1.6)]
+    c = by["recap_sleeve"]; safe.append((c["start"], c["end"]))
+    raw, keep = y.copy(), C.protect(total, safe)
+    fall = C.protect(total, [(by["S5_wall_falls"]["start"], by["S5_wall_falls"]["end"])], 0, .2)   # the wall keeps its grit
+    y = C.weight(C.deharsh(y, np.maximum(keep, fall)), keep)
+    for nm in ("F0b_rakib_rides", "F1_udoy_looks_up", "F2_far_rim"):
+        c = by[nm]; y = np.where(keep[:, None] >= 1, y, C.notch(y, [(c["start"], c["end"])], 3152))   # a steady whine in the clips
+    y = C.calm(y, keep)
+    under = np.zeros_like(y)
+    for nm in THUMPS:
+        if nm in by: under += C.thumps(y, by[nm]["start"], by[nm]["end"], -8)[0] * (1 - keep)[:, None]
+
+    def lay(x, p, q, n):
+        x[:n] *= ramp(n); x[-n:] *= ramp(n, False); under[p:q] += x[:total - p]
+    for name, first, last, level in BEDS:
+        i0, i1 = by[first], by[last]
+        lead = 0 if silent(cut[max(0, i0["i"] - 1)]) else 1.2
+        p, q = max(0, S(i0["start"] - lead)), min(total, S(i1["end"] + 1.2))
+        x = C.treat_bed(dec(a.beds / f"{name}.mp3")[S(0.5):-S(0.5)], far=-12)
+        lay(bed_loop(x, q - p) * amp(level - C.lufs(x)), p, q, min(S(2.4 if lead else .5), (q - p) // 3))
+    for i, (kind, first, last, level) in enumerate(LOWS):
+        p, q = S(by[first]["start"]), S(by[last]["end"]); x = C.air_low(q - p, kind, 7 + i)
+        lay(x * amp(level - C.db(x)), p, q, S(2.5))
+    under = C.make_room(under, y, [x[:2] for x in sorted(speech)])
+    # Rakib's whistle again, far off, just before Fahim says his name
+    if new:
+        w = dec(a.whistle); w *= amp(-31 - db(w[:S(0.6)])); far = np.zeros_like(y); p = S(by["B_rakib_name"]["start"] - 1.7); far[p:p + len(w)] += w
+        under += far * .6 + C.reverb(far, "canyon") * amp(-2)
+    print("voices untouched:", all(np.array_equal(y[S(s):S(e)], raw[S(s):S(e)]) for s, e in safe))
+    y = y + under
     put(a.cut / "EP02_production.wav", y)
     put(a.cut / "EP02_production.mov", y, a.cut / "EP02_picture.mov")
     print(f"production sound {len(y) / SR:.2f} s, peak {np.abs(y).max():.2f}")

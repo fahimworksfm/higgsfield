@@ -19,7 +19,7 @@ SR = 48000
 # strings stop dead as the boulder goes. "@" = end the cue's given second exactly at the start of that shot.
 ACOUSTIC = [
     ("m_recap_t1", "recap_poster", 0.0, 0.0, "GAP", 0.2, 1.0, -2),
-    ("e2_coldopen", "A1_rim_whistle", 0.0, 0.0, 11.2, 0.8, 2.6, -5),
+    ("e2_coldopen", "A1_rim_whistle", 1.65, 0.0, 11.2, 0.8, 2.6, -5),
     ("m_far_t1", "B0_wrong_way", 0.3, 0.0, 14.0, 0.8, 1.5, -6),
     ("m_recap_t2", "C1_posse_pours_in", -0.6, 0.3, 8.0, 0.4, 2.0, 0),    # low cello as the posse appears; hooves alone; then "Ride!"
     ("m_strain_t1", "S4_boulder_falls", -24.6, 1.4, 24.95, 0.8, 0.28, 0),
@@ -29,8 +29,8 @@ ACOUSTIC = [
     ("o5b_brother", "E4_you_left_him", 2.2, 0.0, 29.7, 2.5, 4.0, -7),
     ("m_strain_t1", "G0a_spurs", -0.4, 15.6, 10.6, 1.5, 2.2, -8),
     ("m_valley_t1", "G0_into_sun", 0.2, 6.9, 18.2, 1.5, 3.0, -4),        # the whistle enters as Udoy sees the riders
-    ("m_end_t2", "END", 0.1, 0.0, 7.5, 0.0, 1.0, -5),
-    ("m_recap_t2", "H_stinger", 0.8, 0.0, 7.2, 0.4, 0.8, -5),
+    ("m_end_t2", "END", 0.1, 0.0, 7.8, 0.0, 1.6, -5),
+    ("m_recap_t2", "H_stinger", 0.8, 0.0, 7.2, 1.2, 1.6, -10),
 ]
 CUES = [
     ("e2_recap", "recap_poster", 0.0, 0.0, "GAP", 0.3, 1.6, -2),
@@ -83,6 +83,7 @@ def main():
     for name, shot, off, cin, until, fi, fo, g in (ACOUSTIC if a.score == "acoustic" else CUES):
         x = decode(next(f"{d}/{name}.mp3" for d in a.cues.split(":") if os.path.exists(f"{d}/{name}.mp3")))
         x *= 10 ** ((MUSIC_RMS - loud_rms(x) + g) / 20)
+        if name == "e2_coldopen" and "B_rakib_name" not in cut: off = 0.0   # the locked cut
         t0 = cut[shot]["start"] + off
         t1 = cut[until]["end"] if isinstance(until, str) else t0 + until
         seg = x[int(cin * SR):int(cin * SR) + int((t1 - t0) * SR)].copy()

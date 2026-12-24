@@ -31,17 +31,25 @@ SHADE = "curves=all='0/0.02 0.2/0.30 0.5/0.64 1/1',hue=s=0.65,colorbalance=rm=.0
 COOL = "colorbalance=rm=-.05:gm=.01:bm=.05:rs=-.02:bs=.03,eq=saturation=0.92"                  # W1 leans purple-brown
 WARM = "selectivecolor=greens=0 .25 .1 .1:yellows=0 .08 -.05 .06,colorbalance=rm=.03:bm=-.03:rh=.03:bh=-.03,eq=saturation=0.9"                  # late gold, less green
 HANDS = "selectivecolor=reds=0 .06 .10 .28:yellows=0 .04 .08 .22,eq=gamma=0.94,colorbalance=rm=.02:bm=-.03"
-QUARREL = ("curves=all='0/0 0.5/0.43 1/0.90',selectivecolor=yellows=.08 .02 -.34 .08:greens=.08 .1 -.35 .08:neutrals=.02 0 -.03 0,"
-           "eq=saturation=.92,colorbalance=rm=-.02:bm=.015")   # Rakib: olive wall to grey
-WALL = "selectivecolor=yellows=.05 .06 -.42 .14:greens=0 .15 -.35 .1:cyans=-.25 0 0 .05:whites=0 0 -.1 .05,eq=saturation=.93:gamma=1.03"  # Fahim, Udoy: green wall to grey
-WIDE = "huesaturation=colors=c+b:saturation=-0.45:strength=2,eq=saturation=.9,colorbalance=rm=.01:bm=-.02"   # the wide: blue wall to grey
-EVENING = "selectivecolor=greens=0 .15 -.35 .05:yellows=0 .05 -.2 .05"
+QUARREL = "curves=all='0/0 0.5/0.45 1/0.95',hue=s=0.78,colorbalance=rm=-.06:gm=.005:bm=.05:rs=-.02:bs=.03"      # Rakib to match Fahim
 DUSK = "curves=all='0/0 0.5/0.38 1/0.82',colorbalance=rh=.04:bs=.05:bm=.04"                    # Udoy looks up, at dusk
 SLIDE = "curves=all='0/0 0.5/0.43 1/0.88',colorbalance=rm=-.03:bm=.04"                         # U1 darker and bluer
 RIM = "curves=all='0/0 0.6/0.57 1/0.9'"                                                        # B0's sky down to B2's
 PINK = "eq=saturation=0.82,colorbalance=rm=-.02:gm=.01:rh=.02:bs=.02"                                     # Udoy at sunset
 TAN = "colorbalance=rs=.04:rm=.06:gm=-.02:bm=-.04:rh=.04:gh=-.01:bh=-.04,eq=gamma=0.9:saturation=0.92"                   # S4's stone to match RD2
 SUNSET = "eq=saturation=0.7,colorbalance=bm=.04:bh=.05"                                        # G3's sky towards G2
+
+WALLS = {  # the canyon walls only; skin is untouched (colour tables keyed on hue, in luts/)
+    'E0_the_way_down': 'lut3d=file=@wall_wide.cube:interp=tetrahedral',
+    'E1_spectacles': 'lut3d=file=@wall_sun.cube:interp=tetrahedral',
+    'E2_you_left_apurbo': "curves=all='0/0 0.5/0.45 1/0.95',hue=s=0.78,colorbalance=rm=-.06:gm=.005:bm=.05:rs=-.02:bs=.03,lut3d=file=@wall_rakib.cube:interp=tetrahedral",
+    'E3_left_him_alive': 'lut3d=file=@wall_sun.cube:interp=tetrahedral',
+    'E4_you_left_him': "curves=all='0/0 0.5/0.45 1/0.95',hue=s=0.78,colorbalance=rm=-.06:gm=.005:bm=.05:rs=-.02:bs=.03,lut3d=file=@wall_rakib.cube:interp=tetrahedral",
+    'E3b_fahim_takes_it': 'lut3d=file=@wall_sun.cube:interp=tetrahedral',
+    'E5_udoy_looks': 'lut3d=file=@wall_sun.cube:interp=tetrahedral',
+    'F3_thats_family': 'lut3d=file=@wall_dusk.cube:interp=tetrahedral',
+}
+LUTS = str(Path(__file__).resolve().parent / "luts").replace(" ", "\\ ") + "/"
 
 # options: subs, flip, zoom + anchor, box (crop x:y:w:h), grade, crush, memory
 #   dis: dissolve into the next shot (frames; inside the in/out points)   fin / fout: fade from / to black (frames)
@@ -54,19 +62,14 @@ SHOTS = [
     ("recap_sleeve", EP1 + "F", 11.6, 14.4, {"vo": ("mizan", 0.35), "memory": True, "fout": 8, "trail": 0.4}),
     ("GAP", "black", 0, 1.0, {}),
     # A: cold open, Rakib and Toofan
-    # P2 (24 Dec): he whistles, Toofan comes; Episode 6 needs this. The whistle is the season's one recording (ep02_sound.py)
-    ("P1_whistle_toofan_comes", "P2", 0.2, 5.0, {"fin": 10, "lead": 0.6}),
-    ("P2_comb", "P2", 13.6, 15.4, {}),
-    ("P3_toofan_watches", "P2", 17.8, 19.4, {}),
-    ("P4_muzzle_splash", "P2", 21.4, 22.95, {"trail": 0.6}),  # the splash runs on over his wet face
-    ("P5_wet_smile", "P2", 26.0, 29.0, {}),
-    ("A1_rim_whistle", "RA", 1.45, 2.85, {}),                 # after its old whistle
+    ("A1_rim_whistle", "P2", 0.2, 4.7, {"fin": 10, "lead": 0.6}),
     ("A2_hoof", "RA", 3.4, 6.7, {"subs": [(1.1, 3.1, "Easy, Toofan. Easy.")]}),
     ("A3_gur", "RA", 6.8, 11.62, {"subs": [(2.35, 3.55, "Eat your gur."), (3.75, 4.75, "The brothers are coming today.")]}),
     ("A3b_toofan_ears", "I", 12.0, 13.9, {"lead": 0.4}),
     ("A4_dust", "RA", 11.95, 16.0, {"dis": 14}),  # his line "...So's everybody else." is at 14.2-15.35: never cut before it
     # B: back to the present
     ("B_gallop_in", "S", 0.05, 3.55, {}),
+    ("B_rakib_name", "1C", 22.1, 23.9, {}),                    # Fahim hears the whistle: "Rakib." (first time we hear the name)
     ("B0_wrong_way", "R1", 6.8, 9.35, {"grade": RIM}),
     ("B1_says_who", "S", 3.7, 7.0, {}),
     ("B2_thirty_riders", "R2", 4.1, 7.35, {"trail": 0.7}),  # "And a white horse." over Fahim
@@ -93,23 +96,22 @@ SHOTS = [
     ("S7_brothers_look_back", "S", 25.9, 29.6, {}),
     ("D2_thank_me", "RD2", 9.8, 14.95, {}),
     # E: the creek
-    ("E0_the_way_down", "E0", 0.1, 8.04, {"lead": 0.5, "grade": WIDE}),      # opens on the two of them waiting below
-    ("E1_spectacles", "E", 0.0, 3.85, {"grade": WALL}),
+    ("E0_the_way_down", "E0", 0.1, 8.04, {"lead": 0.5}),      # opens on the two of them waiting below
+    ("E1_spectacles", "E", 0.0, 3.85, {}),
     ("E2_you_left_apurbo", "RC", 0.2, 2.6, {"grade": QUARREL, "trail": 1.1}),  # "Twelve years." over Fahim
-    ("E3_left_him_alive", "E", 10.5, 13.2, {"grade": WALL}),
+    ("E3_left_him_alive", "E", 10.5, 13.2, {}),
     ("E4_you_left_him", "RC", 4.6, 7.7, {"grade": QUARREL}),
-    ("E3b_fahim_takes_it", "E", 9.25, 10.95, {"grade": WALL}),
-    ("E5_udoy_looks", "E", 16.8, 19.8, {"dis": 14, "grade": WALL}),
+    ("E3b_fahim_takes_it", "E", 9.25, 10.95, {}),
+    ("E5_udoy_looks", "E", 16.8, 19.8, {"dis": 14}),
     ("E6_horses_drink", "S8", 8.3, 11.4, {"zoom": 1.4, "anchor": "l", "grade": WARM, "lead": 0.5}),
     ("E4b_fahim_alone", "S8", 12.2, 15.8, {"zoom": 1.5, "anchor": "tl", "grade": WARM}),
     ("E7_sugar_shared", "S8", 21.1, 24.6, {"grade": HANDS, "dis": 8}),  # the gur is in Udoy's hand before it dissolves
-    ("E8_clay_pot", "HOME", 12.2, 14.6, {"dis": 10}),          # where the gur comes from: the drop falls at 13.2
     # F: dusk
     ("F0_ride_on", "T", 0.6, 4.6, {}),
     ("F0b_rakib_rides", "T", 4.8, 8.0, {}),
     ("F1_udoy_looks_up", "F", 0.0, 3.7, {"grade": DUSK}),
     ("F2_far_rim", "W2", 1.0, 5.5, {"aud": ("F", 5.0), "zoom": 1.15}),
-    ("F3_thats_family", "RC", 8.1, 12.7, {"grade": EVENING}),
+    ("F3_thats_family", "RC", 8.1, 12.7, {}),
     # G: the valley
     ("G0a_spurs", "X", 23.2, 24.4, {"lead": 0.5}),
     ("G0_the_mouth", "T", 9.2, 12.7, {}),
@@ -119,12 +121,21 @@ SHOTS = [
     ("G1b_udoy_sees", "S3", 28.35, 29.9, {"grade": PINK}),
     ("G2_white_horse", "G", 5.0, 9.5, {}),
     ("G3_letter", "Gremake", 10.3, 16.2, {"crush": True, "box": "1130:636:680:40", "grade": SUNSET}),  # closer: it reads as a letter, no text
-    ("G4_ammar_chithi", "S3", 25.8, 28.4, {"subs": [(0.9, 2.2, "Amma's letter.")], "grade": PINK}),
-    ("BLACK1", "black", 0, 0.7, {}),
-    ("END", "card", 0, 4.0, {}),
-    ("BLACK2", "black", 0, 0.5, {}),
-    ("H_stinger", "H", 0.0, 8.0, {"box": "1536:864:0:0", "aud": ("F", 0.0), "fin": 12, "fout": 14, "lead": 0.5}),
+    ("G4_ammar_chithi", "S3", 25.8, 29.2, {"subs": [(0.9, 2.2, "Amma's letter.")], "grade": PINK}),
+    ("BLACK1", "black", 0, 1.2, {}),
+    ("END", "card", 0, 8.0, {}),
+    ("BLACK2", "black", 0, 1.0, {}),
+    ("H_stinger", "H", 0.0, 8.0, {"box": "1536:864:0:0", "aud": ("F", 0.0), "fin": 12, "fout": 24, "lead": 0.5, "trail": 1.2}),
+    ("BLACK3", "black", 0, 1.5, {}),
 ]
+
+if not os.environ.get("RIDE_NEW_CLIPS"):   # every shot as the creator approved it (V11); only the ending breathes
+    SHOTS = [("A1_rim_whistle", "RA", 0.0, 2.85, {"fin": 10, "lead": 0.6}) if s[0] == "A1_rim_whistle" else s for s in SHOTS if s[0] != "B_rakib_name"]
+    WALLS = {}
+
+for _s in SHOTS:
+    if _s[0] in WALLS:
+        _s[4]["grade"] = WALLS[_s[0]].replace("@", LUTS)
 
 
 def run(cmd):
@@ -159,7 +170,7 @@ def render(a, tmp, i, shot, out):
         centre_card(png, [("RIDE NOW", font("Rye-Regular.ttf", 190), 200)])
         run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", FPS, "-t", d, "-i", png,
              "-f", "lavfi", "-t", d, "-i", "anullsrc=r=48000:cl=stereo",
-             "-vf", f"fade=t=in:d=0.4,fade=t=out:st={d - 0.5}:d=0.5,format=yuv420p",
+             "-vf", f"fade=t=in:d=1.0,fade=t=out:st={d - 1.4}:d=1.4,format=yuv420p",
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", "-c:a", "pcm_s16le", "-shortest", out])
         return
     vf = [f"scale={W}:{H}"]

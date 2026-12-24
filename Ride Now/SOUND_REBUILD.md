@@ -28,25 +28,15 @@ Ep 1: new preferred in most windows, ridge 4 of 4. Ep 2: new preferred in most w
 The old version was Udoy's first memo sped up 15% and put through a noise remover and the voice changer: boxy, higher than his other lines (111-120 Hz against 97-102). He re-recorded it on 23 Dec: clean, the right length at its own pace, 95-98 Hz. Fahim chose that recording through Udoy's EN clone (option 2), with 0.3 s more air between the sentences (`edit/ep01_twelve_years.py`). Finals are at -15.5 LUFS, true peak about -1.4 dB.
 Gemini's speech voices work through the OpenAI-style address (`chat/completions`, `modalities: ["audio"]`, lowercase voice names), but not its native address with our key. Not tried yet: the credit ran out. The dollar figures in `listen.py` for the hydrogen, neon and pro models are guesses and came out too low.
 
-## Episode 1 V6 (24 Dec): re-cut around 1A, 1B, 1C and the Muse clip M12
-Built by `edit/ep01_recut_v6.py` (shot list, colour, voices, beds and music in one place). 3:07.
-- **In:** trout, second cup, trout gone, "Fahim bhai", 1B's camp talk with "Leave the pot. Ride now.", cup into the coat, riderless horse, canyon light, all of 1C, Toofan's tail, lone cup before the letter.
-- **Out:** V4's camp close-ups, kicked dirt over the fire, long empty creek, falling stones, old creek talk, the rider on the skyline.
-- **"Still too sweet":** 1B 24.30-25.62 (before that the pot is in frame), cropped 4x above the pot.
-- **Home river (H1A, 0.5-3.1, mirrored):** what Udoy sees when he looks up from the letter.
-- **Voices:** Udoy's new lines go through his English clone; "Baro bochhor" is the approved recording; "Fahim bhai" is his Bangla clone until he records it.
-- **1A, 0-8 s, has a steady synth tone (196 and 393 Hz):** its sound is not used there.
-- **Season whistle:** two notes, about 2050 then 1480 Hz, with canyon echo, taken from 1C 18.12-20.0 (the script writes `rakib_whistle_season.wav`). Not yet put into Episode 2's opening.
-- **1887 to 1899:** undecided; the history card still sits between them.
-- **Free line check:** sherpa-onnx with the whisper-turbo model from its GitHub releases runs locally, no credits.
+## LOCKED (24 Dec): Episode 1 v2 and the first Episode 2 are the approved cuts
 
-## Episode 2, v12 (24 Dec)
+The creator: "stick with ep 1 v2 and ep 2 v1". Don't put new clips (1A, 1B, 1C, M12, H1A, the long Rakib and Toofan clip) into Episodes 1 or 2.
+The two re-cut briefs of 24 Dec, and the notes elsewhere that ask for those clips in Episodes 1 and 2, are withdrawn. The clips are kept for later episodes.
+Music stays. No credits without asking.
 
-v11 plus additions; 193.5 s became 206.75 s.
-- Cold open: Rakib and Toofan (P2) before the rim shot. Its own whistle is replaced by the season's two-note recording
-  (`--whistle`), at 0:10. The rim shot now starts after its old whistle, so there is only one.
-- Clay pot drop (H1A) after the gur is shared, 2.4 s.
-- Argument scene: the three wall colours (blue, green, olive) are graded to one grey: WIDE, WALL, QUARREL, EVENING.
-- Already in v11, unchanged: Setup 8 "Ride!", horses drinking, Fahim alone, sharing the gur, Udoy's whisper.
-- Left out for pace: wringing the gamchha, the canteen, all of M12.
-- Still waiting: Rakib's own "Bismillah" (D2, 1:23).
+- Delivered: Ep 1 "v5" and Ep 2 "v13". Every shot is the approved one (checked frame against frame); only the sound around the voices and the ending are new.
+- `edit/cinematic.py`: darker, calmer, narrower backgrounds, softened spikes, more low end, canyon air, one slow limiter. The voices are not processed.
+- Ep 1: `ep01_recut_v7.py` (sound in `ep01_sound_v7.py`); ending `titles/ep01_titles.py endA`: the coat holds, slow fade, a breath of black, then RIDE NOW.
+- Ep 2: `ep02_assemble.py`, `ep02_sound.py`, `score_ep02.py`, then `cinematic.final_bus`; the title card holds 8 s.
+- `--new-clips` / `RIDE_NEW_CLIPS=1` builds the unused alternatives.
+- Crew's advice for the spare clips: one short step back per episode at most, at a moment of loss, entered on a matching object. First to try: Episode 4, the second cup.
