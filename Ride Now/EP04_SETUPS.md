@@ -204,3 +204,11 @@ Pick-up for 4C, the page coming out: Muse clip ME, 1.0–5.0.
 - **4C shot 4** (12.5–15.8, Sumit's hands on the ledger): the front hand shows only three fingers. **Do not use.** His hands by the candle are fine.
 - **Muse ME shot 1** (the page comes out): thumb and three fingers until 3.3. **Use only 3.4–4.7**; after 4.8 the writing on the next page changes.
 - **4D shot 2** (the cups): a third hand is in frame until 5.7. **Use only 5.9–8.8**; both cups are already on the rock.
+
+## Cut times: 4E (job 1a4bf76d-e175-493c-8497-e6fd1ab4c18b, 24 Dec)
+Checked at 4 frames a second, not by ear. Faces, wounds and Pierce hold. **Fault: Mizan wears white gloves in shots 3, 5 and 7.** The white glove belongs to Pierce alone (1887), so hide Mizan's.
+Buggy 0.2-4.7 · Pierce's glove on the rail 5.0-7.8 · Mizan, hat on, 8.0-8.7, then hat off 11.1-11.9 (cut to Pierce's glove between them) · "The book is your business…" 12.1-17.8 · "Cleared…" 18.1-21.6 **crop** `crop=iw*0.75:ih*0.75:iw*0.2:0` (removes Mizan's hand) · Udoy 21.9-25.3 · Mizan 29.1-29.9 only. The lapel wipe and the hat going back on are redone in 4F shot 1.
+
+## Cut times: Muse MR, hand fixes (job 96a9f517-da4e-4002-a85d-1b0438320c5d, 24 Dec)
+Sumit's hand on the ledger 0.3-7.4 and the page coming out 7.9-13.0: thumb and four fingers, correct. These replace 4C shot 4 and ME shot 1. The hands look older and paler than Sumit: grade them darker and browner, keep them short. End at 13.0; after that the hand leaves and the page stays behind.
+Do not use: the water (two small buckets, not cups); the envelope hand (old, only two fingers and a thumb in view). For the envelope keep MI 22.5-23.8.
