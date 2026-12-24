@@ -77,3 +77,25 @@ Grade: it is grey daylight, the rescue is blue dawn. Bring 6F down and bluer to 
 **6G checked at 4 fps: six of seven shots usable, much stronger than 6E:** sprint, the beam hits 0.3-4.1 (hit at 3.0) · straining 4.4-7.9 (best 6.7-7.9) · gallop 8.1-12.0 · bursts in 12.7-15.6 (best 12.7-14.2) · rope snaps tight 15.8-20.1 (best 16.4-17.7) · timber hits Toofan 21.3-23.0 (hit at 21.9), up again 23.8-24.5.
 Not needed: 24.7-29.9. He walks out head first and calmly, the roof doesn't fall, Rakib is small and unclear. Use 6E 25.2-29.8 for the exit.
 **Rough cut that works, 25 s (clip start+length):** 6E 0.3+1.2 · 6G 0.8+3.0 · 6G 6.7+1.2 · 6E 8.5+1.6 · 6E 12.9+1.3 · 6G 8.3+1.3 · 6G 4.6+0.8 · 6E 16.0+1.2 · 6G 12.7+1.5 · 6G 15.0+0.6 · 6E 20.9+1.4 · 6G 16.4+1.3 · 6G 21.3+1.7 · 6G 23.8+0.7 · 6E 23.2+1.4 · 6E 25.2+4.6.
+
+## 6D · Torches (the barn is set on fire)
+Attach: `@char_cutter_v1`, `@char_fahim_v1`, `@char_rakib_v1`, `@loc_rosa-barn-front`, `@loc_rosa-barn-fire`
+```
+Keep every named man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No gun is drawn or fired. No words, only shouts of effort.
+@char_cutter_v1: a broad Black man, shaved head, short thick beard, scar through one eyebrow, long dark brown oilskin coat, black low-crowned hat.
+@char_fahim_v1: very tall and broad, long worn brown canvas duster, old black flat-brim hat, grey waistcoat, blue-and-white checked gamchha.
+@char_rakib_v1: thick short black hair, NO HAT, old black wool coat, maroon shirt and waistcoat, faded gamchha with bold red-and-white checks at his neck; no gun, no holster. From behind, the back and crown of his head are one solid, even black of thick short hair.
+The hired men are strangers, dark kerchiefs tied over their faces up to the eyes, dusty coats and hats.
+Cinematic western, 1899 American frontier, first grey light before sunrise. The barn is @loc_rosa-barn-front in shots 1 and 2 and the same barn burning, @loc_rosa-barn-fire, from shot 5; in shots 3 and 4 only its orange glow is seen. The pole corral is at the LEFT of the barn, open yard on the RIGHT; the riders come from the RIGHT. Seven separate shots with hard cuts, 30 seconds. URGENT and violent: every shot begins with the action already happening at full speed and ends before it is finished. The camera is handheld and close, shaken by every impact, but the face or the action always stays readable in the frame. Flames, sparks and dust pass close in front of the lens.
+Shot 1 (0–4s): Low, racing alongside: three masked riders gallop hard from RIGHT to LEFT with burning torches streaming fire, the dark barn growing at the LEFT edge of the frame.
+Shot 2 (4–8s): Handheld, at the open barn door: a masked man swings his torch and hurls it into the hay; fire runs up the dry wall in one breath and lights his eyes.
+Shot 3 (8–12s): Tight close-up of @char_cutter_v1, facing LEFT, a torch burning beside his face. Horses scream inside. His jaw locks; the torch drops out of the bottom of the frame.
+Shot 4 (12–16s): Low, handheld: @char_cutter_v1 on foot, wrenches the last bar out of the corral gate and flings it aside; frightened horses surge out past him toward the RIGHT.
+Shot 5 (16–20s): Low, in front of the burning barn: four loose brown and bay horses, bare-backed, burst out of the glowing doorway and past the camera toward the RIGHT, whites of their eyes showing, sparks and small flames caught in two of the manes.
+Shot 6 (20–25s): Handheld close medium at the burning doorway: a loose brown horse, bare-backed, charges LEFT, back toward the fire; @char_fahim_v1 throws himself across its path, arms wide, duster flying; it skids, wheels and bolts away to the RIGHT.
+Shot 7 (25–30s): Handheld, running close behind @char_rakib_v1: he sprints toward the burning doorway, a hemp rope wound round his left wrist, throws his wet right sleeve across his mouth, ducks under the flames and is swallowed by the smoke.
+Style: raw handheld energy, Roger Deakins colours, orange fire against cold grey dawn, fast shutter, shallow focus, 35mm film grain, realistic weight and speed, never slow motion, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): hooves pounding, torches tearing in the wind, fire catching with a roar, horses squealing and slamming against their stalls, wooden bars clattering down, a man shouting with effort, timber cracking.
+```
+
+Goes before 6E. Crew 1 8.8, outlaw 8 before the fixes, now in. **If the filter refuses:** shot 2 `swings his torch and hurls it into the hay; fire runs up the dry wall in one breath` -> `lets go of his torch; it falls into loose hay, and orange light leaps up the wall` · shot 5 `sparks and small flames caught in two of the manes` -> `glowing embers caught in two of the manes`.
