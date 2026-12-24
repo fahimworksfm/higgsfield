@@ -27,3 +27,10 @@ Shot 6 (25–30s): Cold grey dawn. Close shot from above: burnt cheroot ends lie
 Style: Roger Deakins natural light, 35mm film grain, realistic motion.
 Sound (natural sound only, no music, no score, no musical tones): an iron pan clanging on dirt, then dead silence, fire crackling, rope slipping, a spoon scraping, one bean on wood, a far horse, dawn wind.
 ```
+
+## Cut times (24 Dec, checked at 4 frames a second, not by ear)
+**MJ Amma (job a5b6d1ad-1d76-4a33-a952-754384de0c30).** Hands correct. **Fault: red and white bangles on her wrist, the sign of a married Hindu woman; Amma is a Muslim widow. The two hand shots must always be cropped.**
+Boats 0.2-5.0 · rice pot 5.5-10.1 · washing rice 10.5-16.0 **crop** `crop=iw*0.84:ih*0.84:iw*0.08:ih*0.16` · covered plate 16.3-22.0 · coins and blank paper 22.4-25.4 **same crop** · Amma from behind 25.8-29.9 **crop** `crop=iw*0.8:ih*0.8:iw*0.02:0` (her garment ends at the knee).
+**MK Moral (job 7dae86a8-e5bf-4d03-9333-f205da543aed).** Eps 4 and 5 only.
+Pan and frozen boots 0.2-4.9 · ash falls 5.5-8.3 (after that a loose bit of ash appears from nowhere) · knot slips 12.0-14.6 (it loosens, it does not fall off) · tiptoe with the spoon 16.2-22.0 · torn coffee bags 24.2-26.2 **crop** `crop=iw*0.74:ih*0.74:iw*0.26:0` (the bean is far too big) · row of cheroot ends 28.3-29.9 **crop** `crop=iw*0.7:ih*0.7:iw*0.14:0` (a coffee bean strayed into this shot).
+For later prompts: write "bare wrist, no bangles" for Amma.
