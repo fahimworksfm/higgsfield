@@ -12,3 +12,15 @@ The creator: "Alot of these action and serious scenes looks less intense and urg
 
 ## Serious talk
 Action is motion; serious talk is stillness getting closer. Bodies still, frames tightening from medium close-up to extreme close-up. Over-the-shoulder shots, standing too close. Hands busy under pressure. Cut to the listener while the line goes on. Overlap voices in the edit only: interruptions inside a clip break the lip-sync.
+
+## Camera moves the creator loves (24 Dec, the barn rescue, 6G)
+"i really liked the camera movements of rakib in burning barn getting saved by toofan. those camera movements where fun to watch." Use at least four in every action clip, each in its own shot, and name the move first in the shot line:
+1. **Runs with him:** handheld, running beside or close behind; it goes down when he goes down.
+2. **Races at knee height:** low, alongside a gallop, dirt thrown at the lens.
+3. **Gets charged:** low and still, facing the opening; the horse or man bursts at the lens and past it.
+4. **Is dragged along:** close on him at floor level, jerked by the same pull.
+5. **Stumbles backward:** in front of him, retreating as he comes at us, the danger collapsing behind him.
+6. **Shakes in his face:** tight close-up, sparks or dust in front of the lens.
+
+Never a camera that floats or flies. One move a shot. Quiet scenes stay quiet, so that these hit.
+**Next uses:** Ep 8 brawl and chase · Ep 9 the brothers' fight · Ep 10 the train, two clips.
