@@ -40,7 +40,7 @@ SEG = [
                                           "sub2": [(0.55, 1.95, "Twelve years, brother."), (2.75, 4.60, "Twelve years nobody came.")]}),
     ("portrait_burns", "V4", 78.583, 80.417, {}),
     ("lucky", "1B", 18.90, 21.62, {"vf": LIFT, "own": -9}),
-    ("sweet", "1B", 23.95, 25.625, {"vf": "crop=480:270:905:42,scale=1920:1080:flags=lanczos,unsharp=7:7:0.7," + LIFT, "own": -9}),  # cropped above the pot
+    ("sweet", "1B", 24.30, 25.625, {"vf": "crop=480:270:905:42,scale=1920:1080:flags=lanczos,unsharp=7:7:0.7," + LIFT, "own": -9}),  # cropped above the pot
     ("cup_away", "1A", 25.60, 28.50, {"vf": LIFT, "own": 0}),
     ("ride_now", "1B", 26.30, 29.60, {"vf": "hflip," + LIFT, "own": -10}),     # mirrored, so he looks at Udoy
     ("stone", "V4", 85.917, 88.75, {"own": None, "amb": (86.4, 88.7)}),        # its first 0.1 s is the end of V4's "sweet"

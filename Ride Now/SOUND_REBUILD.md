@@ -29,10 +29,10 @@ The old version was Udoy's first memo sped up 15% and put through a noise remove
 Gemini's speech voices work through the OpenAI-style address (`chat/completions`, `modalities: ["audio"]`, lowercase voice names), but not its native address with our key. Not tried yet: the credit ran out. The dollar figures in `listen.py` for the hydrogen, neon and pro models are guesses and came out too low.
 
 ## Episode 1 V6 (24 Dec): re-cut around 1A, 1B, 1C and the Muse clip M12
-Built by `edit/ep01_recut_v6.py` (shot list, colour, voices, beds and music in one place). 3:08.
+Built by `edit/ep01_recut_v6.py` (shot list, colour, voices, beds and music in one place). 3:07.
 - **In:** trout, second cup, trout gone, "Fahim bhai", 1B's camp talk with "Leave the pot. Ride now.", cup into the coat, riderless horse, canyon light, all of 1C, Toofan's tail, lone cup before the letter.
 - **Out:** V4's camp close-ups, kicked dirt over the fire, long empty creek, falling stones, old creek talk, the rider on the skyline.
-- **"Still too sweet":** 1B 23.95-25.62, cropped 4x above the pot.
+- **"Still too sweet":** 1B 24.30-25.62 (before that the pot is in frame), cropped 4x above the pot.
 - **Home river (H1A, 0.5-3.1, mirrored):** what Udoy sees when he looks up from the letter.
 - **Voices:** Udoy's new lines go through his English clone; "Baro bochhor" is the approved recording; "Fahim bhai" is his Bangla clone until he records it.
 - **1A, 0-8 s, has a steady synth tone (196 and 393 Hz):** its sound is not used there.
