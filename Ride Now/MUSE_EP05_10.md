@@ -83,14 +83,14 @@ If MB is refused: shot 2 "is rusty brown" for "is dark red"; shot 3 "a dark damp
 | 6 the grasshopper on the ledger | 22.0–24.2 | keep it short: the writing isn't Bengali |
 | 7 the trout takes it | 24.8–29.9 | strong |
 
-## MD · Retakes and the dog (30 s, Muse), draft for Crew 1
+## MD · Retakes and the dog (30 s, Muse), checked by Crew 1
 Pictures: 1 Toofan (`prop_rakib-s-horse`), 2 the ektara (`prop_apurbo-s-ektara`), 3 the dog (`prop_camp-dog`)
 ```
-THE PAINT is the black-and-white paint horse from image 1. THE EKTARA is the one-string instrument from image 2. THE DOG is the dog from image 3. No human faces anywhere in this clip; people appear only as hands and arms. Nobody speaks. No music. No on-screen text. Six separate shots with clean cuts, 30 seconds. The American West in 1899, late summer. No modern objects. The camera is locked still in every shot and every picture is clearly readable.
-Shot 1 (0–6s): Night, one lantern from the LEFT. Close-up, low: the head of THE PAINT, no bridle, only a rope halter, rests on straw on the LEFT. On the RIGHT two very large brown hands hold an old black hat like a bowl: its open side faces up to the sky, its crown hangs down inside the hands, and it is full of water. The horse's lips touch the water once and ripples spread inside the hat.
-Shot 2 (6–10s): Night, low firelight from the LEFT. Extreme close-up of the top of THE EKTARA: slim brown fingers turn its one wooden peg, and the tight string above it sags loose.
-Shot 3 (10–15s): Night, bright blue moonlight. Medium close-up, side-on: THE DOG stands on the LEFT, facing RIGHT. On the RIGHT an arm in a rolled faded blue sleeve is raised, the hand upright like a stop sign, its flat palm facing THE DOG. THE DOG slowly sits down.
-Shot 4 (15–19s): Same moonlight. Medium shot from behind THE DOG: it sits alone on the pale ground, ears up, watching the empty dark hillside.
+THE PAINT is the black-and-white paint horse from image 1. THE EKTARA is the one-string instrument from image 2. THE DOG is the dog from image 3. Copy only the animals and the instrument from the images, never their backgrounds or light. No human faces anywhere in this clip; people appear only as hands and arms. Nobody speaks. No music. No on-screen text. Six separate shots with clean cuts, 30 seconds. The American West in 1899, late summer. No modern objects. The camera is locked still in every shot and every picture is clearly readable.
+Shot 1 (0–6s): Night, one lantern from the LEFT. Close-up from slightly above, looking down into the hat: the head of THE PAINT, no bridle, only a rope halter, rests on straw on the LEFT. On the RIGHT two very large brown hands in worn brown canvas sleeves hold an old black hat like a bowl: its open side faces up to the sky, its crown hangs down inside the hands, and it is full of water. The horse's lips touch the water once and ripples spread inside the hat.
+Shot 2 (6–10s): Night, low firelight from the LEFT. Extreme close-up of the top of THE EKTARA: slim brown fingers grip the one wooden peg and twist it a clear half turn; the tight string running down from it goes slack and sags.
+Shot 3 (10–15s): Night, bright blue moonlight. Medium close-up, side-on: THE DOG stands on the LEFT, facing RIGHT. On the RIGHT an arm in a rolled faded blue sleeve is raised, the hand upright like a stop sign, fingertips pointing at the sky, seen edge-on, its flat palm facing THE DOG. THE DOG slowly sits down.
+Shot 4 (15–19s): Same moonlight. Medium shot from behind THE DOG: it sits alone on the pale ground, head up, watching the empty dark hillside.
 Shot 5 (19–24s): Cold blue first light. Extreme close-up: a brown hand wrapped in a strip of white cloth, black wool sleeve at the wrist, draws a small wooden comb once, slowly, down through a long black mane.
 Shot 6 (24–30s): Grey dawn. Medium shot: THE DOG lies in the same place, its chin on its paws, eyes open, looking to the RIGHT. Hold.
 Style: Roger Deakins natural light, 35mm film grain, realistic motion.
