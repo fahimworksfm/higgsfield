@@ -44,3 +44,5 @@ Sound (natural sound only, no music, no score, no musical tones): wheels hammeri
 ```
 
 Reviewed: Crew 1 8.9 with swaps, outlaw 9 with fixes, director 8.6 with fixes; all merged. 10C opens on the stopped car: riders close in, the side door slides open, two pairs of empty hands come out raised (the guards give up), then Fahim: "For 1887." Show Apurbo riding in, or one line on how he got aboard.
+
+**10A (boarding) checked at 4 fps, all seven usable:** wheels, legs, tilt up to Fahim 0.2-4.1 · he comes up and grabs 5.0-7.6 · boots dragged 7.8-11.8 (the green car shows on the RIGHT, the wrong end: crop the right third away) · Rakib's face 12.2-15.8 · the brakeman 17.5-20.1 · the club against the sun 20.4-23.2 (the best) · Rakib jumps and laughs 23.5-29.9. Rakib's horse came out golden, not bay: it is Rosa's palomino, borrowed for the day, and she is riding it again in 10C.
