@@ -87,7 +87,7 @@ def sound(W, L, total, name="V7"):
     if new:
         B1, C1 = dec(f"{W}/new24/1B.mp4"), dec(f"{W}/new24/1C.mp4")
         OWN = {"fish": (A1, -4, 14.6), "pour": (A1, 5, 8.458), "scatter": (A1, -8, 12.875), "fahim_bhai": (A1, -2, 15.0),   # fish: a quiet stretch, the clip's own has a synth tone
-               "riders": (B1, -10, 8.708), "leave_the_pot": (B1, -9.5, 26.292), "laugh": (C1, 4, 13.875)}
+               "riders": (B1, -10, 8.708), "leave_the_pot": (B1, -9.5, 26.292), "laugh": (C1, 4, 13.875), "look_up": (FX, 0, 141.542)}   # look_up keeps the sound it had: only the picture is the other clip
     else: OWN = {}
     for nm, s in L.items():
         if s["src"] == "V4": seg(FX, s["in"], s["at"], s["nf"] / 24)

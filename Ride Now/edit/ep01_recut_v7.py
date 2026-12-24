@@ -20,7 +20,7 @@ SEG = [  # name, source, in, out, look, mirrored
     ("rider", "V4", 36.792, 41.667), ("fahim_bhai", "1A", 17.917, 20.167, LIFT), ("looks_up", "V4", 43.083, 45.375), ("camp", "V4", 45.375, 67.167),
     ("riders", "1B", 8.708, 13.042, WARM), ("turn", "V4", 70.583, 71.667), ("ridge", "V4", 71.667, 85.917), ("stone", "V4", 85.917, 88.292),
     ("leave_the_pot", "1B", 26.292, 28.958, WARM, True), ("chase", "V4", 88.75, 138.417), ("i_said_ride", "V4", 138.417, 141.417),
-    ("laugh", "1C", 13.875, 17.0, "LAUGH"), ("rim", "V4", 141.542, 156.208), ("pot", "POT", 0, 3.5, "POT"), ("ending", "END", 0, 431 / 24)]
+    ("laugh", "1C", 13.875, 17.0, "LAUGH"), ("look_up", "1C", 17.25, 19.875, "LAUGH"), ("rim", "V4", 144.167, 156.208), ("pot", "POT", 0, 3.5, "POT"), ("ending", "END", 0, 431 / 24)]
 LOCKED = [("camp", "V4", 0, 156.208), ("ending", "END", 0, 431 / 24)]
 SUB = {"fahim_bhai": (1.30, 2.95, "Brother Fahim."), "looks_up": (-.95, .70, "Brother Fahim.")}   # one subtitle across the cut
 f = lambda t: round(t * FPS)
