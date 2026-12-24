@@ -52,7 +52,7 @@ Attach: `@char_fahim_v1`, `@char_udoy_v1`, `@prop_udoy-s-horse`
 Cinematic western, 1899 American frontier, sunset in a wide golden grass valley, deep orange low light from the RIGHT, the sun disc never in frame, full on their faces, a warm sky and the golden valley soft behind them. Seven separate shots with clean cuts, 30 seconds, all at eye level.
 Shot 1 (0–4s): Medium shot of @char_fahim_v1 on horseback watching a fight off screen to the RIGHT. Silent. He starts forward in the saddle, then stops himself, jaw tight.
 Shot 2 (4–8s): Tight close-up of @char_udoy_v1, looking toward the RIGHT. Silent. Lips closed, no voice heard, he goes completely still behind his spectacles.
-Shot 3 (8–12s): Close-up of @char_fahim_v1, very still, looking toward the RIGHT: "He's not going anywhere with you, MEE-zahn."
+Shot 3 (8–12s): Close-up of @char_fahim_v1, very still, looking toward the RIGHT: "He's not going anywhere with you."
 Shot 4 (12–16s): Close-up of @char_udoy_v1, looking toward the RIGHT; something settles in his face: "I'll go."
 Shot 5 (16–19s): Close-up of @char_fahim_v1 turning his head toward the LEFT, to Udoy beside him; a plea, not loud, in Bangladeshi Bengali, not Hindi, not Nepali: "OO-doy. JAHSH nah." (meaning "don't go"; never spoken in English)
 Shot 6 (19–24s): Close-up of @char_udoy_v1 turning his head toward the RIGHT, to Fahim beside him, almost smiling: "Somebody has to close the book."

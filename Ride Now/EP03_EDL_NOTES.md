@@ -19,7 +19,7 @@ Times are seconds in each source file, measured by Crew 2 on 22 Dec 2026. Every 
 
 **Listen (nobody but Fahim can hear):** possible music in A 0 – 17 and A-P 0 – 3.5 and 5.2 – 6.9. If it is music, mute it and lay wind and hooves.
 
-**Story order for the rest:** fight (Setups 4 and 5, with ridge threat, Fahim starting forward and the fist insert) → "Enough." → "Told you. Don't." → Rakib on his back, forehead on his horse, remounts (Setup 3) → bridge wide (Setup 6 shot 4) → "Bring me the book, Udoy. You come with it." → "He's not going anywhere with you, Mizan." → "Then nobody's going anywhere, Fahim." → letter → Udoy silent → "Same Amma." → "I'll go." → Mizan's nod → "Udoy. Jash na." → "Somebody has to close the book." → gamchha goodbye → rides away (Setup 6) → black, title → dusk (Setup 7).
+**Story order for the rest:** fight (Setups 4 and 5, with ridge threat, Fahim starting forward and the fist insert) → "Enough." → "Told you. Don't." → Rakib on his back, forehead on his horse, remounts (Setup 3) → bridge wide (Setup 6 shot 4) → "Bring me the book, Udoy. You come with it." → "He's not going anywhere with you." → "Then nobody's going anywhere, Fahim." → letter → Udoy silent → "Same Amma." → "I'll go." → Mizan's nod → "Udoy. Jash na." → "Somebody has to close the book." → gamchha goodbye → rides away (Setup 6) → black, title → dusk (Setup 7).
 
 ## Setup 1 · Mizan (30 s, 22 Dec 19:19): all keep
 
@@ -41,7 +41,7 @@ Lift his face slightly in the grade in every shot.
 |---|---|---|---|
 | Fahim and Udoy watch the fight | 0.0 – 4.0 | | keep. A bonus two-shot. Split at 2.0 around the ridge and gun inserts |
 | E2-2 Udoy hears his letter, silent | 4.2 – 7.5 | | keep. Lay Mizan's reading (Setup 1, 19.2 – 21.1) over it |
-| E1-1 "He's not going anywhere with you, Mizan." | 8.9 – 11.7 | 9.5 – 11.2 | keep |
+| E1-1 "He's not going anywhere with you." | 8.9 – 10.66 | 9.6 – 10.62 | **cut picture and sound at 10.66**: the clip goes on to say "Mizan" (10.72 – 11.24), and Fahim never says his name. Go straight to Mizan |
 | F1 "I'll go." | 13.4 – 15.6 | 14.5 – 15.0 | keep; the silent head is good |
 | F2 "Udoy. Jash na." | 16.2 – 19.1 | 17.0, 18.0 – 18.6 | **eyes look right, away from Udoy.** Retake is Setup 7 shot 1. Until then use 16.2 – 18.8 |
 | F3 "Somebody has to close the book." | 20.2 – 23.3 | 21.0 – 22.2 | keep |
