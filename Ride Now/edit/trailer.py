@@ -66,9 +66,10 @@ def sound(D, p):
         if l.get("echo"): lay(voice, C.reverb(np.concatenate([x, np.zeros((S(2.5), 2), np.float32)]), "canyon") * amp(l["echo"]), l["at"] - min(pad, a))
     for e in p["sfx"]:
         x = piece(e, e["in"], e["out"], max(.01, e.get("fade_in") or .01), max(.03, e.get("fade_out") or .03))
-        lay(fx, x * amp(e["gain_db"] if e.get("relative") else e["gain_db"]), e["at"])
-    fx = C.weight(C.deharsh(fx, np.zeros(n, np.float32)), np.zeros(n, np.float32), 5)
-    fx += C.reverb(fx, "valley") * amp(-17)
+        lay(fx, x * amp(e["gain_db"]), e["at"])
+    keep = C.protect(n, [(e["at"], e["at"] + e["out"] - e["in"]) for e in p["sfx"] if e.get("keep")])   # the whistle stays as recorded
+    fx = C.weight(C.deharsh(fx, keep), keep, 5)
+    fx += C.reverb(fx * (1 - keep[:, None]), "valley") * amp(-17) + C.reverb(fx * keep[:, None], "canyon") * amp(-7)
     for e in p["beds"]:
         x = C.treat_bed(dec(e["src"])[S(.5):-S(.5)], far=-12); ln = S(min(e["to"], n / SR)) - S(e["from"])
         x = bed_loop(x, ln) * amp(e["lufs"] - C.lufs(x)); k = S(min(1.2, ln / SR / 3)); x[:k] *= ramp(k); x[-k:] *= ramp(k, False); lay(bed, x, e["from"])
@@ -82,8 +83,8 @@ def sound(D, p):
         k = np.interp(np.arange(n) / SR, [a - .08, a, b, b + .05], [1, 0, 0, 1]); g = np.minimum(g, k)
     mus *= g[:, None]
     mus = C.eq(mus, [(20, -12), (40, 0), (1500, 0), (2500, -2), (5000, -4), (20000, -7)])
-    mus = C.make_room(mus, voice, lines, want=11, most=9, ease=.45)
-    fb = C.make_room(fx + bed, voice, lines, want=10, most=9, ease=.35)
+    mus = C.make_room(mus, voice, lines, want=11, most=16, ease=.4)
+    fb = C.make_room(fx + bed, voice, lines, want=11, most=14, ease=.3)
     out, rep = C.final_bus(voice + fb + mus, -14.5, -1.5, 5.0); print(rep)
     put(f"{D}/mix.wav", out)
     for t, x in (("voice", voice), ("fx", fx), ("bed", bed), ("music", mus)): put(f"{D}/stem_{t}.wav", x)
