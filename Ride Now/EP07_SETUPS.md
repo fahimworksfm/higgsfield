@@ -111,3 +111,7 @@ Sound (natural sound only, no music, no score, no musical tones): fire ticking, 
 ```
 
 Crew 1 9; Mizan's seat 8.3 and screenwriter 8.4 before the fixes, now in. The outline in shot 3 is Rakib. Udoy's answer ("I kept the numbers. They never added up.") and Sumit's "I filed the receipt." can open Ep 8.
+
+**7C (grave and ride) checked at 4 fps:** digging 0.1-3.7 · Fahim kneels and digs by hand 3.9-8.3 (long; cut 5.2-7.2 if needed) · [Muse MB four shovels, 25.2-29.9] · hand on the mound 8.9-11.9 (thumb and four fingers) · bay horse sniffs the braid, foot to stirrup 12.1-15.6 · gallop 18.3-20.1, the fastest-looking part (Rakib sits too upright before that) · blue gamchha 20.3-24.6 · close-up 24.8-26.8 ONLY.
+**Do not use 26.9-30.0 as it is:** the firelight made his irises glow red. A plain red desaturation doesn't cure it; it needs a tracked mask on each eye. End on the lowered eyes breathing in the cloth.
+Grade: grave shots too bright and green, bring down to 7B; a red sunset line behind the boulders in shot 6, darken toward 7D's night.

@@ -27,3 +27,5 @@ Never a camera that floats or flies. One move a shot. Quiet scenes stay quiet, s
 
 ## Niloy's camera (creator, 24 Dec: funny camera moves and framings for him)
 The camera treats him like the most solemn moment of an old western while he does something silly: low angles, still frames, one slow push in on his face, one sudden fast push for the punchline, a huge foreground animal that ignores him. Nobody on screen knows it is funny. The quiet Ep 7 talk with Fahim at the water stays plain. Avoid gun words in the prompt.
+
+**Eyes and fire:** never write that firelight "finds" the eyes, or "red eyes". 7C came out with glowing red irises. Put the light on the cheek instead.
