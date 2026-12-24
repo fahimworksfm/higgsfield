@@ -115,3 +115,6 @@ Sound (natural sound only, no music, no score, no musical tones): two horses at 
 ```
 
 Version 1 was rejected 'due to copyright restrictions' (24 Dec, cause unknown). If version 2 is blocked too, split it: Part 1, Fahim only, 15 s: shots 2, 4 and the dark horse's half of 5. Part 2, Mizan only, 15 s: shots 1, 6, 7. Drop shot 3.
+
+**8E version 2 (the chase) passed the copyright check. Checked at 4 fps, all seven usable:** gate and burst 1.2-3.2 · Fahim out of the dust 4.2-7.6 · side by side 7.9-13.0 · Fahim's face 13.3-16.8 · the leaps 17.2-21.1 · Mizan looks back, nearly smiles 21.4-23.6 (stop there: after that a brown box shows under his coat) · the plain and the church 26.3-29.9.
+Edit: the red dust turned the white horse pinkish cream. Pull orange and red down on the horse and dust (shots 1, 3, 5, 6). Fahim's bruise is on his LEFT cheek in 13.3-16.8 (RIGHT everywhere else): don't mirror it, he must look LEFT; keep it to about 2 seconds.
