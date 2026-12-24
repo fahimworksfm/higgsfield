@@ -187,3 +187,9 @@ Checked by frames, not by ear.
 By frames, not by ear. All seven shots usable; faces, wounds and spectacles hold.
 Wide 0.2–3.8 · "It was never about the book." 4.2–7.5 · "It's about Fahim." 7.9–11.6 (the best shot; Udoy looks almost into the lens, trim if it bothers) · "Fahim comes back for his people…" 12.0–17.6 · Udoy glances at the gate 18.0–21.0 · tea into the blue mug, handle turned 21.4–25.4 · Mizan, smile fades 25.8–29.9.
 The blue mug looks newer than in M457: grade it darker so it reads as the same one. The ground is dry here; no puddle shots straight next to it.
+
+## Cut times: 4C (job 68daac47-95bc-4998-844c-021683241e8c, 24 Dec)
+By frames, not by ear. Faces and wounds hold.
+"You have beautiful handwriting" 0.2–4.1 · "And you're still his lawyer." 4.5–8.0 · "Somebody has to be." 8.5–12.0 · hands on the ledger 13.0–15.8 (the page only starts to lift, and the writing isn't Bengali: cut on the lift, 1.5 s, straight to the candle) · Sumit by the candle, slip from the hat 16.2–20.7 · rice and the paper 21.2–25.3 **crop** `crop=iw*0.8:ih*0.8:iw*0.16:ih*0.2` · Apurbo understands 25.8–29.9 **crop** `crop=iw*0.8:ih*0.8:iw*0.2:ih*0.05`.
+**Why the crops:** Apurbo's ektara came out as a six-string instrument with a wooden body, because its picture wasn't attached. From now on attach `@prop_apurbo-s-ektara` in every setup where he carries it.
+Pick-up, free, Muse: hands only, the page coming away from the ledger.
