@@ -39,3 +39,4 @@ Sound (natural sound only, no music, no score, no musical tones): fire crackling
 Wagon, old hat, dawn road: approved.
 **ME cut times** (job 4ddd4f8a-31f3-45a2-bc75-33007b75b466, Muse, 720p, upscale; by frames, not by ear)
 The page comes out 1.0–5.0 (Ep 4, inside 4C) · two torches climb 6.5–10.9 · the cap falls 11.3–13.5 · the cigar smokes 16.0–19.9 (it is already on the ground) · firelight through the gate 22.3–24.3 (before that the doors swing open by themselves) · the wagon 24.7–29.9.
+Closer check, 24 Dec: the page, use only 3.4–4.7 (three fingers before that). The cigar does fall into frame: use 15.8–19.9.

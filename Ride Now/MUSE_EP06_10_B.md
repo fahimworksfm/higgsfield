@@ -68,3 +68,10 @@ Sound (natural sound only, no music, no score, no musical tones): a rail humming
 **MI train** (fb6aae8e-ee49-4763-9fd6-0b477003a44e): all seven. Coins 0.3–4.0 · train 4.6–8.2 · firebox 8.8–12.2 · shadow 12.9–17.5 · eight riders (counted) 18.1–22.1 · envelope 22.6–23.8 and 27.0–29.8, best 27.0–29.0 · express car 24.3–26.5.
 **MG chase** (29f472f1-8e27-4b83-9254-2d4797643583): six work, one needs a crop. **Shot 1 runs LEFT: flip it**, 0.3–4.0 · shale 5.2–8.3 · shadows 8.9–11.5: the lower horse has no rider, so crop to the upper shadow (about the top half) · dust 13.2–18.1, turn the yellow down · dark horse walks 18.8–23.2, no saddle seen: crop to the legs · broken rail 23.8–26.0 · empty dust 26.6–29.8.
 **MF Rosa's ranch** (52a099e0-02f5-40d8-a7a4-e853167f52c2): all seven. Ranch at night 0.3–4.7 · moth 5.3–8.2 · dough 8.8–12.2 (the hands look older than Rosa's: keep it to a second or two) · her hat and the empty peg 12.9–16.5 · cat 17.1–20.4 · rooster 21.1–25.4 · torches 26.1–29.8 (four flames in the last frames, not six; reads well).
+
+## Closer check, 24 Dec (4 frames a second, hands zoomed): these replace the cut times above
+- **MD:** the peg 5.4–8.0 (then the thumb drops out of sight) · the comb 19.8–23.6.
+- **MH:** the hat 17.1–18.8 (then the brim changes shape).
+- **MI:** firebox 8.6–10.3 (then the thrown coal is back on the shovel) · envelope 22.5–23.8, then 29.4–29.9; skip 27.6–29.2, the resting hand shows a thumb and three fingers · the express car is already standing still, only the hose and smoke move.
+- **MG:** hooves 0.3–2.5, flipped · shadows, upper half only, 9.0–11.4.
+- **MF:** no new problems.

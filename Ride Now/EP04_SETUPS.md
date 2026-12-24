@@ -199,3 +199,8 @@ By frames, not by ear. All seven shots usable; faces, hats and heights hold. **T
 From behind, the fire far below 0.2–3.6 · the second cup, water 4.5–8.8 · "He's not here, bhai." 9.3–12.4 · "I know." 12.9–16.4 · the two of them, the cup moved 16.9–21.1 · the stone ticks the cup 21.6–24.5 · both heads turn, Fahim's hand: wait 24.9–29.9 (last image of the episode).
 The cup stands on the rock in the two-shots and on the ground in the insert: keep the insert short.
 Pick-up for 4C, the page coming out: Muse clip ME, 1.0–5.0.
+
+## Closer check, 24 Dec (4 frames a second, hands zoomed): these replace the cut times above
+- **4C shot 4** (12.5–15.8, Sumit's hands on the ledger): the front hand shows only three fingers. **Do not use.** His hands by the candle are fine.
+- **Muse ME shot 1** (the page comes out): thumb and three fingers until 3.3. **Use only 3.4–4.7**; after 4.8 the writing on the next page changes.
+- **4D shot 2** (the cups): a third hand is in frame until 5.7. **Use only 5.9–8.8**; both cups are already on the rock.
