@@ -142,3 +142,6 @@ Sound (natural sound only, no music, no score, no musical tones): a stove tickin
 
 Reviewed: Crew 1 8.9, all fixes in. Fahim's bareheaded shots with the OLD short straight hair, to be replaced: 6A 7.0-10.9 (shot 1) · 7B 15.3-19.0 (shot 2) · 7D 3.8-7.4, 11.5-18.2, 21.0-24.6, 24.9-29.9 (shots 3, 4, 6, 5). Every other clip of Episodes 1 to 10 has him in his hat or already in curls (9B, 9C, 9D). 7B's blurred praying figure can stay.
 7D order: hands in water (old) · new 3 · Niloy's line (old) · new 4 · Rakib alone (old) · new 6 "I know." · new 5 he sits down.
+
+**Hair fix checked at 4 fps (24 Dec): right hair in all six shots.** Kitchen "I'm not much for writing." 0.1-4.9 · nod under the pole roof 5.1-9.3 · hands in the water 9.5-12.8 · eyes close, looks back RIGHT 13.0-18.8 · walks over and sits by Rakib 19.0-24.6 · "I know." 24.8-29.9 (line about 26.0-26.6, not confirmed by software).
+Slips, all scarf only: his neck is bare in the kitchen (the prompt asked for the gamchha), and he wears the gamchha in the four moonlight shots, where Rakib should have it (Rakib's looks red in the 19.0 shot). Fix in the edit: crop the two moonlight close-ups in to the face; keep the wides dark and short.
