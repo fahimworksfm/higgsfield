@@ -99,3 +99,28 @@ Reviewed: Crew 1 8.9, outlaw 9.2, all fixes in.
 The green car has a sliding door here and a row of windows in 10B: treat it as the car's other side, and don't cut the two wides together. Fahim's cut is on his LEFT eyebrow, correct; the bruise is on the same side, minor.
 
 **The seventh name is Arafat (আরাফাত), given by the creator.** The crossed-out-name scene is still shot last. Until then no shot shows his name.
+
+## NB3 · Same hand (Ep 9, 2 seconds after "Same hand wrote both.") Attach: 1 `@prop_torn-page`, 2 the signature crop (mizan-signature.png)
+```
+A close top-down photograph, 16:9, shallow focus: two old papers lie side by side on wide, pale, dusty grey-brown church floorboards, hard warm sunlight falling across them. Ignore the dark wooden table in Image 1.
+On the RIGHT: the lower part of the small pale buff receipt from Image 1, still pasted on its cream ruled page, seen very close, its handwritten Bengali signature মিজান exactly as in Image 2, the same letters, the same slant, the same dark blue ink. The printed lines above it run out of the top of the frame.
+On the LEFT: the lower corner of one large page from an old Calcutta crew broker's register of 1886, a cloth-bound Bengali account book: thick cream country paper gone brown at the edges, faint red ruled lines, a dark water stain along the edge. On its last ruled line is one handwritten Bengali signature, the same word, মিজান, copied stroke for stroke from Image 2, clearly written by the same man: the same letter shapes, the same slant, the same open curve sweeping up and over the first letter, the same small gaps in the top line, and the same short separate dash after the last letter, only the ink is old brown-black instead of blue. No other writing on this page.
+The two signatures sit at the same height in the middle of the picture, close to each other, both perfectly sharp, so that anyone can see they match.
+Bengali script only on the left paper, never Hindi Devanagari, no numbers, no English there. No hands, no stamps. Photorealistic, 35mm film look, natural paper texture, warm brown and grey colours.
+```
+## NB4 · The seven names (Ep 10, the last picture) Attach: the signature crop only. NOT the torn page.
+```
+A top-down close photograph, 16:9: one old page of a Calcutta crew broker's register from 1886, a cloth-bound Bengali account book: thick cream country paper gone brown at the edges, faint red ruled lines, a dark water stain along the edge, lying on dark worn wood in low warm lamplight. Use Image 1 only for the handwriting: the same man's hand, the same steel pen and slant, but in old brown-black ink. The page is one plain whole sheet. The bottom of the page is outside the frame.
+On the page is one handwritten column of exactly seven Bengali names, one name on each ruled line, evenly spaced, large and easy to read, spelled exactly like this from top to bottom:
+মিজান
+ফাহিম
+উদয়
+রাকিব
+সুমিত
+অপূর্ব
+আরাফাত
+Bengali script only, never Hindi Devanagari. Keep every small mark: the dot under য় in উদয়; the dot under র, and no dot under ব, in রাকিব; in অপূর্ব the hook under প and the small slanting stroke above ব.
+The seventh name, আরাফাত, at the bottom, is crossed out with one hard, slightly slanting stroke of darker, blacker ink through the middle of the letters, clearly below their top line, pressed so hard that the pen has scratched the paper; the name can still be read clearly under the stroke. The other six names have no mark on them.
+Nothing else is written anywhere: no numbers, no English, no title, no signature, no stamp. No hands. Photorealistic, 35mm film look, natural paper texture, the names in sharp focus, the edges soft.
+```
+Reviewed: Crew 1 8.9 and 9, Bengali teacher (spellings correct), historian (broker's own book, cream paper, red ruling). If the letters keep failing, someone writes both pages by hand and we photograph them.
