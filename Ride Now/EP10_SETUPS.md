@@ -46,3 +46,24 @@ Sound (natural sound only, no music, no score, no musical tones): wheels hammeri
 Reviewed: Crew 1 8.9 with swaps, outlaw 9 with fixes, director 8.6 with fixes; all merged. 10C opens on the stopped car: riders close in, the side door slides open, two pairs of empty hands come out raised (the guards give up), then Fahim: "For 1887." Show Apurbo riding in, or one line on how he got aboard.
 
 **10A (boarding) checked at 4 fps, all seven usable:** wheels, legs, tilt up to Fahim 0.2-4.1 · he comes up and grabs 5.0-7.6 · boots dragged 7.8-11.8 (the green car shows on the RIGHT, the wrong end: crop the right third away) · Rakib's face 12.2-15.8 · the brakeman 17.5-20.1 · the club against the sun 20.4-23.2 (the best) · Rakib jumps and laughs 23.5-29.9. Rakib's horse came out golden, not bay: it is Rosa's palomino, borrowed for the day, and she is riding it again in 10C.
+
+## 10C · For 1887
+Attach: `@char_fahim_v1`, `@char_udoy_v1`, `@char_rosa_v1`
+```
+Keep every face EXACTLY as in its reference photos in every shot. Nobody looks at the camera. No music. No on-screen text, subtitles, lettering or numbers. No weapon is drawn or seen. The only spoken words are the lines written below, in English, low and plain.
+@char_fahim_v1: very tall and broad, long worn brown canvas duster, old black flat-brim hat, grey waistcoat, his neck bare, a healing cut over his own LEFT eyebrow, a faded bruise on his own RIGHT cheekbone. A slight old western accent.
+@char_udoy_v1: thick black wavy hair full to the crown, NO HAT, big beard, small ROUND steel spectacles sitting a little crooked, old dark brown tweed suit, green-and-white checked gamchha over his own LEFT shoulder, a healing split in his lower lip. A slight old western accent.
+@char_rosa_v1: a Mexican woman in her early 30s, long black hair in one thick braid, faded red blouse with rolled sleeves, brown leather vest, dark split skirt, flat-crowned black hat, a small silver cross, on a golden palomino mare with a pale mane. A warm low voice with a light Spanish accent.
+The American Southwest, 1899, late afternoon, very low gold sun, an open dry-grass plain, dust and brake smoke hanging. One single dark green wooden railroad express car, with a sliding side door and small iron-barred windows, stands alone and still on a long empty track, bare rails and open grass on both sides of it. @char_rosa_v1 is on the LEFT and looks RIGHT; @char_fahim_v1 is on the RIGHT and looks LEFT. Seven separate shots with clean cuts, 30 seconds. The noise is over; quiet, tired and sure.
+Shot 1 (0–4s): Low beside the track, handheld: dusty horses' legs stand close to the lens; beyond them the wooden side door of the still green car is already sliding open, and a railroad guard in a dark blue coat edges out of the dark, both empty hands open at his shoulders, palms forward, a second guard a blur behind him.
+Shot 2 (4–8s): Medium close-up from below: @char_rosa_v1 on the palomino, looking RIGHT at the open door, amused. She says: "Afternoon, gentlemen. Mind your step."
+Shot 3 (8–13s): Medium shot: @char_fahim_v1 stands in the open side door of the green car as one heavy plain canvas sack lands on the sill at his boots with a thud. He looks down at it. He says: "For eighteen eighty-seven."
+Shot 4 (13–18s): Close-up: @char_udoy_v1 sitting in the dry grass, looking down, his lips closed; he looks up to the RIGHT over the crooked spectacles. He says: "Forty-one widows. Forty-one shares."
+Shot 5 (18–22s): Close-up: @char_rosa_v1 on the palomino, looking RIGHT and down, no longer amused. She says: "The railroad will come back."
+Shot 6 (22–25s): Close-up: @char_fahim_v1, standing in the grass, looking LEFT and up. He says: "So will we."
+Shot 7 (25–30s): Wide, low, against the sun: the palomino stands quite still, side-on, its head to the RIGHT; @char_rosa_v1 leans down from the saddle, and @char_fahim_v1 stands on the ground at the mare's shoulder, on the camera side, turned LEFT and looking up at her, the still green car behind them. Both are dark against the low sun, their right hands already clasped at the height of his chest; one hard shake, like two partners closing a deal. Neither smiles. Behind them only the empty rails and the open plain.
+Style: Roger Deakins colours, low amber light, deep shadow, shallow focus, 35mm film grain, natural skin, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): horses blowing, a wooden door sliding, a heavy sack, wind in grass.
+```
+
+Reviewed: Crew 1 9, screenwriter fixes in (Rosa takes the exchange; Joseph has not been introduced this season), Western speaker fixes in. Next clip should show Rakib, Apurbo and Niloy.
