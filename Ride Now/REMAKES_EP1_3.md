@@ -61,3 +61,5 @@ Small edit notes: Ep 1 subtitles say "Fahim bhai", not "Brother Fahim"; the rive
 **R-B fight checked (job 9a022e30, 25 Dec): good, use it.** Rakib's run 0-2.5, shove 2.6-3.2 (cut before he stops) · punch, hat flies, blood 3.9-5.3 · Cutter wipes his mouth, snarls 6.9-11.1 (take the red of the lips down) · tackle 11.3-13.2, into dust by 14.0 · Rakib's punch 15.0-16.8, coat grab 17.5-18.9 · the lift 19.2-21.4, thrown 21.5-22.3 · winded, the shadow falls 23.6-29.9 (hand on the boot does not read; hold about 2 s). **Rakib's trousers came out pale tan (the prompt did not name them); the old shots have them dark: grade them dark brown in 11.3-22.3.**
 
 **Decision by the creator, 25 Dec, after listening:** Ep 1 keeps the OLD "twelve years" line that is in the locked cut (1:24-1:28). The R-A take of that line is not used.
+
+**Ep 1 Bangla by ear (creator, 25 Dec):** "Fahim bhai" and "Allah re" are both fine in the locked cut. No new recording from Udoy is needed.
