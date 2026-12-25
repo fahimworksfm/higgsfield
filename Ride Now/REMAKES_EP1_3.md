@@ -34,7 +34,7 @@ Shot 3 (7–11s): Shaking close-up of @char_cutter_v1, his shaved head bare, a s
 Shot 4 (11–15s): Both men fill the frame: @char_cutter_v1, his black hat on his head, drives his shoulder into @char_rakib_v1's ribs and carries him off his feet to the LEFT. The camera falls with them. They hit the ground together, both bodies in frame, dust and grass seed bursting up, Rakib's breath knocked out.
 Shot 5 (15–19s): Low in the grass: @char_rakib_v1, back on one knee on the LEFT, dirt on his face, teeth bared, throws his whole body into a punch that thuds into the ribs of @char_cutter_v1, who is on his knees on the RIGHT, his black hat on his head; Cutter grunts and buckles over it, then grabs the front of Rakib's coat with both fists.
 Shot 6 (19–24s): Close and side-on, the camera stumbling backward: @char_cutter_v1, his black hat on his head, already has @char_rakib_v1 hoisted across his hip, Rakib's boots off the ground. He heaves him over and down; Rakib's back slams flat into the grass beside the lens, dust bursting up.
-Shot 7 (24–30s): Tight from above on @char_rakib_v1 flat on his back in the grass, face twisted, mouth open and no breath coming, the split knuckles of his right hand clawing the dirt; the shadow of a raised fist falls across his face; at last one ragged gasp.
+Shot 7 (24–30s): Tight from above on @char_rakib_v1 flat on his back in the grass, face twisted, mouth open and no breath coming. The shadow of a raised fist falls across his face. His right hand, knuckles split, claws through the dirt, finds a dark boot at the edge of the frame and grips it; at last one ragged gasp.
 Style: 35mm film grain, realistic weight and pain, natural skin, keep both faces exactly as in the references.
 Sound (natural sound only, no music): running boots in dry grass, hard dull thuds of fists on bodies, grunts, a body hitting the ground, a frightened horse, one ragged gasp.
 ```
@@ -53,3 +53,5 @@ Last words: "one ragged gasp."
 | Ep 3 Cutter from behind, 90.7-93.1 | Cut: wrong hat, coat and horse |
 
 Small edit notes: Ep 1 subtitles say "Fahim bhai", not "Brother Fahim"; the river talk line is trimmed to "I know. Riders."; Ep 3 rain at 210.7-213.9 darker; Ep 3 133-137 Udoy's gamchha back to green; Ep 3 106-108 and 206-210 Fahim's gamchha less turquoise; Ep 2 78-80 rock columns trimmed.
+
+**Speech levels (measured, not heard):** Ep 3 85.5 "Told you.": raise "you" 5 dB. Ep 1 68.9 "It's a good enough one." is replaced by R-A. Ep 2 64.1 "Come on": dip the rocks 4 dB. Ep 1 179.4 "Still sweet": raise 3 dB. Ep 1 117.8 "Allah" and Ep 2 72.3 "Bismillah" are the most buried Bangla. Need an ear: Ep 2 24.1 "So's everybody else.", Ep 3 16.3 "your sums".
