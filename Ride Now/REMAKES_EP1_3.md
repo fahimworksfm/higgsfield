@@ -67,3 +67,5 @@ Small edit notes: Ep 1 subtitles say "Fahim bhai", not "Brother Fahim"; the rive
 **Ep 2 Bangla by ear (creator, 25 Dec):** all lines fine, bismillah and L2 "Bhoy peli na?" too. No recording from Rakib is needed.
 
 **Ep 3 Bangla by ear (creator, 25 Dec):** all lines fine, L3 "Aste kha. Keu nebe na." too.
+
+**Ep 5 Bangla by ear (creator, 25 Dec):** all nine lines fine (5A, 5B, 5D, 5E, L5 "Gazipur"/"Bormi").
