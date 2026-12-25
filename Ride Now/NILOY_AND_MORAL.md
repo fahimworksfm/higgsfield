@@ -33,3 +33,6 @@ One bit an episode, 4 to 8 s. Never inside a chase or standoff, within 20 s of a
 ## Round 3
 **[creator]** Moral smokes cheroots (thin, dark, crooked) almost all the time and drinks black coffee all day (Arbuckles', tin cup; he steals the peppermint stick from each bag). Niloy is homeless, no work, almost no money, and happy. No exhaustion for Toofan.
 **Ep 7 rope:** one long rope runs through every halter ring, tied at both posts; one end untied frees them all.
+
+### Moral's Element (saved)
+Tag `@char_moral` (no `_v1`): face and full body. Real height 5'4" (Apurbo 5'2"). Faded olive-green collarless shirt, sleeves rolled, dark mustard neck cloth, cream canvas braces with one strap tied with twine, dark grey patched trousers, brown boots, NO HAT.

@@ -217,3 +217,25 @@ Do not use: the water (two small buckets, not cups); the envelope hand (old, onl
 Checked at 4 frames a second, not by ear. All seven shots work; Mizan's hands are bare.
 Lapel and hat 0.2-4.6 (goes at the end of the 4E scene) · Luis brings the bowl 6.0-9.0 · two coins 9.4-12.6 · Udoy's prayer 12.9-16.1 · Mizan smells the sack 16.4-21.7 · hands it over 21.9-24.6 · the sack burns 24.9-29.9.
 Coins: the bowl is still full, so Udoy pays before he eats; it works. The coins show Lincoln (first minted 1909): no push in, soften or darken the faces.
+
+## 4G · Moral arrives (night, Mizan's yard)
+Attach: `@char_moral`, `@char_mizan_v1`, `@char_apurbo_v1`, `@loc_mission-courtyard-night`
+```
+Keep every man's face and hair EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is seen. The only spoken words are the lines written below, in English with a slight old western accent. Comedy played completely straight: nobody knows he is funny.
+@char_moral: thick black curly hair, NO HAT, thin moustache and short beard, faded olive-green collarless work shirt with rolled sleeves, a dark mustard cloth at his neck, old cream canvas braces, dark grey patched trousers, brown boots; a thin dark unlit cheroot behind his ear. Sturdy, nervous, always moving.
+@char_mizan_v1: long full black beard, pale grey frock coat, black waistcoat, string tie, light grey wide-brim hat; both his hands are bare, plain brown skin.
+@char_apurbo_v1: a grown man of about twenty-five, a short beard, a cap, faded blue shirt with rolled sleeves, brown braces, a thin grey scarf.
+@char_apurbo_v1 is a little shorter than @char_moral.
+American West, 1899, a mild night after rain, damp packed dirt. @loc_mission-courtyard-night is the location: one fire in the middle, lamplit arches behind. Seven separate shots with clean cuts, 30 seconds.
+Shot 1 (0–4s): The camera rushes in fast at chest height and stops dead in front of @char_moral, frozen in mid-step, his arms round a swaying tower of tin plates and pans up to his chin. One last tin lid slides off the top and drops out of the bottom of the frame. We only hear it, spinning on the ground, on and on. Nothing of him moves except his eyes, which follow it down.
+Shot 2 (4–9s): Medium close-up, completely still: @char_mizan_v1 on a chair on the RIGHT of the fire, looking LEFT into the flames. He waits for the lid to stop. Silence. One bare hand slowly does up the top button of his coat. Without turning his head he says, very softly: "MO-role."
+Shot 3 (9–12s): Tight close-up: @char_moral above the tin plates, looking RIGHT, swallows and whispers: "It wasn't me."
+Shot 4 (12–16s): Later. Medium two-shot at a wooden rail, a horse's dark shoulder behind: @char_apurbo_v1 on the LEFT leans his weight on the long end of a rope tied round the rail, and the knot holds firm; then with two fingers he gives one small tug to the short loose tail, and the whole knot slides open at once. He looks up, pleased. @char_moral on the RIGHT stares at the rope as if it were magic.
+Shot 5 (16–19s): Medium close-up: @char_moral, his tongue between his teeth, proudly holds up one huge lumpy knot in his fist, its rope running tight out of the frame to a horse on the RIGHT. The horse strolls off, unbothered; the rope snaps tight and yanks him sideways out of the frame to the RIGHT. The frame stays empty.
+Shot 6 (19–23s): Medium two-shot, both sitting on the ground against the rail: @char_apurbo_v1 on the LEFT holds out half of a torn flat bread to @char_moral, who sits on the RIGHT with his back turned to him, face hidden, straw in his curly hair. @char_apurbo_v1 says: "Peace, MOR-uhl?"
+Shot 7 (23–30s): Close-up: @char_moral, one cheek full, the bitten bread held up beside his shoulder, turns round, furious, and says clearly: "I don't like peace. I want problems." He chews angrily. Behind his shoulder a dark horse's nose slowly comes in and takes the bread away. He does not notice.
+Style: Roger Deakins night look, warm firelight against deep blue moonlight, shallow focus, 35mm film grain, natural skin, realistic motion, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): a tin lid spinning, then dead silence, a small fire, rope creaking, one thud, a horse chewing.
+```
+Notes: goes straight after 4E (Pierce), at least a minute before the hook. The Muse clip MK (falling pan) comes just before shot 1; cut on the clang. Let the lid sound run under Mizan, then dead silence before the button. Aim for about 20 s: shot 5 is the first to go. Udoy sits by the same fire in 4B, so don't put a wide yard shot of him next to this. In Ep 8 Moral ties the same knot with the same two-finger tug on the short tail.
+Reviewed: Crew 1 9 with fixes, outlaw 9, screenwriter 8.5.

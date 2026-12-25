@@ -170,3 +170,6 @@ Sound (natural sound only, no music, no score, no musical tones): a far dog, dou
 ```
 
 Reviewed: Crew 1 8.8, director 8.6, outlaw 9; fixes in. Riders left out on purpose (copyright filter risk, and 10E already has eight). If blocked: take out the white horse and shot 3. Editor: shot 4 goes before Rakib runs back in; do not use shot 5 straight after Toofan dies.
+
+### Ranch and riders clip checked (25 Dec, UTC)
+Ranch at night 0.1-6.1 (good) · tortilla hands 6.3-9.2, pan alone to 11.1 (good) · white horse: use only 11.3-12.1; from 12.2 its eye glows like a lamp · barn on fire, four horses run out, front falls in 16.3-23.8 (best shot; daytime sky, so grade it down to match the night fire) · ashes, saddled horse far off 24.0-29.9 (good). Shot 4 goes before Rakib runs back in; shot 5 not straight after Toofan's death.
