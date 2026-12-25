@@ -9,6 +9,7 @@ Seedance 2.6, 30 seconds, 16:9, 1080p, sound on, prompt enhancement off. The dia
 | 3 | First flight (6A) | **Keep**, take 1 |
 | 4 | The snowman (11A) | **Keep**, take 1. The siuuu arms go up, not down and back; optional 8-second redo |
 | 5 | The van in the rain, the drawing (12A, 13) | **Keep**, take 1, but replace 0:17-0:21: the sleeper looks like a grown man, not June |
+| 6 | The spider bite (3) | Prompt ready |
 
 ## Clip 2: My Drawings
 
@@ -102,4 +103,27 @@ Sound: heavy rain, wind, a thread snapping tight, a hard wet slide, then only dr
 
 ```
 Quiet 3D animated film, soft rounded cartoon shapes, hand-painted textures, rainy blue night. No people talking, no music. One slow continuous shot looking into the back of a dark van through a rain-streaked, slightly fogged window, lit by one small warm lamp inside. It begins on @drawing, the crayon picture of a smiling girl in a yellow pom-pom hat, taped to a wooden shelf. The view drifts gently down and stops on a very small 5-year-old girl fast asleep on folded grey blankets, curled up tight, taking up only a third of the space. She wears the same bright yellow knitted pom-pom hat as in the drawing, with brown curls coming out from under it, and a man's huge brown canvas jacket covers her like a blanket, far too big for her. Her face is turned away from us. She coughs once, softly, and one tiny hand pulls the jacket closer. Exactly one small child, no adult. The yellow hat is the brightest thing in the picture. No text, no logos.
+```
+
+## Clip 6: The spider bite
+
+Attach `@char_ozil`, `@char_suraya`, `@char_nana`.
+
+```
+Warm, funny, then tender 3D animated family film, soft rounded cartoon shapes, hand-painted textures. Night, a small crowded living room in an old rented house in Queens, New York: peeling pale blue walls, a wooden armchair, blankets piled on worn floorboards, one small warm lamp on a stool, cold blue window light. It is so cold that breath shows in the air. All speech is in English. No music.
+
+OZIL is @char_ozil, a small 5-year-old boy, face and hair exactly as in his reference, bareheaded, in a red zip-up hoodie with one blue heart patch on his LEFT ELBOW, grey pajama trousers and socks.
+SURAYA is @char_suraya, exactly like her reference: a tiny 25-year-old woman with huge round glasses, one long braid, teal cardigan. Very loud, very high-pitched, fast.
+NANA is @char_nana, exactly like his reference: a big calm grandfather with a full silver beard, glasses and a brown shawl. Deep, slow, quiet voice.
+THE SPIDER is tiny, round and silver, no bigger than a button, glowing very faintly. It is cute, never scary.
+
+0-4s: Extreme close-up of the pale blue wall. The tiny silver spider clings there, shivering, breathing out a tiny puff of mist. Ozil's face rises into the picture, nose almost touching it. He whispers: "He's cold too."
+4-8s: Suraya walks in with a cup of tea, humming. She stops. Her glasses fill with the reflection of the spider. She shrieks: "SPIDER!" Quick and funny: the cup lands on the stool, a slipper comes off her foot, and she charges with the slipper raised high.
+8-11s: Ozil jumps in front of the wall and closes both hands gently around the spider. The slipper stops dead, one inch from his nose. His hair moves in the wind of it. Silence. Suraya squeaks and dives behind the armchair, out of sight.
+11-15s: Close on Ozil's cupped hands. A sharp flash of white light bursts between his fingers. He gasps. His eyes fill with tears, his lip shakes, but he does not open his hands.
+15-24s: Nana slowly kneels down in front of him, face to face, lit by the lamp. Nana asks: "It bit you?" Ozil nods. Nana asks, softly: "And you're still holding it?" Ozil sniffs and says: "He didn't mean it. He's just scared." Nana looks at the boy for a long moment, and his eyes shine with pride.
+24-30s: Nana puts his big hand under the boy's two small ones and says, completely serious: "Next time... use a cup." Ozil laughs through his tears. Behind them, two huge round glasses rise slowly over the back of the armchair. Suraya whispers: "Is it gone?" Ozil hides his hands behind his back. Behind him, a soft white glow leaks out between his fingers. Hold.
+
+Only the person named speaks each line, lips matching. Natural acting, real pauses. Exactly three people and one spider; Suraya never sees the light. Correct hands with five fingers. Suraya is an adult but clearly shorter than Nana. No mask, no web, no readable text, no subtitles, no logos.
+Sound: a quiet cold room, wind at the window, one slipper swish that stops short, a tiny electric chime for the flash, soft breathing.
 ```

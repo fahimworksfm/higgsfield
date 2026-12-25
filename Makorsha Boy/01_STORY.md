@@ -72,3 +72,4 @@
 - **Ozil, Fahim and Nana use their real likenesses, as cartoons.** Everyone else, **including Suraya and Safura**, is an original design (confirmed). Ozil's parents have said yes (reported by the director, Dec 22, 2026). Show them the cartoon face and the finished film before it goes public. His photo stays out of this public repository.
 - **Look:** hand-painted 3D, confirmed.
 - The hero is **Makorsha Boy**. "Spider-Man" is Marvel's, so the name and suit don't appear in the film or the prompts.
+- **Locked, Dec 25, 2026:** the cartoon designs of Nana, Suraya and Safura.
