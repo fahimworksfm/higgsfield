@@ -72,6 +72,8 @@ Sound (natural sound only, no music, no score, no musical tones): tired hooves, 
 ```
 Cut: before supper (6A). It tells us whose barn it is, who Doc is, and why Toofan is outside when Rakib whistles.
 
+**6B checked at 3 fps, all seven usable:** three men on two horses 0.1-4.8 (barn door shows from 3.0) · Rosa at the door 5.0-8.1 · "There's men behind us" 8.3-10.4, cloth over the shoulder 11.6, "Then tonight you eat" 12.3-13.5 (cut 14.1) · Doc brings the dark horse in 14.3-17.8 · Toofan won't go in 18.0-22.4 · Toofan shoves him 22.6-25.4 · the door shut, Doc walks to the house 25.6-29.8.
+
 ## 7F · Left behind, and the long night (Ep 7)
 Attach: `@char_apurbo_v1`, `@prop_apurbo-s-ektara`, `@char_fahim-no-hat_v1`, `@char_mizan_v1`, `@char_udoy_v1`
 ```
