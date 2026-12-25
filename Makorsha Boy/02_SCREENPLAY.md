@@ -8,6 +8,7 @@ Animated short film. December, Jamaica, Queens.
 **The voice:** Suraya is very loud and very high. She laughs before she can finish anything funny, so nobody has ever heard the end of her pigeon joke. Her noise is the sound of the house being all right.
 **The dog:** Ozil is scared of dogs, above all one the size of a slipper, Mr. Baptiste's.
 **What Ozil loves:** drawing. He does it all the time and he is really good at it. Also surprise eggs, but only for the toy inside.
+**Soccer:** he loves it, and he has a favorite player with a famous goal celebration. When he does something great he runs, jumps, spins and shouts *"SIUUU!"* The player is never named or shown.
 **What he doesn't:** chocolate. People keep giving it to him because he's a kid. He always says the same thing, politely and firmly: *"I don't like chocolate."*
 **The biriyani:** Nini's, his favorite food in the world. She makes it on good days. There hasn't been one.
 **The running joke:** Safura sees everything and knows everything, but she is only just learning to talk. She has about six words. **"Up!"** means *my brother is on the ceiling*. Every adult thinks it means *pick me up*.
@@ -43,7 +44,12 @@ The awning sags. He slides off it on his bottom, and ends up hanging upside down
 
 **FREEZE.**
 
-> **OZIL** *(voiceover)*: Okay. So. It all started with a slipper.
+> **OZIL** *(voiceover)*: Okay. So. My name is Ozil.
+
+**0A. MY DRAWINGS**
+Ozil on the cold floor, drawing. His crayon pictures come alive: the house, everyone squeezed in line for one bathroom, his enormous uncle fixing the lamp. Then real life: a plate slides out of Nini's kitchen by itself; at school, two hands offer him chocolate and he slides both away. At night he finishes a picture of the whole family under one blanket. A tiny glowing spider walks onto the paper and sits down with them.
+
+> **OZIL** *(voiceover)*: That's everybody. *(beat)* ...Almost.
 
 ---
 
@@ -283,7 +289,11 @@ A three-storey inflatable snowman breaks its rope and bounces down the avenue, s
 
 Webs from both hands. It drags him behind it like a kite. He skips along the roof of a bus. He bounces off its belly. It drifts toward the elevated tracks; a train is coming. His eyes narrow. He swings round and round, wrapping it like a parcel, lands on its back, finds the plug, looks at us, and **pulls**.
 
-*PFFFFFFFFT.* The snowman corkscrews over Queens with a small boy riding its nose. The train passes safely. The skin settles gently over Fahim, who was pretending to read his phone.
+*PFFFFFFFFT.* The snowman corkscrews over Queens with a small boy riding its nose. The train passes safely. He lands in the empty road, runs three steps, jumps, spins.
+
+> **OZIL:** SIUUUUU!
+
+ The skin settles gently over him. One small lump, still holding the pose.
 
 Nana, at his window, saw it all.
 

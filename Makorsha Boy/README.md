@@ -10,6 +10,7 @@ Pre-production is written. **No images, voices or video have been made yet.**
 | [02_SCREENPLAY.md](02_SCREENPLAY.md) | The full script |
 | [03_LOOK_BIBLE.md](03_LOOK_BIBLE.md) | Colour, camera, continuity, traps |
 | [00_OPENING_30s.md](00_OPENING_30s.md) | The opening as one 30-second Seedance clip |
+| [14_CLIPS_30s.md](14_CLIPS_30s.md) | The film as 30-second clips, with status |
 | [04_SHOTLIST.md](04_SHOTLIST.md) | All 304 shots |
 | [05_REFERENCE_KIT.md](05_REFERENCE_KIT.md) | Character, location and prop prompts |
 | [06_SHOT_PROMPTS/](06_SHOT_PROMPTS/) | Still + motion prompt for every shot |

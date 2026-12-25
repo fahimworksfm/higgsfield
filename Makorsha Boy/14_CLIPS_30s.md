@@ -1,0 +1,78 @@
+# The film in 30-second clips
+
+Seedance 2.6, 30 seconds, 16:9, 1080p, sound on, prompt enhancement off. The dialogue is spoken in the clip; one voice per character is swapped in at the end with a voice changer.
+
+| Clip | Scene | Status |
+|---|---|---|
+| 1 | Opening: the jilapi chase (`00_OPENING_30s.md`) | **Keep**, take 2 |
+| 2 | My Drawings | **Keep**, take 1. Blur the chocolate wrapper at 0:20 |
+| 3 | First flight (6A) | **Keep**, take 1 |
+| 4 | The snowman (11A) | Prompt ready |
+
+## Clip 2: My Drawings
+
+**Voiceover, fitted to the finished take:**
+
+| Time | Ozil |
+|---|---|
+| 0:00 | "Okay. So. My name is Ozil. At home, I'm Ozilla." |
+| 0:04 | "Seven people live in my house. It feels like more." |
+| 0:09 | "This is my uncle. He can fix anything. That's my sister on his head." |
+| 0:14 | "Nini is always in the kitchen. One tap means yes." |
+| 0:18 | "At school, people give me chocolate. I don't like chocolate." |
+| 0:23 | "Our house is really cold. So everybody sits close. That's everybody. *(the spider)* ...Almost." |
+
+```
+Warm, funny 3D animated film mixed with living crayon drawings. The real world has soft rounded cartoon shapes and hand-painted textures. The drawing world is bright wax crayon on white paper, drawn by a very talented 5-year-old, moving in a bouncy, hand-drawn way. No one speaks. No music.
+
+THE BOY is @char_ozil, a tiny 5-year-old with soft black curls and big brown eyes, the same in every real-world shot: red zip-up hoodie, one blue heart patch on his LEFT ELBOW, grey pajama trousers, thick white socks. No mask.
+
+0-4s: Real world, cold blue evening. He lies on his tummy on a worn wooden floor by a small warm lamp, drawing with crayons, his breath showing in the cold air. He looks up at us, proud, and turns his paper round: a crayon drawing of @loc_home. The camera pushes into the paper.
+4-9s: Drawing world. The front of the crayon house swings open like a doll's house. Seven crayon people of very different sizes are squeezed in one long line outside one tiny bathroom door, hopping from foot to foot. The smallest, a toddler with two pigtails, points up at the ceiling.
+9-14s: Drawing world. A crayon man, enormously tall, with a big black beard, brown coat and tool belt, ducks through a door far too small for him. He tightens a wobbly lamp, a chair and the crooked sun, then swings the little crayon boy up onto his shoulders.
+14-18s: Real world. Over the boy's shoulder from behind: an open kitchen doorway glowing deep amber with drifting steam and nobody visible inside. A full plate of golden rice slides out across the floor by itself. He raises both arms in victory.
+18-23s: Real world, bright winter classroom. He sits at a tiny table, drawing. An adult hand puts a plain wrapped chocolate bar in front of him. Without looking up, he slides it away with one finger. A second hand puts down another. He slides that away too, and looks at us, tired.
+23-30s: Real world, night. From above, close on his paper on the floor: a beautiful crayon drawing of seven people sitting close together under one big blanket. His small hand finishes the last line and rests. A tiny round silver spider with a faint blue-white glow walks slowly onto the paper, stops beside the seventh person, and sits down as if it belongs there. The boy's face lowers into frame, lit by the glow, and he smiles. Hold still.
+
+Smooth transitions between paper and real life. Natural child proportions, correct hands with five fingers. No readable words, no letters, no numbers, no logos, no subtitles.
+Sound: crayon scratching, paper rustling, many feet shuffling, one spoon tapping once on a pot, classroom murmur, then quiet wind.
+```
+
+## Clip 3: First flight
+
+```
+Joyful, funny, thrilling 3D animated film, soft rounded cartoon shapes, hand-painted textures. Low flat rooftops in Queens, New York, in winter, a huge orange and pink sunset, long shadows, warm golden rim light, a distant elevated train line. The camera starts still and clumsy, then becomes free and soaring when he flies. All speech is in English. No music.
+
+THE BOY is @char_makorsha_boy, a tiny 5-year-old, identical to his reference in every shot: chunky maroon knitted balaclava with one mustard stripe and a pom-pom, only his big brown eyes showing, red zip-up hoodie with the hood down, one blue heart patch on his LEFT ELBOW, grey pajama trousers, navy rain boots. The balaclava never comes off.
+THE MAN is @char_fahim, his uncle, the same face, curly black hair and full beard as his reference in every shot: extremely tall and broad, open camel-brown winter parka, navy blue button-up shirt, charcoal trousers, navy sneakers, worn brown leather tool belt. Both of his arms are healthy.
+One thick glowing white thread shoots from the boy's hand when he swings.
+
+0-4s: Wide shot. On the left the tiny boy stands at the edge of a low one-storey garage roof. Below on the right the man waits with his arms open beside a mountain of old mattresses. The man says, calm and proud: "I know a guy. He had mattresses."
+4-8s: Close-up. The boy wiggles his fingers. A bead of white light grows on one fingertip, then a glowing thread shoots out and sticks to a satellite dish. He stares at his hand. He shouts, muffled by wool: "Mama! It comes out of my HANDS!"
+8-13s: First try. He jumps, swings like a dropped spoon, legs kicking, spins twice, and flops into a washing line, hanging there like wet laundry with one white sock on his pom-pom. A fat grey pigeon beside him looks him up and down, then slowly turns its back.
+13-18s: Second try. He runs and leaps. The thread snaps tight, he drops low, nearly touches the ground, then sweeps up in one huge, smooth arc. The camera flies backward just ahead of his face, and his eyes change from terror to pure joy.
+18-23s: Slow motion. Extreme wide shot: his tiny dark shape hangs weightless in front of an enormous orange sun. Then full speed again: he swoops low between washing lines, and white sheets billow open one after another like curtains.
+23-30s: He lets go and flies straight at the man, whose calm face slowly turns to worry. They crash backward together into the mattresses in an explosion of white feathers. Stillness. From above, both lie on their backs side by side, feathers drifting down. The boy throws both arms in the air and shouts: "AGAIN!" The man, out of breath, starts to smile at the sky. Hold.
+
+Real swinging weight: fastest at the bottom of each arc, floating at the top. The man is about three times the boy's size. Exactly one boy, one man, one pigeon. Correct hands with five fingers. No cape, no web pattern, no emblem, no readable signs, no subtitles, no logos.
+Sound: cold wind, a thread twanging tight, flapping sheets, one unimpressed pigeon coo, a soft heavy crash, a far-off train.
+```
+
+## Clip 4: The snowman
+
+```
+Joyful, funny, huge-scale 3D animated action, soft rounded cartoon shapes, hand-painted textures, freezing winter night in Queens, New York. A glowing avenue of low two-storey shops, wet road, deep blue sky, an elevated train track crossing at the far end. Fast, playful camera that chases the action. All speech is in English. No music.
+
+THE HERO is @char_makorsha_boy, a tiny 5-year-old, identical to his reference in every shot: chunky maroon knitted balaclava with one mustard stripe and a pom-pom, only his big brown eyes showing, red zip-up hoodie with the hood down, one blue heart patch on his LEFT ELBOW, grey pajama trousers, navy rain boots. The balaclava never comes off. Smooth glowing white threads shoot from his hands.
+THE SNOWMAN is @snowman, a gigantic inflatable three storeys tall, exactly like its reference: stick arms, carrot-orange nose, long blue scarf. It never stops smiling. It is light and bouncy, like a huge balloon. The boy is no taller than its nose is long.
+
+0-4s: The rope holding the giant snowman snaps with a twang. It tips, bounces once, and comes bounding slowly down the avenue, smiling, as people scatter. On a shop awning the tiny boy tilts his head back, and back, and back. He says, muffled by wool: "...Whoa."
+4-9s: He fires a thread from each hand and catches it. It bounces on without noticing and yanks him off the awning. He flies behind it like a kite, boots skipping along the roof of a parked bus.
+9-13s: He swings up and slams into its huge soft belly. It swallows him like a pillow, then boings him high into the air, arms and legs spinning.
+13-17s: He looks ahead: the snowman is drifting straight toward the elevated track, and a lit train is coming fast. Extreme close-up of his brown eyes. They narrow.
+17-22s: He swings round and round it at full speed, wrapping it in glowing thread like a parcel, lands on its back, finds the small round air plug, and pulls it out with both hands. PFFFFT! The snowman corkscrews wildly across the sky, shrinking, with the boy riding its nose, as the train rushes past safely.
+22-30s: He drops onto the empty wet road and lands on his feet. A beat of silence. He takes three little running steps, jumps high, spins half a turn in the air, and lands with his boots wide apart, both arms swung straight down and out behind him, chest puffed out. He shouts: "SIUUUUU!" He holds the pose proudly. The enormous empty snowman skin floats down from above and gently covers him completely. Under the white sheet, one tiny lump is still holding the pose. Hold still.
+
+Real weight on the boy, almost none on the snowman. Exactly one boy and one snowman. No cape, no web pattern, no emblem, no readable signs, no subtitles, no logos.
+Sound: a rope twang, deep rubbery bounces, wind, a train roaring past, a very long rude deflating noise, then soft plastic settling.
+```
