@@ -27,6 +27,8 @@ Style: Roger Deakins natural light, warm gold, 35mm film grain, realistic horse 
 Sound (natural sound only, no music, no score): wind in tall grass, a man running and panting, a gallop coming up and passing, a hand slapping bark, a horse breathing out softly.
 ```
 
+**P1 checked (job b35cb76a, 25 Dec): beautiful, no retake.** "To the tree." 0.0-3.4 (words 1.1-1.6; trim to about 2.5) · Rakib runs, grinning, Toofan small behind 3.6-7.4 · Toofan draws level, looks back, goes past 8.0-11.6 (skip the dust 7.5-7.9) · he waits by the tree 11.8-15.8 · "I win." 16.0-19.4 (words about 18.6-18.9; he glances near the lens 18.3-19.4, keep it short) · foreheads together, low sun 19.6-24.8 (the best shot; this is the one to remember in 7A and 7B) · wide, two tiny figures and one tree 25.0-29.9 (the shoving is too small to see; about 3 s).
+
 ## P2 · The fish (Udoy and Fahim)
 Attach: `@char_udoy_v1`, `@char_fahim-no-hat_v1`, `@loc_river-camp`
 ```

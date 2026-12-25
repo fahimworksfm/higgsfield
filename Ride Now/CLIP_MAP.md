@@ -220,7 +220,7 @@ For the edit. One line a job: id (first 8) · code · where it falls · winner o
 Prompts in `BONDS.md` and `BTS.md`. The creator hasn't said yet whether the P clips go into the episodes.
 | Code | What | Where it could go |
 |---|---|---|
-| P1 (b35cb76a, rendering) | Rakib races Toofan | before the end of Ep 3; at the latest before Ep 7. The best set-up for his death |
+| P1 (b35cb76a, done; seconds in BONDS.md) | Rakib races Toofan | before the end of Ep 3; at the latest before Ep 7. The best set-up for his death |
 | P2 | Udoy, Fahim and the trout | Ep 1 or 2 at a river; never Ep 10 (10D has the fishing) |
 | P3 | Moral and six cans | after he has been met (4G); needs dry ground and day |
 | P4 | Apurbo and the dog | after 5A, or as an extra; L3 hides his face in Ep 3 |
