@@ -183,3 +183,32 @@ THE SPIDER is tiny, round and silver, no bigger than a button, glowing very fain
 Only the named person speaks each line, lips matching. The ceiling is clearly the ceiling: the lamp, armchair and sleepers are below him. Exactly one Ozil, one Fahim, one Safura; the other sleepers are only shapes under blankets. The fall is soft and harmless. Correct hands with five fingers. No mask, no web pattern, no readable text, no subtitles, no logos.
 Sound: wind at the window, slow breathing, a lamp click, a tiny shimmer along the thread, a small snore, keys, one big soft whump.
 ```
+
+### Clip 8, version for Muse Video 2.0
+
+References mode, 30 seconds, 16:9. Output is 720p, sound always on. Strong at acting and dialogue; weak at action and handling objects, so use Seedance 2.6 for flying.
+
+```
+A 30-second scene from a 3D animated family film, 16:9, 24fps. Soft rounded cartoon shapes, hand-painted textures, smooth skin, real cinematic lighting. It is not live action. Eight shots with clean hard cuts, calm camera, comedy played completely straight.
+
+CHARACTERS. Keep every face, hairstyle and body exactly as in the reference images.
+Ozil is @char_ozil: a small 5-year-old boy, bareheaded, red zip-up hoodie with one blue heart patch on his left elbow, grey pajama trousers, socks. His voice is small, soft and a little husky.
+Fahim is @char_fahim: his uncle, a huge, very tall man with a full black beard, in a grey sweater. His voice is deep and quiet.
+Safura is @safura: his 2-year-old sister, tiny, lavender sleepsuit, two pigtails sticking up. She can only say one word at a time.
+Aat is a tiny round silver spider the size of a button. It glows faintly and is cute, never scary.
+
+PLACE. One small crowded living room in an old rented house in Queens, New York, in winter. Peeling pale blue walls, a flat white ceiling, a wooden armchair, a frosted window, one small lamp on a stool. The room is so cold that everyone's breath shows.
+
+SHOT 1, 0-7s. Night, warm lamplight, close-up. Ozil holds @matchbox, a tiny open box lined with red checked cloth, still in his palm. The glowing spider is already sitting inside it. Ozil looks at it the way you look at a new baby. He whispers: "We're seven. You can be eight." He thinks for a moment, then smiles. "Your name is Aat."
+SHOT 2, 7-11s. Seen from straight above, still camera. The family sleeps side by side on the floor under a patchwork of many blankets, only tufts of hair showing. Ozil lies in the middle, between Fahim and Safura, wide awake and glowing with happiness. He whispers to himself: "This is the best night ever." The lamp goes out and the room turns blue.
+SHOT 3, 11-13s. Pale dawn, close-up. The matchbox on the stool is empty. One thin glowing white thread leads out of it and up the wall.
+SHOT 4, 13-17s. The camera slowly tilts up the wall, following the thread, until it reaches the ceiling. Ozil is asleep up there. His back is stuck flat to the ceiling, his face points down at the floor, his arms are spread, and his curls hang down. He snores softly, perfectly comfortable.
+SHOT 5, 17-21s. Close-up from above of Fahim on the floor, asleep on his back. He opens one eye and sees something above him. His face does not move, but his eye slowly widens. A long pause. He whispers: "...Pushpee?"
+SHOT 6, 21-25s. Safura sits up into the shot beside him, hair wild. She looks up, gasps with joy, points one tiny finger at the ceiling and shouts: "UP!" Fahim, alarmed, puts one finger to his lips. She proudly copies him, finger to her own lips.
+SHOT 7, 25-27s. Keys rattle in the front door. From outside the room, a young woman's very loud, high, cheerful voice sings out: "Good morning!" Close-up of Ozil on the ceiling: his eyes snap open, he sees how high up he is, and his eyes go huge.
+SHOT 8, 27-30s. Floor level, camera still. Fahim and Safura look up. Ozil drops into the blankets between them with one soft whump, and a blanket settles over him. All three instantly pretend to be asleep. Hold. Safura opens one eye and grins.
+
+SOUND. A quiet cold room, wind at the window, soft breathing, a lamp click, a faint shimmer from the thread, a small snore, keys, one soft whump. No music. All speech is in English. Only the lines in quotes are spoken, each by the person named, with lips matching. No narrator.
+
+KEEP. Exactly one Ozil, one Fahim and one Safura; the other sleepers are only shapes under blankets. The lamp, the armchair and the sleepers are always below Ozil when he is on the ceiling. Hands have five fingers. No on-screen text, no captions, no subtitles, no logos, no mask, no web pattern.
+```
