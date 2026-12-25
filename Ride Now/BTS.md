@@ -43,6 +43,8 @@ Style: raw behind-the-scenes camera, natural light, handheld, realistic skin, re
 Sound (natural sound only, no music, no score): wind, a crew laughing off screen, a hollow foam thump, a horse snorting.
 ```
 
+**BV2 checked (job 139b3514, 25 Dec): excellent, no retake.** Udoy and the empty spectacles 0.0-4.1 (the cloth through the frame is small: start at 1.0) · he breaks 4.3-7.9 · the foam boulder 8.0-12.6 · "I've been training." 13.0-17.1 (words 15.5-16.2) · the horse steals the hat 17.3-20.4 · Mizan holds it, then laughs 20.6-24.8 · Fahim, "Cut. One more." 25.0-29.9.
+
 ## BV3 · Bloopers, two (Seedance, 30 s)
 Attach: `@char_apurbo_v1`, `@prop_apurbo-s-ektara`, `@char_sumit_v1`, `@char_moral`, `@char_niloy_v1`
 ```
@@ -63,7 +65,7 @@ Sound (natural sound only, no music, no score): a fire, a phone buzzing, a woode
 Attach: `@char_fahim-no-hat_v1`, `@char_rakib_v1`, `@char_cutter_v1`, `@prop_claude-head`
 ```
 Behind-the-scenes documentary footage of a western being filmed, present day, a dry grass valley in warm late sun. Keep every face, beard and hairstyle EXACTLY as in the reference photos. For Fahim, take only the face, beard and hair from the photo; his clothes are the ones described here. Nobody looks at the documentary camera. No music. No on-screen text or subtitles. Nobody is hurt.
-@char_fahim-no-hat_v1 is the director: modern black hoodie, big black headphones round his neck, NO HAT. @char_rakib_v1 in costume: thick short black hair full to the crown, NO HAT, old black wool coat, maroon shirt, dark brown trousers, red-and-white checked scarf. @char_cutter_v1 in costume: dark brown oilskin coat, no hat. @prop_claude-head is a floating clay-orange head exactly as in its picture: no body, no mouth; its clay glows a little warmer while it speaks, in a calm, polite voice.
+@char_fahim-no-hat_v1 is the director: short thick curly black hair, modern black hoodie, big black headphones round his neck, NO HAT. @char_rakib_v1 in costume: thick short black hair full to the crown, NO HAT, old black wool coat, maroon shirt, dark brown trousers, red-and-white checked scarf. @char_cutter_v1 in costume: shaved head, short thick beard, dark brown oilskin coat. @prop_claude-head is a floating clay-orange head exactly as in its picture: no body, no mouth; its clay glows a little warmer while it speaks, in a calm, polite voice.
 Shot 1 (0–4s): Smooth crane shot rising over tall grass to show a whole film crew in modern clothes, a camera on rails, white reflector boards, a wind machine.
 Shot 2 (4–9s): Medium two-shot: @char_fahim-no-hat_v1 LEFT, @char_rakib_v1 RIGHT, close and quiet between takes. Fahim says, very seriously: "This time, look hungry." Rakib: "I am hungry."
 Shot 3 (9–13s): Medium wide: a big wooden barrel stands on thick steel springs, a leather saddle strapped on top. @char_rakib_v1 sits astride it, facing LEFT, bouncing furiously on the spot, teeth bared, holding a rope. Two crew members run past him in circles waving leafy branches.
