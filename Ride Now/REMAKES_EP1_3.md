@@ -69,3 +69,5 @@ Small edit notes: Ep 1 subtitles say "Fahim bhai", not "Brother Fahim"; the rive
 **Ep 3 Bangla by ear (creator, 25 Dec):** all lines fine, L3 "Aste kha. Keu nebe na." too.
 
 **Ep 5 Bangla by ear (creator, 25 Dec):** all nine lines fine (5A, 5B, 5D, 5E, L5 "Gazipur"/"Bormi").
+
+**Rest of Season 1 by ear (creator, 25 Dec):** all fine: 5F and 8D "Morol", 7B "Dekho... khacche", 8A "Luis. Hermano.", 8F Sumit, 10F "Arafat?". The listening list is closed; no recordings are needed.
