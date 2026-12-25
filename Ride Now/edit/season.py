@@ -72,8 +72,8 @@ def segment(e, s):
     else: inp = ["-ss", f"{s['in']:.4f}", "-i", f"{W}/src/{s['clip']}.mp4"]; g.append(f"[0:v]{look(s)}[a]")
     v = "a"; k = 1; prev = e["shots"][s["i"] - 1] if s["i"] else None
     if s.get("xf") and prev and "clip" in prev:
-        m = s["xf"]; inp += ["-ss", f"{prev['out']:.4f}", "-t", f"{m / 24 * prev.get('speed', 1) + .2:.3f}", "-i", f"{W}/src/{prev['clip']}.mp4"]
-        g.append(f"[1:v]{look(prev)},tpad=stop=-1:stop_mode=clone[o];[a][o]blend=all_expr='A*min((N+1)/{m + 1},1)+B*(1-min((N+1)/{m + 1},1))':shortest=1,format=yuv420p[b]"); v = "b"; k = 2
+        m = s["xf"]; inp += ["-ss", f"{max(0, f24(prev['out']) / 24 - .005):.4f}", "-t", f"{m / 24 * prev.get('speed', 1) + .2:.3f}", "-i", f"{W}/src/{prev['clip']}.mp4"]
+        g.append(f"[1:v]{look(prev)},setpts=PTS-STARTPTS,tpad=stop=-1:stop_mode=clone[o];[a][o]blend=all_expr='A*min((N+1)/{m + 1},1)+B*(1-min((N+1)/{m + 1},1))':shortest=1,format=yuv420p[b]"); v = "b"; k = 2
     f = []
     if s.get("fin"): f.append(f"fade=t=in:s=0:n={s['fin']}")
     if s.get("fout"): f.append(f"fade=t=out:s={n - s['fout']}:n={s['fout']}")

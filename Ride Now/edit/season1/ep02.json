@@ -1,0 +1,762 @@
+{
+ "title": "The Pass",
+ "bed": "b_rimwind",
+ "shots": [
+  {
+   "clip": "b35cb76a",
+   "in": 0.1,
+   "out": 3.3,
+   "name": "race1",
+   "lines": [
+    {
+     "at": 1.15,
+     "to": 1.7,
+     "who": "Rakib",
+     "text": "To the tree."
+    }
+   ],
+   "bed": "b_prairie"
+  },
+  {
+   "clip": "b35cb76a",
+   "in": 3.9,
+   "out": 6.6,
+   "name": "race2",
+   "bed": "b_prairie"
+  },
+  {
+   "clip": "b35cb76a",
+   "in": 8.3,
+   "out": 11.3,
+   "name": "race3",
+   "bed": "b_prairie"
+  },
+  {
+   "clip": "b35cb76a",
+   "in": 12.18,
+   "out": 15.2,
+   "name": "race4",
+   "bed": "b_prairie"
+  },
+  {
+   "clip": "b35cb76a",
+   "in": 17.05,
+   "out": 18.9,
+   "name": "win",
+   "tail": 0.5,
+   "lines": [
+    {
+     "at": 18.6,
+     "to": 19.25,
+     "who": "Rakib",
+     "text": "I win."
+    }
+   ],
+   "bed": "b_prairie"
+  },
+  {
+   "clip": "b35cb76a",
+   "in": 19.95,
+   "out": 24.75,
+   "name": "embrace",
+   "bed": "b_prairie"
+  },
+  {
+   "clip": "b35cb76a",
+   "in": 25.05,
+   "out": 29.95,
+   "name": "title",
+   "title": {
+    "at": 0.5,
+    "dur": 4.1,
+    "style": "left"
+   },
+   "bed": "b_prairie"
+  },
+  {
+   "clip": "94fa37a2",
+   "in": 0.2,
+   "out": 5.3,
+   "name": "whistle"
+  },
+  {
+   "clip": "61dfd7b0",
+   "in": 3.9,
+   "out": 6.65,
+   "name": "hoof",
+   "lines": [
+    {
+     "at": 4.55,
+     "to": 6.4,
+     "who": "Rakib",
+     "text": "Aste, Toofan. Aste."
+    }
+   ],
+   "sub": [
+    {
+     "at": 4.5,
+     "to": 6.5,
+     "text": "Easy, Toofan. Easy."
+    }
+   ]
+  },
+  {
+   "clip": "abd5e6fb",
+   "in": 7.2,
+   "out": 11.4,
+   "name": "scary"
+  },
+  {
+   "clip": "abd5e6fb",
+   "in": 16.3,
+   "out": 20.1,
+   "name": "lick",
+   "lines": [
+    {
+     "at": 17.35,
+     "to": 18.45,
+     "who": "Rakib",
+     "text": "Bhoy peli na?"
+    }
+   ],
+   "sub": [
+    {
+     "at": 17.3,
+     "to": 18.65,
+     "text": "Not scared?"
+    }
+   ]
+  },
+  {
+   "clip": "61dfd7b0",
+   "in": 7.1,
+   "out": 11.6,
+   "name": "gur",
+   "lines": [
+    {
+     "at": 9.35,
+     "to": 11.35,
+     "who": "Rakib",
+     "text": "Gur kha. Bhaira aj ashchhe."
+    }
+   ],
+   "sub": [
+    {
+     "at": 9.3,
+     "to": 11.5,
+     "text": "Eat. The brothers are coming today."
+    }
+   ]
+  },
+  {
+   "clip": "61dfd7b0",
+   "in": 11.85,
+   "out": 15.95,
+   "name": "dust",
+   "lines": [
+    {
+     "at": 14.25,
+     "to": 15.1,
+     "who": "Rakib",
+     "text": "...So's everybody else."
+    }
+   ]
+  },
+  {
+   "clip": "71d4aebc",
+   "in": 0.2,
+   "out": 4.7,
+   "name": "sayswho",
+   "bed": "b_creek",
+   "grade": "eq=gamma=1.4:contrast=1.06:saturation=1.05",
+   "lines": [
+    {
+     "at": 2.85,
+     "to": 3.45,
+     "who": "Fahim",
+     "text": "Says who?"
+    }
+   ],
+   "over": [
+    {
+     "clip": "2154432b",
+     "in": 7.22,
+     "out": 9.02,
+     "at": 0.35,
+     "db": 0,
+     "line": true
+    }
+   ]
+  },
+  {
+   "clip": "e10ec9be",
+   "in": 3.7,
+   "out": 8.6,
+   "name": "thirty",
+   "lines": [
+    {
+     "at": 5.15,
+     "to": 7.75,
+     "who": "Rakib",
+     "text": "Says thirty riders. And a white horse."
+    }
+   ]
+  },
+  {
+   "clip": "71d4aebc",
+   "in": 11.5,
+   "out": 15.3,
+   "name": "knows",
+   "hflip": true,
+   "crop": "1440:810:0:36",
+   "grade": "eq=brightness=0.03:gamma=1.12:saturation=0.82",
+   "bed": "b_creek"
+  },
+  {
+   "clip": "2074d539",
+   "in": 1.6,
+   "out": 5.7,
+   "name": "posse",
+   "bed": null,
+   "lead": 0.4,
+   "grade": "colorbalance=rm=-.06:bm=.0:rh=-.05:gm=.02,eq=saturation=0.8:brightness=0.02"
+  },
+  {
+   "clip": "a66b9043",
+   "in": 5.2,
+   "out": 7.55,
+   "name": "ride",
+   "bed": null,
+   "lines": [
+    {
+     "at": 6.25,
+     "to": 7.1,
+     "who": "Fahim",
+     "text": "RIDE!"
+    }
+   ],
+   "grade": "eq=brightness=0.035:gamma=1.15:saturation=0.8"
+  },
+  {
+   "clip": "f574e5c1",
+   "in": 0.1,
+   "out": 3.3,
+   "name": "flee",
+   "bed": null,
+   "grade": "eq=brightness=0.035:gamma=1.12"
+  },
+  {
+   "clip": "08feeeff",
+   "in": 1.35,
+   "out": 3.6,
+   "name": "torock",
+   "bed": null
+  },
+  {
+   "clip": "f574e5c1",
+   "in": 5.3,
+   "out": 7.25,
+   "name": "white",
+   "bed": null,
+   "grade": "eq=brightness=0.035:gamma=1.12"
+  },
+  {
+   "clip": "4df09272",
+   "in": 5.4,
+   "out": 8.0,
+   "name": "niloy1",
+   "bed": null,
+   "grade": "colorbalance=bs=-.03:gs=.015,eq=gamma=1.35:contrast=1.05"
+  },
+  {
+   "clip": "08feeeff",
+   "in": 4.1,
+   "out": 5.9,
+   "name": "log",
+   "bed": null,
+   "grade": "eq=saturation=0.88"
+  },
+  {
+   "clip": "f574e5c1",
+   "in": 7.6,
+   "out": 10.0,
+   "name": "udoyrun",
+   "bed": null
+  },
+  {
+   "clip": "08feeeff",
+   "in": 7.2,
+   "out": 8.5,
+   "name": "strain1",
+   "bed": null
+  },
+  {
+   "clip": "9b71eeef",
+   "in": 12.5,
+   "out": 15.0,
+   "name": "topdown",
+   "bed": null,
+   "grade": "eq=brightness=0.035:gamma=1.12"
+  },
+  {
+   "clip": "f574e5c1",
+   "in": 11.1,
+   "out": 13.0,
+   "name": "fahimrun",
+   "bed": null
+  },
+  {
+   "clip": "f574e5c1",
+   "in": 14.95,
+   "out": 16.4,
+   "name": "hooves",
+   "bed": null
+  },
+  {
+   "clip": "08feeeff",
+   "in": 8.55,
+   "out": 11.1,
+   "name": "strain2",
+   "bed": null,
+   "lines": [
+    {
+     "at": 8.65,
+     "to": 9.95,
+     "who": "Rakib",
+     "text": "Come on..."
+    }
+   ]
+  },
+  {
+   "clip": "1fcb3480",
+   "in": 5.25,
+   "out": 6.55,
+   "name": "grit",
+   "bed": null
+  },
+  {
+   "clip": "ac6dc644",
+   "in": 0.1,
+   "out": 3.4,
+   "name": "bism",
+   "bed": null,
+   "lines": [
+    {
+     "at": 0.6,
+     "to": 1.65,
+     "who": "Rakib",
+     "text": "Bismillah!"
+    }
+   ],
+   "sub": [
+    {
+     "at": 0.55,
+     "to": 1.95,
+     "text": "In the name of God!"
+    }
+   ]
+  },
+  {
+   "clip": "6aa454ff",
+   "in": 13.8,
+   "out": 14.9,
+   "name": "edge",
+   "bed": null,
+   "grade": "eq=brightness=0.035:gamma=1.12"
+  },
+  {
+   "clip": "6aa454ff",
+   "in": 15.75,
+   "out": 20.6,
+   "name": "cliff",
+   "bed": null,
+   "grade": "eq=brightness=0.035:gamma=1.12"
+  },
+  {
+   "clip": "7924be7e",
+   "in": 0.6,
+   "out": 3.2,
+   "name": "outrun",
+   "bed": null
+  },
+  {
+   "clip": "2b6740cb",
+   "in": 8.75,
+   "out": 11.1,
+   "name": "blind",
+   "bed": null,
+   "tail": 0.8
+  },
+  {
+   "clip": "4df09272",
+   "in": 9.3,
+   "out": 13.1,
+   "name": "niloy2",
+   "xf": 16,
+   "gain": -8,
+   "bed": "b_dust"
+  },
+  {
+   "clip": "6aa454ff",
+   "in": 26.9,
+   "out": 29.0,
+   "name": "lookback",
+   "bed": "b_dust",
+   "grade": "eq=brightness=0.035:gamma=1.12"
+  },
+  {
+   "clip": "ac6dc644",
+   "in": 10.5,
+   "out": 14.95,
+   "name": "thank",
+   "lines": [
+    {
+     "at": 12.95,
+     "to": 14.35,
+     "who": "Rakib",
+     "text": "Don't all thank me at once, bhai."
+    }
+   ]
+  },
+  {
+   "clip": "6aa454ff",
+   "in": 21.0,
+   "out": 24.2,
+   "name": "stopped",
+   "bed": "b_dust",
+   "gain": -10,
+   "grade": "eq=brightness=0.035:gamma=1.12"
+  },
+  {
+   "clip": "aeaaf0e7",
+   "in": 0.15,
+   "out": 2.5,
+   "name": "nobody",
+   "bed": "b_creek"
+  },
+  {
+   "clip": "aeaaf0e7",
+   "in": 2.8,
+   "out": 7.95,
+   "name": "three",
+   "bed": "b_creek",
+   "lines": [
+    {
+     "at": 7.15,
+     "to": 7.55,
+     "who": "Rakib",
+     "text": "Udoy."
+    }
+   ]
+  },
+  {
+   "clip": "faaefe8b",
+   "in": 0.15,
+   "out": 3.8,
+   "name": "glasses",
+   "bed": "b_creek"
+  },
+  {
+   "clip": "a66b9043",
+   "in": 8.2,
+   "out": 10.7,
+   "name": "drink",
+   "bed": "b_creek2",
+   "grade": "eq=saturation=0.85"
+  },
+  {
+   "clip": "a66b9043",
+   "in": 21.4,
+   "out": 24.0,
+   "name": "share",
+   "bed": "b_creek2",
+   "grade": "eq=saturation=0.85"
+  },
+  {
+   "clip": "48cba7bc",
+   "in": 0.1,
+   "out": 4.1,
+   "name": "left1",
+   "bed": "b_creek",
+   "grade": "colorbalance=bm=.04:rh=-.03:bh=.05,eq=saturation=0.88:gamma=1.04",
+   "lines": [
+    {
+     "at": 0.7,
+     "to": 3.4,
+     "who": "Rakib",
+     "text": "You left Apurbo with Mizan, Fahim. Twelve years."
+    }
+   ]
+  },
+  {
+   "clip": "faaefe8b",
+   "in": 10.1,
+   "out": 13.25,
+   "name": "alive",
+   "bed": "b_creek",
+   "lines": [
+    {
+     "at": 12.2,
+     "to": 12.95,
+     "who": "Fahim",
+     "text": "I left him alive."
+    }
+   ]
+  },
+  {
+   "clip": "48cba7bc",
+   "in": 4.4,
+   "out": 7.62,
+   "name": "left2",
+   "bed": "b_creek",
+   "tail": 0.03,
+   "grade": "colorbalance=bm=.04:rh=-.03:bh=.05,eq=saturation=0.88:gamma=1.04",
+   "lines": [
+    {
+     "at": 6.05,
+     "to": 6.55,
+     "who": "Rakib",
+     "text": "You left him."
+    }
+   ]
+  },
+  {
+   "clip": "faaefe8b",
+   "in": 16.9,
+   "out": 19.95,
+   "name": "between",
+   "bed": "b_creek"
+  },
+  {
+   "clip": "ab0865fc",
+   "in": 4.9,
+   "out": 8.5,
+   "name": "alone",
+   "bed": "b_creek"
+  },
+  {
+   "clip": "ab0865fc",
+   "in": 1.9,
+   "out": 4.65,
+   "name": "apart",
+   "bed": "b_creek",
+   "grade": "eq=gamma=1.12"
+  },
+  {
+   "clip": "51f5ac76",
+   "in": 0.3,
+   "out": 3.6,
+   "name": "hears",
+   "bed": "b_creek"
+  },
+  {
+   "clip": "39006605",
+   "in": 0.3,
+   "out": 5.3,
+   "name": "skyline",
+   "bed": "b_creek",
+   "grade": "eq=brightness=0.02:gamma=1.08",
+   "over": [
+    {
+     "clip": "51f5ac76",
+     "in": 8.1,
+     "out": 9.1,
+     "at": 3.1,
+     "db": 0,
+     "line": true
+    }
+   ]
+  },
+  {
+   "clip": "48cba7bc",
+   "in": 8.3,
+   "out": 13.2,
+   "name": "family",
+   "bed": "b_creek",
+   "grade": "colorbalance=bs=-.04:gs=.02:bm=-.02,eq=gamma=1.28:contrast=1.06",
+   "lines": [
+    {
+     "at": 9.6,
+     "to": 11.75,
+     "who": "Rakib",
+     "text": "No. That's family."
+    }
+   ]
+  },
+  {
+   "clip": "ab0865fc",
+   "in": 9.6,
+   "out": 12.7,
+   "name": "out1",
+   "bed": "b_prairie",
+   "lead": 0.4
+  },
+  {
+   "clip": "ab0865fc",
+   "in": 13.05,
+   "out": 16.85,
+   "name": "out2",
+   "bed": "b_prairie"
+  },
+  {
+   "clip": "ab0865fc",
+   "in": 17.6,
+   "out": 20.9,
+   "name": "out3",
+   "bed": "b_prairie"
+  },
+  {
+   "clip": "7f77451f",
+   "in": 5.0,
+   "out": 9.7,
+   "name": "waiting",
+   "bed": "b_prairie"
+  },
+  {
+   "clip": "7f77451f",
+   "in": 9.95,
+   "out": 13.5,
+   "name": "letter",
+   "bed": "b_prairie",
+   "sub": [
+    {
+     "at": 10.45,
+     "to": 13.45,
+     "text": "Amma, my salaam. The tea is still sweet."
+    }
+   ]
+  },
+  {
+   "clip": "7f77451f",
+   "in": 13.75,
+   "out": 17.95,
+   "name": "myletter",
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 15.55,
+     "to": 16.3,
+     "who": "Udoy",
+     "text": "Amar chithi."
+    }
+   ],
+   "sub": [
+    {
+     "at": 15.5,
+     "to": 16.9,
+     "text": "My letter."
+    }
+   ]
+  },
+  {
+   "black": 1.0,
+   "name": "black"
+  },
+  {
+   "card": "end",
+   "name": "end"
+  }
+ ],
+ "music": [
+  {
+   "file": "cues/e2_race",
+   "cue_in": 0,
+   "from": "race2",
+   "offset": -0.0003,
+   "to": "title",
+   "end_offset": -4.8503,
+   "db": -2,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e2_brother",
+   "cue_in": 0,
+   "from": "embrace",
+   "offset": 0.8,
+   "to": "whistle",
+   "end_offset": -4.0917,
+   "db": -8,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e2_dust",
+   "cue_in": 0,
+   "from": "dust",
+   "offset": -0.0017,
+   "to": "sayswho",
+   "end_offset": -1.335,
+   "db": -12,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e2_pass",
+   "cue_in": 0,
+   "from": "knows",
+   "offset": 0.8783,
+   "to": "cliff",
+   "end_offset": -4.7467,
+   "db": 0,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e2_posse",
+   "cue_in": 0,
+   "from": "stopped",
+   "offset": 0.0003,
+   "to": "nobody",
+   "end_offset": -0.4413,
+   "db": -5,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e2_glasses",
+   "cue_in": 0,
+   "from": "glasses",
+   "offset": -0.17,
+   "to": "left1",
+   "end_offset": -3.87,
+   "db": -13,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e2_family",
+   "cue_in": 0,
+   "from": "skyline",
+   "offset": -0.1667,
+   "to": "out1",
+   "end_offset": -1.0667,
+   "db": -7,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e2_out",
+   "cue_in": 0,
+   "from": "out1",
+   "offset": -0.0003,
+   "to": "letter",
+   "end_offset": -2.417,
+   "db": -2,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "new_score/n_end_t1",
+   "cue_in": 0,
+   "from": "end",
+   "offset": -0.0003,
+   "to": "end",
+   "end_offset": -0.0003,
+   "db": -11,
+   "fin": 0.002,
+   "fout": 0.6
+  }
+ ],
+ "fx": []
+}

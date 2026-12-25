@@ -1,0 +1,14 @@
+# Editor's job: cut one episode, for real
+Read W/BRIEF.md, W/plan/SEASON.md (whole, then your episode), W/plan/CLIP_MAP.md, W/plan/VIEWERS.md and the logs of your clips. The episode engine is "/home/user/higgsfield/Ride Now/edit/season.py" (read its docstring: the cut-list format). Write W/edl/epNN.json (times are seconds in the clip, at 24 fps; never cross a source cut listed in info/<id>.json `cuts` inside one shot; stay 1-2 frames inside).
+Rules of craft
+- Performance and story first. Start scenes late, leave early. Hold a face long enough to change; 4-7 s looks and wides are welcome when something is alive in them. Action: cut on motion, vary size, keep screen direction, let one hit land wide.
+- Dialogue: word times MUST come from `python3 W/words.py <id> <from> <to>` (one runs at a time; W/asr/<id>.json has rough text). Leave at least 0.25 s air before and after a line, let a reaction shot live. Put each spoken line in `lines` {at,to,who,text}; only non-English lines also get `sub`, in natural short English, on screen as long as spoken (min 1.2 s).
+- J- and L-cuts: `lead`/`tail` (seconds) let sound start before or run on after its picture. Off-screen lines and sound lifts: `over`. Only when it helps.
+- `xf` dissolves (12-30 frames) only for time passing or memory; black (`{"black":0.6}`) sparingly.
+- `crop` "w:h:x:y" in source pixels (1920x1080), no tighter than 1440x810 unless the log says so. `grade` is an ffmpeg filter for matching neighbours or curing a listed fault (e.g. "eq=brightness=0.03:saturation=0.9", "selectivecolor=reds=0 0 0 0.3"), subtle.
+- Title: `title` {at,dur,style: left|low|center} on the shot the plan names; it must hold 4+ s with quiet space where the words sit. End with {"black":…} as needed and {"card":"end","name":"end"}.
+- Every shot has a unique short `name`. `bed` per episode or shot: b_camp, b_creek, b_creek2, b_dust, b_prairie, b_rimwind, or null inside a loud scene.
+- Music: write a first cue sheet in `music`; a composer will refine it. Name shots so cues can hang on them.
+Then render and WATCH it: `cd "/home/user/higgsfield/Ride Now/edit" && JOBS=1 python3 season.py W NN picture`, `... sound`, `... draft` (writes W/draft/epNN.mp4). If a call would pass 60-100 s, run it in the background and wait. Make a contact sheet from the draft around EVERY cut (last frame/first frame pairs) and through each shot, look at all of them with the Read tool, fix, repeat until there is no flash frame, glitch, wrong hat, bald head, jump in direction, repeated action, or dead air you did not intend. Do not change season.py; report a bug instead.
+Write W/plan/epNN_notes.md: why it is cut this way, runtime, cue wishes for the composer (time and feeling), known weak spots.
+Final message under 300 words: runtime, the shape of the episode, the best moment, weak spots, anything another episode's editor must know.

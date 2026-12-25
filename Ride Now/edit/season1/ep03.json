@@ -1,0 +1,794 @@
+{
+ "title": "Sundown",
+ "bed": "b_prairie",
+ "shots": [
+  {
+   "name": "title",
+   "clip": "ab0865fc",
+   "in": 24.9,
+   "out": 29.9,
+   "fin": 10,
+   "title": {
+    "at": 0.8,
+    "dur": 3.7,
+    "style": "center"
+   },
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "shape",
+   "clip": "622c4d8c",
+   "in": 10.4,
+   "out": 16.8
+  },
+  {
+   "name": "salaam",
+   "clip": "622c4d8c",
+   "in": 17.7,
+   "out": 23.0,
+   "lines": [
+    {
+     "at": 19,
+     "to": 20.45,
+     "who": "Mizan",
+     "text": "Assalamu alaikum, Udoy."
+    },
+    {
+     "at": 21.6,
+     "to": 22.35,
+     "who": "Mizan",
+     "text": "Kemon achhish?"
+    }
+   ],
+   "sub": [
+    {
+     "at": 18.95,
+     "to": 20.75,
+     "text": "Peace be upon you, Udoy."
+    },
+    {
+     "at": 21.5,
+     "to": 22.9,
+     "text": "How are you?"
+    }
+   ]
+  },
+  {
+   "name": "udoy_hears",
+   "clip": "74bacf13",
+   "in": 0.2,
+   "out": 1.9
+  },
+  {
+   "name": "sums",
+   "clip": "622c4d8c",
+   "in": 25.6,
+   "out": 27.9,
+   "lines": [
+    {
+     "at": 26.25,
+     "to": 27.35,
+     "who": "Mizan",
+     "text": "You still keep your sums?"
+    }
+   ]
+  },
+  {
+   "name": "had_to",
+   "clip": "74bacf13",
+   "in": 1.95,
+   "out": 3.45,
+   "lines": [
+    {
+     "at": 2.5,
+     "to": 3.3,
+     "who": "Udoy",
+     "text": "Somebody had to."
+    }
+   ]
+  },
+  {
+   "name": "terms",
+   "clip": "74bacf13",
+   "in": 3.9,
+   "out": 9.8,
+   "crop": "1780:1001:140:30",
+   "lines": [
+    {
+     "at": 5.5,
+     "to": 6.5,
+     "who": "Mizan",
+     "text": "You've got something of mine."
+    },
+    {
+     "at": 8.3,
+     "to": 9.55,
+     "who": "Mizan",
+     "text": "And now I've got something of yours."
+    }
+   ]
+  },
+  {
+   "name": "closed",
+   "clip": "74bacf13",
+   "in": 10.0,
+   "out": 13.5
+  },
+  {
+   "name": "dont",
+   "clip": "74bacf13",
+   "in": 14.6,
+   "out": 16.88,
+   "lines": [
+    {
+     "at": 16.15,
+     "to": 16.5,
+     "who": "Cutter",
+     "text": "Don't."
+    }
+   ]
+  },
+  {
+   "name": "smile",
+   "clip": "74bacf13",
+   "in": 17.1,
+   "out": 20.6
+  },
+  {
+   "name": "belt",
+   "clip": "cef22f07",
+   "in": 0.35,
+   "out": 3.5
+  },
+  {
+   "name": "run",
+   "clip": "49864a79",
+   "in": 5.0,
+   "out": 6.35
+  },
+  {
+   "name": "shove",
+   "clip": "9a022e30",
+   "in": 1.0,
+   "out": 3.2
+  },
+  {
+   "name": "punch",
+   "clip": "49864a79",
+   "in": 8.1,
+   "out": 9.5
+  },
+  {
+   "name": "lip",
+   "clip": "49864a79",
+   "in": 11.6,
+   "out": 15.2
+  },
+  {
+   "name": "hat",
+   "clip": "49864a79",
+   "in": 15.8,
+   "out": 20.1
+  },
+  {
+   "name": "tackle",
+   "clip": "49864a79",
+   "in": 20.5,
+   "out": 24.0
+  },
+  {
+   "name": "rise",
+   "clip": "49864a79",
+   "in": 25.35,
+   "out": 27.6
+  },
+  {
+   "name": "miss",
+   "clip": "74e4fa90",
+   "in": 0.75,
+   "out": 2.2
+  },
+  {
+   "name": "hug",
+   "clip": "74e4fa90",
+   "in": 4.05,
+   "out": 5.0
+  },
+  {
+   "name": "lift",
+   "clip": "74e4fa90",
+   "in": 6.75,
+   "out": 8.4
+  },
+  {
+   "name": "slam",
+   "clip": "9a022e30",
+   "in": 21.4,
+   "out": 22.04,
+   "grade": "lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep03_trousers.cube"
+  },
+  {
+   "name": "ground",
+   "clip": "74e4fa90",
+   "in": 9.2,
+   "out": 10.1
+  },
+  {
+   "name": "starts",
+   "clip": "42e27597",
+   "in": 0.3,
+   "out": 3.6
+  },
+  {
+   "name": "straw",
+   "clip": "74e4fa90",
+   "in": 11.95,
+   "out": 14.0
+  },
+  {
+   "name": "gun",
+   "clip": "cef22f07",
+   "in": 4.1,
+   "out": 6.4
+  },
+  {
+   "name": "fist",
+   "clip": "74e4fa90",
+   "in": 15.2,
+   "out": 16.7
+  },
+  {
+   "name": "finger",
+   "clip": "cef22f07",
+   "in": 8.8,
+   "out": 10.7
+  },
+  {
+   "name": "enough",
+   "clip": "9331843c",
+   "in": 0.8,
+   "out": 2.78,
+   "lines": [
+    {
+     "at": 1.7,
+     "to": 2.0,
+     "who": "Mizan",
+     "text": "Enough."
+    }
+   ]
+  },
+  {
+   "name": "told",
+   "clip": "74e4fa90",
+   "in": 18.9,
+   "out": 24.45,
+   "lines": [
+    {
+     "at": 22.55,
+     "to": 23.0,
+     "who": "Cutter",
+     "text": "Told you."
+    },
+    {
+     "at": 23.75,
+     "to": 24.0,
+     "who": "Cutter",
+     "text": "Don't."
+    }
+   ]
+  },
+  {
+   "name": "winded",
+   "clip": "8925bfe1",
+   "in": 0.8,
+   "out": 2.8
+  },
+  {
+   "name": "walks",
+   "clip": "74e4fa90",
+   "in": 24.8,
+   "out": 28.0
+  },
+  {
+   "name": "gun_off",
+   "clip": "cef22f07",
+   "in": 15.8,
+   "out": 18.0
+  },
+  {
+   "name": "forehead",
+   "clip": "8925bfe1",
+   "in": 4.3,
+   "out": 8.75
+  },
+  {
+   "name": "scarf",
+   "clip": "8925bfe1",
+   "in": 13.3,
+   "out": 16.9
+  },
+  {
+   "name": "bring",
+   "clip": "9331843c",
+   "in": 4.2,
+   "out": 7.8,
+   "lines": [
+    {
+     "at": 5.5,
+     "to": 7.45,
+     "who": "Mizan",
+     "text": "Bring me the book, Udoy. You come with it."
+    }
+   ]
+  },
+  {
+   "name": "udoy_waits",
+   "clip": "42e27597",
+   "in": 4.6,
+   "out": 6.3
+  },
+  {
+   "name": "not_going",
+   "clip": "42e27597",
+   "in": 8.7,
+   "out": 10.6667,
+   "mute": true,
+   "over": [
+    {
+     "clip": "42e27597",
+     "in": 8.65,
+     "out": 10.7,
+     "at": -0.05,
+     "line": true,
+     "fade": 0.03
+    }
+   ],
+   "lines": [
+    {
+     "at": 9.65,
+     "to": 10.65,
+     "who": "Fahim",
+     "text": "He's not going anywhere with you."
+    }
+   ]
+  },
+  {
+   "name": "get_old",
+   "clip": "9331843c",
+   "in": 8.8,
+   "out": 13.65,
+   "lines": [
+    {
+     "at": 9.75,
+     "to": 11.45,
+     "who": "Mizan",
+     "text": "Then nobody's going anywhere, Fahim."
+    },
+    {
+     "at": 12.0,
+     "to": 13.25,
+     "who": "Mizan",
+     "text": "We'll all sit here and get old."
+    }
+   ]
+  },
+  {
+   "name": "riders",
+   "clip": "dabdf1cd",
+   "in": 15.95,
+   "out": 18.4
+  },
+  {
+   "name": "niloy",
+   "clip": "4df09272",
+   "in": 13.6,
+   "out": 16.9
+  },
+  {
+   "name": "paper",
+   "clip": "9331843c",
+   "in": 13.95,
+   "out": 16.2
+  },
+  {
+   "name": "letter",
+   "clip": "9331843c",
+   "in": 16.7,
+   "out": 24.9583,
+   "lines": [
+    {
+     "at": 19.3,
+     "to": 21.25,
+     "who": "Mizan",
+     "text": "Amma, amar salam niben."
+    },
+    {
+     "at": 22.4,
+     "to": 23.25,
+     "who": "Mizan",
+     "text": "Twelve years."
+    },
+    {
+     "at": 23.95,
+     "to": 24.65,
+     "who": "Mizan",
+     "text": "Same door."
+    }
+   ],
+   "sub": [
+    {
+     "at": 19.25,
+     "to": 21.6,
+     "text": "Amma, accept my salaam."
+    }
+   ]
+  },
+  {
+   "name": "hut",
+   "clip": "56767240",
+   "in": 20.7,
+   "out": 24.4,
+   "xf": 16,
+   "over": [
+    {
+     "clip": "9331843c",
+     "in": 25.2,
+     "out": 26.35,
+     "at": 1.1,
+     "line": true
+    }
+   ],
+   "bed": null
+  },
+  {
+   "name": "shuts_eyes",
+   "clip": "8925bfe1",
+   "in": 21.8,
+   "out": 25.4
+  },
+  {
+   "name": "silent",
+   "clip": "9331843c",
+   "in": 26.5,
+   "out": 29.9
+  },
+  {
+   "name": "ill_go",
+   "clip": "42e27597",
+   "in": 12.25,
+   "out": 15.6,
+   "lines": [
+    {
+     "at": 14.5,
+     "to": 15.0,
+     "who": "Udoy",
+     "text": "I'll go."
+    }
+   ]
+  },
+  {
+   "name": "jas_na",
+   "clip": "42e27597",
+   "in": 15.95,
+   "out": 19.2,
+   "lines": [
+    {
+     "at": 17.0,
+     "to": 18.6,
+     "who": "Fahim",
+     "text": "Udoy. Jas na."
+    }
+   ],
+   "sub": [
+    {
+     "at": 16.95,
+     "to": 18.95,
+     "text": "Udoy. Don't go."
+    }
+   ]
+  },
+  {
+   "name": "book",
+   "clip": "42e27597",
+   "in": 19.6,
+   "out": 23.4,
+   "lines": [
+    {
+     "at": 21.05,
+     "to": 22.4,
+     "who": "Udoy",
+     "text": "Somebody has to close the book."
+    }
+   ]
+  },
+  {
+   "name": "bag",
+   "clip": "42e27597",
+   "in": 25.2,
+   "out": 29.9
+  },
+  {
+   "name": "away",
+   "clip": "9d1b6b3d",
+   "in": 4.25,
+   "out": 8.6,
+   "grade": "format=yuv420p,split[p][q];[q]crop=32:70:1306:96,format=yuva444p,geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='255*min(1,min(X,32-1-X)/7)'[r];[p][r]overlay=1272:96,format=yuv420p"
+  },
+  {
+   "name": "specks",
+   "clip": "dabdf1cd",
+   "in": 12.0,
+   "out": 15.6
+  },
+  {
+   "name": "blue",
+   "clip": "9d1b6b3d",
+   "in": 9.9,
+   "out": 13.7,
+   "grade": "format=yuv420p,split[p][q];[q]crop=28:40:1523:378,format=yuva444p,geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='255*min(1,min(X,28-1-X)/7)'[r];[p][r]overlay=1551:378,format=yuv420p"
+  },
+  {
+   "name": "oilcloth",
+   "clip": "9d1b6b3d",
+   "in": 14.0,
+   "out": 16.6,
+   "grade": "eq=gamma=1.35"
+  },
+  {
+   "name": "six",
+   "clip": "9d1b6b3d",
+   "in": 16.875,
+   "out": 18.25
+  },
+  {
+   "name": "ship",
+   "clip": "11ebad6b",
+   "in": 0.5,
+   "out": 3.6,
+   "xf": 24,
+   "bed": null
+  },
+  {
+   "name": "jacket",
+   "clip": "11ebad6b",
+   "in": 4.4,
+   "out": 8.55,
+   "bed": null
+  },
+  {
+   "name": "collar",
+   "clip": "11ebad6b",
+   "in": 13.8,
+   "out": 16.4,
+   "bed": null
+  },
+  {
+   "name": "clerk",
+   "clip": "11ebad6b",
+   "in": 18.2,
+   "out": 21.4,
+   "bed": null,
+   "lines": [
+    {
+     "at": 19.05,
+     "to": 20.1,
+     "who": "Mizan",
+     "text": "Ekhon tui kerani."
+    }
+   ],
+   "sub": [
+    {
+     "at": 19.0,
+     "to": 20.8,
+     "text": "Now you're a clerk."
+    }
+   ]
+  },
+  {
+   "name": "specs",
+   "clip": "11ebad6b",
+   "in": 22.0,
+   "out": 25.3,
+   "bed": null
+  },
+  {
+   "name": "boy",
+   "clip": "3c069c80",
+   "in": 0.3,
+   "out": 3.5,
+   "bed": null
+  },
+  {
+   "name": "fahim86",
+   "clip": "3c069c80",
+   "in": 4.2,
+   "out": 7.6,
+   "bed": null
+  },
+  {
+   "name": "ektara",
+   "clip": "3c069c80",
+   "in": 12.6,
+   "out": 16.4,
+   "bed": null
+  },
+  {
+   "name": "with_us",
+   "clip": "3c069c80",
+   "in": 16.95,
+   "out": 21.75,
+   "bed": null,
+   "lines": [
+    {
+     "at": 19.45,
+     "to": 21.45,
+     "who": "Fahim",
+     "text": "Ay. Amader shathe."
+    }
+   ],
+   "sub": [
+    {
+     "at": 19.4,
+     "to": 21.6,
+     "text": "Come. With us."
+    }
+   ]
+  },
+  {
+   "name": "backs",
+   "clip": "3c069c80",
+   "in": 25.1,
+   "out": 28.7,
+   "bed": null,
+   "crop": "1024:576:362:0"
+  },
+  {
+   "name": "lens",
+   "clip": "11ebad6b",
+   "in": 25.9,
+   "out": 28.5,
+   "bed": null
+  },
+  {
+   "name": "photo",
+   "clip": "9d1b6b3d",
+   "in": 18.5,
+   "out": 21.5,
+   "over": [
+    {
+     "clip": "48cba7bc",
+     "in": 5.95,
+     "out": 6.7,
+     "at": 1.55,
+     "line": true,
+     "db": -3,
+     "fade": 0.08
+    }
+   ]
+  },
+  {
+   "name": "eyes",
+   "clip": "9d1b6b3d",
+   "in": 21.8,
+   "out": 26.15
+  },
+  {
+   "name": "dark",
+   "clip": "9d1b6b3d",
+   "in": 26.4,
+   "out": 29.95,
+   "fout": 14,
+   "grade": "format=yuv420p,split[p][q];[q]crop=28:40:1523:378,format=yuva444p,geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='255*min(1,min(X,28-1-X)/7)'[r];[p][r]overlay=1551:378,format=yuv420p,eq=gamma=1.12"
+  },
+  {
+   "black": 0.8,
+   "name": "black"
+  },
+  {
+   "card": "end",
+   "name": "end"
+  }
+ ],
+ "music": [
+  {
+   "file": "cues/e3_mizan",
+   "cue_in": 0,
+   "from": "shape",
+   "offset": 0.04,
+   "to": "salaam",
+   "end_offset": -3.3383,
+   "db": -7,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e3_terms",
+   "cue_in": 0,
+   "from": "terms",
+   "offset": 0.0017,
+   "to": "dont",
+   "end_offset": -1.3067,
+   "db": -9,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e3_toofan",
+   "cue_in": 0,
+   "from": "forehead",
+   "offset": 0.8783,
+   "to": "scarf",
+   "end_offset": -0.7633,
+   "db": -6,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e3_hut",
+   "cue_in": 0,
+   "from": "hut",
+   "offset": -0.0667,
+   "to": "shuts_eyes",
+   "end_offset": -0.4083,
+   "db": -8,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e3_away",
+   "cue_in": 0,
+   "from": "bag",
+   "offset": -0.17,
+   "to": "specks",
+   "end_offset": -0.005,
+   "db": -3,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e3_ship",
+   "cue_in": 0,
+   "from": "jacket",
+   "offset": -0.1703,
+   "to": "boy",
+   "end_offset": -3.0287,
+   "db": -8,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e3_brothers",
+   "cue_in": 0,
+   "from": "fahim86",
+   "offset": 0.0003,
+   "to": "lens",
+   "end_offset": -0.0063,
+   "db": -4,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e3_dark",
+   "cue_in": 0,
+   "from": "eyes",
+   "offset": 1.7667,
+   "to": "end",
+   "end_offset": -4.4,
+   "db": -7,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "new_score/n_end_t1",
+   "cue_in": 0,
+   "from": "end",
+   "offset": 0.0,
+   "to": "end",
+   "end_offset": 0.0,
+   "db": -7,
+   "fin": 0.002,
+   "fout": 0.6
+  }
+ ],
+ "fx": []
+}
