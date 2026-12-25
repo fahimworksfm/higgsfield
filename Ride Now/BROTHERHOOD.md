@@ -23,3 +23,5 @@
 
 **Rules:** the betrayal comes first, the kindness second. Mizan never says sorry, never says he did it for her, never says they were not real brothers. Episode 8 is crowded: cut something to make room. One line at most about the 1876 storm.
 **History:** men of all three districts sailed together from Calcutta (sourced). A widow cooking at a lodging house, and Mizan writing in the broker's register, are plausible guesses with no source.
+
+**The seventh brother's name: Arafat (আরাফাত), given by the creator.** His is the crossed-out name on the crew register. It is revealed only in the last scene of Episode 10; nobody says or shows it before that.

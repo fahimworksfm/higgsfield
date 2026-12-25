@@ -94,3 +94,8 @@ Sound (natural sound only, no music, no score, no musical tones): wheels hammeri
 ```
 
 Reviewed: Crew 1 8.9, outlaw 9.2, all fixes in.
+
+**10C (For 1887) checked at 4 fps, all seven usable:** guards give up 0.2-3.9 · Rosa "Afternoon, gentlemen. Mind your step." 4.2-7.9 (words from 5.4; the last words need a listen) · sack drops, "For eighteen eighty-seven." 8.0-12.5 (words 11.3-12.3; trim 9.2-11.0) · Udoy "Forty-one widows. Forty-one shares." 13.5-18.0 (words 15.0-17.4) · Rosa "The railroad will come back." 18.8-21.6 (words 20.2-21.4) · Fahim "So will we." 22.3-25.0 (words 23.8-24.3) · handshake against the sun 25.3-29.9 (hands meet at 26.8).
+The green car has a sliding door here and a row of windows in 10B: treat it as the car's other side, and don't cut the two wides together. Fahim's cut is on his LEFT eyebrow, correct; the bruise is on the same side, minor.
+
+**The seventh name is Arafat (আরাফাত), given by the creator.** The crossed-out-name scene is still shot last. Until then no shot shows his name.
