@@ -7,6 +7,8 @@ Animated short film. December, Jamaica, Queens.
 **The hands:** Suraya has a ritual with Ozil: *hood, zip, pat, pat.* Her hands know him, even when her eyes don't.
 **The voice:** Suraya is very loud and very high. She laughs before she can finish anything funny, so nobody has ever heard the end of her pigeon joke. Her noise is the sound of the house being all right.
 **The dog:** Ozil is scared of dogs, above all one the size of a slipper, Mr. Baptiste's.
+**What Ozil loves:** drawing. He does it all the time and he is really good at it. Also surprise eggs, but only for the toy inside.
+**What he doesn't:** chocolate. People keep giving it to him because he's a kid. He always says the same thing, politely and firmly: *"I don't like chocolate."*
 **The biriyani:** Nini's, his favorite food in the world. She makes it on good days. There hasn't been one.
 **The running joke:** Safura sees everything and knows everything, but she is only just learning to talk. She has about six words. **"Up!"** means *my brother is on the ceiling*. Every adult thinks it means *pick me up*.
 **Her small journey:** she can't say *Bhaiya* (big brother). It comes out *"Aiya."* The last word of the film is the first time she gets it right.
