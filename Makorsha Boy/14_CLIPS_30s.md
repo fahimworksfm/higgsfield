@@ -15,16 +15,18 @@ Seedance 2.6, 30 seconds, 16:9, 1080p, sound on, prompt enhancement off. The dia
 
 ## Clip 2: My Drawings
 
-**Voiceover, fitted to the finished take:**
+**Voiceover, as recorded in the first narrated cut:**
 
 | Time | Ozil |
 |---|---|
-| 0:00 | "Okay. So. My name is Ozil. At home, I'm Ozilla." |
+| 0:00 | "Hi. My name is Ozil. I like to draw." |
 | 0:04 | "Seven people live in my house. It feels like more." |
-| 0:09 | "This is my uncle. He can fix anything. That's my sister on his head." |
-| 0:14 | "Nini is always in the kitchen. One tap means yes." |
-| 0:18 | "At school, people give me chocolate. I don't like chocolate." |
-| 0:23 | "Our house is really cold. So everybody sits close. That's everybody. *(the spider)* ...Almost." |
+| 0:09 | "This is my uncle, Fahim. He can fix anything. That's my sister, on his head." |
+| 0:14 | "Nini is my grandma. She always knows when I'm hungry." |
+| 0:18 | "At school, people give me chocolate." |
+| 0:21 | "I don't like chocolate." |
+| 0:23 | "Our house is really cold, so we sit close. That's everybody." |
+| 0:28 | "...Almost." |
 
 ```
 Warm, funny 3D animated film mixed with living crayon drawings. The real world has soft rounded cartoon shapes and hand-painted textures. The drawing world is bright wax crayon on white paper, drawn by a very talented 5-year-old, moving in a bouncy, hand-drawn way. No one speaks. No music.
@@ -128,4 +130,32 @@ THE SPIDER is tiny, round and silver, no bigger than a button, glowing very fain
 
 Only the person named speaks each line, lips matching. Natural acting, real pauses. Exactly three people and one spider; Suraya never sees the light. Correct hands with five fingers. Suraya is an adult but clearly shorter than Nana. No mask, no web, no readable text, no subtitles, no logos.
 Sound: a quiet cold room, wind at the window, one slipper swish that stops short, a tiny electric chime for the flash, soft breathing.
+```
+
+## Clip 7: My Names
+
+| Time | Ozil (voiceover) |
+|---|---|
+| 0:01 | "At school, I'm Ozil." |
+| 0:06 | "At home, I'm Ozilla." |
+| 0:10 | "My uncle calls me Pushpee. Don't ask." |
+| 0:14 | "My sister can't say brother yet." |
+| 0:24 | "That one, I gave myself." |
+| 0:26 | "And I have one more name. But it's a secret." |
+
+```
+Joyful, warm, very funny 3D animated family film, soft rounded cartoon shapes, hand-painted textures, winter in Queens, New York. Seven quick scenes joined by hard cuts, each one a different person calling the same little boy. Perfect comic timing. The boy himself never speaks until the football scene. All speech is in English. No music.
+
+OZIL is @char_ozil, a small 5-year-old boy, face and hair exactly as in his reference, bareheaded in every scene, in a red zip-up hoodie with one blue heart patch on his LEFT ELBOW, grey trousers and navy rain boots.
+
+0-3s: A classroom, pale morning light. A teacher's hand, no face shown, holds a paper name card. A teacher's voice calls: "Ozil?" The boy at his desk, busy drawing, calmly raises one crayon in the air without looking up.
+3-8s: A crowded blue living room at home. @suraya, a tiny woman with huge round glasses and one long braid, bursts through the door, arms wide, and shouts very loud and very high: "OZILLAAAA!" Everything shakes: the cups, the lamp, the curtains. His curls blow straight back. She zips his hoodie up to his nose and pats his head twice.
+8-12s: A snowy street. @char_fahim, a huge, very tall man with a thick black beard, in a tan canvas jacket, leans out of the window of a yellow van and calls in a deep, teasing voice: "Pushpee!" The boy covers his face with both hands in embarrassment. His friends giggle behind him.
+12-16s: Floor level at home. @safura, a tiny 2-year-old girl in a lavender sleepsuit with two pigtails, runs at him with both arms out, shouting: "Aiya!" She crashes into his legs and hugs them. They both tip over slowly like a tree.
+16-19s: By a frosted window. @nana, a big calm grandfather with a silver beard, glasses and a brown shawl, looks over his tea and says quietly, with great love: "Ozil." The boy leans his head against his grandfather's arm.
+19-26s: A small snowy park, late golden sun, children in coats, two backpacks for a goal. The boy kicks a scuffed plain football. It bounces off a tree, off a bin, off a very annoyed pigeon, and rolls slowly over the line. Silence. He runs, jumps, spins half a turn in the air and lands with his boots wide apart, chest out, both straight arms swung DOWN and BEHIND him, hands low beside his hips. He shouts: "SIUUUU!" All the children shout it with him.
+26-30s: Night, his dark bedroom. He sits up in bed, looks left, looks right, and pulls a chunky maroon knitted balaclava with one mustard stripe and a pom-pom from under his pillow. He looks straight at us and puts one finger to his lips. Cut to black.
+
+Only the named person speaks each line, lips matching. Leave short quiet gaps between the scenes for a narrator. Exactly one Ozil in every scene. Correct hands with five fingers. No numbers or names on clothes, no football shirts, no readable text, no subtitles, no logos.
+Sound: a school bell, rattling cups, a van horn, tiny running feet, a ticking clock, a football bouncing on three different things, children cheering, then total quiet.
 ```
