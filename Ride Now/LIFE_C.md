@@ -114,3 +114,6 @@ Thread through the oilskin 0.0-3.4 (use 0.0-1.5, the hand leaves the frame after
 
 ## L9 checked (job 2279a52a, 25 Dec): excellent, no retake
 Peel 0.0-4.1 · wide, dust from the door 4.3-8.4 · the broken pew stops at her boot 8.6-12.4 · peel again, the knife stops at 15.0 12.6-17.1 · **17.3-20.4 shows her face in profile and a taller hat: drop it, her face is kept for 9C** · the bite 20.6-24.4 (start 21.0) · they go in, the horse takes the peel 24.6-29.9.
+
+## L10 checked (job b62d7665, 25 Dec): very good, no retake
+Tea like tar 0.0-3.4 · Rakib and Udoy sip 3.6-7.4 · Rakib throws his away, "Good." 7.6-12.4 (word about 11.8; the tea splash at 8.6 is reddish: take the red out) · Udoy drinks it all 12.6-16.4 (no tear; a small swallow sound does the job) · Sumit pours his into Cutter's cup, "Strong." 16.6-21.7 (word about 21.2) · Fahim tastes his own 21.9-26.0 · he picks up the kettle again 26.2-29.9.
