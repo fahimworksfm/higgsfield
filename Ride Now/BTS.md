@@ -61,6 +61,8 @@ Style: raw behind-the-scenes camera, natural light, realistic skin, solemn deadp
 Sound (natural sound only, no music, no score): a fire, a phone buzzing, a wooden wall slapping the ground, a long metal crash, one far cough.
 ```
 
+**BV3 checked (job cf05c187, 25 Dec): very good, no retake.** Apurbo's phone 0.0-3.9 · the handle comes off 4.0-8.1 · the wall falls, Sumit touches his hat 8.3-12.9 · Moral and the light 13.0-16.8 · "It wasn't me." 17.0-19.9 · Niloy walks through the shot 20.0-24.4 · eats in the director's chair 24.6-29.9 (the chair does not sink; his blank stare is the joke, trim to about 3 s).
+
 ## BV4 · On set (Seedance, 30 s)
 Attach: `@char_fahim-no-hat_v1`, `@char_rakib_v1`, `@char_cutter_v1`, `@prop_claude-head`
 ```
@@ -77,10 +79,27 @@ Style: natural documentary light, handheld, 35mm film grain, realistic skin, war
 Sound (natural sound only, no music, no score): wind, springs squeaking, a crew murmuring, clapping at the end.
 ```
 
+**BV4 checked (job cd779b46, 25 Dec): good, one bad shot.** Crane over the grass 0.0-4.1 · **Fahim BALD 4.3-9.1: do not use (the words "shaved head" for Cutter leaked onto him); BV5 replaces it** · the barrel horse 9.3-12.9 · what the camera sees 13.0-15.8 · Rakib and Cutter share water 16.0-21.1 · "it's a barrel" 21.3-26.1 (the head grew a small mouth here only; usable, BV5 has a clean one) · the crew claps at sunset 26.3-29.9.
+
+## BV5 · Pickups for the table read and the set (Seedance, 30 s)
+Attach: `@char_udoy_v1`, `@char_fahim-no-hat_v1`, `@char_rakib_v1`, `@prop_claude-head`
+```
+Behind-the-scenes documentary footage of a western being made, present day. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man has thick black hair on his whole head, from forehead to crown, in every shot. For Udoy and Fahim, take only the face, beard and hair from the photos; their clothes are the ones described here. Nobody looks at the documentary camera. No music. No on-screen text or subtitles. Pages show only blurred grey lines.
+@char_udoy_v1: thick black wavy hair, big black beard, small round steel spectacles, dark green sweater. @char_fahim-no-hat_v1 is the director: thick curly black hair, plain black hoodie, in shots 3 to 6 big black headphones round his neck. @char_rakib_v1 in western costume: thick short black hair, old black wool coat, maroon shirt, dark brown trousers, red-and-white checked scarf. @prop_claude-head is a floating clay-orange head exactly as in its picture: only two dark eyes, smooth plain clay below them at all times, even while it speaks; the clay glows a little warmer with each word. Its voice is calm, warm and polite.
+Shot 1 (0–5s): A plain rehearsal room, window on the LEFT. Medium two-shot at a long wooden table: @char_fahim-no-hat_v1 LEFT, half asleep over a paper coffee cup, @prop_claude-head RIGHT above an empty chair. The head says: "Good morning. I read it four hundred times." Fahim, after a pause: "I read it once."
+Shot 2 (5–10s): The same table. Medium close-up of @char_udoy_v1 alone, his thick wavy hair in full view: a script as thick as a brick drops onto the table in front of him, his coffee cup jumps. He looks at it over a long pause. "Some?"
+Shot 3 (10–15s): Outdoors, a dry golden grass valley in warm late sun. Medium two-shot: @char_fahim-no-hat_v1 LEFT, @char_rakib_v1 RIGHT, close and quiet between takes. Fahim says, very seriously: "This time, look hungry." Rakib: "I am hungry."
+Shot 4 (15–20s): The same valley. Medium two-shot behind a film monitor: @char_fahim-no-hat_v1 LEFT, lips closed, @prop_claude-head RIGHT. The head says: "In my draft, the horse was real." Then Fahim, eyes on the monitor, answers: "In my budget, it's a barrel."
+Shot 5 (20–25s): Beside a folding table of food trays: @char_rakib_v1 alone, cheeks full, a samosa in his hand. He hears a step, freezes, and slides the samosa slowly behind his back.
+Shot 6 (25–30s): Medium two-shot: @char_fahim-no-hat_v1 LEFT, reading his script, holds out one open hand to the RIGHT without looking up. @char_rakib_v1 RIGHT, ashamed, lays the samosa in it. Fahim takes a bite and keeps reading.
+Style: natural documentary light, handheld, 35mm film grain, realistic skin, dry deadpan comedy.
+Sound (natural sound only, no music, no score): a quiet room, a heavy script landing, wind in dry grass, one crunchy bite.
+```
+
 ## B2a · Table read photo, head of the table (Nano Banana, 16:9)
 Attach: `@char_fahim-no-hat_v1`, `@char_udoy_v1`, `@char_mizan-no-hat_v1`, `@prop_claude-head`
 ```
-Candid photoreal behind-the-scenes photograph of a table read, present day: a plain rehearsal room, big windows on the left, one end of a long wooden table with thick scripts and paper coffee cups. Exactly three men and one floating head. Take only the face, beard and hair of each man EXACTLY from his reference photo; everyone wears ordinary modern clothes. On the LEFT @char_udoy_v1, green sweater, round spectacles, writing notes. In the middle, at the head of the table, @char_fahim-no-hat_v1, the director, black hoodie, pencil in hand, in the middle of a sentence. Beside him, above an empty chair with a script in front of it, floats @prop_claude-head, exactly as in its picture. On the RIGHT @char_mizan-no-hat_v1, white shirt, arms folded, reading. Each face separate and clearly lit. Pages show only blurred grey lines. 35mm lens, soft daylight, a little film grain, nobody looks at the camera. No text.
+Candid photoreal behind-the-scenes photograph of a table read, present day: a plain rehearsal room, big windows on the left, one end of a long wooden table with thick scripts and paper coffee cups. Exactly three men and one floating head. Take only the face, beard and hair of each man EXACTLY from his reference photo; everyone wears ordinary modern clothes. On the LEFT @char_udoy_v1, thick black wavy hair, green sweater, round spectacles, writing notes. In the middle, at the head of the table, @char_fahim-no-hat_v1, the director, thick curly black hair, black hoodie, pencil in hand, in the middle of a sentence. Beside him, above an empty chair with a script in front of it, floats @prop_claude-head, exactly as in its picture. On the RIGHT @char_mizan-no-hat_v1, white shirt, arms folded, reading. Each face separate and clearly lit. Pages show only blurred grey lines. 35mm lens, soft daylight, a little film grain, nobody looks at the camera. No text.
 ```
 
 ## B2b · Table read photo, the other side (Nano Banana, 16:9)
