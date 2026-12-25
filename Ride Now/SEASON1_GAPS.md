@@ -95,6 +95,8 @@ Sound (natural sound only, no music, no score): wind in wet grass, hooves going 
 ```
 Cut: 1 after the grave (7C 0-12); 2 and 3 after the riders leave (7C 16-19). 4 replaces hair fix 13.0-18.8 and 5 replaces 24.8-29.9, where Fahim still wears the gamchha he has given away. Drop hair fix 19.0-24.6 (Rakib in red there); use 7D 24.9-29.9. 6 and 7 between the water and the standoff.
 
+**7F checked (job d0bf508d, 25 Dec), all seven usable:** the raised hand 0.3-3.8 · Apurbo watches them go 4.0-7.8 (two small riders leave frame by 5.3) · the ektara on the mound 8.2-12.4 (lay the pluck near the end) · Fahim, wet, eyes closing 12.7-15.8 (after that he turns LEFT, the wrong way) · "I know." 16.8-20.8 (the words at 20.0) · Mizan pours, then pushes the cup to the empty place 21.0-25.4 · Udoy awake 25.7-29.8.
+
 ## 9E · Three small debts (Ep 4 opening, Ep 9 end, Ep 10 eve)
 Attach: `@char_udoy_v1`, `@char_apurbo_v1`, `@char_mizan-no-hat_v1`, `@char_colonel_v1`, `@prop_express-car`
 ```
