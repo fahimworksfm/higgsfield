@@ -104,3 +104,4 @@ Moral is not here: he is still Mizan's horse boy (8D, the depot scene). Cutter h
 
 ## L3 checked (job 52fd4a29, 25 Dec): very good, no retake
 Hands on the ektara 0.0-3.4 · the back, the dog walks in and sits 3.6-8.0 · bread torn, first half gone 8.3-11.4 · second half, the Bangla line 11.6-15.4 (user to listen) · dog gives up standing 15.6-20.1 · hand on its head 20.3-24.4 · riders at the gate: use 27.0-29.9 only (the hand floats oddly 25.3-26.4; only the white horse and one dark rider show).
+**Second take of L3 (job 275a000c, run by accident), two better shots:** the ektara with its one string clear 0.0-3.7 · the ending 25.6-29.9, the dog's ears up and one rider on the white horse, no floating hand (lift it a little). Take both from here, the rest from the first take; the yard's back wall and hill differ, so keep the bread close-ups between this ending and the first take's 3.6-8.0.
