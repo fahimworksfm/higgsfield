@@ -11,7 +11,8 @@ Seedance 2.6, 30 seconds, 16:9, 1080p, sound on, prompt enhancement off. The dia
 | 4 | The snowman (11A) | **Keep**, take 1. The siuuu arms go up, not down and back; optional 8-second redo |
 | 5 | The van in the rain, the drawing (12A, 13) | **Keep**, take 1, but replace 0:17-0:21: the sleeper looks like a grown man, not June |
 | 6 | The spider bite (3) | **Keep**, take 1 |
-| 7 | My Names, second half of the narrated opening (0B) | Prompt ready |
+| 7 | My Names, second half of the narrated opening (0B) | **Keep**, take 1 |
+| 8 | Eight, best night ever, upside down (3-5) | Prompt ready |
 
 ## Clip 2: My Drawings
 
@@ -139,7 +140,7 @@ Sound: a quiet cold room, wind at the window, one slipper swish that stops short
 | 0:01 | "At school, I'm Ozil." |
 | 0:06 | "At home, I'm Ozilla." |
 | 0:10 | "My uncle calls me Pushpee. Don't ask." |
-| 0:14 | "My sister can't say brother yet." |
+| 0:14 | "My sister's still learning." |
 | 0:24 | "That one, I gave myself." |
 | 0:26 | "And I have one more name. But it's a secret." |
 
@@ -158,4 +159,27 @@ OZIL is @char_ozil, a small 5-year-old boy, face and hair exactly as in his refe
 
 Only the named person speaks each line, lips matching. Leave short quiet gaps between the scenes for a narrator. Exactly one Ozil in every scene. Correct hands with five fingers. No numbers or names on clothes, no football shirts, no readable text, no subtitles, no logos.
 Sound: a school bell, rattling cups, a van horn, tiny running feet, a ticking clock, a football bouncing on three different things, children cheering, then total quiet.
+```
+
+## Clip 8: Upside down
+
+The title card MAKORSHA BOY goes on right after it, in the edit.
+
+```
+Tender, then very funny 3D animated family film, soft rounded cartoon shapes, hand-painted textures. The same small crowded living room in an old rented house in Queens, New York, in winter: peeling pale blue walls, a white plaster ceiling, a wooden armchair, a frosted window, one small warm lamp on a stool. So cold that breath shows. All speech is in English. No music.
+
+OZIL is @char_ozil, a small 5-year-old boy, face and hair exactly as in his reference, bareheaded, in a red zip-up hoodie with one blue heart patch on his LEFT ELBOW, grey pajama trousers and socks.
+FAHIM is @char_fahim, a huge, very tall man with thick black hair and a full black beard, in a grey sweater.
+SAFURA is @safura, exactly like her reference: a tiny 2-year-old girl in a lavender sleepsuit with two pigtails sticking up.
+THE SPIDER is tiny, round and silver, no bigger than a button, glowing very faintly, cute, never scary.
+
+0-7s: Night, close, warm lamplight. Ozil gently lowers the glowing spider into @matchbox, a tiny open box lined with a scrap of red checked cloth, small enough to sit on his palm. He tucks the cloth around it like a blanket and whispers: "We're seven. You can be eight. Your name is Aat."
+7-12s: Seen from straight above. The whole family sleeps in one long row on the floor under a patchwork of every blanket in the house, only tufts of hair showing. In the middle, Ozil lies between Fahim and Safura, eyes open, smiling. He whispers: "This is the best night ever." The lamp clicks off. Blue darkness.
+12-17s: Pale dawn. The matchbox on the stool is empty, except for one thin glowing white thread. The camera follows the thread slowly up the wall, over the corner and along the ceiling, and finds Ozil fast asleep, stuck flat to the ceiling by his back, facing down, arms and legs spread out, curls and hoodie strings hanging down toward the floor. He snores softly.
+17-21s: On the floor below, Fahim opens one eye. He stares straight up. A drop of drool lands on his forehead. Very quietly, he says: "...Pushpee?"
+21-25s: Beside him Safura sits bolt upright, hair wild, points one tiny finger straight up at the ceiling and shouts with total joy: "UP!" Fahim quickly puts a finger to his lips. She copies him, finger to her own lips, delighted.
+25-30s: Keys rattle in the front door. A woman's very loud, high, cheerful voice from outside: "GOOD MORNING!" Ozil wakes, sees the floor far below him, and his eyes go huge. He peels off and drops, WHUMP, into the blankets between Fahim and Safura. In one move Fahim throws a blanket over him. All three lie perfectly still, pretending to sleep. One curl of dust floats down. Safura opens one eye and grins. Hold.
+
+Only the named person speaks each line, lips matching. The ceiling is clearly the ceiling: the lamp, armchair and sleepers are below him. Exactly one Ozil, one Fahim, one Safura; the other sleepers are only shapes under blankets. The fall is soft and harmless. Correct hands with five fingers. No mask, no web pattern, no readable text, no subtitles, no logos.
+Sound: wind at the window, slow breathing, a lamp click, a tiny shimmer along the thread, a small snore, keys, one big soft whump.
 ```
