@@ -7,7 +7,7 @@
 |---|---|---|
 | Ozil | **Decided: an invented AI child voice.** Never a clone of a real child | Plain, not cute. Hero voice = the same child trying to sound forty |
 | Fahim | Your clone (**Fahim EN: still to record**, playbook §9) | Low, slow, warm. Stability ~60%; 35% for 16-10 |
-| Suraya | Designed: mid-20s, **high-pitched and very loud**, Queens accent with Bangla warmth | Laughs before she can finish anything funny; record long real-sounding laughs separately. Quiet only three times: 09A-02a, 15-03, 15-06. That is why they hurt. Fast when frightened. 15-02 needs a real Bangla speaker |
+| Suraya | Designed: 25, **high-pitched and very loud**, Queens accent with Bangla warmth | Laughs before she can finish anything funny; record long real-sounding laughs separately. Quiet only three times: 09A-02a, 15-03, 15-06. That is why they hurt. Fast when frightened. 15-02 needs a real Bangla speaker |
 | Safura | Designed or library toddler voice; don't clone a real child | Eight tiny lines, one or two words each. Unclear consonants, total confidence. "Up?" in 15A is the sad one; the final "Bhai...ya" is slow and careful |
 | Nana | Designed: 70s, Bangladeshi accent, soft | Every line is half a thought |
 | Pruitt | Designed: 60, gentle, educated | **Never** nasty. Kindness is the scary part |

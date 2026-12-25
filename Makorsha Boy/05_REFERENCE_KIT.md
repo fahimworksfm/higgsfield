@@ -55,64 +55,64 @@ Attach `C03_fahim`.
 Image 1 is the character to keep identical. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. @FAHIM as designed in his character sheet, very tall and broad at 6 foot 2, wearing an open camel-brown winter parka over a navy blue button-up shirt, charcoal trousers and navy sneakers, his LEFT forearm in a plain white plaster cast held in a pale blue sling. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C05_suraya`: Suraya
-Attach `C01_ozil_home` as style.
+Attach `char_ozil` as style.
 ```
-Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. SURAYA, a slim woman in her mid-twenties with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
+Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. SURAYA, a very short, slim 25-year-old woman, only five feet tall, with large round glasses and one long black braid, wearing a teal wool cardigan over a cream salwar kameez and soft grey house slippers. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C16_safura`: Safura
-Attach `C01_ozil_home` as style.
+Attach `char_ozil` as style.
 ```
 Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. SAFURA, a tiny 2-year-old toddler girl, only three heads tall, with a big round head, chubby cheeks, short soft arms and legs, a round tummy, big dark brown eyes and two short wispy black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C06_nana`: Nana
-Attach `C01_ozil_home` as style.
+Attach `char_ozil` as image 1 (style), and the cropped photo of Nana as image 2 (his face).
 ```
-Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. NANA, a thin gentle man in his seventies with a short white beard and a grey knitted cap, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
+Match the art style of image 1; this is a different character. Image 2 is a photo of him: keep his likeness, redrawn as a cartoon in the style of image 1; ignore his clothes and the background. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. NANA, a sturdy, gentle grandfather in his sixties with warm brown skin, a broad nose, a full thick silver-grey beard with a darker moustache, short dark hair greying at the temples, thin-framed glasses and a soft round belly, wearing a brown wool shawl over a cream sweater, a green checked lungi and thick grey socks. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C07_baba`: Baba
-Attach `C01_ozil_home` as style.
+Attach `char_ozil` as style.
 ```
 Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. BABA, a sturdy man in his late thirties with a thick moustache and kind tired eyes, wearing a dark green padded jacket and a white cook's apron. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C08_pruitt`: Mr. Pruitt
-Attach `C01_ozil_home` as style.
+Attach `char_ozil` as style.
 ```
 Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. MR. PRUITT, a slim man of about sixty with neat silver hair, pale skin and a permanent pleasant smile, wearing a spotless beige overcoat, a pale grey scarf and black leather gloves. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C09_teddy`: Teddy
-Attach `C01_ozil_home` as style.
+Attach `char_ozil` as style.
 ```
 Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. TEDDY, a tired man in his early thirties with light skin, sandy stubble and hollow eyes, wearing a worn brown canvas work jacket and a big bright yellow knitted hat with a large yellow pom-pom. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C10_june`: June
-Attach `C01_ozil_home` as style.
+Attach `char_ozil` as style.
 ```
 Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. JUNE, a small 5-year-old girl with light skin and curly sandy-brown hair, wearing a lilac winter coat and a small bright yellow knitted hat with a yellow pom-pom. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C11_chen`: Mrs. Chen
-Attach `C01_ozil_home` as style.
+Attach `char_ozil` as style.
 ```
 Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. MRS. CHEN, a short sharp-eyed Chinese-American woman of about sixty with a grey bob haircut, wearing a white pharmacist's coat over a dark purple sweater. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C12_baptiste`: Mr. Baptiste
-Attach `C01_ozil_home` as style.
+Attach `char_ozil` as style.
 ```
 Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. MR. BAPTISTE, a tall upright elderly Haitian-American man with dark brown skin and a white moustache, wearing a long charcoal overcoat and a black wool cap. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C13_inspector`: Inspector
-Attach `C01_ozil_home` as style.
+Attach `char_ozil` as style.
 ```
 Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. THE CITY INSPECTOR, a calm middle-aged Black woman with short natural hair, wearing a navy blue work jacket and holding a plain clipboard. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C14_aat`: Aat
-Attach `C01_ozil_home` as style.
+Attach `char_ozil` as style.
 ```
 Match the art style of image 1; this is a different character. Animated film character model sheet, four views of the same creature: front, side, back, and curled asleep, plain light grey background, soft even light. AAT, a tiny round silver spider the size of a fingernail with eight short legs, two big shiny black eyes and a faint blue-white glow. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C15_heights`: height chart
 Attach `C01`, `C03`, `C05`, `C06`, `C10`, `C16`.
 ```
-Animated film character line-up on a plain light grey background, standing side by side on one floor line, left to right: a tiny toddler girl with two pigtails, reaching the boy's chest; a 5-year-old girl in a yellow pom-pom hat and a 5-year-old boy in a red hoodie, both the same height; a slim young woman with round glasses, about one and a half times the boy's height; a thin old man in a brown shawl, slightly shorter than her; @FAHIM, almost twice the boy's height, his head well above everyone. Keep every design identical to the attached sheets. Exactly six people. No text, no letters.
+Animated film character line-up on a plain light grey background, standing side by side on one floor line, left to right: a tiny toddler girl with two pigtails, reaching the boy's chest; a 5-year-old girl in a yellow pom-pom hat and a 5-year-old boy in a red hoodie, both the same height; a very short, slim young woman with round glasses, not quite one and a half times the boy's height; a sturdy grandfather with a full grey beard, glasses and a brown shawl, a head taller than her; @FAHIM, almost twice the boy's height, his head well above everyone. Keep every design identical to the attached sheets. Exactly six people. No text, no letters.
 ```
 **Attach `C15_heights` as an extra reference to every shot where Ozil stands beside an adult.**
 

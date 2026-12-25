@@ -14,9 +14,9 @@ A film character line-up page, eight simple figures standing in two rows of four
 1: Ozil, a small 5-year-old boy in a hoodie with a heart patch on the elbow and rain boots.
 2: Ozil as Makorsha Boy, the same small boy, hoodie hood down, wearing a chunky knitted balaclava with one stripe and a pom-pom on top that covers his head, nose and mouth and shows only his real eyes, no web lines.
 3: Fahim, a very tall, broad man with short curly hair and a full beard, open parka and tool belt.
-4: Suraya, a slim young woman with big round glasses and one long braid, in a cardigan.
+4: Suraya, a very short slim young woman with big round glasses and one long braid, in a cardigan.
 5: Safura, a tiny toddler girl with two pigtails sticking straight up, in a sleepsuit.
-6: Nana, a thin old man with a short white beard, knitted cap and shawl.
+6: Nana, a sturdy grandfather with a full grey beard, glasses and a shawl.
 7: Mr. Pruitt, a neat, slim, smiling older man in a long overcoat and gloves.
 8: Teddy and June, a tired man in a big pom-pom hat holding hands with a small girl in a matching small pom-pom hat.
 ```
