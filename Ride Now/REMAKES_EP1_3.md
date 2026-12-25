@@ -55,3 +55,5 @@ Last words: "one ragged gasp."
 Small edit notes: Ep 1 subtitles say "Fahim bhai", not "Brother Fahim"; the river talk line is trimmed to "I know. Riders."; Ep 3 rain at 210.7-213.9 darker; Ep 3 133-137 Udoy's gamchha back to green; Ep 3 106-108 and 206-210 Fahim's gamchha less turquoise; Ep 2 78-80 rock columns trimmed.
 
 **Speech levels (measured, not heard):** Ep 3 85.5 "Told you.": raise "you" 5 dB. Ep 1 68.9 "It's a good enough one." is replaced by R-A. Ep 2 64.1 "Come on": dip the rocks 4 dB. Ep 1 179.4 "Still sweet": raise 3 dB. Ep 1 117.8 "Allah" and Ep 2 72.3 "Bismillah" are the most buried Bangla. Need an ear: Ep 2 24.1 "So's everybody else.", Ep 3 16.3 "your sums".
+
+**R-A checked (job 15e120c2, 25 Dec): good, same coat, cloth and light throughout.** Poor likeness 0.3-2.4 · good enough one 2.8-5.7 (words 4.3-5.2) · Six of us 6.2-10.3 · I know. Riders. 10.8-13.4 · Twelve years 15.8-21.5 (ink bottle before that; words from about 17.0, eyes lift at 20.8) · lucky 21.8-25.8 (words 24.0-25.6) · Leave the pot. Ride now. 26.5-29.8. The Bangla still needs the creator's ear.
