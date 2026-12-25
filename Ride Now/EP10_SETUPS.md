@@ -175,3 +175,6 @@ Sound (natural sound only, no music, no score, no musical tones): two soft whist
 ```
 
 Reviewed: Crew 1 9, outlaw 9, screenwriter 8.8, Western speaker pass; fixes in. Editor: put Udoy's look over his spectacles right after "Udoy will."; no music in the silence after the whistle; let Apurbo's existing ektara tune finish under the last wide shot; if the riders are not eight, use the Muse ridge shot MI 18.1-22.1.
+
+**10D checked at 4 fps (24 Dec): all seven usable, very strong.** Row of dough 0.1-2.7 · Rakib holds one out behind him, "That's our breakfast." 2.9-9.8 (line about 8.0-9.1) · dough cloud and trout 10.0-12.8 · grasshopper 13.0-16.6 · "Fish. Zero." 16.9-21.0 · Rakib still in the grass 21.3-24.9 · trout lands, Udoy smiles 25.1-29.9 ("One." not confirmed by software).
+One slip: the pole has a modern black fishing reel at the bottom left in 2.9-9.8 and 25.1-29.9. Crop in from the left and bottom until it is out of frame, or paint it out. The start at 2.8 can be trimmed.
