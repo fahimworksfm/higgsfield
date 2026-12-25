@@ -96,6 +96,10 @@ Style: natural documentary light, handheld, 35mm film grain, realistic skin, dry
 Sound (natural sound only, no music, no score): a quiet room, a heavy script landing, wind in dry grass, one crunchy bite.
 ```
 
+**BV5 checked (job 60f69cb7, 25 Dec): excellent, everybody has hair, no retake.** "Four hundred times" / "I read it once." 0.0-5.0 (opens the table read, replaces BV1 0-3.5) · Udoy, the script lands, "Some?" 5.3-9.9 (word 9.1; goes straight after BV1's "I made some changes.") · "look hungry" / "I am hungry." 10.0-14.8 (replaces BV4 4.3-9.1) · "it's a barrel", the head from behind 15.0-19.4 (use this or BV4's) · Rakib hides the samosa 19.7-24.4 · Fahim's open hand, the bite 24.6-29.9.
+
+**Cut order:** table read = BV5 0-5.0, BV1 3.6-11.9, BV5 5.3-9.9, BV1 16.0-29.9. On set = BV4 0-4.1, BV5 10.0-14.8, BV4 9.3-21.1, BV5 15.0-19.4, BV5 19.7-29.9, BV4 26.3-29.9.
+
 ## B2a · Table read photo, head of the table (Nano Banana, 16:9)
 Attach: `@char_fahim-no-hat_v1`, `@char_udoy_v1`, `@char_mizan-no-hat_v1`, `@prop_claude-head`
 ```
