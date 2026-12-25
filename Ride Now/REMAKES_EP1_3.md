@@ -63,3 +63,5 @@ Small edit notes: Ep 1 subtitles say "Fahim bhai", not "Brother Fahim"; the rive
 **Decision by the creator, 25 Dec, after listening:** Ep 1 keeps the OLD "twelve years" line that is in the locked cut (1:24-1:28). The R-A take of that line is not used.
 
 **Ep 1 Bangla by ear (creator, 25 Dec):** "Fahim bhai" and "Allah re" are both fine in the locked cut. No new recording from Udoy is needed.
+
+**Ep 2 Bangla by ear (creator, 25 Dec):** all lines fine, bismillah and L2 "Bhoy peli na?" too. No recording from Rakib is needed.
