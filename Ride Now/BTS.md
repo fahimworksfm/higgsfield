@@ -1,0 +1,92 @@
+# Behind the scenes, bloopers and the table read (extras, not part of any episode)
+
+Playful extras. Fahim is the director and co-writer. The other writer is Claude, a floating clay-orange head. When posted, caption them as AI-made.
+Post BV4 and B3 before Episode 7. Order: B1 first (it becomes an Element), then the three free Seedance clips while Unlimited lasts (27 Dec), then the pictures.
+
+## B1 · The Claude head (Nano Banana, 1:1). Save as `@prop_claude-head`
+Attach: nothing
+```
+Photoreal studio photograph of a small friendly film character: a floating head about the size of a basketball, no body, no neck, hanging in the air with a soft shadow on the floor below it. It is made of smooth matte terracotta-orange clay, a rounded face with twelve short, thick, soft-edged rays all around it like a simple sunburst. Two small plain dark oval eyes, calm and kind. No mouth, no nose, no ears. A short yellow pencil is tucked between two of the rays at the upper right, the way a writer keeps one behind an ear. Fine fingerprints in the clay, one tiny chip on a ray. Front view, the whole object in frame with space around it, plain light grey background, soft daylight from the left, 50mm lens, sharp focus. No text, no logo, no strings, no stand.
+```
+
+## BV1 · The table read (Seedance, 30 s)
+Attach: `@char_fahim-no-hat_v1`, `@char_udoy_v1`, `@char_mizan-no-hat_v1`, `@char_moral`, `@prop_claude-head`
+```
+Behind-the-scenes documentary footage, present day, a plain rehearsal room: a long wooden table, thick paper scripts, paper coffee cups, big windows on the LEFT with soft daylight. Everyone wears ordinary modern clothes, not costume. Keep every face, beard and hairstyle EXACTLY as in the reference photos. Take only the face, beard and hair from the photos; the clothes are the ones described here. Nobody looks at the camera. No music. No on-screen text or subtitles. Pages show only blurred grey lines.
+@char_fahim-no-hat_v1: plain black hoodie, NO HAT. @char_udoy_v1: dark green sweater, small round steel spectacles, NO HAT. @char_mizan-no-hat_v1: crisp white shirt, NO HAT. @char_moral: faded grey T-shirt, NO HAT. @prop_claude-head is a floating clay-orange head exactly as in its picture: no body, no mouth; it drifts gently up and down and its clay glows a little warmer while it speaks. Its voice is calm, warm and polite.
+Shot 1 (0–4s): Wide from the far end of the table, slow handheld push-in: @char_fahim-no-hat_v1 sits at the head of the table; beside him on the RIGHT, above an empty chair, floats @prop_claude-head. Blurred people along the table turn pages.
+Shot 2 (4–8s): Medium two-shot: @char_fahim-no-hat_v1 LEFT, @prop_claude-head RIGHT. Fahim squares his script on the table and says, pleased: "Page one. No more changes."
+Shot 3 (8–12s): Close-up of @prop_claude-head against the window, alone in the frame, no man in view. A silence. It says: "I made some changes."
+Shot 4 (12–16s): Medium close-up of @char_udoy_v1: a new script as thick as a brick drops onto the table in front of him, his coffee cup jumps. He looks at it over a long pause. "Some?"
+Shot 5 (16–21s): Close-up of @char_mizan-no-hat_v1, turning a page, very serious, looking LEFT. He asks: "Am I the bad guy?" Then his lips stay closed while the calm voice of the head, off screen, answers: "You're complicated." He nods once, very pleased.
+Shot 6 (21–25s): Medium close-up of @char_moral, looking LEFT, one hand politely raised. Low in the frame his own cup lies on its side and coffee spreads across everybody's pages. He has not noticed. "How many times do I say, it wasn't me?"
+Shot 7 (25–30s): Medium two-shot: @char_fahim-no-hat_v1 LEFT, lips closed, stares at @prop_claude-head on the RIGHT, tired. The head tilts a little and asks: "From the top?" Fahim slowly lowers his forehead onto his script.
+Style: natural documentary light, handheld, 35mm film grain, realistic skin, dry deadpan comedy.
+Sound (natural sound only, no music, no score): a quiet room, pages turning, a chair creaking, a heavy script landing, coffee dripping on the floor.
+```
+
+## BV2 · Bloopers, one (Seedance, 30 s)
+Attach: `@char_udoy_v1`, `@char_rakib_v1`, `@char_mizan_v1`, `@prop_mizan-s-horse`, `@char_fahim-no-hat_v1`
+```
+Blooper reel from the set of a western, present day: actors in 1899 costume, spoiled takes, real laughter. Keep every face, beard and hairstyle EXACTLY as in the reference photos. For Fahim, take only the face, beard and hair from the photo; his clothes are the ones described here. No music. No on-screen text or subtitles. Nobody is hurt.
+@char_udoy_v1: thick black wavy hair, NO HAT, big beard, small ROUND steel spectacle frames empty, without lenses, dark brown tweed suit, green-and-white checked scarf over his LEFT shoulder. @char_rakib_v1: thick short black hair full to the crown, NO HAT, old black wool coat, maroon shirt, dark brown trousers, red-and-white checked scarf. @char_mizan_v1: long full black beard, pale grey frock coat, black waistcoat, light grey wide-brim hat, both hands bare. @prop_mizan-s-horse is his white horse. @char_fahim-no-hat_v1 is the director: modern black hoodie, big black headphones round his neck, NO HAT.
+Shot 1 (0–4s): Close-up of @char_udoy_v1 by a river, very solemn, his spectacles already in his hand. He breathes on them and polishes them with the end of his scarf. The cloth comes straight out through the empty frame. He freezes.
+Shot 2 (4–8s): A little wider, the spectacles still in his hand: he fights it, his shoulders shake, he bends forward laughing and says: "Sorry. Sorry."
+Shot 3 (8–13s): Medium wide on a rocky set: @char_rakib_v1 throws his whole weight against a wooden pole under a huge grey boulder, teeth bared, roaring. The boulder is painted foam: it pops up off the pole, light as a balloon, bounces twice and drifts away to the RIGHT. He stands there holding the pole.
+Shot 4 (13–17s): Medium shot: @char_rakib_v1, still holding the pole, looks to the RIGHT where the boulder went, then at his own arm, and says, very seriously: "I've been training."
+Shot 5 (17–21s): Close-up of @char_mizan_v1, dangerous and still, staring LEFT. Behind him the white muzzle of @prop_mizan-s-horse comes in, takes the brim of his hat in its lips and lifts it slowly off his head and out of frame. His face does not move.
+Shot 6 (21–25s): The same close-up, his head bare, thick straight black hair combed back. He holds it one second more, then breaks into a huge laugh and hides his face in his sleeve.
+Shot 7 (25–30s): Medium close-up beside a film monitor seen from behind: @char_fahim-no-hat_v1 wipes tears of laughter from his eyes, tries to be strict and says: "Cut. One more."
+Style: raw behind-the-scenes camera, natural light, handheld, realistic skin, real unforced laughter.
+Sound (natural sound only, no music, no score): wind, a crew laughing off screen, a hollow foam thump, a horse snorting.
+```
+
+## BV3 · Bloopers, two (Seedance, 30 s)
+Attach: `@char_apurbo_v1`, `@prop_apurbo-s-ektara`, `@char_sumit_v1`, `@char_moral`, `@char_niloy_v1`
+```
+Blooper reel from the set of a western, present day: actors in 1899 costume, spoiled takes. Everybody stays completely serious. Keep every face, beard and hairstyle EXACTLY as in the reference photos. No music. No on-screen text or subtitles. Nobody is hurt.
+@char_apurbo_v1: flat cap, faded blue shirt with rolled sleeves, brown braces. @prop_apurbo-s-ektara is his one-string instrument, exactly as in its picture. @char_sumit_v1: old black three-piece suit, white wing collar, black bowler hat. @char_moral: thick black curly hair, NO HAT, faded olive-green collarless shirt, cream braces, dark grey trousers. @char_niloy_v1: narrow oval spectacles, off-white collarless shirt, one dark brace, patched dark brown trousers, bare feet.
+Shot 1 (0–4s): Close-up of @char_apurbo_v1 by a campfire, eyes closed, deeply moved, @prop_apurbo-s-ektara in his hands. A phone buzzes. He opens one eye, lifts a modern phone to his ear and whispers: "Amma, I'm working."
+Shot 2 (4–8s): Medium shot: @char_sumit_v1 walks with great dignity to a heavy wooden door in a mud-brick wall and pulls the handle. The handle comes off in his hand. He looks at it.
+Shot 3 (8–13s): Wide: @char_sumit_v1 is already pressing the handle back against the door. The whole wall, a flat painted set piece, tips slowly away from him and lands flat in a puff of dust. Behind it stand three film crew people in modern black clothes with paper cups. He touches the brim of his bowler to them.
+Shot 4 (13–17s): Medium shot: @char_moral leans one elbow on a tall film light on a stand. It rolls away to the RIGHT and out of frame, and he is left leaning on nothing.
+Shot 5 (17–20s): Close-up of @char_moral, frozen, eyes to the RIGHT. A long crash off screen, then one last small piece of glass. He says: "It wasn't me."
+Shot 6 (20–25s): Wide on a dusty street set: a film camera on rails and its crew wait in silence. @char_niloy_v1 strolls right through the shot, eating a sandwich, and sits down in the director's folding canvas chair.
+Shot 7 (25–30s): Medium shot, locked and perfectly centred: the canvas seat gives way very slowly under @char_niloy_v1. He sinks straight down between the wooden arms until his knees are beside his ears, his face calm, the sandwich still held up. He takes another bite.
+Style: raw behind-the-scenes camera, natural light, realistic skin, solemn deadpan comedy.
+Sound (natural sound only, no music, no score): a fire, a phone buzzing, a wooden wall slapping the ground, a long metal crash, one far cough.
+```
+
+## BV4 · On set (Seedance, 30 s)
+Attach: `@char_fahim-no-hat_v1`, `@char_rakib_v1`, `@char_cutter_v1`, `@prop_claude-head`
+```
+Behind-the-scenes documentary footage of a western being filmed, present day, a dry grass valley in warm late sun. Keep every face, beard and hairstyle EXACTLY as in the reference photos. For Fahim, take only the face, beard and hair from the photo; his clothes are the ones described here. Nobody looks at the documentary camera. No music. No on-screen text or subtitles. Nobody is hurt.
+@char_fahim-no-hat_v1 is the director: modern black hoodie, big black headphones round his neck, NO HAT. @char_rakib_v1 in costume: thick short black hair full to the crown, NO HAT, old black wool coat, maroon shirt, dark brown trousers, red-and-white checked scarf. @char_cutter_v1 in costume: dark brown oilskin coat, no hat. @prop_claude-head is a floating clay-orange head exactly as in its picture: no body, no mouth; its clay glows a little warmer while it speaks, in a calm, polite voice.
+Shot 1 (0–4s): Smooth crane shot rising over tall grass to show a whole film crew in modern clothes, a camera on rails, white reflector boards, a wind machine.
+Shot 2 (4–9s): Medium two-shot: @char_fahim-no-hat_v1 LEFT, @char_rakib_v1 RIGHT, close and quiet between takes. Fahim says, very seriously: "This time, look hungry." Rakib: "I am hungry."
+Shot 3 (9–13s): Medium wide: a big wooden barrel stands on thick steel springs, a leather saddle strapped on top. @char_rakib_v1 sits astride it, facing LEFT, bouncing furiously on the spot, teeth bared, holding a rope. Two crew members run past him in circles waving leafy branches.
+Shot 4 (13–16s): What the film camera sees: tight close-up of only the face and shoulders of @char_rakib_v1, wind, dust, blurred branches racing by, magnificent.
+Shot 5 (16–21s): Medium two-shot sitting on a wooden box: @char_rakib_v1 LEFT and @char_cutter_v1 RIGHT, both with stage dirt on their faces. Cutter hands him his water bottle, Rakib drinks and hands it back; they bump fists and laugh.
+Shot 6 (21–26s): Medium two-shot at a monitor seen from behind: @char_fahim-no-hat_v1 LEFT, lips closed, @prop_claude-head RIGHT. The head says: "In my draft, the horse was real." Then Fahim, eyes on the monitor, answers: "In my budget, it's a barrel."
+Shot 7 (26–30s): Wide, warm evening light from the side, faces small but clear: the whole crew clapping and hugging, a small orange head floating among them.
+Style: natural documentary light, handheld, 35mm film grain, realistic skin, warm and funny.
+Sound (natural sound only, no music, no score): wind, springs squeaking, a crew murmuring, clapping at the end.
+```
+
+## B2a · Table read photo, head of the table (Nano Banana, 16:9)
+Attach: `@char_fahim-no-hat_v1`, `@char_udoy_v1`, `@char_mizan-no-hat_v1`, `@prop_claude-head`
+```
+Candid photoreal behind-the-scenes photograph of a table read, present day: a plain rehearsal room, big windows on the left, one end of a long wooden table with thick scripts and paper coffee cups. Exactly three men and one floating head. Take only the face, beard and hair of each man EXACTLY from his reference photo; everyone wears ordinary modern clothes. On the LEFT @char_udoy_v1, green sweater, round spectacles, writing notes. In the middle, at the head of the table, @char_fahim-no-hat_v1, the director, black hoodie, pencil in hand, in the middle of a sentence. Beside him, above an empty chair with a script in front of it, floats @prop_claude-head, exactly as in its picture. On the RIGHT @char_mizan-no-hat_v1, white shirt, arms folded, reading. Each face separate and clearly lit. Pages show only blurred grey lines. 35mm lens, soft daylight, a little film grain, nobody looks at the camera. No text.
+```
+
+## B2b · Table read photo, the other side (Nano Banana, 16:9)
+Attach: `@char_rakib_v1`, `@char_sumit-no-hat_v1`, `@char_apurbo_v1`, and the finished B2a picture (for the room only)
+```
+The same table read, the same room, table, light and film look as the last attached picture; copy only the room from it, none of its people. The other side of the table: exactly three men in a row. Take only the face, beard and hair of each man EXACTLY from his reference photo; everyone wears ordinary modern clothes, all heads bare. On the LEFT @char_rakib_v1, maroon T-shirt, laughing with his head back. In the middle @char_sumit-no-hat_v1, black shirt, very straight, one finger on his page. On the RIGHT @char_apurbo_v1, denim shirt, thick black hair, leaning in to see. Scripts and paper coffee cups in front of them. Each face separate and clearly lit. Pages show only blurred grey lines. 35mm lens, soft daylight, a little film grain, nobody looks at the camera. No text.
+```
+
+## B3 · Fahim directing (Nano Banana, 16:9)
+Attach: `@char_fahim-no-hat_v1`, `@char_rakib_v1`, `@prop_rakib-s-horse`, `@prop_claude-head`
+```
+Candid photoreal on-set photograph, present day, a dry golden grass valley in late sun. On the LEFT @char_fahim-no-hat_v1, the director, face exactly as in his reference photo, modern black hoodie, headphones round his neck, rolled script in one hand, frames an imaginary shot with his other hand. On the RIGHT @char_rakib_v1 in full 1899 costume, no hat, black wool coat, maroon shirt, red-and-white checked scarf, listens with one arm over the neck of @prop_rakib-s-horse; the horse's head reaches between the two men and quietly chews the corner of the rolled script. @prop_claude-head floats behind Fahim's shoulder, looking at the script. Behind them a film camera on rails and two blurred crew members in black. 50mm lens, shallow focus, film grain, nobody looks at the camera. No text.
+```
