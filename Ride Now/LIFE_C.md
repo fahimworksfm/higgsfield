@@ -111,3 +111,6 @@ Thread through the oilskin 0.0-3.4 (use 0.0-1.5, the hand leaves the frame after
 
 ## L8 checked (job 881aaf7e, 25 Dec): very funny, no retake
 **0.0-3.8 shows Cutter standing behind Luis and gives the joke away: start at 4.0, or crop the opening to Luis alone (right half).** "Mister Mizan. I quit." 4.0-8.1 · the mule 8.3-10.8 · "Sir. I quit.", the mule leaves 11.0-16.4 · he turns, Cutter was there all along 16.6-19.4 (start about 17.2 with a crop on Luis, or let the cut itself be the reveal) · "Louder." 19.6-24.4 (word about 23.7) · chin up, hat on 24.6-29.9.
+
+## L9 checked (job 2279a52a, 25 Dec): excellent, no retake
+Peel 0.0-4.1 · wide, dust from the door 4.3-8.4 · the broken pew stops at her boot 8.6-12.4 · peel again, the knife stops at 15.0 12.6-17.1 · **17.3-20.4 shows her face in profile and a taller hat: drop it, her face is kept for 9C** · the bite 20.6-24.4 (start 21.0) · they go in, the horse takes the peel 24.6-29.9.
