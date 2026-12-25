@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Ride Now, Episode 3 "Sundown": picture, sound and score from the 30 s setups (EP03_EDL_NOTES.md on main).
 
-    python3 ep03.py --src <clips named by id>.mp4 --mizan <his recorded lines> --beds <beds> --cues <dir:dir> --out <folder> [picture|sound]
+    python3 ep03.py --src <clips named by id>.mp4 --mizan <his recorded lines> --clones <converted lines: udoy1, mizan1> --beds <beds> --cues <dir:dir> --out <folder> [picture|sound]
 
-- Mizan speaks with the actor's own recordings, laid on the lips word by word (PATCH); one line has no full recording and stays the clip's.
+- Mizan speaks with the actor's own recordings, laid on the lips word by word (PATCH); his "get old" line has no full recording and is the clip's own
+  performance in his cloned voice, as are Udoy's three English lines ("vc/...").
 - Fahim never says Mizan's name: his line runs on over Mizan's silent smile and stops after "you" (creator's approved cut).
 - The generator put music into some clips; those shots take their sound from a clean stretch elsewhere ("aud").
 - One title card, at the end. Subtitles only on Bangla.
@@ -131,13 +132,14 @@ PATCH = {
     "622c4d8c": ((22.6, 23.8), [(18.4, 20.65), (21.4, 22.5), (26.0, 27.6)],
                  [("Mizan_Assalamu_alaikum_kemon_achhis", .10, 1.80, 18.93, 1.07), ("Mizan_Assalamu_alaikum_kemon_achhis", 2.50, 3.45, 21.60, 1.10),
                   ("Mizan_You_still_keep_your_sums", .08, 1.50, 26.20, 1.05)]),
-    "74bacf13": ((0.3, 2.2), [(5.1, 6.7), (8.05, 9.75)],
-                 [("Mizan_Something_of_mine_take1", .07, 1.60, 5.26, 1.14), ("Mizan_Something_of_mine_take1", 2.36, 4.15, 8.17, 1.17)]),
-    "9331843c": ((27.5, 29.6), [(1.5, 2.25), (5.35, 7.65), (19.1, 21.5), (22.25, 23.3), (23.8, 24.9), (25.3, 26.3)],
-                 [("Mizan_Enough_take3", .08, .70, 1.62, 1.0), ("Mizan_Bring_me_the_book", .12, 1.35, 5.47, 1.0), ("Mizan_Bring_me_the_book", 1.87, 2.85, 6.78, 1.18),
+    "74bacf13": ((0.3, 2.2), [(5.1, 6.7), (8.05, 9.75), (2.3, 3.45)],
+                 [("vc/udoy1", .52, 1.74, 2.26, 1.0), ("Mizan_Something_of_mine_take1", .07, 1.60, 5.26, 1.14), ("Mizan_Something_of_mine_take1", 2.36, 4.15, 8.17, 1.17)]),
+    "9331843c": ((27.5, 29.6), [(9.63, 13.42), (1.5, 2.25), (5.35, 7.65), (19.1, 21.5), (22.25, 23.3), (23.8, 24.9), (25.3, 26.3)],
+                 [("vc/mizan1", .53, 4.34, 9.62, 1.0), ("Mizan_Enough_take3", .08, .70, 1.62, 1.0), ("Mizan_Bring_me_the_book", .12, 1.35, 5.47, 1.0), ("Mizan_Bring_me_the_book", 1.87, 2.85, 6.78, 1.18),
                   ("Mizan_Amma_amar_salam_niben", .04, .70, 19.27, 1.0), ("Mizan_Amma_amar_salam_niben", 1.42, 2.75, 20.08, 1.03),
                   ("Mizan_Twelve_years_Same_door_Same_Amma", .08, 1.05, 22.40, 1.12), ("Mizan_Twelve_years_Same_door_Same_Amma", 1.77, 2.90, 23.92, 1.15),
                   ("Mizan_Twelve_years_Same_door_Same_Amma", 3.62, 4.75, 25.42, 1.08)]),
+    "42e27597": ((12.4, 14.2), [(14.4, 15.2), (20.95, 22.6)], [("vc/udoy1", 2.47, 3.34, 14.37, 1.0), ("vc/udoy1", 4.07, 5.79, 20.92, 1.0)]),
 }
 VOICE = "highpass=f=85,equalizer=f=280:t=q:w=1:g=-2,equalizer=f=3000:t=q:w=1.2:g=1.5,lowpass=f=12000"
 LEVEL = {"A1_across_the_grass": -3, "C2x_hat": -1, "C3_lip": 3, "C4_hat_on": 3, "C6_rakib_up": 3, "D1_miss": 7, "D2_lift": 2,
@@ -185,7 +187,7 @@ def sources(a):
                 b = bed_loop(loop, S(q) - S(p)); b[:n] = b[:n] * ramp(n) + x[S(p):S(p) + n] * ramp(n, False)
                 b[-n:] = b[-n:] * ramp(n, False) + x[S(q) - n:S(q)] * ramp(n); x[S(p):S(q)] = b
             for f, p, q, at, tempo in words:
-                w = dec(a.mizan / f"{f}.wav", "-ss", p, "-t", round(q - p, 3), af=f"{VOICE},atempo={tempo}")
+                w = dec(a.clones / f"{f[3:]}.mp3" if f.startswith("vc/") else a.mizan / f"{f}.wav", "-ss", p, "-t", round(q - p, 3), af=f"{VOICE},atempo={tempo}")
                 m = S(0.03); w[:m] *= ramp(m); w[-m:] *= ramp(m, False)
                 w *= amp(-20.5 - np.percentile([db(w[i:i + 2400]) for i in range(0, len(w) - 2400, 1200)], 70))
                 x[S(at):S(at) + len(w)] += w
@@ -253,7 +255,7 @@ def sound(a):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("what", nargs="?", default="all")
-    for k in ("src", "mizan", "beds", "out"): ap.add_argument(f"--{k}", type=Path, required=True)
+    for k in ("src", "mizan", "clones", "beds", "out"): ap.add_argument(f"--{k}", type=Path, required=True)
     ap.add_argument("--cues", required=True); a = ap.parse_args()
     if a.what in ("all", "picture"):
         shutil.rmtree(a.out / "shots", ignore_errors=True)   # else changed shots would keep their old copy
