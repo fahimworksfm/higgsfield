@@ -293,7 +293,7 @@ Webs from both hands. It drags him behind it like a kite. He skips along the roo
 
 > **OZIL:** SIUUUUU!
 
- The skin settles gently over him. One small lump, still holding the pose.
+The empty snowman flops down right behind him, carrot nose sticking up over his head. He doesn't look round. He holds the pose.
 
 Nana, at his window, saw it all.
 

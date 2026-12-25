@@ -7,7 +7,8 @@ Seedance 2.6, 30 seconds, 16:9, 1080p, sound on, prompt enhancement off. The dia
 | 1 | Opening: the jilapi chase (`00_OPENING_30s.md`) | **Keep**, take 2 |
 | 2 | My Drawings | **Keep**, take 1. Blur the chocolate wrapper at 0:20 |
 | 3 | First flight (6A) | **Keep**, take 1 |
-| 4 | The snowman (11A) | Prompt ready |
+| 4 | The snowman (11A) | **Keep**, take 1. The siuuu arms go up, not down and back; optional 8-second redo |
+| 5 | The van in the rain, the drawing (12A, 13) | Prompt ready |
 
 ## Clip 2: My Drawings
 
@@ -75,4 +76,24 @@ THE SNOWMAN is @snowman, a gigantic inflatable three storeys tall, exactly like 
 
 Real weight on the boy, almost none on the snowman. Exactly one boy and one snowman. No cape, no web pattern, no emblem, no readable signs, no subtitles, no logos.
 Sound: a rope twang, deep rubbery bounces, wind, a train roaring past, a very long rude deflating noise, then soft plastic settling.
+```
+
+## Clip 5: The van in the rain
+
+```
+Emotional, fast, then very quiet 3D animated film, soft rounded cartoon shapes, hand-painted textures, a cold rainy winter night in Queens, New York, deep blue darkness, coloured shop light broken on wet ground. The first half is angry and fast. The second half is slow and almost silent. Nobody speaks. No music.
+
+THE HERO is @char_makorsha_boy, a tiny 5-year-old, identical to his reference in every shot: chunky maroon knitted balaclava with one mustard stripe and a pom-pom, now soaked with rain, only his big brown eyes showing, red zip-up hoodie with the hood down, one blue heart patch on his LEFT ELBOW, grey pajama trousers, navy rain boots. The balaclava never comes off. @tiffin, a small three-tier steel lunch box, is tied to his back. Smooth glowing white threads shoot from his hands.
+THE VAN is @van, exactly like its reference: bright yellow, a wooden ladder on its roof, two square rear windows, a dent in the rear door.
+
+0-4s: Rain. He crouches on a dark rooftop, breathing hard. Far below, the yellow van turns a corner. His eyes harden. He dives straight off the roof.
+4-9s: Fast, low, angry swinging through the rain, left hand, right hand, spray bursting off him. He runs sideways along a wall of dark windows, beside his own reflection.
+9-13s: He reaches for one more thread and misses. He hits the wet ground, slides through a long puddle and stops, face down. Nobody comes. Slowly, on his own, he pushes himself up onto his hands, one knee, then his feet.
+13-17s: He walks under a huge dark steel railway bridge, curtains of rain behind him. The yellow van is parked there alone, its windows fogged. He raises one small hand, fingers spread. A bead of white light grows on his fingertip, ready to fire.
+17-22s: His view through the fogged glass: @drawing, the crayon picture of a smiling girl in a yellow pom-pom hat, taped carefully to a wooden shelf inside the van. The view drifts down. Beneath it a small girl sleeps on folded grey blankets under a man's brown canvas jacket, her face turned away from us, only her yellow pom-pom hat and a few curls showing. She coughs once.
+22-26s: Extreme close-up of his brown eyes, rain on the wool around them. The anger melts and they shine. His raised hand slowly lowers, and the light on his fingertip fades out.
+26-30s: He stands on tiptoe, sets the steaming steel lunch box on the yellow front of the van, and pats its lid twice. He turns and walks away, very small, into the rain. Hold on the steam rising.
+
+Real swinging weight and a real, painful fall, but no injury. Exactly one boy, one sleeping girl, one van, one lunch box. Correct hands with five fingers. No cape, no web pattern, no emblem, no readable signs, no subtitles, no logos.
+Sound: heavy rain, wind, a thread snapping tight, a hard wet slide, then only drips, a train far overhead, one small cough, steel set down softly on metal.
 ```
