@@ -148,3 +148,8 @@ Sound (natural sound only, no music, no score, no musical tones): a fast creek, 
 ```
 
 Reviewed: Crew 1 9, fisher and hunter 8.9, screenwriter 9, Western speaker pass; all fixes in. Opens Ep 10; cut hard from the smile to the coins on the rail. Also replaces the Muse creek pieces.
+
+**Nano Banana stills checked (24 Dec):**
+- Church sketch (`e870e6d3`): good, Ep 8, about 2 seconds before the chase. Still only, no Element.
+- Seven names (`e98877aa`): good, all seven spelled right, the last crossed out and readable. Save as Element `prop_brothers-register` for the last clip. Not shown before the end.
+- Same hand (`253e649b`): REJECTED, the letter on the right is nonsense Bangla with an 1887 date. Use two matching close-ups instead: Mizan's name on the receipt, then his name in the register, cropped so that no other name shows (Ep 9, after "Same hand wrote both.").
