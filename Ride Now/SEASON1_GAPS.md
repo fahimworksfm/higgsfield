@@ -121,3 +121,6 @@ Cut: 1 and 2 open Ep 4 with a face; the Muse shoes stay. 3-6 after the two cups 
 
 ## 10G checked (job 7e5307b9, 25 Dec): good, no retake
 Train past the lens 0.0-4.4 · wheels 4.6-7.4 · firebox 7.6-10.3 · Rosa with Fahim's horse 10.6-15.3 · Apurbo over the railing 15.6-17.1 only (he wears his old wool cap, not the crushed hat; keep it fast) · the stop 22.0-25.9: **the green car came out still joined to the red cars, so crop to the left 60 percent, low (tested, sharp enough): only the green car and the brake smoke show** · door opens, two clerks, hands up 26.0-29.9.
+
+## 9E checked (job 74cd6c0c, 25 Dec): very good, no retake. Every planned Season 1 clip is now generated.
+Ep 4: Udoy in the rain, wipes his spectacles 0.0-4.7 · the yard, Udoy small under the lamp 5.0-9.0 (lift it a little) · Ep 9: Mizan cuffed, Apurbo with the hat 9.3-12.4 · "On the paper, I'm yours." 12.6-16.4 (words 14.3-15.5) · Mizan can't answer 16.6-20.4 · the hat goes on, Apurbo leaves 20.6-24.4 · Ep 10: Pierce, one sack, the door rolls shut 24.6-29.9 (lift it a little).
