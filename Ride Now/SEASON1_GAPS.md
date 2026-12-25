@@ -118,3 +118,6 @@ Sound (natural sound only, no music, no score, no musical tones): heavy rain on 
 ```
 Cut: 1 and 2 open Ep 4 with a face; the Muse shoes stay. 3-6 after the two cups in Ep 9, before Agnes's train line. 7 just before the Ep 10 train.
 
+
+## 10G checked (job 7e5307b9, 25 Dec): good, no retake
+Train past the lens 0.0-4.4 · wheels 4.6-7.4 · firebox 7.6-10.3 · Rosa with Fahim's horse 10.6-15.3 · Apurbo over the railing 15.6-17.1 only (he wears his old wool cap, not the crushed hat; keep it fast) · the stop 22.0-25.9: **the green car came out still joined to the red cars, so crop to the left 60 percent, low (tested, sharp enough): only the green car and the brake smoke show** · door opens, two clerks, hands up 26.0-29.9.
