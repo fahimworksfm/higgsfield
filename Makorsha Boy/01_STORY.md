@@ -39,7 +39,7 @@
 - **Ozil**, 5. *Ozilla* at home, *Pushpee* only to Fahim. **Wants** to undo one bad thing. **Needs** to stop carrying it alone. Draws all the time, and really well. Loves surprise eggs for the toy; doesn't like chocolate, and says so. Scared of dogs, even tiny ones. Loves Nini's biriyani, which only comes on good days.
 - **Fahim Mama**, 6'2", neighborhood handyman, knows everyone, and knows the secret. He fixes every heater on the street except his own, because the landlord keeps the boiler room locked. A broken arm means no work at all. **Habit:** tightens every loose screw he passes. **Flaw:** "later."
 - **Suraya Khala**, very loud, very high voice, laughs before she can finish her own joke. Cousin to Maa and Fahim, and a second mother to both children. Ozil literally grew up in her hands. Lives around the corner. Her ritual, *hood, zip, pat, pat*, returns in the rain and after the catch: her hands recognise him before she does. Fear comes out as anger, anger ends as a hug. She is also the one who beats the landlord, with a thermometer and a notebook.
-- **Safura**, 2½, Ozil's little sister. Sees everything, knows everything, and has about six words: *Up. Aiya. No. Bye-bye.* "Up!" means *my brother is on the ceiling*; every adult picks her up instead. Mr. Pruitt is the first grown-up who actually looks where she points, and it costs the family the house. The last word of the film is her first proper *Bhaiya*.
+- **Safura**, 2, Ozil's little sister. Sees everything, knows everything, and has about six words: *Up. Aiya. No. Bye-bye.* "Up!" means *my brother is on the ceiling*; every adult picks her up instead. Mr. Pruitt is the first grown-up who actually looks where she points, and it costs the family the house. The last word of the film is her first proper *Bhaiya*.
 - **Nana**, in the window. Sees everything, says little.
 - **Nini**, the kitchen. Never seen, never heard. One tap yes, two taps no.
 - **Maa and Baba**: hands, a cart, a green sleeve on the rope. Present, always working.
@@ -65,7 +65,7 @@
 
 ## Assumptions to confirm
 - **Confirmed:** Fahim is the neighborhood handyman.
-- **Confirmed:** Safura is Ozil's 2½-year-old sister, and Maa is Fahim's older sister.
+- **Confirmed:** Safura is Ozil's 2-year-old sister, and Maa is Fahim's older sister.
 - **Suraya Khala lives nearby**, not in the house. That keeps the household at exactly seven.
 - Safura is learning to say **Bhaiya** (big brother). Swap in her real word for him if it is different.
 - The family's **religion is not stated**.

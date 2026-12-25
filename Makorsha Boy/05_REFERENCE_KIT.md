@@ -62,7 +62,7 @@ Match the art style of image 1; this is a different character. Animated film cha
 ### `C16_safura`: Safura
 Attach `C01_ozil_home` as style.
 ```
-Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. SAFURA, a tiny 2-and-a-half-year-old toddler girl with big dark brown eyes, round cheeks and two short black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
+Match the art style of image 1; this is a different character. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. SAFURA, a tiny 2-year-old toddler girl, only three heads tall, with a big round head, chubby cheeks, short soft arms and legs, a round tummy, big dark brown eyes and two short wispy black pigtails sticking straight up, wearing a puffy soft lavender fleece sleepsuit with feet. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C06_nana`: Nana
 Attach `C01_ozil_home` as style.

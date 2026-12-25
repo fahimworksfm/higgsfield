@@ -8,7 +8,7 @@ Seedance 2.6, 30 seconds, 16:9, 1080p, sound on, prompt enhancement off. The dia
 | 2 | My Drawings | **Keep**, take 1. Blur the chocolate wrapper at 0:20 |
 | 3 | First flight (6A) | **Keep**, take 1 |
 | 4 | The snowman (11A) | **Keep**, take 1. The siuuu arms go up, not down and back; optional 8-second redo |
-| 5 | The van in the rain, the drawing (12A, 13) | Prompt ready |
+| 5 | The van in the rain, the drawing (12A, 13) | **Keep**, take 1, but replace 0:17-0:21: the sleeper looks like a grown man, not June |
 
 ## Clip 2: My Drawings
 
@@ -96,4 +96,10 @@ THE VAN is @van, exactly like its reference: bright yellow, a wooden ladder on i
 
 Real swinging weight and a real, painful fall, but no injury. Exactly one boy, one sleeping girl, one van, one lunch box. Correct hands with five fingers. No cape, no web pattern, no emblem, no readable signs, no subtitles, no logos.
 Sound: heavy rain, wind, a thread snapping tight, a hard wet slide, then only drips, a train far overhead, one small cough, steel set down softly on metal.
+```
+
+**Fix for 0:17-0:21** (5 seconds, attach `@drawing`):
+
+```
+Quiet 3D animated film, soft rounded cartoon shapes, hand-painted textures, rainy blue night. No people talking, no music. One slow continuous shot looking into the back of a dark van through a rain-streaked, slightly fogged window, lit by one small warm lamp inside. It begins on @drawing, the crayon picture of a smiling girl in a yellow pom-pom hat, taped to a wooden shelf. The view drifts gently down and stops on a very small 5-year-old girl fast asleep on folded grey blankets, curled up tight, taking up only a third of the space. She wears the same bright yellow knitted pom-pom hat as in the drawing, with brown curls coming out from under it, and a man's huge brown canvas jacket covers her like a blanket, far too big for her. Her face is turned away from us. She coughs once, softly, and one tiny hand pulls the jacket closer. Exactly one small child, no adult. The yellow hat is the brightest thing in the picture. No text, no logos.
 ```

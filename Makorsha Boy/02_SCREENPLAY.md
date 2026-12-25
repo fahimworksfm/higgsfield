@@ -3,7 +3,7 @@
 Animated short film. December, Jamaica, Queens.
 
 **Nini's rule:** Ozil's grandmother is never seen and never speaks. She answers from the kitchen: **one spoon tap = yes, two = no**. Bangles jingle. Things she wants you to have simply appear.
-**The household (seven):** Baba, Maa, Nana, Nini, Fahim Mama, Ozil (5) and his little sister SAFURA (2½). **Suraya Khala**, cousin to Maa and Fahim, lives around the corner. She is a second mother to both children; Ozil grew up in her hands.
+**The household (seven):** Baba, Maa, Nana, Nini, Fahim Mama, Ozil (5) and his little sister SAFURA (2). **Suraya Khala**, cousin to Maa and Fahim, lives around the corner. She is a second mother to both children; Ozil grew up in her hands.
 **The hands:** Suraya has a ritual with Ozil: *hood, zip, pat, pat.* Her hands know him, even when her eyes don't.
 **The voice:** Suraya is very loud and very high. She laughs before she can finish anything funny, so nobody has ever heard the end of her pigeon joke. Her noise is the sound of the house being all right.
 **The dog:** Ozil is scared of dogs, above all one the size of a slipper, Mr. Baptiste's.
