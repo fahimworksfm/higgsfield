@@ -40,16 +40,19 @@ def load():
 def title_png(text, no, style):
     """RIDE NOW small and wide, a hairline, the episode's name in a quiet old book face."""
     from PIL import Image, ImageDraw, ImageFont, ImageFilter
-    o = f"{D}/title_{hashlib.md5((text + str(no) + style + '4').encode()).hexdigest()[:8]}.png"
+    o = f"{D}/title_{hashlib.md5((text + str(no) + style + '5').encode()).hexdigest()[:8]}.png"
     if os.path.exists(o): return o
     im = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     def row(t, font, size, track, y, x=None):
         f = ImageFont.truetype(f"{HERE}/fonts/{font}", size); w = sum(d.textlength(c, f) + track for c in t) - track; x = (1920 - w) / 2 if x is None else x
         for c in t: d.text((x, y), c, font=f, fill=IVORY + (255,), anchor="ls"); x += d.textlength(c, f) + track
         return w
-    left = 150 if style == "left" else None; y = {"center": 560, "low": 860, "left": 850}[style]
-    row("RIDE NOW", "Rye-Regular.ttf", 34, 13, y - 126, left); w = row(text, "PlayfairDisplay.ttf", 104, 3, y, left)
-    a = left if left is not None else 960 - 60; d.line([(a, y - 104), (a + 120, y - 104)], fill=IVORY + (170,), width=2)
+    if text.lower() == "ride now":                                               # episode 1 carries the show's name: said once, large
+        row("RIDE NOW", "Rye-Regular.ttf", 112, 16, 420, 985 - (sum(d.textlength(c, ImageFont.truetype(f"{HERE}/fonts/Rye-Regular.ttf", 112)) + 16 for c in "RIDE NOW") - 16) / 2); d.line([(925, 464), (1045, 464)], fill=IVORY + (190,), width=2); style = None
+    left = 150 if style == "left" else None; y = {None: 0, "center": 560, "low": 860, "left": 850}[style]
+    if style: row("RIDE NOW", "Rye-Regular.ttf", 34, 13, y - 126, left); w = row(text, "PlayfairDisplay.ttf", 104, 3, y, left)
+    a = left if left is not None else 960 - 60
+    if style: d.line([(a, y - 104), (a + 120, y - 104)], fill=IVORY + (170,), width=2)
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); sh.putalpha(im.getchannel("A").filter(ImageFilter.GaussianBlur(9)).point(lambda v: min(255, int(v * 1.1)))); sh.alpha_composite(im); sh.save(o); return o
 
 
