@@ -138,3 +138,25 @@ Sound (natural sound only, no music, no score, no musical tones): snoring, quick
 ```
 Notes: the ektara string and the "stay" dog are already in Muse clip MD (5.6-9.0, 9.6-14.8). Order: MD string, shot 1, MD dog, then shot 2 on. Subtitle the count "One... two... eleven...". If the copyright or safety filter refuses it: delete shot 6, make shot 7 seven seconds, and start it with "A white flash from the ground below the frame lights his face;".
 Reviewed: Crew 1 8.9 with fixes, outlaw 8.8 (fixes in), Bengali teacher pass.
+
+## 5F · The empty blanket (Mizan's yard, before dawn)
+Attach: `@char_mizan_v1`, `@char_udoy_v1`, `@char_moral`, `@loc_mission-courtyard-night`
+```
+Keep every man's face and hair EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is seen. The only spoken words are the lines written below, in English with a slight old western accent. Quiet dread: from shot 3 the camera moves as little as Mizan does.
+@char_mizan_v1: long full black beard, pale grey frock coat, black waistcoat, string tie, light grey wide-brim hat; both his hands are bare, plain brown skin. Tall, unhurried.
+@char_udoy_v1: thick black wavy hair full to the crown, NO HAT, a big black beard, small round steel spectacles, a dark scabbed split in his lower lip, a bruise on his own RIGHT cheekbone, a green-and-white checked gamchha over his LEFT shoulder, dark brown tweed waistcoat and trousers over a cream collarless shirt. He wears his old dark brown tweed coat only in shot 1. From shot 2 the coat is off him: his arms are in plain cream shirt sleeves.
+@char_moral: thick black curly hair, NO HAT, thin moustache and short beard, faded olive-green collarless work shirt with rolled sleeves, a dark mustard cloth at his neck, old cream canvas braces, dark grey patched trousers, brown boots.
+@char_mizan_v1 is a little taller than @char_udoy_v1 and much taller than @char_moral.
+American West, 1899, the last dark before dawn, damp packed dirt, thin mist. @loc_mission-courtyard-night is the location: the fire burned down to red embers, a row of grey blankets along the wall, most of them thrown back and empty, the arched gateway on the LEFT. Seven separate shots with clean cuts, 30 seconds.
+Shot 1 (0–4s): Handheld, low, fast, shouting far off in the dark: @char_udoy_v1 in his tweed coat drops to his knees beside one blanket that lies flat and empty. His hand presses it down. He looks up fast toward the gateway on the LEFT.
+Shot 2 (4–8s): Close, quick, handheld: two brown hands in cream shirt sleeves are already pushing a bundled brown tweed coat under the empty blanket, patting it fast into the shape of a sleeping man. Heavy, even footsteps are coming. The hands snatch back out of the frame.
+Shot 3 (8–13s): Quiet now. At ground level: polished black boots walk slowly along the row, one pace for each blanket, past several thrown back and empty, and stop at this one, the only one still pulled up. A bare brown hand in a pale grey sleeve comes down and lifts one corner with two fingers: underneath lies only the bundled brown tweed coat. The hand stays quite still.
+Shot 4 (13–17s): Medium two-shot: @char_mizan_v1 standing on the RIGHT holds the empty tweed coat out over one arm to @char_udoy_v1, who sits on the ground on the LEFT, looking up, his own grey blanket pulled up to his chest, one cream shirt sleeve outside it. @char_mizan_v1, gently: "You'll be cold." The lips of @char_udoy_v1 stay closed.
+Shot 5 (17–20s): Tight close-up: @char_moral, standing stiff, eyes far too wide, looking RIGHT, blurts out: "It wasn't me."
+Shot 6 (20–25s): Medium two-shot across the embers: @char_mizan_v1 sitting on the RIGHT holds out a full, steaming plain tin cup and says kindly: "MO-role." @char_moral on the LEFT has it in his hands now, close to his chest; it rattles against a button. He cannot drink. His lips stay closed.
+Shot 7 (25–30s): Close-up: @char_mizan_v1, looking LEFT toward the open gateway, where the sky is turning grey. The kindness leaves his face, and for one breath he only looks tired and hurt. Then, slowly, a small patient smile comes back, and his eyes do not join it. His lips stay closed.
+Style: Roger Deakins pre-dawn look, red ember light against cold blue-grey air, shallow focus, 35mm film grain, natural skin, realistic motion, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): slow boots on damp dirt, cloth, embers ticking, a tin cup rattling, one far-off crow.
+```
+Editor: split it. Shots 1 and 2 go straight after 5D's bang and shouting (add an unseen voice: "Somebody's out! Count 'em!"). Shots 3 to 7, the slow count, stay after 5B, before dawn. Mizan's cup is a plain tin cup, never the blue mug.
+Reviewed: Crew 1 9 with fixes, Mizan 9 with fixes, screenwriter 8.4 before the split that answers their note.

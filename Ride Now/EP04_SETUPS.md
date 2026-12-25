@@ -239,3 +239,6 @@ Sound (natural sound only, no music, no score, no musical tones): a tin lid spin
 ```
 Notes: goes straight after 4E (Pierce), at least a minute before the hook. The Muse clip MK (falling pan) comes just before shot 1; cut on the clang. Let the lid sound run under Mizan, then dead silence before the button. Aim for about 20 s: shot 5 is the first to go. Udoy sits by the same fire in 4B, so don't put a wide yard shot of him next to this. In Ep 8 Moral ties the same knot with the same two-finger tug on the short tail.
 Reviewed: Crew 1 9 with fixes, outlaw 9, screenwriter 8.5.
+
+### 4G checked (25 Dec, UTC)
+Moral with the plates 0.3-3.6 · Mizan buttons his coat 3.8-9.0, "Morol." about 8.0-8.5 (some odd sound 4.5-7.2: mute, keep the lid sound and silence) · "It wasn't me." 9.3-11.8 (line 10.6-11.1) · the one-tug knot 12.0-15.6: from 13.8 crop in to above the rail, because the loose rope hangs like a noose · **CUT shot 5, 15.8-19.0: the rope in his fist looks like a hangman's noose** · "Peace, Moral?" 19.1-22.6 (line 20.6-21.3) · "I don't like peace. I want problems." 22.8-29.9 (line 24.0-26.3; the horse takes the bread 27.0-28.7). Total about 25 s. In 8D the untied rope must be long and plain, no coils and no loop.
