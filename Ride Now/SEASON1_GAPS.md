@@ -21,6 +21,8 @@ Sound (natural sound only, no music, no score, no musical tones): two men gettin
 ```
 Cut: 1-5 after 8C and before the untied horses, so Ep 8 still ends on the chase. Shot 6 opens Ep 9 (her face stays hidden until the church). Shot 7 after the two cups in Ep 9.
 
+**8F checked at 3 fps, all seven usable:** spectacles straightened 0.2-3.5 · the braid 3.7-6.5 (clearest from 5.0) · Udoy's smile stops, he searches 6.7-12.1 · bay horse 12.3-14.4 · gamchha, then his hand over the braid 14.7-19.2 (cut there; after that Rakib looks close to the lens) · Sumit 21.4-26.8 ("You wrote to me?" 21.8-22.5, "Yes, ma'am..." 23.5-26.7) · ledger 27.2-29.9.
+
 ## 10G · The train itself (Ep 10, pieces for 10A, 10B and 10C)
 First make two pictures (see "Pictures for 10G" below).
 Attach: `@prop_train-front`, `@prop_express-car`, `@char_rosa_v1`, `@char_apurbo_v1`, `@prop_old-hat`
