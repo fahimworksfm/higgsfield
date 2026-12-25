@@ -85,3 +85,10 @@ Cut: after 7C's gallop (18.3-20.1), before the blue gamchha (20.3-24.6). Their c
 ## L4 checked (job fdf6e183, 25 Dec): good, one paint-out, no retake
 Desk 0.0-3.4 · Luis hands over the paper 3.6-7.7 · Sumit reads, looks to the window 8.0-11.4 · strikes the line, slides it away, smiles 11.6-15.1 · "Gentlemen. I rest my case." 15.3-19.4 · the goat, "Overruled." 19.6-24.8 (word about 23.5) · the ribbon knot 25.0-29.9.
 **Niloy came out BALD and smiling behind Sumit in 15.3-19.4: he must not be seen.** The camera is locked, so cover him with clean wall from the same shot (left patch from about 19.3, right patch from about 15.3), or crop in to Sumit alone. The stolen collar joke is dropped.
+
+## L6 checked (job 27ade673, 25 Dec): very good, no retake
+Fahim comes to the gate 0.0-3.4 · the key 3.6-7.1 · Rakib strains 7.3-10.4 · Fahim lifts it with one hand 10.6-14.4 · "I loosened it." / "Yes." 14.6-21.1 (Rakib about 16.7-17.5, Fahim about 20.0) · the hand 21.3-25.8: **he points his fingers instead of counting on the joints: drop it, or use only the still hand 24.4-25.8** · alone on the step 26.0-29.9. A second take is running (job d75ded97): look there for a better hand.
+
+## A7 checked (job 0fd25f98, 25 Dec): excellent, no retake
+Hooves into the water 0.0-3.0 · **3.3-6.9 drop: the picket is riding Rakib's bay horse and it goes down** · the leap 7.0-9.4 · the punch 9.6-13.4 · hit in the ribs, torn bandage, blood 13.6-17.6 · the last punches, Fahim's hand 18.0-23.4 (keep two punches at most) · fist opens 23.6-29.9.
+**Rakib wears a red check cloth at his neck 9.6-17.3; his neck should be bare before Fahim gives him the blue one: darken it to the maroon of his shirt.** The beaten man is not seen to breathe at the end: lay his cough and one loud breath under 24-27, so he is clearly alive.
