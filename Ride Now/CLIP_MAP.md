@@ -3,7 +3,7 @@ For the edit. One line a job: id (first 8) · code · where it falls · winner o
 
 **Decided by the creator, still true unless the creator says otherwise:**
 - Season 1 is ten episodes. Up to about 5 minutes each is fine. Action from Ep 3 on; something funny in every episode.
-- On 24 and 25 Dec the creator approved Ep 1 v7 and Ep 2 v15 as final and keeps the OLD "twelve years" line in Ep 1 (not R-A's). **If the new re-edit replaces that, ask the creator first.**
+- **All ten episodes are open and being re-cut from zero (creator, 25 Dec, confirmed to both sessions).** Earlier locks on Eps 1 and 2 no longer apply. Ep 1 keeps the OLD "twelve years" line, not R-A's.
 - Fahim never says Mizan's name, and doesn't call him "bhai". His Ep 3 line stops at "with you" (version 2 of the fix, approved).
 - No Fahim in the 6D fire (19.7-24.9). Rakib's red eye out of the grave scene. Seedance trains, not Muse. Muse only for close-ups, hands and objects.
 - All Bangla was heard and approved by the creator. No new recordings needed.
