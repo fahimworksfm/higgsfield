@@ -100,6 +100,34 @@ Sound (natural sound only, no music, no score): a quiet room, a heavy script lan
 
 **Cut order:** table read = BV5 0-5.0, BV1 3.6-11.9, BV5 5.3-9.9, BV1 16.0-29.9. On set = BV4 0-4.1, BV5 10.0-14.8, BV4 9.3-21.1, BV5 15.0-19.4, BV5 19.7-29.9, BV4 26.3-29.9.
 
+## BV6 · Actor interviews, one (Seedance, 30 s)
+Attach: `@char_mizan-no-hat_v1`, `@char_rakib_v1`, `@char_udoy_v1`, `@char_moral`
+```
+Filmed actor interviews for a behind-the-scenes documentary, present day. One person per shot, alone, sitting in the same plain wooden chair in a dark, quiet studio with a soft grey backdrop, one big soft light from the LEFT. Locked camera, medium close-up, chest up. Each one looks slightly past the camera to the RIGHT at an interviewer we never see. Everybody is completely serious. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man has thick black hair on his whole head, from forehead to crown. Take only the face, beard and hair from the photos; the clothes are the modern ones described here. Only the person in the chair speaks, unhurried, his whole mouth in clear view. No music. No on-screen text, names or subtitles.
+@char_mizan-no-hat_v1: thick straight black hair combed back, long full black beard, black shirt buttoned to the top. @char_rakib_v1: thick short black hair, full to the crown, short black beard, maroon sweater. @char_udoy_v1: thick black wavy hair, big black beard, small round steel spectacles, dark green sweater. @char_moral: thick black curly hair, thin moustache, short beard, faded grey T-shirt.
+Shot 1 (0–8s): @char_mizan-no-hat_v1, very still, hands folded: "They ask me, how does it feel to play the villain?" A long pause. He frowns a little. "I thought I was the hero."
+Shot 2 (8–14s): @char_rakib_v1, proud, chin up: "I did all my own stunts." A pause. He looks down at his hands. "Nobody asked me to."
+Shot 3 (14–20s): @char_udoy_v1, straight-backed, proud: "I play a bookkeeper. So I learned bookkeeping." A pause, and his eyes go tired. "Now I do everybody's taxes."
+Shot 4 (20–26s): @char_moral, one hand on his heart: "Nothing that broke on this set was my fault." His lips close. Behind his shoulder on the RIGHT, out of focus at the edge of the backdrop, a tall glowing film light tips slowly sideways and drops out of the frame; its glow goes out with a crash. He does not turn round. He only closes his eyes.
+Shot 5 (26–30s): @char_mizan-no-hat_v1 again, exactly as in shot 1. He has been thinking about it. He leans slowly forward and asks, low and polite: "Who said villain?"
+Style: elegant documentary interview, 50mm lens, shallow focus, soft side light, fine film grain, realistic skin, dry deadpan comedy, long pauses.
+Sound (natural sound only, no music, no score): a silent studio, a chair creaking, one metal crash, a small cough far away.
+```
+
+## BV7 · Actor interviews, two (Seedance, 30 s)
+Attach: `@char_fahim-no-hat_v1`, `@prop_claude-head`, `@char_sumit-no-hat_v1`, `@char_apurbo_v1`, `@char_niloy_v1`
+```
+Filmed actor interviews for a behind-the-scenes documentary, present day. One person per shot, alone, sitting in the same plain wooden chair in a dark, quiet studio with a soft grey backdrop, one big soft light from the LEFT. Locked camera, medium close-up, chest up. Each one looks slightly past the camera to the RIGHT at an interviewer we never see. Everybody is completely serious. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man has thick black hair on his whole head, from forehead to crown. Take only the face, beard and hair from the photos; the clothes are the modern ones described here, except @char_niloy_v1, who wears his own old clothes. Only the one being interviewed speaks, unhurried; the four men have their mouths in clear view. No music. No on-screen text, names or subtitles.
+@char_fahim-no-hat_v1: a thick mass of loose black curls, full to the crown, plain black hoodie. @char_sumit-no-hat_v1: thick black hair, neat black beard, white shirt, black jacket. @char_apurbo_v1: thick black messy hair, uncovered and full from forehead to crown, falling over his forehead, black beard, denim shirt. @char_niloy_v1: thick wavy black hair, full black beard, narrow oval thin steel spectacles, old off-white collarless shirt. @prop_claude-head is a floating clay-orange head exactly as in its picture: only two dark eyes, smooth plain clay below them at all times, even while it speaks; the clay glows a little warmer with each word. Its voice is calm, warm and polite.
+Shot 1 (0–6s): @char_fahim-no-hat_v1, tired, honest: "I'm the director. I'm also the lead." A long pause. He looks away, then back. "He's difficult."
+Shot 2 (6–12s): @prop_claude-head floats above the empty chair, alone in the frame, no man in view: "I wrote thirty endings." A pause. It sinks a little. "Fahim liked the first one."
+Shot 3 (12–18s): @char_sumit-no-hat_v1, very upright, straightening his cuff: "I play a lawyer." A pause. "My mother now tells people I am a lawyer."
+Shot 4 (18–24s): @char_apurbo_v1, earnest: "I learned an instrument for this. It has one string." A long pause. "Eight months."
+Shot 5 (24–30s): @char_niloy_v1, relaxed, the last of a sandwich in his hand, his lips closed and still. A woman's voice off screen asks: "And who do you play?" He thinks about it for a long time, honestly puzzled. Then he says: "Play?"
+Style: elegant documentary interview, 50mm lens, shallow focus, soft side light, fine film grain, realistic skin, dry deadpan comedy, long pauses.
+Sound (natural sound only, no music, no score): a silent studio, a chair creaking, a small cough far away.
+```
+
 ## B2a · Table read photo, head of the table (Nano Banana, 16:9)
 Attach: `@char_fahim-no-hat_v1`, `@char_udoy_v1`, `@char_mizan-no-hat_v1`, `@prop_claude-head`
 ```
