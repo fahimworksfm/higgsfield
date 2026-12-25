@@ -140,4 +140,5 @@ Sound (natural sound only, no music, no score, no musical tones): running boots,
 ```
 Editor: shots 1-4 between 8C and the chase. Shot 5 before the train (Ep 10). Shots 6 and 7 after the train, before the campfire (10F). Nobody on screen suspects Moral until Mizan's knot.
 Check shots 2, 4 and 6 frame by frame: if any rope or cord hangs in a loop, cut that shot. If shot 6's knot fails, start on Mizan's face.
+**8D checked at 3 fps, all seven usable, no loops in any rope:** the crowd stops 0.2-4.1 · rope and far horses 4.3-6.8 · Mateo and Moral 7.0-11.8 (line about 8.8-9.5; Mateo turns to him 10.3) · rope in the palm, rise to Mizan's face 12.0-17.1 · Agnes's glove gives the folded sheet 17.4-20.1 · parcel to Mizan's face 20.4-25.9 ("Morol." about 25.0-25.4, not checked by ear; the knot is not clearly seen opening, so start at 22.0 if it bothers) · Moral 26.0-28.0 (the cheroot reaches his mouth; cut before it looks like paper).
 Reviewed: Crew 1 pass 8.9, screenwriter 8.5 with fixes, outlaw 8.6 with fixes (their rope on the handcuffs was replaced by a parcel so no rope is near a prisoner).
