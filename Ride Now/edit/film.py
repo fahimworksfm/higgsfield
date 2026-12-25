@@ -166,7 +166,7 @@ def join():
 
 def final():
     """Two 1080p parts and one small whole. Frames are counted, not timed: joined segments drift 3 s over the film otherwise."""
-    F = int(sys.argv[3]); a = [*X264, "-preset", "medium", "-crf", "18", "-r", "24", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "256k"]; cap = lambda k: ["-maxrate", f"{k}k", "-bufsize", f"{2 * k}k"]
+    F = int(sys.argv[3]); a = [*X264, "-threads", "4", "-preset", "medium", "-crf", "18", "-r", "24", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "256k"]; cap = lambda k: ["-maxrate", f"{k}k", "-bufsize", f"{2 * k}k"]
     run(["-f", "concat", "-safe", "0", "-i", f"{W}/list.txt", "-i", f"{W}/film.wav", "-filter_complex",
          f"[0:v]setpts=N/(24*TB),split=3[a][b][c];[a]trim=end_frame={F}[p];[b]trim=start_frame={F},setpts=PTS-STARTPTS[q];[c]scale=1280:720:flags=lanczos[w];[1:a]asplit=3[x][y][z];[x]atrim=end={F / 24}[m];[y]atrim=start={F / 24},asetpts=PTS-STARTPTS[n]",
          "-map", "[p]", "-map", "[m]", *a, *cap(3500), f"{W}/p1.mp4", "-map", "[q]", "-map", "[n]", *a, *cap(3500), f"{W}/p2.mp4", "-map", "[w]", "-map", "[z]", *a, *cap(1900), f"{W}/whole.mp4"])
