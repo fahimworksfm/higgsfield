@@ -78,13 +78,37 @@ def picture():
     open(f"{W}/list.txt", "w").write("".join(f"file '{o}'\n" for o in files))
 
 
+def voices(i, x):
+    """Udoy's and Mizan's own (cloned) voices in place of the clip's: the words' own air is lifted out and the scene's quiet air laid in."""
+    todo = [(w, l) for w in ("Udoy", "Mizan") if os.path.exists(f"{W}/vc/{w}.json") for l in json.load(open(f"{W}/vc/{w}.json")) if l["clip"] == i]
+    if not todo: return x
+    x = x.copy(); y0 = x.copy(); busy = np.zeros(len(x) // 4800 + 1, bool); lv = np.array([db(y0[z:z + 4800]) for z in range(0, len(x), 4800)])
+    for k in "ABC":
+        for s in edl(k):
+            if s.get("clip") == i:
+                for l in s.get("lines") or []: busy[max(0, int(l["at"] * 10 - 2)):int(l["to"] * 10 + 3)] = True
+    for w, l in todo:
+        p, q = S(l["at"] - .10), S(l["to"] + .16); best = None
+        for z in range(2, len(lv) - 9):
+            if busy[z:z + 8].any(): continue
+            c = lv[z:z + 8].mean() + 1.5 * lv[z:z + 8].std() + .5 * abs(z / 10 - l["at"])
+            if best is None or c < best[0]: best = (c, z)
+        n = S(.06); z = best[1]; b = bed_loop(y0[z * 4800:(z + 8) * 4800], q - p)
+        b[:n] = b[:n] * ramp(n) + x[p:p + n] * ramp(n, False); b[-n:] = b[-n:] * ramp(n, False) + x[q - n:q] * ramp(n); x[p:q] = b
+        v = dec(f"{W}/vc/{w}_1.mp3", "-ss", f"{l['src'] + .18 - .10:.3f}", "-t", f"{l['to'] - l['at'] + .26:.3f}", af="highpass=f=85,equalizer=f=280:t=q:w=1:g=-2,equalizer=f=3000:t=q:w=1.2:g=1.5,lowpass=f=12000")
+        loud = lambda u: np.percentile([db(u[j:j + 2400]) for j in range(0, max(1, len(u) - 2400), 1200)], 70)
+        v *= amp(loud(y0[S(l["at"]):S(l["to"])]) - loud(v)); m = S(.03); v[:m] *= ramp(m); v[-m:] *= ramp(m, False); x[p:p + len(v)] += v
+        print(f"  voice {w} {i} {l['at']:.2f} {l['text']}  air {z / 10:.1f} at {lv[z:z + 8].mean():.0f} dB")
+    return x
+
+
 def sound(k):
     L = edl(k); at = 0; T = []; cache = {}; n = S(sum(s["n"] for s in L) / 24); y = np.zeros((n, 2), np.float32); speech = []
 
     def clip(i):
         if i not in cache:
             if len(cache) > 12: cache.pop(next(iter(cache)))
-            cache[i] = dec(f"{W}/src/{i}.mp4")
+            cache[i] = voices(i, dec(f"{W}/src/{i}.mp4"))
         return cache[i]
     for q, s in enumerate(L):
         s["t"] = at / 24; at += s["n"]; T.append(s)
