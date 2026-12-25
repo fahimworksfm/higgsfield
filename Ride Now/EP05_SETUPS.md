@@ -163,3 +163,7 @@ Reviewed: Crew 1 9 with fixes, Mizan 9 with fixes, screenwriter 8.4 before the s
 
 ### 5D (the escape) checked (25 Dec, UTC)
 Creeping past the sleeper 0.1-3.8 · Moral steps out, "Come with me" 4.2-9.6 (line about 7.0-9.0) · "He fed me." 10.5-15.0 (line about 13.2-14.4; his best close-up) · Apurbo slips out past him 15.0-16.4 (as filmed Moral faces the doorway and watches him go; count "one… two…" over his back; trim at about 18.0) · the pistol slips from its holster 20.8-22.8 ("eleven" over this; his head is out of frame) · the shot on the ground 23.0-24.5 · Moral in the smoke, men jump up, torchlight 25.6-29.9. **Skip 24.7-25.5: the cheroot is back in his mouth.** Bangla lines still to be confirmed by ear; if the count isn't clear, record it separately, his lips are never seen while he counts.
+
+### 5F (the empty blanket) checked (25 Dec, UTC): all seven usable
+Udoy finds the blanket 0.2-3.4 · hands and coat 3.6-6.8 · boots, the lifted corner 7.7-12.8 · "You'll be cold." 13.0-16.6 (line 13.8-14.4) · "It wasn't me." 16.8-19.5 (line 17.8-18.4) · "Morol." 20.5-24.3 (skip 19.7-20.4, a second cup; line about 21.7-22.3, needs an ear) · Mizan, the smile that stops short of his eyes 24.6-29.9.
+**Keep all seven together, after 5B.** It is already dawn in the gateway in shot 1, so shots 1 and 2 can't be cut straight after 5D's night. The empty blankets say the men are out searching. Bring the white gateway down a little.
