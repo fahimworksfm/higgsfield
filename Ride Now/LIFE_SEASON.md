@@ -10,7 +10,7 @@ One 30 s clip an episode, cut in as three or four pieces of 5 to 8 s, never as o
 | 5 | Moral | L5 Mizan's hat, sat on and steamed; "Gazipur." "Bormi." |
 | 6 | Fahim and Rakib | L6 The gate: "I loosened it." "Yes." |
 | 7 | Cutter and Luis | L7 The needle, warm, no joke. A7 (action) Enough: two pickets at the creek |
-| 8 | Luis | L8 the shrunken sombrero |
+| 8 | Luis | L8 he practises quitting on a mule; Cutter, behind him: "Louder." |
 | 9 | Agnes | L9 an apple, peeled in one strip, while two men fight inside |
 | 10 | Everyone | L10 Fahim's tea: each time he looks away, somebody pours theirs into the grass |
 | All | Niloy | N1 always comfortable in the wrong place; nobody notices him before Ep 6 |
