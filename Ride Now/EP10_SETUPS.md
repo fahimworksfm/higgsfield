@@ -209,3 +209,7 @@ Reviewed: Crew 1 9 (final pass), screenwriter 9 with fixes, Western speaker, Ben
 - Editor: paper 7-12 s, then the seven-names still about 3 s (cropped so the book's spine is out of frame), the cup stops, the name, "Put it away.", the rider, black on the bridle's clink. Mizan's knot goes before this scene.
 - The rider is Arafat, never identified: shawl, no face, nothing fixed about the man the creator will cast.
 - Still needed: a two-second hands insert before the train, Agnes's dark glove giving Udoy the folded sheet (add it to a Moral clip or make a still).
+
+### 10F Arafat ending checked (25 Dec, UTC): all seven shots usable
+Fire, wide 0.1-3.5 · Rakib and Apurbo asleep 3.7-7.0 · Udoy reads, the smile goes 7.2-11.4 (back of the paper is blank, only a stain) · Fahim's cup stops 11.7-15.1 · Udoy, close, the name about 15.7-17.8 (shot runs 15.2-19.1) · Fahim close 19.3-24.3, "Put it away." 22.9-23.7 · the rider on the ridge 24.5-29.9 (very dark; lift it slightly so the rider and the small fire read on a phone). Cut to black on the rider. Both lines still to be confirmed by ear.
+The seven-names still goes between 11.4 and the cup.
