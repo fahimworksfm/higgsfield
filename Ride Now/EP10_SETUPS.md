@@ -67,3 +67,30 @@ Sound (natural sound only, no music, no score, no musical tones): horses blowing
 ```
 
 Reviewed: Crew 1 9, screenwriter fixes in (Rosa takes the exchange; Joseph has not been introduced this season), Western speaker fixes in. Next clip should show Rakib, Apurbo and Niloy.
+
+**10B (the pin) checked at 4 fps.** Creator's notes: the thrown brakeman looks like Apurbo, the air hose stands up by itself at the pin (from 10.0), Fahim's jump looks off. Creator likes Rakib's slide and Niloy.
+KEEP: Apurbo reaching down 7.0-9.8 · Rakib's leap and slide 15.7-19.4 · Niloy 19.6-25.8 · the green car stops 26.0-29.9 (Niloy waves from 28.5). DROP: 0.0-7.0 and 9.9-15.6, replaced by the fix below.
+Edit order: fix 1, 2, 3 (brakeman) · old Apurbo · fix 4, 5 (pin, gap) · old slide and Niloy · fix 6, 7 (Fahim's jump) · old wide. In 10A use the brakeman only as a silhouette against the sun (20.4-23.2); his lit face there has a dark beard.
+The filmed green car has a row of windows and an end platform; 10C asks for a sliding side door. Don't cut straight from the wide to 10C shot 1; treat it as the car's other side.
+
+## 10B fix · The throw, the pin, the jump
+Attach: `@char_rakib_v1`, `@char_fahim_v1`, `@prop_payroll-train`
+```
+Keep every named man's face EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text, subtitles, lettering or numbers. Nobody speaks. The only thing used as a weapon is one wooden club.
+@char_rakib_v1: his own thick short black hair, exactly the cut in his reference photo, full to the crown, NO HAT; old black wool coat, maroon waistcoat, blue-and-white checked gamchha at his neck, both palms wrapped in strips of pale cloth, a small healing cut in his own RIGHT eyebrow.
+@char_fahim_v1: very tall and broad, long worn brown canvas duster, old black flat-brim hat pulled down hard, grey waistcoat, his neck bare, a healing cut over his own LEFT eyebrow, a faded bruise on his own RIGHT cheekbone.
+THE BRAKEMAN is a completely different man from the other two: a white railroad man of about 55, pale skin burned pink by the wind, pale blue eyes, a huge drooping GINGER moustache, a smooth shaved chin with no beard, ginger eyebrows, a thick red neck; a rough brown canvas work coat, a flat brown cap, a thick hickory club.
+@prop_payroll-train: the black steam locomotive with a tall straight smokestack, two dark red wooden boxcars with a flat wooden walkway along the roof, and last in line one dark green car with a smooth, curved, bare grey roof and an open end platform.
+The American Southwest, 1899, late afternoon, low gold sun, an open dry-grass plain. The train travels toward the RIGHT; the smoke streams back to the LEFT. The green express car is the last car, at the LEFT end. Seven separate shots with clean cuts, 30 seconds. Every shot starts with the action already happening.
+Shot 1 (0–4s): On the boxcar roof, handheld, stumbling backward in front of him: close-up of THE BRAKEMAN charging toward the lens, roaring without words, his ginger moustache blowing across his cheek, the club going up over his head.
+Shot 2 (4–8s): On the same roof, side-on, shaking: @char_rakib_v1 on the LEFT has THE BRAKEMAN, on the RIGHT, locked round the middle from behind, already off his feet, and swings him out past the lens and over the edge; for a moment the pale face, wide eyes and ginger moustache fill the frame.
+Shot 3 (8–12s): Low beside the track, medium close shot: THE BRAKEMAN comes to the end of a roll in soft red sand and sits up winded, one hand on his ribs, furious, his ginger moustache full of sand, and spits; the dark red boxcar slides past behind him.
+Shot 4 (12–16s): Extreme close-up from directly above, filling the whole frame: two heavy iron couplers locked together like two fists, blurred wooden ties racing past underneath. One brown hand wrapped in pale cloth, only its back seen, is already closed round the head of a thick iron pin between them; the two iron fists bump together, and in that instant the hand jerks the pin up and out of the frame. The iron fists slide apart, one to the LEFT, one to the RIGHT.
+Shot 5 (16–19s): Looking straight down from above: the dark red roof on the RIGHT and the grey roof on the LEFT, a gap of blurred wooden ties between them opening from a step to the length of a tall man.
+Shot 6 (19–25s): Wide, side-on, the camera racing along beside the train level with the roofs: @char_fahim_v1 is already at a full sprint toward the LEFT along the red roof, coat streaming; he plants one boot on the very last board and leaps toward the LEFT across the wide open gap, arms reaching, legs driving, coat flying, the ground rushing far below him. The shot ends while he is still in the air.
+Shot 7 (25–30s): Close, at roof level: @char_fahim_v1 lands short: his chest and forearms slam onto the edge of the curved grey roof, both legs hanging in the gap; he slips back a hand's width, catches himself, and hauls himself up onto one knee, breathing hard, his hat still on. He turns his head and looks back to the RIGHT, where the red boxcar is pulling away.
+Style: raw handheld energy, low amber light, deep shadow, shallow focus, fast shutter, real weight and real speed, never slow motion, 35mm film grain, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): wheels hammering, wind roaring, a wordless roar, a thud in sand, one heavy iron clang, running boots on boards, a hard landing, a man breathing.
+```
+
+Reviewed: Crew 1 8.9, outlaw 9.2, all fixes in.
