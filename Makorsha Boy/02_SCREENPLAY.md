@@ -14,6 +14,9 @@ Animated short film. December, Jamaica, Queens.
 **Her small journey:** she can't say *Bhaiya* (big brother). It comes out *"Aiya."* The last word of the film is the first time she gets it right.
 **Fahim Mama** is the neighborhood handyman: yellow van, ladder on the roof, tool belt. He has fixed something in every house, so he knows everyone.
 **Fahim's hands:** he tightens every loose screw he passes, one quarter turn, without looking and without a word. When his arm breaks, he can't.
+**The mask:** a maroon monkey cap (knitted balaclava, mustard stripe, pom-pom). Nini knits them, and every child on the street has one, so it hides him perfectly.
+**The name:** nobody in Queens can say Makorsha. Mackerel Boy. Macaroni Boy. At the end the whole avenue gets it right.
+**The egg:** a surprise egg opens into two halves. Ozil keeps the toy, somebody he loves gets the chocolate. It is "give me half", long before anyone says it.
 **How the webs work:** small ones come from his hands. Big ones still need a sneeze.
 **Names:** Ozil at school. Ozilla at home. Pushpee only from Fahim. Makorsha (spider) Boy to the neighborhood.
 
@@ -99,7 +102,7 @@ Ozil nods.
 >
 > **NANA:** Hm. Scared things bite. *(beat)* Next time, use a cup.
 
-A matchbox. A scrap of red gamcha. A warm lamp.
+A matchbox. A scrap of checked cloth. A warm lamp.
 
 > **OZIL:** We're seven. You can be eight. Your name is Aat.
 
@@ -149,7 +152,13 @@ Three tests. Ozil sticks to a wall, a bathrobe belt tied round his waist, the ot
 
 > **FAHIM:** Three rules. Nobody knows. Home by eight. And never, *ever*, in front of Khala.
 
-Fahim ties a red gamcha over the boy's face; two eye holes. Ozil considers himself in a puddle. He roars like a very small Godzilla.
+Fahim pulls a maroon monkey cap down over the boy's head, nose and all.
+
+> **OZIL:** It's itchy.
+>
+> **FAHIM:** Nini knits them. Every kid on this street has one. That's the point.
+
+Ozil holds up a crayon drawing he has already made: a tiny hero in exactly this cap. He checks it against himself in a puddle. They match. He roars like a very small Godzilla.
 
 **6A. EXT. ROOFTOPS – SUNSET. FIRST FLIGHT**
 A low garage roof. Below, Fahim, arms open, beside a mountain of old mattresses.
@@ -184,11 +193,15 @@ JUNE, 5, small yellow pom-pom hat, a cough. She looks at Ozil's lunch.
 >
 > **OZIL:** Khichuri. My Nini made it.
 
-She trades him half a cracker for a spoonful. Deal.
+He cracks open a surprise egg. Two halves. He keeps the toy and slides her the chocolate.
+
+> **JUNE:** You don't want it?
+>
+> **OZIL:** I don't like chocolate.
 
 > **JUNE:** We sleep in different places now. Mr. Pruitt changed our key.
 
-Ozil doesn't know what to say, so he gives her the rest.
+Ozil doesn't know what to say, so he gives her the rest of his lunch. Then he slides something else across the table: a crayon drawing of her, smiling, in her yellow hat. It's really good. She holds it very still.
 
 > **TEACHER** *(off)*: Ozil, who's picking you up?
 >
@@ -244,7 +257,7 @@ Ozil goes still. In the kitchen, the spoon stops. For the first time in the film
 
 ---
 
-## CHAPTER THREE: KOI CHHILI?!
+## CHAPTER THREE: WHERE WERE YOU?!
 
 **9A. INT. LIVING ROOM – DAY. THE TOOLBOX**
 Fahim tries to mend Ozil's toy train with one hand. The screw rolls away. The phone rings: somebody else's heater.
@@ -261,7 +274,7 @@ She doesn't laugh. His tool belt hangs on a hook, swinging slower and slower. In
 Under his bed, on the pale wall, Ozil draws one thick **black** charcoal line. He picks up a red crayon, and waits for something good to put next to it.
 
 **11. MONTAGE – MAKING UP FOR IT**
-An umbrella flies off BABA's halal cart; a thread catches it. Heavy shopping bags float up a stoop behind old MR. BAPTISTE. A string of lights, broken, is tied together across the street. He lands in a perfect crouch, nose to nose with **the dog**. Yip. He is at the top of a street lamp. ("Nice dog. Good dog. Go home, dog.") Always, a block behind: a tall man with one arm in a cast, pretending to look at his phone. Red marks. More red marks. Ozil rubs at the black one with his sleeve. It stays.
+An umbrella flies off BABA's halal cart; a thread catches it. Heavy shopping bags float up a stoop behind old MR. BAPTISTE. A string of lights, broken, is tied together across the street. He lands in a perfect crouch, nose to nose with **the dog**. Yip. He is at the top of a street lamp. ("Nice dog. Good dog. Go home, dog.") MRS. CHEN, under her mended lights, holds out a bar of chocolate. "Thank you, Mackerel Boy!" ("MAH-kor-sha! It means spider. And I don't like chocolate.") Always, a block behind: a tall man with one arm in a cast, pretending to look at his phone. Red marks. More red marks. Ozil rubs at the black one with his sleeve. It stays.
 
 **11A. EXT. HILLSIDE AVENUE – NIGHT. THE SNOWMAN**
 A three-storey inflatable snowman breaks its rope and bounces down the avenue, smiling.
@@ -278,9 +291,13 @@ Nana, at his window, saw it all.
 
 At home the radio crackles while Suraya folds tiny socks.
 
-> **RADIO:** A masked child destroyed a snowman!
+> **RADIO:** A masked child destroyed a snowman! He calls himself... Macaroni Boy.
 >
 > **SURAYA:** That boy needs a bedtime.
+>
+> **OZIL:** *(on the sofa, drawing, horrified)* MAH-kor-sha!
+
+He claps both hands over his mouth.
 
 **11B. INT. LIVING ROOM – NIGHT. RIGHT ABOVE YOU**
 
@@ -317,6 +334,8 @@ On a roof sign, in the rain: a yellow van, far below. He dives. Fast, low, angry
 **13. EXT. UNDER THE RAILWAY BRIDGE – NIGHT, RAIN**
 There it is: the yellow van, parked in the dark. He raises his hand, web ready. He looks through the window.
 
+Taped to the tool shelf, carefully, at all four corners: **his own drawing.** The girl in the yellow hat. And under it,
+
 JUNE, asleep on moving blankets among the tools, small yellow hat, her father's jacket over her, a white pharmacy bag beside her. She coughs.
 
 *His hand, up. The same hand. The same choice.*
@@ -334,12 +353,12 @@ Suraya, in house slippers, glasses streaming, stopping strangers. She was the on
 >
 > **OZIL** *(deep voice, cracking)*: Go home, ma'am. He's coming.
 
-Without thinking, her hands do what they always do. They tuck in his hood. *Pat, pat.* For half a second they stop. Then she runs.
+Without thinking, her hands do what they always do. They lift his fallen hood over the wet wool and tuck it in. *Pat, pat.* For half a second they stop. Then she runs.
 
 **15. INT. LIVING ROOM – NIGHT**
 Ozil in the doorway, dripping, pajamas and rain boots.
 
-> **SURAYA:** KOI CHHILI?! *Where were you?!* I looked everywhere, I...
+> **SURAYA:** WHERE WERE YOU?! I looked everywhere, I...
 
 Her voice goes. She drops to her knees and holds him.
 
@@ -347,7 +366,7 @@ Her voice goes. She drops to her knees and holds him.
 >
 > **SURAYA:** I am. When you're in it.
 
-Over her shoulder, his face. **Insert:** the gamcha mask, dropped in the trash.
+Over her shoulder, his face. **Insert:** the monkey cap, dropped in the trash.
 
 **15A. NO MORE UP**
 Ozil's feet, flat on the floor. He walks to school past a wall he would normally climb. The pigeon waits at his window and taps once.
@@ -365,7 +384,7 @@ She sits down beside him and leans. That night a siren crosses the ceiling. He p
 ## CHAPTER FOUR: GIVE ME HALF
 
 **16. EXT. FRONT STEPS – NIGHT, FREEZING RAIN**
-Every branch and wire is turning to glass. Fahim on the step with tea. Ozil sits beside him; his feet don't reach.
+Every branch and wire is turning to glass. Fahim on the step. Ozil sits beside him; his feet don't reach. Fahim holds out a surprise egg; with one arm he can't open it. Ozil cracks it, keeps the toy, leaves the chocolate in his uncle's palm. They have done this a hundred times.
 
 > **OZIL:** Mama? How many good things until one bad thing goes away?
 >
@@ -381,7 +400,7 @@ Fahim comes back. He kneels, and for the first time he is Ozil's height.
 >
 > **OZIL:** It's heavy.
 >
-> **FAHIM:** I know. So give me half.
+> **FAHIM:** *(his palm out, the empty half of the egg still in it)* I know. So give me half.
 
 Ozil leans into his good side.
 
@@ -486,6 +505,12 @@ An empty stack of plates slides out of the kitchen. After it, an enormous steami
 
 *One proud tap.*
 
+Mrs. Chen crouches in front of Ozil with a chocolate bar. She stops. She puts it back in her pocket and gives him an orange.
+
+> **MRS. CHEN:** No, no. You don't like chocolate.
+
+He never told her that. *Makorsha Boy* did. She winks.
+
 By the front door, Mr. Baptiste's tiny dog is shivering. Ozil sees it. He kneels, leaning as far away as he can, and holds out a saucer of plain rice at the very end of his arm.
 
 > **OZIL:** It's okay. I'm scared too.
@@ -507,7 +532,7 @@ A door. Fahim, with his pillow. A door. Safura, dragging a blanket three times h
 *One tap.*
 
 **23. CODA**
-Under the bed: the black line is still there. Around it, in red crayon, eight legs. It's a spider now.
+Under the bed: the black line is still there. Around it, in red crayon, eight legs. It's a spider now. On the living room wall, his newest drawing: the whole family at dinner, eight plates, and at the eighth, Aat.
 
 On the doorknob, the mask, its tear mended in neat red thread. Far off, a siren. Ozil sits up and checks the clock: 7:52.
 
@@ -524,7 +549,7 @@ A tiny red dot leaps off a roof, drops out of sight, and soars.
 
 > **OZIL** *(voiceover)*: Hi. I'm Makorsha Boy. I'm still five. But now? I know a guy.
 
-Everything he has learned, in one run: under the tracks with a train overhead, a child at the lit window pressing both hands to the glass, neck and neck with the pigeon, over Fahim and Teddy loading the van. Fahim taps his wrist: *eight o'clock.*
+Everything he has learned, in one run: under the tracks with a train overhead, a child at the lit window pressing both hands to the glass, neck and neck with the pigeon, over an avenue full of people with their arms in the air who finally, all together, get it right (**"MAKORSHA BOY!"**), over Fahim and Teddy loading the van. Fahim taps his wrist: *eight o'clock.*
 
 At the very top he lets go, and floats in front of the moon.
 

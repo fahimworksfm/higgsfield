@@ -1,7 +1,7 @@
 # Sound: voices, music, effects
 
 ## Voices (ElevenLabs, recorded before any video)
-106 lines. **Only 84 shots need lip-sync, about 8½ minutes**, because the hero's mask hides his mouth. That fits the ~742 s Starter allowance in the playbook, with room for a little under half of them to be redone once. Check the current limit first.
+115 lines. **Only 89 shots need lip-sync, about 9 minutes**, because the hero's mask hides his mouth. That fits the ~742 s Starter allowance in the playbook, with room for a little under half of them to be redone once. Check the current limit first.
 
 | Character | Voice | Direction |
 |---|---|---|
@@ -15,7 +15,7 @@
 | June | Designed or library child voice | Matter-of-fact |
 | Mrs. Chen, Teacher, Radio | Library | One line each |
 
-**Say it like this:** Ozil "OH-zil" · Pushpee "PUSH-pee" · Aiya "EYE-yah" · Bhaiya "BHAI-yah" · Khala "KHAH-lah" · Nini "NEE-nee" · khichuri "KHI-chu-ri" · biriyani "BEE-ree-ya-nee" · Aat "aaht" · Makorsha "MAH-kor-sha" · Koi chhili "koy CHHI-lee"
+**Say it like this:** Ozil "OH-zil" · Pushpee "PUSH-pee" · Aiya "EYE-yah" · Bhaiya "BHAI-yah" · Khala "KHAH-lah" · Nini "NEE-nee" · khichuri "KHI-chu-ri" · biriyani "BEE-ree-ya-nee" · Aat "aaht" · Makorsha "MAH-kor-sha"
 
 Record scene 16 in one sitting, both parts, then cut it into lines.
 
@@ -48,6 +48,8 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S05A-04_safura.mp3` | Safura | Up! Up! | 4 s | yes |
 | `S05A-05_suraya.mp3` | Suraya | Yes, baby. Everybody's up. | 4 s | yes |
 | `S06-04_fahim.mp3` | Fahim | Three rules. Nobody knows. Home by eight. And never, ever, in front of Khala. | 9 s | yes |
+| `S06-05_ozil_1.mp3` | Ozil | It's itchy. | 7 s | yes |
+| `S06-05_fahim_2.mp3` | Fahim | Nini knits them. Every kid on this street has one. That's the point. | 7 s | no, off screen |
 | `S06-07_ozil.mp3` | Ozil | RAAAR! | 5 s | no, masked |
 | `S06A-01_fahim.mp3` | Fahim | I know a guy. He had mattresses. | 6 s | yes |
 | `S06A-03_ozil.mp3` | Ozil | Mama! It comes out of my HANDS! | 5 s | no, masked |
@@ -59,6 +61,8 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S07-00b_suraya_2.mp3` | Suraya | I KNOW! | 5 s | no, off screen |
 | `S07-01_june.mp3` | June | What's that? | 5 s | yes |
 | `S07-02_ozil.mp3` | Ozil | Khichuri. My Nini made it. | 5 s | yes |
+| `S07-03a_june_1.mp3` | June | You don't want it? | 7 s | yes |
+| `S07-03a_ozil_2.mp3` | Ozil | I don't like chocolate. | 7 s | yes |
 | `S07-04_june.mp3` | June | We sleep in different places now. Mr. Pruitt changed our key. | 7 s | yes |
 | `S07-06_teacher_1.mp3` | Teacher | Ozil, who's picking you up? | 5 s | no, off screen |
 | `S07-06_ozil_2.mp3` | Ozil | Mama. | 5 s | yes |
@@ -77,10 +81,13 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S09A-02_fahim.mp3` | Fahim | No, no. I can't this week. Maybe next week. Maybe spring. | 8 s | yes |
 | `S09A-02a_suraya.mp3` | Suraya | So the pigeon goes to the doctor, and the doctor... I forget. | 8 s | yes |
 | `S11-04b_ozil.mp3` | Ozil | Nice dog. Good dog. Go home, dog. | 5 s | no, masked |
+| `S11-04c_mrs_chen.mp3` | Mrs. Chen | Thank you, Mackerel Boy! | 5 s | yes |
+| `S11-04d_ozil.mp3` | Ozil | MAH-kor-sha! It means spider. And I don't like chocolate. | 7 s | no, masked |
 | `S11A-03_ozil.mp3` | Ozil | ...Whoa. | 4 s | no, masked |
 | `S11A-14_nana.mp3` | Nana | Very bad landing. | 5 s | yes |
-| `S11A-15_radio_1.mp3` | Radio | A masked child destroyed a snowman! | 7 s | no, off screen |
-| `S11A-15_suraya_2.mp3` | Suraya | That boy needs a bedtime. | 7 s | yes |
+| `S11A-15_radio_1.mp3` | Radio | A masked child destroyed a snowman! He calls himself... Macaroni Boy. | 9 s | no, off screen |
+| `S11A-15_suraya_2.mp3` | Suraya | That boy needs a bedtime. | 9 s | yes |
+| `S11A-15a_ozil.mp3` | Ozil | MAH-kor-sha! | 4 s | yes |
 | `S11B-01_suraya.mp3` | Suraya | Ozilla? Where is he? | 5 s | yes |
 | `S11B-03_safura.mp3` | Safura | Aiya! Up! Up! | 5 s | yes |
 | `S11B-03a_suraya.mp3` | Suraya | Up? Okay. Up you go! | 5 s | yes |
@@ -89,7 +96,7 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S12-03_pruitt.mp3` | Pruitt | Damage. Late rent. Seven people. Out by the first. | 9 s | yes |
 | `S14-03_suraya.mp3` | Suraya | Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of dogs. He's afraid of the dark. | 10 s | yes |
 | `S14-04_ozil.mp3` | Ozil | Go home, ma'am. He's coming. | 7 s | no, masked |
-| `S15-02_suraya.mp3` | Suraya | KOI CHHILI?! | 5 s | yes |
+| `S15-02_suraya.mp3` | Suraya | WHERE WERE YOU?! | 5 s | yes |
 | `S15-03_suraya.mp3` | Suraya | Where were you?! I looked everywhere, I... | 7 s | yes |
 | `S15-05_ozil.mp3` | Ozil | I'm not scared of the dark, Khala. | 5 s | yes |
 | `S15-06_suraya.mp3` | Suraya | I am. When you're in it. | 7 s | yes |
@@ -120,6 +127,7 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S21-09_ozil.mp3` | Ozil | Are you cold too? | 5 s | yes |
 | `S21A-02_fahim.mp3` | Fahim | Quarter turn. Now wait. She likes to be asked nicely. | 7 s | yes |
 | `S22-02e_ozil.mp3` | Ozil | BIRIYANI! | 5 s | yes |
+| `S22-02e1_mrs_chen.mp3` | Mrs. Chen | No, no. You don't like chocolate. | 8 s | yes |
 | `S22-02f_ozil.mp3` | Ozil | It's okay. I'm scared too. | 8 s | yes |
 | `S22-02g_suraya.mp3` | Suraya | So the pigeon goes to the doctor, and the doctor says... | 8 s | yes |
 | `S22-07_ozil_1.mp3` | Ozil | This is the best night ever. | 9 s | yes |
@@ -127,6 +135,7 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S23-03_ozil.mp3` | Ozil | Eight minutes. | 6 s | yes |
 | `S23-03a_safura.mp3` | Safura | Bye-bye. | 4 s | yes |
 | `S23A-01_ozil.mp3` | Ozil | Hi. I'm Makorsha Boy. I'm still five. But now? I know a guy. | 9 s | no, off screen |
+| `S23A-05a_all.mp3` | All | MAKORSHA BOY! | 5 s | no, off screen |
 | `S23A-11_safura.mp3` | Safura | Bhai...ya. | 6 s | yes |
 
 ## Music (Suno; describe the sound, never name an artist)

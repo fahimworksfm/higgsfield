@@ -342,6 +342,21 @@ He stares, breathes in, and shouts with both arms up. Ozil speaks, mouth moving 
 **OZIL:** "BIRIYANI!" → `S22-02e_ozil.mp3` · lip-sync  
 **Sound:** ONE proud spoon tap. The room roars
 
+## 22-02e1 · Warm · Medium, child's eye height · 8 s in the edit · Kling 4.0
+
+**References:** `C11_chen`, `C01_ozil_home`, `L16`
+
+**Still**
+```
+Image 1 is the design of Mrs. Chen; image 2 is the design of Ozil; image 3 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, child's eye height shot. In the middle of the feast Mrs. Chen on the left crouches in front of Ozil on the right, holding out a plain wrapped chocolate bar, then stopping herself. MRS. CHEN, a short sharp-eyed Chinese-American woman of about sixty with a grey bob haircut, wearing a white pharmacist's coat over a dark purple sweater. OZIL, exactly as designed in his character sheet, a small 5-year-old boy, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. Exactly two people in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+She puts the chocolate back in her pocket and gives him an orange instead. He takes it, freezes, and stares at her. She winks. Mrs. Chen speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**MRS. CHEN:** "No, no. You don't like chocolate." → `S22-02e1_mrs_chen.mp3` · lip-sync  
+**Sound:** Party noise. Tabla button
+
 ## 22-02f · Warm · Medium, child's eye height · 8 s in the edit · Kling 4.0
 
 **References:** `C01_ozil_home`, `L16`, `P13_dog`
@@ -486,13 +501,27 @@ Slow push-in. No one speaks. One continuous shot, 10 seconds. Keep character des
 ```
 **Sound:** Flute theme, whole
 
+## 23-01a · Eight minutes · Close insert · 6 s in the edit · Kling 4.0
+
+**References:** `L16`
+
+**Still**
+```
+Image 1 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. A very good crayon drawing on the living room wall: a whole crowded family at dinner on the floor, eight plates, and at the eighth plate one tiny silver spider.  Location: the same small living room, now warm: the cast-iron radiator steaming gently, window glass clear, low lamp on the stool, brown sofa pushed back. Light: the whole room filled with deep amber light, moonlight at the window. No people; only drawn figures. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 10 s)
+```
+Slow push-in to the spider's plate. No one speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**Sound:** Flute theme
+
 ## 23-02 · Eight minutes · Close insert · 5 s in the edit · Happy Wan
 
 **References:** `L12`, `P02_mask`
 
 **Still**
 ```
-Image 1 is the location; image 2 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. The checked mask on the brass doorknob, a long tear mended in neat bright red stitches. Prop: a homemade mask of red-and-white checked cotton gamcha cloth with two round eye holes. Location: a narrow hallway with a long mirror, a row of shoes, a small metal bin, the inside of the green front door with a round brass doorknob. Light: dim blue, amber glow from the kitchen end. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the location; image 2 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close insert shot. The maroon knitted pom-pom balaclava on the brass doorknob, a long tear mended in neat bright red stitches. Prop: a chunky maroon knitted balaclava with one mustard stripe and a maroon pom-pom on top and one wide opening for the eyes. Location: a narrow hallway with a long mirror, a row of shoes, a small metal bin, the inside of the green front door with a round brass doorknob. Light: dim blue, amber glow from the kitchen end. No people. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -550,7 +579,7 @@ The curtain settles. The spider lifts one leg. No one speaks. One continuous sho
 
 **Still**
 ```
-Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme wide shot. The whole glittering icy city under a giant moon; one tiny red dot leaps off a roof. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, his own brown eyes visible through the holes, plain woven checks only with no web lines and no large white eye shapes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme wide shot. The whole glittering icy city under a giant moon; one tiny red dot leaps off a roof. OZIL AS MAKORSHA BOY, a small 5-year-old boy, wearing a chunky maroon knitted balaclava with one mustard stripe and a maroon pom-pom on top, covering his whole head, nose and mouth with only his own big brown eyes showing, no web lines, no emblem, faded red zip-up hoodie with the hood down with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -565,7 +594,7 @@ He drops out of sight behind a building. One beat. He soars up. No one speaks. O
 
 **Still**
 ```
-Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, travelling shot. The mask with its red-stitched scar rushing toward camera, eyes shining. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, his own brown eyes visible through the holes, plain woven checks only with no web lines and no large white eye shapes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Close, travelling shot. The maroon knitted balaclava with its red-stitched scar rushing toward camera, eyes shining. OZIL AS MAKORSHA BOY, a small 5-year-old boy, wearing a chunky maroon knitted balaclava with one mustard stripe and a maroon pom-pom on top, covering his whole head, nose and mouth with only his own big brown eyes showing, no web lines, no emblem, faded red zip-up hoodie with the hood down with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
@@ -579,7 +608,7 @@ The camera flies backward ahead of him. No one speaks. One continuous shot, 5 se
 
 **Still**
 ```
-Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, travelling shot. He swings beneath the elevated tracks as a lit train thunders overhead, sparks and snow falling. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, his own brown eyes visible through the holes, plain woven checks only with no web lines and no large white eye shapes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Wide, travelling shot. He swings beneath the elevated tracks as a lit train thunders overhead, sparks and snow falling. OZIL AS MAKORSHA BOY, a small 5-year-old boy, wearing a chunky maroon knitted balaclava with one mustard stripe and a maroon pom-pom on top, covering his whole head, nose and mouth with only his own big brown eyes showing, no web lines, no emblem, faded red zip-up hoodie with the hood down with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a single thick glowing white thread, smooth as wet silk, about as thick as a finger. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```
@@ -607,13 +636,28 @@ The child waves; red cloth flashes past. No one speaks. One continuous shot, 5 s
 
 **Still**
 ```
-Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, travelling shot. The fat grey pigeon flies neck and neck with Ozil. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, his own brown eyes visible through the holes, plain woven checks only with no web lines and no large white eye shapes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a fat grey pigeon with one feather sticking up and a permanently offended expression. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil (masked); image 2 is the location; image 3 is the prop. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium, travelling shot. The fat grey pigeon flies neck and neck with Ozil. OZIL AS MAKORSHA BOY, a small 5-year-old boy, wearing a chunky maroon knitted balaclava with one mustard stripe and a maroon pom-pom on top, covering his whole head, nose and mouth with only his own big brown eyes showing, no web lines, no emblem, faded red zip-up hoodie with the hood down with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Prop: a fat grey pigeon with one feather sticking up and a permanently offended expression. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 5 s)
 ```
 They look at each other. The pigeon pulls ahead. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
 **Sound:** Flap flap flap
+
+## 23A-05a · The last swing · Medium wide, from above · 5 s in the edit · Kling 4.0
+
+**References:** `C11_chen`, `C12_baptiste`, `L10`
+
+**Still**
+```
+Image 1 is the design of Mrs. Chen; image 2 is the design of Mr. Baptiste; image 3 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Medium wide, from above shot. Mrs. Chen on the left and Mr. Baptiste on the right stand in the glowing avenue with both arms up, faces tipped to the sky, shouting with joy. MRS. CHEN, a short sharp-eyed Chinese-American woman of about sixty with a grey bob haircut, wearing a white pharmacist's coat over a dark purple sweater. MR. BAPTISTE, a tall upright elderly Haitian-American man with dark brown skin and a white moustache, wearing a long charcoal overcoat and a black wool cap. Location: a busy avenue of small South Asian sweet shops, grocers and a pharmacy with glowing awnings in blurred coloured light, wet pavement; anchor: a silver food cart with a striped green-and-white umbrella at the corner. Light: night, coloured shop light reflected on wet ground. Two people in front, blurred neighbours behind. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+```
+**Motion** (generate 5 s)
+```
+A gust ruffles their coats as someone flies over. They cheer. No one speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
+```
+**ALL (off screen):** "MAKORSHA BOY!" → `S23A-05a_all.mp3`  
+**Sound:** The whole avenue, together, and perfectly pronounced
 
 ## 23A-06 · The last swing · Wide, high · 6 s in the edit · Happy Wan
 
@@ -635,7 +679,7 @@ Fahim looks up, hides a smile, taps his wrist where a watch would be. No one spe
 
 **Still**
 ```
-Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme wide, slow motion shot. At the very top of the highest swing he lets go and floats, arms out, in front of the full moon. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, his own brown eyes visible through the holes, plain woven checks only with no web lines and no large white eye shapes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
+Image 1 is the design of Ozil (masked); image 2 is the location. Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Extreme wide, slow motion shot. At the very top of the highest swing he lets go and floats, arms out, in front of the full moon. OZIL AS MAKORSHA BOY, a small 5-year-old boy, wearing a chunky maroon knitted balaclava with one mustard stripe and a maroon pom-pom on top, covering his whole head, nose and mouth with only his own big brown eyes showing, no web lines, no emblem, faded red zip-up hoodie with the hood down with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Location: a high view along the glowing avenue at night: awnings, wires, bus roofs, wet road, an elevated train line crossing in the distance. Light: deep blue night, ribbons of coloured shop light below, big moon. Only one person in the frame. Match the materials, colour and lighting of the location image exactly. No text, no letters, no logos, no watermark.
 ```
 **Motion** (generate 10 s)
 ```

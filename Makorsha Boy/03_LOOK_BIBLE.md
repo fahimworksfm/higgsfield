@@ -3,14 +3,14 @@
 **In one line:** a hand-painted storybook lit like a real film.
 
 ## Format
-16:9, 24 fps, stylised 3D animation: smooth, rounded, real volume, with a subtle hand-painted texture. **Ozil's approved face (`C00`) sets the finish; everything else matches it.** This replaces the usual photoreal 9:16: it is a cinema film, it's about a child, and an invented design holds together across 295 shots better than a realistic child would.
+16:9, 24 fps, stylised 3D animation: smooth, rounded, real volume, with a subtle hand-painted texture. **Ozil's approved face (`C00`) sets the finish; everything else matches it.** This replaces the usual photoreal 9:16: it is a cinema film, it's about a child, and an invented design holds together across 304 shots better than a realistic child would.
 
 ## Colour is the plot
 | Colour | Belongs to | Rule |
 |---|---|---|
 | **Blue-grey** | Cold, the house, guilt | Fills the home until scene 22 |
 | **Amber** | Nini | Comes from the kitchen doorway; elsewhere just one small lamp, until the heat returns and it fills the room |
-| **Red** | Ozil: hoodie, gamcha, thread, crayon | Nothing else is red, except the ketchup bottle |
+| **Red** | Ozil: hoodie, crayon, the red mending on his maroon cap | Nothing else is red, except the ketchup bottle |
 | **Yellow** | The mistake: van, both hats | When you see yellow, feel it |
 | **Teal** | Suraya | |
 | **White glow** | Aat and the web | Always one thick thread |
@@ -43,7 +43,7 @@ Make the second from the first: attach the approved first still and ask for the 
 | Item | Scenes | State |
 |---|---|---|
 | Fahim's **left** arm | 1–8 / 9–24 | Bare / cast and sling. He grips the web with his **right** |
-| Mask | 6–14 / 15 / 18 / 19 / 23 | Clean / in the bin / washed / torn on the cheek / mended in red |
+| Mask | 6–14 / 15 / 18 / 19 / 23 | Maroon monkey cap: clean / in the bin / washed / torn on the cheek / mended in red |
 | Suraya's glasses | 2 / 14 / 19 / 21 | Steam / rain / solid ice / clear. **This is why she never sees his face** |
 | Tiffin | 7, 13, 17, 20 | One dent. Goes out full, comes home clean |
 | Weather | 1–9 / 11–14 / 16–20 / 21 | Dry cold / rain / freezing rain / sun on ice |

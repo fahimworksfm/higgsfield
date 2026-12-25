@@ -31,7 +31,6 @@ Three panels, three AI critics each, read **draft 1** (`build/screenplay_draft1.
 - NYC landlords must provide heat October 1 to May 31: 68°F by day when it's under 55°F outside, 62°F at night. [NYC HPD](https://www.nyc.gov/site/hpd/services-and-information/heat-and-hot-water-information.page)
 - An eviction needs a court order, carried out by a marshal or sheriff. [NYC DOI](https://www.nyc.gov/site/doi/offices/marshals-and-evictions-faq.page)
 - The land really does rise north of Hillside Avenue. [Jamaica Hills](https://en.wikipedia.org/wiki/Jamaica_Hills,_Queens)
-- *Koi chhili* could not be confirmed from a source. Ask a native speaker.
 
 ## Panel 3: Craft and production
 *A cinematographer, an animation line producer, an AI-film supervisor.*

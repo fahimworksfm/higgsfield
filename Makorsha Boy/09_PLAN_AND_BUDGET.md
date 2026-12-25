@@ -1,7 +1,7 @@
 # Plan and budget
 
 ## Length: about 28 minutes
-26:56 of picture plus titles and credits. 295 shots, average 5.5 seconds.
+27:58 of picture plus titles and credits. 304 shots, average 5.5 seconds.
 
 This is TV-special length: long enough for four flying sequences, two big set pieces and quiet scenes, and still under the Academy's 40-minute short-film limit. Beyond about 30 minutes it would need subplots, not more action.
 
@@ -31,16 +31,16 @@ No two heavy scenes touch.
 ## The production line
 | # | Stage | Make | Gate |
 |---|---|---|---|
-| 1 | **Sketches** | 50 pages + cast page (`07_STORYBOARDS.md`) | Story reads with no words |
-| 2 | **Voices** | 106 lines (`08_SOUND.md`) | Scene 16 works with eyes closed |
+| 1 | **Sketches** | 51 pages + cast page (`07_STORYBOARDS.md`) | Story reads with no words |
+| 2 | **Voices** | 115 lines (`08_SOUND.md`) | Scene 16 works with eyes closed |
 | 3 | **Animatic** | Sketches + voices + rough music | Watch with a child. Lock the length |
 | 4 | **Kit** | 20 character, 29 location, 13 prop images | Ozil looks like Ozil in every one |
 | 5 | **Model test** | One shot, three models (`11_HIGGSFIELD_MODELS.md`) | Pick by eye |
 | 6 | **Pilot** | 13 shots: 06A-02, 04, 07, 08, 10 (flying) and 16-05 to 16-12 (the confession) | It moves you, and he flies |
-| 7 | **Stills** | 295 start frames | The rhyme pairs match |
+| 7 | **Stills** | 304 start frames | The rhyme pairs match |
 | 8 | **Draft video** | Everything cheap | Only shots that survive the cut get finals |
 | 9 | **Final video** | By tier, below | |
-| 10 | **Lip-sync** | 84 shots | |
+| 10 | **Lip-sync** | 89 shots | |
 | 11 | **Finish** | Edit, signs, titles, grade, mix, English and Bangla subtitles | Watch once muted, once blind |
 
 ## Credits
@@ -49,10 +49,10 @@ Prices per 5 seconds at 720p, recorded Dec 17–18, 2026. **Check the Generate b
 | Tier | Model | Shots | Credits, one pass |
 |---|---|---|---|
 | S: flying and web action | Seedance 2.5 (35) | 27 | 1,365 |
-| A: hero emotion | Kling 4.0 (18.75) | 68 | 2,138 |
-| B: everything else | Happy Wan (10) | 200 | 2,630 |
-| **Total** | | **295** | **6,133** |
-| **With 40% retakes** | | | **about 8,600** |
+| A: hero emotion | Kling 4.0 (18.75) | 74 | 2,306 |
+| B: everything else | Happy Wan (10) | 203 | 2,710 |
+| **Total** | | **304** | **6,381** |
+| **With 40% retakes** | | | **about 8,900** |
 | Pilot | | 13 | 449, about 630 with retakes |
 
 - Last recorded balance: **714 credits** (Dec 18). Enough for the pilot, not the film.

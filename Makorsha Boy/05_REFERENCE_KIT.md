@@ -32,9 +32,9 @@ Attach `C00_ozil_face`. **Don't attach his photo.**
 Image 1 is the approved cartoon head of this character; keep his face, hair, proportions, skin and rendering style identical. Remove the blue collar. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. OZIL, exactly as designed in his character sheet, a small 5-year-old boy, wearing a faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers and thick white socks. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `C02_ozil_hero`: Ozil (masked)
-Attach `C01_ozil_home` and `P02_mask`.
+**LOCKED by the director, Dec 25, 2026** (monkey cap). Higgsfield tag: `@char_makorsha_boy`. Don't regenerate it; the prompt below is only the record.
 ```
-Image 1 is the character to keep identical. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. OZIL AS MAKORSHA BOY, a small 5-year-old boy, hood up, whole face covered by a homemade red-and-white checked cotton cloth mask with two round eye holes knotted at the back, his own brown eyes visible through the holes, plain woven checks only with no web lines and no large white eye shapes, faded red zip-up hoodie with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
+Image 1 is the character to keep identical. Animated film character model sheet, full-body front view, side view and back view with neutral expression, plus one large face close-up, plain light grey background, soft even light. OZIL AS MAKORSHA BOY, a small 5-year-old boy, wearing a chunky maroon knitted balaclava with one mustard stripe and a maroon pom-pom on top, covering his whole head, nose and mouth with only his own big brown eyes showing, no web lines, no emblem, faded red zip-up hoodie with the hood down with a blue heart-shaped patch on the left elbow, grey pajama trousers, navy blue rain boots. Stylised 3D animated feature film design, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain. No text, no letters, no logos.
 ```
 ### `F00_fahim_face`: Fahim's cartoon face: LOCKED
 **Approved by the director, Dec 22, 2026. Don't regenerate it.** The full-size original is the master. The grey collar is not part of the design. The steps below are only the record of how he was made.
@@ -292,7 +292,7 @@ Stylised 3D animated feature film still, smooth rendered forms with real volume,
 ```
 ### `P02_mask`
 ```
-Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: a homemade mask of red-and-white checked cotton gamcha cloth with two round eye holes. No people, no hands. No text, no letters, no logos, no watermark.
+Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: a chunky maroon knitted balaclava with one mustard stripe and a maroon pom-pom on top and one wide opening for the eyes. No people, no hands. No text, no letters, no logos, no watermark.
 ```
 ### `P03_tiffin`
 ```
@@ -317,6 +317,14 @@ Stylised 3D animated feature film still, smooth rendered forms with real volume,
 ### `P08_marks`
 ```
 Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: one thick black charcoal line low on a pale cream wall, with short red crayon strokes beside it. No people, no hands. No text, no letters, no logos, no watermark.
+```
+### `P14_drawing`
+```
+Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: a child's very good crayon drawing on plain white paper of a smiling small girl in a bright yellow pom-pom hat. No people, no hands. No text, no letters, no logos, no watermark.
+```
+### `P15_egg`
+```
+Stylised 3D animated feature film still, smooth rendered forms with real volume, subtle hand-painted brush texture, natural child-like and human proportions only slightly exaggerated, real-world cinematic lighting, one motivated light source, soft film grain, 16:9 widescreen frame. Single prop on a plain light grey background, three-quarter view, soft even light: a plastic surprise egg in plain orange and white with no writing, which opens into two halves: one half holds a small toy, the other half holds chocolate cream. No people, no hands. No text, no letters, no logos, no watermark.
 ```
 ### `P09_cart`
 ```
