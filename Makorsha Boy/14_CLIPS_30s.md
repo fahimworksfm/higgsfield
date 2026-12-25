@@ -186,20 +186,20 @@ Sound: wind at the window, slow breathing, a lamp click, a tiny shimmer along th
 
 ### Clip 8, version for Muse Video 2.0
 
-References mode, 30 seconds, 16:9. Output is 720p, sound always on. Strong at acting and dialogue; weak at action and handling objects, so use Seedance 2.6 for flying.
+References mode, 30 seconds, 16:9. Muse can't use element tags: upload the pictures in this order: 1 Ozil, 2 Fahim, 3 Safura, 4 matchbox. Output is 720p, sound always on. Strong at acting and dialogue; weak at action and handling objects, so use Seedance 2.6 for flying.
 
 ```
 A 30-second scene from a 3D animated family film, 16:9, 24fps. Soft rounded cartoon shapes, hand-painted textures, smooth skin, real cinematic lighting. It is not live action. Eight shots with clean hard cuts, calm camera, comedy played completely straight.
 
-CHARACTERS. Keep every face, hairstyle and body exactly as in the reference images.
-Ozil is @char_ozil: a small 5-year-old boy, bareheaded, red zip-up hoodie with one blue heart patch on his left elbow, grey pajama trousers, socks. His voice is small, soft and a little husky.
-Fahim is @char_fahim: his uncle, a huge, very tall man with a full black beard, in a grey sweater. His voice is deep and quiet.
-Safura is @safura: his 2-year-old sister, tiny, lavender sleepsuit, two pigtails sticking up. She can only say one word at a time.
+CHARACTERS. Keep every face, hairstyle and body exactly as in the reference images. The images are for looks only; do not copy their grey backgrounds or poses.
+Ozil is the boy in image 1: a small 5-year-old boy, bareheaded, red zip-up hoodie with one blue heart patch on his left elbow, grey pajama trousers, socks. His voice is small, soft and a little husky.
+Fahim is the man in image 2: his uncle, a huge, very tall man with a full black beard, in a grey sweater. His voice is deep and quiet.
+Safura is the toddler in image 3: his 2-year-old sister, tiny, lavender sleepsuit, two pigtails sticking up. She can only say one word at a time.
 Aat is a tiny round silver spider the size of a button. It glows faintly and is cute, never scary.
 
 PLACE. One small crowded living room in an old rented house in Queens, New York, in winter. Peeling pale blue walls, a flat white ceiling, a wooden armchair, a frosted window, one small lamp on a stool. The room is so cold that everyone's breath shows.
 
-SHOT 1, 0-7s. Night, warm lamplight, close-up. Ozil holds @matchbox, a tiny open box lined with red checked cloth, still in his palm. The glowing spider is already sitting inside it. Ozil looks at it the way you look at a new baby. He whispers: "We're seven. You can be eight." He thinks for a moment, then smiles. "Your name is Aat."
+SHOT 1, 0-7s. Night, warm lamplight, close-up. Ozil holds the box from image 4, a tiny open matchbox lined with red checked cloth, still in his palm. The glowing spider is already sitting inside it. Ozil looks at it the way you look at a new baby. He whispers: "We're seven. You can be eight." He thinks for a moment, then smiles. "Your name is Aat."
 SHOT 2, 7-11s. Seen from straight above, still camera. The family sleeps side by side on the floor under a patchwork of many blankets, only tufts of hair showing. Ozil lies in the middle, between Fahim and Safura, wide awake and glowing with happiness. He whispers to himself: "This is the best night ever." The lamp goes out and the room turns blue.
 SHOT 3, 11-13s. Pale dawn, close-up. The matchbox on the stool is empty. One thin glowing white thread leads out of it and up the wall.
 SHOT 4, 13-17s. The camera slowly tilts up the wall, following the thread, until it reaches the ceiling. Ozil is asleep up there. His back is stuck flat to the ceiling, his face points down at the floor, his arms are spread, and his curls hang down. He snores softly, perfectly comfortable.
