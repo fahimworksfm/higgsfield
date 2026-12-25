@@ -181,3 +181,31 @@ One slip: the pole has a modern black fishing reel at the bottom left in 2.9-9.8
 
 **10E checked at 4 fps (24 Dec): all six usable.** Rakib whistles, waits, touches the braid 0.1-4.5 · bay horse, "That's not a horse." 4.8-9.2 · Rosa and Fahim 9.4-13.7 ("You'll write this time?" about 10.0-10.9; "Udoy will." about 12.7-13.8, not confirmed by software) · Sumit "Where to?", Fahim's answer 14.0-18.7 · Udoy looks up 19.0-21.2, "Last entry." 22.9-23.6, "For all of us." 24.7-25.8 · riders 26.4-29.9.
 Slips: the last wide has SIX riders, not eight (Muse ridge shot MI 18.1-22.1 has eight). Udoy looks straight into the lens 19.0-21.2: keep about one second as the laugh after "Udoy will.", then start his close-up at 21.6. An odd bright object at the bottom left edge in 9.4-13.7: crop it out. Sumit sits higher than Fahim in 14.0-18.7 because he is nearer; leave it.
+
+## 10F · The seventh name (night camp, last scene of Season 1)
+Attach: `@char_udoy_v1`, `@char_fahim_v1`, `@char_rakib_v1`, `@char_apurbo_v1`
+```
+Keep every man's face and hair EXACTLY as in his reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. The writing on the old paper is never seen: we see only the blank back of the sheet. No weapon is seen. The only spoken words are the lines written below, in English, low and natural, with a slight old western accent.
+@char_udoy_v1: thick black wavy hair full to the crown, NO HAT, big beard, small ROUND steel spectacles, old dark brown tweed suit, green-and-white checked gamchha over his own LEFT shoulder.
+@char_fahim_v1: old black flat-brim hat, brown canvas duster, grey waistcoat, bare neck, a healing cut over his own LEFT eyebrow.
+@char_rakib_v1: his own thick short black hair, exactly the cut in his reference photo, full to the crown, NO HAT; old black wool coat, blue-and-white checked gamchha at his neck.
+@char_apurbo_v1: a grown man of twenty-five, thick messy black hair full to the crown, falling over his forehead, a beard, NO HAT, faded blue shirt, brown braces.
+THE PAPER: one large old sheet of thick cream-brown paper with a dark water stain, folded many times, its back blank.
+The American Southwest, 1899, night, a small campfire among low rocks on an open plain, deep blue dark all round, horses standing far back. @char_udoy_v1 sits on the LEFT of the fire, facing RIGHT; @char_fahim_v1 sits on the RIGHT of the fire, facing LEFT. Seven separate shots with clean cuts, 30 seconds. Very quiet; every shot a little closer than the last, until the final one.
+Shot 1 (0–4s): Wide shot: a small fire in a huge dark plain. @char_udoy_v1 on the LEFT with an old paper on his knee, @char_fahim_v1 on the RIGHT with a tin cup; between them, behind the fire, two men lie asleep under blankets, only dark shapes.
+Shot 2 (4–7s): Close two-shot, side by side, faces turned to the camera side: @char_rakib_v1 and @char_apurbo_v1 asleep on their backs under blankets up to the chest, their dark hair full and messy, mouths a little open; the arm of @char_rakib_v1 has fallen across the younger man's chest.
+Shot 3 (7–12s): Medium close-up from behind THE PAPER, its blank back toward us: @char_udoy_v1 reads down the sheet, almost smiling, his lips closed. He opens the last fold at the bottom. The smile goes.
+Shot 4 (12–15s): Medium close-up: @char_fahim_v1, looking LEFT and down at the ground, lifting the tin cup to his mouth. The cup stops halfway. His lips are closed.
+Shot 5 (15–19s): Tight close-up: @char_udoy_v1, firelight on the rims of his spectacles, his eyes natural dark brown, still looking down. Very quietly, puzzled, as a question, he reads out one Bangla name he has never heard before, in three even beats, every "a" as in "father", one light tap of the R, a soft final T with the tongue on the teeth. He says only this one word: "AH-rah-faht?"
+Shot 6 (19–24s): Tight close-up, closer than before: @char_fahim_v1, half his face in shadow, his eyes natural dark brown, the cup out of frame. He does not look up. After a long moment he says, low and rough, barely above a whisper but every word clear: "Put it away."
+Shot 7 (24–30s): Very wide shot from a dark ridge high above the plain: the small orange fire far below; in the near dark, from behind, one man on a dark horse standing still, a long dark shawl over his head and shoulders, only a black shape, watching the fire. The horse shifts its weight. He does not move.
+Style: Roger Deakins colours, deep blue night, one warm fire, shallow focus, 35mm film grain, natural skin, realistic motion, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): a small fire, crickets, old paper unfolding, a man breathing in his sleep, then the crickets stop, a bridle clinks once, wind.
+```
+
+Reviewed: Crew 1 9 (final pass), screenwriter 9 with fixes, Western speaker, Bengali teacher. The creator agreed to film it before Moral's clips; it is still the last scene of the season.
+- Udoy never knew this man: the name was crossed out before the ship sailed, and only Fahim (and Mizan) know. So Udoy's line is a question.
+- The register is one loose sheet, as filmed in 9C, not a book. Its last fold hid the seventh name. Do NOT attach the register Element.
+- Editor: paper 7-12 s, then the seven-names still about 3 s (cropped so the book's spine is out of frame), the cup stops, the name, "Put it away.", the rider, black on the bridle's clink. Mizan's knot goes before this scene.
+- The rider is Arafat, never identified: shawl, no face, nothing fixed about the man the creator will cast.
+- Still needed: a two-second hands insert before the train, Agnes's dark glove giving Udoy the folded sheet (add it to a Moral clip or make a still).
