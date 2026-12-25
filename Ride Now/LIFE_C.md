@@ -108,3 +108,6 @@ Hands on the ektara 0.0-3.4 · the back, the dog walks in and sits 3.6-8.0 · br
 
 ## L7 checked (job abdb08fa, 25 Dec): very good, no retake
 Thread through the oilskin 0.0-3.4 (use 0.0-1.5, the hand leaves the frame after) · Luis watches 3.6-6.4 · the needle is offered 6.6-10.4 · he bites his lip, looks across 10.6-14.4 · the big hand guides his 14.6-18.4 · "Who taught you?" / "My mother." 18.6-24.8 (about 20.1 and 23.4) · Cutter looks at Udoy far off, then the fire 25.0-29.9 (the mission walls are missing behind Udoy; dark enough to pass, keep it to about 3 s).
+
+## L8 checked (job 881aaf7e, 25 Dec): very funny, no retake
+**0.0-3.8 shows Cutter standing behind Luis and gives the joke away: start at 4.0, or crop the opening to Luis alone (right half).** "Mister Mizan. I quit." 4.0-8.1 · the mule 8.3-10.8 · "Sir. I quit.", the mule leaves 11.0-16.4 · he turns, Cutter was there all along 16.6-19.4 (start about 17.2 with a crop on Luis, or let the cut itself be the reveal) · "Louder." 19.6-24.4 (word about 23.7) · chin up, hat on 24.6-29.9.
