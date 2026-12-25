@@ -4,12 +4,14 @@ Seedance 2.6, 30 seconds, 16:9, 1080p, sound on, prompt enhancement off. The dia
 
 | Clip | Scene | Status |
 |---|---|---|
+| | *Running order of the opening: clip 2, clip 7, clip 1* | |
 | 1 | Opening: the jilapi chase (`00_OPENING_30s.md`) | **Keep**, take 2 |
 | 2 | My Drawings | **Keep**, take 1. Blur the chocolate wrapper at 0:20 |
 | 3 | First flight (6A) | **Keep**, take 1 |
 | 4 | The snowman (11A) | **Keep**, take 1. The siuuu arms go up, not down and back; optional 8-second redo |
 | 5 | The van in the rain, the drawing (12A, 13) | **Keep**, take 1, but replace 0:17-0:21: the sleeper looks like a grown man, not June |
-| 6 | The spider bite (3) | Prompt ready |
+| 6 | The spider bite (3) | **Keep**, take 1 |
+| 7 | My Names, second half of the narrated opening (0B) | Prompt ready |
 
 ## Clip 2: My Drawings
 

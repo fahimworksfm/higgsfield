@@ -305,7 +305,7 @@
 |---|---|---|---|---|---|---|---|
 | 14-01 | Medium wide, handheld feel | Suraya | Suraya in the rain among blurred umbrellas, turning, searching, one slipper missing its shape in the wet |  | Rain, traffic, her breath | 5 | B |
 | 14-02 | Wide, low | Ozil (masked), Suraya | On the left the tiny masked boy has just landed in a crouch; on the right Suraya, tall over him, hands to her mouth |  | A splash | 5 | B |
-| 14-03 | Close, from child height | Suraya | Suraya bends down toward the lower left of the frame, pleading, glasses streaming | **SURAYA:** Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of dogs. He's afraid of the dark. |  | 10 | A LS |
+| 14-03 | Close, from child height | Suraya | Suraya bends down toward the lower left of the frame, pleading, glasses streaming | **SURAYA:** Makorsha Boy! Please. My boy. Ozil. I raised him in these hands. He's this small. He's afraid of dogs. He's afraid of the dark. |  | 10 | A LS |
 | 14-04 | Extreme close | Ozil (masked) | Dark brown eyes in the opening of the wet knitted balaclava, filling, blinking | **OZIL:** Go home, ma'am. He's coming. | His voice cracks on 'coming' | 7 | B |
 | 14-05 | Close | Ozil (masked), Suraya | A woman's hands lift the boy's fallen red hood up over the wet maroon balaclava and tuck it snugly round his masked face |  | Rain softens. Two soft pats | 6 | A |
 | 14-06 | Wide | Ozil (masked) | The tiny masked boy alone in the middle of the shining pavement, watching someone go |  | Slippers running away in water | 5 | B |
@@ -315,7 +315,7 @@
 | # | Shot | Who | Picture | Dialogue | Sound | Sec | Tier |
 |---|---|---|---|---|---|---|---|
 | 15-01 | Wide | Ozil | The green door open, Ozil in the doorway in pajamas and rain boots, a puddle spreading round him |  | Dripping, clock | 5 | B |
-| 15-02 | Medium | Suraya | Suraya, soaked, turns from the telephone, fury and relief together | **SURAYA:** WHERE WERE YOU?! | Everything else stops | 5 | B LS |
+| 15-02 | Medium | Suraya | Suraya, soaked, turns from the telephone, fury and relief together | **SURAYA:** OZIL! WHERE WERE YOU?! | Everything else stops | 5 | B LS |
 | 15-03 | Close | Suraya | Suraya's face, voice failing, glasses in her hand | **SURAYA:** Where were you?! I looked everywhere, I... |  | 7 | A LS |
 | 15-04 | Medium, child's eye height | Ozil, Suraya | Suraya on her knees holds Ozil tight, her back to camera, his chin on her shoulder |  | A shaky breath | 6 | B |
 | 15-05 | Close, 85mm | Ozil | Ozil's face over a teal shoulder, looking past camera | **OZIL:** I'm not scared of the dark, Khala. |  | 5 | B LS |

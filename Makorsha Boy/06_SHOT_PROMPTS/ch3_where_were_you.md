@@ -1004,7 +1004,7 @@ Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated f
 ```
 Slow push-in, minimal head movement. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 10 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SURAYA:** "Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of dogs. He's afraid of the dark." → `S14-03_suraya.mp3` · lip-sync  
+**SURAYA:** "Makorsha Boy! Please. My boy. Ozil. I raised him in these hands. He's this small. He's afraid of dogs. He's afraid of the dark." → `S14-03_suraya.mp3` · lip-sync  
 
 ## 14-04 · Suraya in the rain · Extreme close · 7 s in the edit · Happy Wan
 
@@ -1075,7 +1075,7 @@ Image 1 is the design of Suraya; image 2 is the location. Stylised 3D animated f
 ```
 She turns and takes two steps toward the left of the frame. Suraya speaks, mouth moving naturally, minimal head movement; no one else speaks. One continuous shot, 5 seconds. Keep character design, clothing, props and background exactly as in the first frame. Stylised 3D animated film, weighty natural movement, 24fps, 16:9. No text.
 ```
-**SURAYA:** "WHERE WERE YOU?!" → `S15-02_suraya.mp3` · lip-sync  
+**SURAYA:** "OZIL! WHERE WERE YOU?!" → `S15-02_suraya.mp3` · lip-sync  
 **Sound:** Everything else stops
 
 ## 15-03 · Where were you?! · Close · 7 s in the edit · Kling 4.0

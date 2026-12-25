@@ -19,13 +19,15 @@ Animated short film. December, Jamaica, Queens.
 **The name:** nobody in Queens can say Makorsha. Mackerel Boy. Macaroni Boy. At the end the whole avenue gets it right.
 **The egg:** a surprise egg opens into two halves. Ozil keeps the toy, somebody he loves gets the chocolate. It is "give me half", long before anyone says it.
 **How the webs work:** small ones come from his hands. Big ones still need a sneeze.
-**Names:** Ozil at school. Ozilla at home. Pushpee only from Fahim. Makorsha (spider) Boy to the neighborhood.
+**Names:** Ozil at school, and from Nana. Ozilla at home. Aiya from Safura. Pushpee only from Fahim. Suraya always says Ozilla; when she is truly frightened, she says Ozil. Makorsha (spider) Boy to the neighborhood.
 
 ---
 
 ## THE OPENING
 
-**0. EXT. QUEENS – NIGHT. COLD OPEN**
+The film opens on Ozil's own narration: **0A My Drawings**, then **0B My Names**, then a hard cut to **0 the jilapi chase**.
+
+**0. EXT. QUEENS – NIGHT. THE JILAPI CHASE** *(third)*
 Out of black: wind. We are **falling** toward Hillside Avenue. At the last second, we swoop.
 
 > **OZIL** *(voiceover)*: Hi! I'm Makorsha Boy.
@@ -44,12 +46,15 @@ The awning sags. He slides off it on his bottom, and ends up hanging upside down
 
 **FREEZE.**
 
-> **OZIL** *(voiceover)*: Okay. So. My name is Ozil.
-
-**0A. MY DRAWINGS**
+**0A. MY DRAWINGS** *(first)*
 Ozil on the cold floor, drawing. His crayon pictures come alive: the house, everyone squeezed in line for one bathroom, his enormous uncle fixing the lamp. Then real life: a plate slides out of Nini's kitchen by itself; at school, two hands offer him chocolate and he slides both away. At night he finishes a picture of the whole family under one blanket. A tiny glowing spider walks onto the paper and sits down with them.
 
-> **OZIL** *(voiceover)*: That's everybody. *(beat)* ...Almost.
+> **OZIL** *(voiceover)*: Hi. My name is Ozil. I like to draw. *(...)* That's everybody. *(beat)* ...Almost.
+
+**0B. MY NAMES** *(second)*
+The teacher: "Ozil?" Suraya: "OZILLAAAA!" Fahim from the van: "Pushpee!" Safura, crashing into him: "Aiya!" Nana, quietly: "Ozil." A goal in the park: "SIUUUU!" Night. He pulls a monkey cap from under his pillow, a finger to his lips.
+
+> **OZIL** *(voiceover)*: And I have one more name. But it's a secret.
 
 ---
 
@@ -368,7 +373,7 @@ Without thinking, her hands do what they always do. They lift his fallen hood ov
 **15. INT. LIVING ROOM – NIGHT**
 Ozil in the doorway, dripping, pajamas and rain boots.
 
-> **SURAYA:** WHERE WERE YOU?! I looked everywhere, I...
+> **SURAYA:** OZIL! WHERE WERE YOU?! I looked everywhere, I...
 
 Her voice goes. She drops to her knees and holds him.
 

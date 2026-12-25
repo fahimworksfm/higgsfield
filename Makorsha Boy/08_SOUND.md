@@ -94,9 +94,9 @@ Record scene 16 in one sitting, both parts, then cut it into lines.
 | `S11B-07_ozil.mp3` | Ozil | Hi, Khala. | 6 s | yes |
 | `S12-01a_safura.mp3` | Safura | Aiya! Up! | 4 s | yes |
 | `S12-03_pruitt.mp3` | Pruitt | Damage. Late rent. Seven people. Out by the first. | 9 s | yes |
-| `S14-03_suraya.mp3` | Suraya | Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of dogs. He's afraid of the dark. | 10 s | yes |
+| `S14-03_suraya.mp3` | Suraya | Makorsha Boy! Please. My boy. Ozil. I raised him in these hands. He's this small. He's afraid of dogs. He's afraid of the dark. | 10 s | yes |
 | `S14-04_ozil.mp3` | Ozil | Go home, ma'am. He's coming. | 7 s | no, masked |
-| `S15-02_suraya.mp3` | Suraya | WHERE WERE YOU?! | 5 s | yes |
+| `S15-02_suraya.mp3` | Suraya | OZIL! WHERE WERE YOU?! | 5 s | yes |
 | `S15-03_suraya.mp3` | Suraya | Where were you?! I looked everywhere, I... | 7 s | yes |
 | `S15-05_ozil.mp3` | Ozil | I'm not scared of the dark, Khala. | 5 s | yes |
 | `S15-06_suraya.mp3` | Suraya | I am. When you're in it. | 7 s | yes |
