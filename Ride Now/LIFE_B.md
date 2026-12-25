@@ -81,3 +81,7 @@ Sound (natural sound only, no music, no score): hooves smashing through water, a
 ```
 Camera moves used: races at knee height (1), dragged along (2), gets charged (3), runs with him and goes down (4), shakes in his face (5).
 Cut: after 7C's gallop (18.3-20.1), before the blue gamchha (20.3-24.6). Their clothes are wet here and dry there: put one night landscape between them. Drop the rolling man in shot 2 if he looks badly hurt; both pickets must be seen moving. If the filter refuses it: "fresh red showing" becomes "the skin raw", and cut "spit and".
+
+## L4 checked (job fdf6e183, 25 Dec): good, one paint-out, no retake
+Desk 0.0-3.4 · Luis hands over the paper 3.6-7.7 · Sumit reads, looks to the window 8.0-11.4 · strikes the line, slides it away, smiles 11.6-15.1 · "Gentlemen. I rest my case." 15.3-19.4 · the goat, "Overruled." 19.6-24.8 (word about 23.5) · the ribbon knot 25.0-29.9.
+**Niloy came out BALD and smiling behind Sumit in 15.3-19.4: he must not be seen.** The camera is locked, so cover him with clean wall from the same shot (left patch from about 19.3, right patch from about 15.3), or crop in to Sumit alone. The stolen collar joke is dropped.
