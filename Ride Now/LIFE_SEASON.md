@@ -81,3 +81,7 @@ Shot 7 (24–30s): Low at ground level: the scout twists loose and his dusty fin
 Style: 35mm film grain, realistic weight, realistic horses, the faces exactly as in the references.
 Sound (natural sound only, no music): hard wind in dry grass, two galloping horses, hard breathing, bodies hitting the ground, a heavy boot on wood and iron.
 ```
+
+## Checked takes
+**L2 Rakib, scary face (job abd5e6fb): good, all seven usable.** Bread 0-3.4 · Toofan takes both halves 3.6-6.8 · scary face 7.0-11.8 · yawn 12.0-16.1 (teeth 14.1-15.5) · the growl 16.3-18.4, the lick 18.7-19.5, his look 19.7-20.1 · girth 20.3-24.8 (a second red cloth in his hand while his own stays on his neck: fine) · asleep, Toofan steps in 25.0-29.9 (hold short; the shadow is slight). The Bangla needs the creator's ear.
+**Mizan's ruined hat (picture 7f5b6c54): good.** Save as `@char_mizan-wet-hat`.
