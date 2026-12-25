@@ -101,3 +101,6 @@ Style: Roger Deakins colours, low gold morning light, shallow focus, 35mm film g
 Sound (natural sound only, no music, no score): a fast creek, small birds, thick tea pouring, one swallow after another, tea falling into dry grass, a small hiss.
 ```
 Moral is not here: he is still Mizan's horse boy (8D, the depot scene). Cutter has his lines. Apurbo and Rosa are simply not in frame.
+
+## L3 checked (job 52fd4a29, 25 Dec): very good, no retake
+Hands on the ektara 0.0-3.4 · the back, the dog walks in and sits 3.6-8.0 · bread torn, first half gone 8.3-11.4 · second half, the Bangla line 11.6-15.4 (user to listen) · dog gives up standing 15.6-20.1 · hand on its head 20.3-24.4 · riders at the gate: use 27.0-29.9 only (the hand floats oddly 25.3-26.4; only the white horse and one dark rider show).
