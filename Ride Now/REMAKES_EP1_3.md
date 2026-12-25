@@ -1,0 +1,55 @@
+# Episodes 1 to 3: scenes to make again (25 Dec, after watching the final cuts)
+
+## R-A · Ep 1 camp talk, whole, with the new "12 years" line (30 s)
+Attach: `@char_fahim_v1`, `@char_udoy_v1`, `@loc_river-camp`
+```
+@char_fahim_v1 and @char_udoy_v1 are the men in their reference photos; keep both faces and both beards EXACTLY as in the references in every shot. They never look at the camera. No music. No on-screen text or subtitles.
+The American West, 1899. @loc_river-camp is the location: a green mountain valley, a clear fast river, dark pines, snow-capped peaks. Clear blue sky, hard late-morning sun from the LEFT, warm on the skin, shadows falling to the RIGHT, the same light in all seven shots.
+@char_udoy_v1 SITS on a fallen grey log on the LEFT and looks up to the RIGHT. Thick black wavy hair full to the crown, NO HAT, big black beard, small ROUND thin steel spectacles, old dark brown tweed suit, cream collarless shirt, and a thin faded cotton gamchha with bold green-and-white checks folded over his LEFT shoulder, the same cloth in every shot.
+@char_fahim_v1 STANDS on the RIGHT, very tall and broad, and looks down to the LEFT. Old black flat-brim hat, one long light tan-brown cotton-canvas duster, grey waistcoat, and a thin faded cotton gamchha with bold blue-and-white checks tied at his throat, the same coat and cloth in every shot.
+Seven separate shots with clean cuts, 30 seconds. Only one man in each shot. One line in each shot, nothing else is said. English lines have a slight 1890s American frontier accent. Bodies almost still; the frames get closer as the talk goes on.
+Shot 1 (0–3s): Medium close-up of @char_udoy_v1 on the log, looking up to the RIGHT, a dry half-smile: "That's a poor likeness."
+Shot 2 (3–6s): Medium close-up of @char_fahim_v1 from a slightly low angle, pines behind him, looking down to the LEFT. Flat and quiet: "It's a good enough one."
+Shot 3 (6–11s): Close-up of @char_udoy_v1, the smile gone, eyes down to the lower RIGHT. Quietly: "That's from the ship. Six of us had that picture."
+Shot 4 (11–14s): Medium shot of @char_fahim_v1, the river behind him, his eyes lifting to the far ridge on the LEFT. Low, a short pause between the two, the last word harder: "I know. Riders."
+Shot 5 (14–22s): Three-quarter medium close-up of @char_udoy_v1, chest up, his head a little lowered, his whole mouth in clear view. In the first second he presses the cork into a small ink bottle low in the frame; then his hands stay still. He speaks slowly and quietly in standard Bangladeshi Bengali, not Hindi, not Nepali, every word finished, the first part of each word slightly stronger. Every "ah" is the long "a" of "father"; BAW rhymes with "law"; KEH-oo is one quick glide; "sheh" has a clear "sh"; the T is crisp; the last J is as in "jam". After "nee" he is silent for one full second; then he lifts his eyes to the RIGHT and says two low words, the thought left unfinished: "BAH-roh-tah BAW-chhor KEH-oo AH-sheh-nee. ... AHR AHJ..."
+Shot 6 (22–26s): Big close-up of @char_fahim_v1 under the hat brim, eyes down to the LEFT. A breath first, then gently: "Twelve years is a long time to be lucky."
+Shot 7 (26–30s): Low medium close-up of @char_fahim_v1, his shoulders already turned away to the RIGHT, his face looking back down over his shoulder to the LEFT. Quiet, an order, a clear stop between the two sentences, the second lower and firmer: "Leave the pot. Ride now."
+Style: Roger Deakins natural light, 35mm film grain, realistic motion, keep both faces exactly as in the references.
+Sound (natural sound only, no music, no score): a fast river, wind in the pines, a small fire crackling, near silence under the lines.
+```
+Last words: "near silence under the lines."
+
+## R-B · Ep 3 fight, Rakib and Cutter (30 s)
+Attach: `@char_rakib_v1`, `@char_cutter_v1`
+```
+@char_rakib_v1 and @char_cutter_v1 are the men in their reference photos; keep both faces EXACTLY as in the references in every shot. Nobody looks at the camera. No one speaks. No music. No on-screen text or subtitles.
+The American West, 1899. Open prairie of tall dry golden grass to a flat horizon, low orange sunset light from the RIGHT, warm gold sky, both faces clearly lit.
+@char_rakib_v1 wears NO HAT: his own thick short black hair, exactly the cut in his reference photo, full to the crown; short black beard, old black wool coat, maroon shirt and waistcoat, a gamchha with bold red-and-white checks at his neck. His face gets dusty and stays uncut. @char_cutter_v1 is a broad, powerful Black man, shaved head, short thick beard, a scar through one eyebrow, long dark brown oilskin coat; a black low-crowned hat. Both men have plain cloth waistbands.
+@char_rakib_v1 is always on the LEFT, @char_cutter_v1 always on the RIGHT.
+A real, ugly fist fight between two strong men, over in moments: every blow lands and hurts. Raw handheld energy, Roger Deakins colours, fast shutter, never slow motion, the camera close and shaken by every impact, grass and dust in front of the lens. Every shot begins with the action already happening. Seven separate shots with clean cuts, 30 seconds.
+Shot 1 (0–4s): The camera runs with him, close behind @char_rakib_v1's shoulder as he sprints to the RIGHT through the grass and slams both hands into the chest of @char_cutter_v1, his black hat on his head; the bigger man is driven back a step.
+Shot 2 (4–7s): Tight on @char_cutter_v1's face and shoulders: a bare brown fist in a black wool sleeve comes in from the LEFT and lands flush on his mouth. His head snaps to the RIGHT and his black hat flies off; spit and a few drops of blood fly.
+Shot 3 (7–11s): Shaking close-up of @char_cutter_v1, his shaved head bare, a small split at the corner of his lower lip, one thin line of blood. He wipes it away with the back of his hand, sees it, and lifts his eyes to the LEFT, breathing hard.
+Shot 4 (11–15s): Both men fill the frame: @char_cutter_v1, his black hat on his head, drives his shoulder into @char_rakib_v1's ribs and carries him off his feet to the LEFT. The camera falls with them. They hit the ground together, both bodies in frame, dust and grass seed bursting up, Rakib's breath knocked out.
+Shot 5 (15–19s): Low in the grass: @char_rakib_v1, back on one knee on the LEFT, dirt on his face, teeth bared, throws his whole body into a punch that thuds into the ribs of @char_cutter_v1, who is on his knees on the RIGHT, his black hat on his head; Cutter grunts and buckles over it, then grabs the front of Rakib's coat with both fists.
+Shot 6 (19–24s): Close and side-on, the camera stumbling backward: @char_cutter_v1, his black hat on his head, already has @char_rakib_v1 hoisted across his hip, Rakib's boots off the ground. He heaves him over and down; Rakib's back slams flat into the grass beside the lens, dust bursting up.
+Shot 7 (24–30s): Tight from above on @char_rakib_v1 flat on his back in the grass, face twisted, mouth open and no breath coming, the split knuckles of his right hand clawing the dirt; the shadow of a raised fist falls across his face; at last one ragged gasp.
+Style: 35mm film grain, realistic weight and pain, natural skin, keep both faces exactly as in the references.
+Sound (natural sound only, no music): running boots in dry grass, hard dull thuds of fists on bodies, grunts, a body hitting the ground, a frightened horse, one ragged gasp.
+```
+Last words: "one ragged gasp."
+
+**Fight, in the edit:** keep the old hat-back-on shot (Ep 3 43.5-46.5, trimmed) between shots 3 and 4. Use the new lip shot or the old one, not both. Shot 7 leads into the kept fist (76.9) and "Enough." The guns inserts at 61-76 can lose about half their length.
+
+## The vote (all reviewers watched the same cuts)
+| Scene | Result |
+|---|---|
+| Ep 3 fight, 36-61 | New clip: R-B |
+| Ep 1 camp talk, 64-101, with "12 years" | New clip: R-A. Matches Fahim's long tan duster |
+| Ep 1 canyon, 138-159 | Re-edit: trim the empty creek and wall to about 2 s. Playing the joke from 1C (4.1-12.5) waits for the creator's word |
+| Ep 1 chase, 102-133 | Re-edit: open at about 1.5 s; cut Udoy hugging the book by 117. A new clip was wanted by some; Crew 1 says no better |
+| Ep 2 coats, 45-71 and 126-130 | Grade towards one brown |
+| Ep 3 Cutter from behind, 90.7-93.1 | Cut: wrong hat, coat and horse |
+
+Small edit notes: Ep 1 subtitles say "Fahim bhai", not "Brother Fahim"; the river talk line is trimmed to "I know. Riders."; Ep 3 rain at 210.7-213.9 darker; Ep 3 133-137 Udoy's gamchha back to green; Ep 3 106-108 and 206-210 Fahim's gamchha less turquoise; Ep 2 78-80 rock columns trimmed.
