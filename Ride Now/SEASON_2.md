@@ -46,4 +46,5 @@ Draft 2 scores: screenwriter 8.6, Critics B 8.6 (every seat 8 or more). Draft 3 
 **Apurbo's story:** he lived the life Arafat lost.
 **Udoy and Apurbo need more build-up:** plant the ledger as something hunters want from Ep 2; give Apurbo his ship scene in Ep 6.
 **1887 in Ep 5 must not look like the finale train of Season 1:** rain, night, a standing train, a trap.
-**Open:** who plays Arafat, how he looks and speaks, how Mizan's money and Amma's letter come out.
+**Arafat [creator, 26 Dec]: cast, a real friend.** Photos stay private and never go into this repository. **Look (proposal):** worn dark navy sailor's coat, cream collarless shirt, dark grey trousers, long charcoal shawl (the rider of 10F), no hat, no gamchha until his brothers give him one in Ep 10. He never smiles until he spares Apurbo in Ep 6.
+**Open:** Arafat's height, habit and catchphrase, how Mizan's money and Amma's letter come out.
