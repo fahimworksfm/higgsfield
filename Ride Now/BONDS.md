@@ -86,6 +86,8 @@ Style: Roger Deakins golden evening light, 35mm film grain, realistic dog, natur
 Sound (natural sound only, no score): one plucked string, wind in grass, a long bad howl, paws running, cloth pulled tight, a man laughing.
 ```
 
+**P4 checked (job 483744f0, 26 Dec UTC): lovely, no retake.** Plays with his eyes shut, the dog listens 0.0-3.4 · the howl 3.6-7.4 (its mouth barely opens; lay a real howl from 4.8) · he looks, the dog looks away, one note, one howl 7.6-11.7 · "You're flat." 12.0-16.1 (words about 13.9-14.4) · the dog steals the cap 16.3-19.3 (the instrument swings in the air at the left edge at about 17.0: start at 17.3) · on his back, the dog licks him, he laughs 19.8-24.4 (the best shot) · side by side at sunset, the dog in his cap: **use only 27.0-29.9**; at 26.0-26.6 the cap turns into something like a gourd. "Better." needs an ear check there.
+
 ## P5 · A quiet day in town (Sumit)
 Attach: `@char_sumit_v1`, `@char_mizan_v1`
 ```
