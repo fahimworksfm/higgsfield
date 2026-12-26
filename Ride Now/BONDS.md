@@ -106,6 +106,8 @@ Style: Roger Deakins natural light, 35mm film grain, natural skin, realistic mot
 Sound (natural sound only, no music, no score): boots on boards, friendly voices, dominoes clicking, children laughing, a hen clucking, then only wind in an empty yard.
 ```
 
+**P5 checked (job 6bd4ed22, 26 Dec UTC): very good, no retake.** Down the boardwalk 0.0-4.1 (hat touch 0.6-1.4, waves 3.0-3.9; skip 1.6-2.7, his hand covers his face) · the handshake 4.3-7.4 (the man wears a grey hat and coat, more a hotel owner than a barber; line about 4.6-6.7, not confirmed by software) · dominoes, the old men throw up their hands 7.6-11.1 (best from 9.6) · the letter: start at 13.2, his lips move 11.3-13.0 with no written words; 13.2-16.7 is warm and clean · peppermint and the children 17.0-20.4 · leaves with pie and hen 20.6-24.4 (blurred sign on the left; about 2.5 s) · Mizan's yard 24.6-29.9 ("How was town?" about 26-28, "Quiet." about 28.6-29.0; he keeps a small smile, which is still funny). Give the yard a long silence before the answer.
+
 ## P6 · Every door (Niloy and Fahim)
 Attach: `@char_niloy_v1`, `@char_fahim_v1`
 ```
