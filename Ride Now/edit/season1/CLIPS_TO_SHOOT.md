@@ -333,10 +333,10 @@ Sound (natural sound only, no music, no score, no musical tones): hooves in wate
 ```
 
 ## 15. Amma’s lamp · Trailer and Episode 9 · must
-**Now:** The trailer’s shots of Amma and the covered plate were made in Muse. I’ve put the house in the rain and two tin cups there for now, but Amma herself is gone, and nobody eats from one plate when Mizan’s line says so.
-**With the clip:** Amma again, and many hands in one plate. She waits with a lamp, without a word about money.
-**In the edit:** Two shots in the trailer. In Episode 9 it can follow “We ate it anyway.”
-
+**Now:** The trailer keeps the old shot of Amma sitting by the river. But two tin cups stand in for the shared plate at 0:44, so nobody eats from one plate when Mizan’s line says so.
+**With the clip:** Many hands in one plate, and Amma at home. She waits with a lamp, without a word about money.
+**In the edit:** One shot in the trailer. In Episode 9 it can follow “We ate it anyway.”
+You’re happy with the trailer, so this one is optional.
 
 Attach: @loc_home-pond, @loc_home-lamp
 ```
