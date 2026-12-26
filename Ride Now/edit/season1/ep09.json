@@ -1,0 +1,608 @@
+{
+ "title": "Red Creek",
+ "bed": "b_rimwind",
+ "shots": [
+  {
+   "black": 0.75,
+   "name": "dark",
+   "over": [
+    {
+     "clip": "bf7191d3",
+     "in": 18.9,
+     "out": 19.9,
+     "at": 0.0,
+     "db": -4,
+     "fade": 0.25
+    }
+   ]
+  },
+  {
+   "name": "door",
+   "clip": "a19e624f",
+   "in": 0.0417,
+   "out": 1.875,
+   "grade": "eq=gamma=1.06"
+  },
+  {
+   "name": "hand",
+   "clip": "a19e624f",
+   "in": 4.7083,
+   "out": 5.5833,
+   "grade": "eq=gamma=1.10"
+  },
+  {
+   "name": "box",
+   "clip": "a19e624f",
+   "in": 5.75,
+   "out": 8.9167,
+   "grade": "eq=gamma=1.10"
+  },
+  {
+   "name": "read_them",
+   "clip": "a19e624f",
+   "in": 9.5833,
+   "out": 12.625,
+   "grade": "eq=gamma=1.18",
+   "lines": [
+    {
+     "at": 11.35,
+     "to": 11.85,
+     "who": "Fahim",
+     "text": "Read them."
+    }
+   ]
+  },
+  {
+   "name": "letter",
+   "clip": "a19e624f",
+   "in": 12.7917,
+   "out": 19.25,
+   "grade": "eq=gamma=1.10",
+   "lines": [
+    {
+     "at": 13.4,
+     "to": 16.0,
+     "who": "Mizan",
+     "text": "My husband was killed on the railroad."
+    },
+    {
+     "at": 16.85,
+     "to": 18.75,
+     "who": "Mizan",
+     "text": "They tell me you paid for his stone."
+    }
+   ]
+  },
+  {
+   "name": "fortyone",
+   "clip": "a19e624f",
+   "in": 20.75,
+   "out": 23.6667,
+   "grade": "eq=gamma=1.28:saturation=0.9",
+   "over": [
+    {
+     "clip": "a19e624f",
+     "in": 19.35,
+     "out": 20.53,
+     "at": 0.05,
+     "line": true
+    }
+   ],
+   "lines": [
+    {
+     "at": 22.68,
+     "to": 23.4,
+     "who": "Fahim",
+     "text": "Forty-one."
+    }
+   ]
+  },
+  {
+   "name": "ours",
+   "clip": "a19e624f",
+   "in": 23.8333,
+   "out": 28.5,
+   "grade": "eq=gamma=1.10",
+   "lines": [
+    {
+     "at": 26.75,
+     "to": 27.75,
+     "who": "Mizan",
+     "text": "That was ours."
+    }
+   ]
+  },
+  {
+   "name": "charge",
+   "clip": "bf0b0be6",
+   "in": 0.75,
+   "out": 3.75
+  },
+  {
+   "name": "pew",
+   "clip": "bf0b0be6",
+   "in": 3.9167,
+   "out": 5.9167
+  },
+  {
+   "name": "apple",
+   "clip": "2279a52a",
+   "in": 0.0833,
+   "out": 4.3333,
+   "title": {
+    "at": 0.45,
+    "dur": 3.6,
+    "style": "left"
+   }
+  },
+  {
+   "name": "church",
+   "clip": "2279a52a",
+   "in": 4.5,
+   "out": 7.9583
+  },
+  {
+   "name": "plank",
+   "clip": "2279a52a",
+   "in": 8.7917,
+   "out": 12.4167
+  },
+  {
+   "name": "eyes",
+   "clip": "bf0b0be6",
+   "in": 9.9583,
+   "out": 10.5833,
+   "crop": "1280:720:290:0"
+  },
+  {
+   "name": "floor",
+   "clip": "bf0b0be6",
+   "in": 12.0833,
+   "out": 15.0,
+   "grade": "null[gfloor];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_floor.mkv',trim=start_frame=6,setpts=PTS-STARTPTS,format=yuv420p[ofloor];[gfloor]format=yuv420p[hfloor];[hfloor][ofloor]overlay=0:0:eof_action=repeat"
+  },
+  {
+   "name": "knife",
+   "clip": "2279a52a",
+   "in": 13.4167,
+   "out": 17.0833
+  },
+  {
+   "name": "lift",
+   "clip": "bf0b0be6",
+   "in": 15.9167,
+   "out": 16.9167,
+   "grade": "null[glift];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_lift.mkv',trim=start_frame=1,setpts=PTS-STARTPTS,format=yuv420p[olift];[glift]format=yuv420p[hlift];[hlift][olift]overlay=0:0:eof_action=repeat"
+  },
+  {
+   "name": "throw",
+   "clip": "bf0b0be6",
+   "in": 18.0,
+   "out": 19.1667,
+   "grade": "null[gthrow];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_throw.mkv',trim=start_frame=0,setpts=PTS-STARTPTS,format=yuv420p[othrow];[gthrow]format=yuv420p[hthrow];[hthrow][othrow]overlay=0:0:eof_action=repeat"
+  },
+  {
+   "name": "fist",
+   "clip": "bf0b0be6",
+   "in": 20.7917,
+   "out": 24.5417,
+   "grade": "null[gfist];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_fist.mkv',trim=start_frame=1,setpts=PTS-STARTPTS,format=yuv420p[ofist];[gfist]format=yuv420p[hfist];[hfist][ofist]overlay=0:0:eof_action=repeat"
+  },
+  {
+   "name": "knees",
+   "clip": "bf0b0be6",
+   "in": 24.7917,
+   "out": 29.9167
+  },
+  {
+   "name": "bite",
+   "clip": "2279a52a",
+   "in": 20.75,
+   "out": 24.2083
+  },
+  {
+   "name": "goes_in",
+   "clip": "2279a52a",
+   "in": 25.0,
+   "out": 29.5
+  },
+  {
+   "name": "pinkerton",
+   "clip": "da2c3405",
+   "in": 0.2083,
+   "out": 4.2083,
+   "grade": "huesaturation=colors=b:saturation=-0.75:intensity=-0.05",
+   "lines": [
+    {
+     "at": 1.8,
+     "to": 3.1,
+     "who": "Agnes",
+     "text": "Pinkerton Agency."
+    },
+    {
+     "at": 3.45,
+     "to": 4.0,
+     "who": "Agnes",
+     "text": "Don't get up."
+    }
+   ]
+  },
+  {
+   "name": "sumit",
+   "clip": "da2c3405",
+   "in": 4.3333,
+   "out": 9.9583,
+   "grade": "eq=gamma=1.25",
+   "lines": [
+    {
+     "at": 5.15,
+     "to": 7.05,
+     "who": "Sumit",
+     "text": "I was never a lawyer, Mizan bhai."
+    },
+    {
+     "at": 8.05,
+     "to": 9.35,
+     "who": "Sumit",
+     "text": "I only kept the papers."
+    }
+   ]
+  },
+  {
+   "name": "samehand",
+   "clip": "da2c3405",
+   "in": 10.0833,
+   "out": 12.375,
+   "lines": [
+    {
+     "at": 10.5,
+     "to": 11.65,
+     "who": "Agnes",
+     "text": "Same hand wrote both."
+    }
+   ]
+  },
+  {
+   "name": "papers",
+   "clip": "da2c3405",
+   "in": 12.625,
+   "out": 15.4583,
+   "grade": "null[gpapers];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_papers.mkv',trim=start_frame=1,setpts=PTS-STARTPTS,format=yuv420p[opapers];[gpapers]format=yuv420p[hpapers];[hpapers][opapers]overlay=0:0:eof_action=repeat"
+  },
+  {
+   "name": "two_papers",
+   "clip": "da2c3405",
+   "in": 15.75,
+   "out": 16.9583,
+   "grade": "null[goweyes];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_oweyes.mkv',trim=start_frame=1,setpts=PTS-STARTPTS,format=yuv420p[ooweyes];[goweyes]format=yuv420p[howeyes];[howeyes][ooweyes]overlay=0:0:eof_action=repeat"
+  },
+  {
+   "name": "six",
+   "clip": "3c069c80",
+   "in": 25.2917,
+   "out": 27.5833,
+   "crop": "1024:576:362:0",
+   "mute": true,
+   "over": [
+    {
+     "clip": "da2c3405",
+     "in": 16.95,
+     "out": 19.2,
+     "at": 0,
+     "line": true
+    }
+   ]
+  },
+  {
+   "name": "sold",
+   "clip": "da2c3405",
+   "in": 19.25,
+   "out": 20.75,
+   "grade": "null[goweyes];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_oweyes.mkv',trim=start_frame=85,setpts=PTS-STARTPTS,format=yuv420p[ooweyes];[goweyes]format=yuv420p[howeyes];[howeyes][ooweyes]overlay=0:0:eof_action=repeat",
+   "lines": [
+    {
+     "at": 19.55,
+     "to": 20.45,
+     "who": "Fahim",
+     "text": "Then he sold us."
+    }
+   ]
+  },
+  {
+   "name": "eat",
+   "clip": "da2c3405",
+   "in": 20.9583,
+   "out": 24.7917,
+   "grade": "huesaturation=colors=r+m:saturation=-0.3",
+   "lines": [
+    {
+     "at": 23.45,
+     "to": 24.25,
+     "who": "Fahim",
+     "text": "She says eat."
+    }
+   ]
+  },
+  {
+   "name": "tears",
+   "clip": "da2c3405",
+   "in": 24.9583,
+   "out": 29.9583,
+   "grade": "null[gtears];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_tears.mkv',trim=start_frame=0,setpts=PTS-STARTPTS,format=yuv420p[otears];[gtears]format=yuv420p[htears];[htears][otears]overlay=0:0:eof_action=repeat"
+  },
+  {
+   "name": "with_me",
+   "clip": "7f73dced",
+   "in": 1.2083,
+   "out": 3.6667,
+   "lines": [
+    {
+     "at": 2.5,
+     "to": 3.35,
+     "who": "Agnes",
+     "text": "He comes with me."
+    }
+   ]
+  },
+  {
+   "name": "after",
+   "clip": "7f73dced",
+   "in": 4.8333,
+   "out": 7.25,
+   "grade": "null[gafter];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_after.mkv',trim=start_frame=8,setpts=PTS-STARTPTS,format=yuv420p[oafter];[gafter]format=yuv420p[hafter];[hafter][oafter]overlay=0:0:eof_action=repeat",
+   "lines": [
+    {
+     "at": 6.05,
+     "to": 7.0,
+     "who": "Fahim",
+     "text": "After he eats."
+    }
+   ]
+  },
+  {
+   "name": "cups",
+   "clip": "7f73dced",
+   "in": 7.5,
+   "out": 10.7083
+  },
+  {
+   "name": "eats",
+   "clip": "7f73dced",
+   "in": 10.8333,
+   "out": 14.9167,
+   "grade": "null[geats];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_eats.mkv',trim=start_frame=0,setpts=PTS-STARTPTS,format=yuv420p[oeats];[geats]format=yuv420p[heats];[heats][oeats]overlay=0:0:eof_action=repeat"
+  },
+  {
+   "name": "rice",
+   "clip": "7f73dced",
+   "in": 15.1667,
+   "out": 21.6667,
+   "grade": "null[grice];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_rice.mkv',trim=start_frame=0,setpts=PTS-STARTPTS,format=yuv420p[orice];[grice]format=yuv420p[hrice];[hrice][orice]overlay=0:0:eof_action=repeat",
+   "lines": [
+    {
+     "at": 16.3,
+     "to": 17.95,
+     "who": "Mizan",
+     "text": "Fridays, she burned the rice."
+    },
+    {
+     "at": 20.15,
+     "to": 21.05,
+     "who": "Fahim",
+     "text": "We ate it anyway."
+    }
+   ]
+  },
+  {
+   "name": "laugh",
+   "clip": "7f73dced",
+   "in": 21.875,
+   "out": 25.0833,
+   "grade": "null[glaugh];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_laugh.mkv',trim=start_frame=0,setpts=PTS-STARTPTS,format=yuv420p[olaugh];[glaugh]format=yuv420p[hlaugh];[hlaugh][olaugh]overlay=0:0:eof_action=repeat"
+  },
+  {
+   "name": "sap",
+   "clip": "56767240",
+   "in": 11.5,
+   "out": 13.9167,
+   "xf": 20,
+   "bed": null
+  },
+  {
+   "name": "home",
+   "clip": "56767240",
+   "in": 15.0,
+   "out": 19.0,
+   "bed": null
+  },
+  {
+   "name": "cuffs",
+   "clip": "7f73dced",
+   "in": 25.4167,
+   "out": 27.75,
+   "mute": true,
+   "over": [
+    {
+     "clip": "7f73dced",
+     "in": 28.75,
+     "out": 29.95,
+     "at": 0.2,
+     "fade": 0.2,
+     "db": 3
+    }
+   ]
+  },
+  {
+   "name": "hat",
+   "clip": "74cd6c0c",
+   "in": 9.5,
+   "out": 12.5833,
+   "bed": "b_prairie"
+  },
+  {
+   "name": "yours",
+   "clip": "74cd6c0c",
+   "in": 12.9583,
+   "out": 16.4583,
+   "lines": [
+    {
+     "at": 14.5,
+     "to": 15.6,
+     "who": "Apurbo",
+     "text": "On the paper, I'm yours."
+    }
+   ],
+   "bed": "b_prairie"
+  },
+  {
+   "name": "unsaid",
+   "clip": "74cd6c0c",
+   "in": 16.7083,
+   "out": 20.5833,
+   "grade": "null[gunsaid];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_unsaid.mkv',trim=start_frame=2,setpts=PTS-STARTPTS,format=yuv420p[ounsaid];[gunsaid]format=yuv420p[hunsaid];[hunsaid][ounsaid]overlay=0:0:eof_action=repeat",
+   "bed": "b_prairie"
+  },
+  {
+   "name": "puts",
+   "clip": "74cd6c0c",
+   "in": 20.9167,
+   "out": 26.5417,
+   "grade": "null[gputs];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_puts.mkv',trim=start_frame=0,setpts=PTS-STARTPTS,format=yuv420p[oputs];[gputs]format=yuv420p[hputs];[hputs][oputs]overlay=0:0:eof_action=repeat",
+   "mute": true,
+   "over": [
+    {
+     "clip": "74cd6c0c",
+     "in": 20.92,
+     "out": 24.75,
+     "at": 0,
+     "fade": 0.12
+    }
+   ],
+   "bed": "b_prairie"
+  },
+  {
+   "name": "ledger",
+   "clip": "2fe6df08",
+   "in": 27.4583,
+   "out": 29.9583,
+   "grade": "colorbalance=rm=.05:bm=-.09,eq=gamma=0.88",
+   "bed": "b_prairie"
+  },
+  {
+   "name": "paper",
+   "clip": "7b9d582d",
+   "in": 17.4583,
+   "out": 20.0833,
+   "bed": "b_prairie"
+  },
+  {
+   "name": "knot",
+   "clip": "7b9d582d",
+   "in": 20.2917,
+   "out": 25.8333,
+   "lines": [
+    {
+     "at": 24.9,
+     "to": 25.65,
+     "who": "Mizan",
+     "text": "Moral."
+    }
+   ],
+   "bed": "b_prairie"
+  },
+  {
+   "name": "moral",
+   "clip": "7b9d582d",
+   "in": 26.0417,
+   "out": 29.4167,
+   "bed": "b_prairie"
+  },
+  {
+   "black": 0.6,
+   "name": "night"
+  },
+  {
+   "name": "pierce",
+   "clip": "74cd6c0c",
+   "in": 26.2917,
+   "out": 29.9583,
+   "grade": "eq=gamma=1.28:saturation=0.9",
+   "bed": null,
+   "over": [
+    {
+     "clip": "7f73dced",
+     "in": 25.3,
+     "out": 28.75,
+     "at": 0.2,
+     "line": true
+    }
+   ]
+  },
+  {
+   "black": 0.9,
+   "name": "black"
+  },
+  {
+   "card": "end",
+   "name": "end"
+  }
+ ],
+ "music": [
+  {
+   "file": "cues/e9_ours",
+   "cue_in": 0,
+   "from": "ours",
+   "offset": 0.3083,
+   "to": "ours",
+   "end_offset": -0.1083,
+   "db": -9,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e9_papers",
+   "cue_in": 0,
+   "from": "samehand",
+   "offset": 2.175,
+   "to": "eat",
+   "end_offset": -3.1833,
+   "db": -10,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e9_home",
+   "cue_in": 0,
+   "from": "cups",
+   "offset": 0.0417,
+   "to": "home",
+   "end_offset": -0.025,
+   "db": -8,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e9_hat",
+   "cue_in": 0,
+   "from": "puts",
+   "offset": 2.6233,
+   "to": "paper",
+   "end_offset": -0.0267,
+   "db": -8,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e9_papers",
+   "cue_in": 0,
+   "from": "pierce",
+   "offset": 1.4833,
+   "to": "end",
+   "end_offset": -0.05,
+   "db": -9,
+   "fin": 0.002,
+   "fout": 0.01
+  }
+ ],
+ "fx": []
+}

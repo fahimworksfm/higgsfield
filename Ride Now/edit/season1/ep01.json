@@ -388,21 +388,24 @@
      "text": "Oh, Allah!"
     }
    ],
-   "bed": null
+   "bed": null,
+   "hflip": true
   },
   {
    "name": "lookback",
    "clip": "0e689b51",
    "in": 6.15,
    "out": 7.85,
-   "bed": null
+   "bed": null,
+   "hflip": true
   },
   {
    "name": "rope",
    "clip": "670ecf4c",
    "in": 8.4,
    "out": 9.75,
-   "bed": null
+   "bed": null,
+   "hflip": true
   },
   {
    "name": "loop",
@@ -547,7 +550,7 @@
     {
      "at": 0.55,
      "to": 3.0,
-     "text": "Amma, my salaam. The tea is still sweet."
+     "text": "Amma, my salaam. The river is cold. The tea is still sweet."
     }
    ]
   },
@@ -651,13 +654,13 @@
    "fout": 0.01
   },
   {
-   "file": "new_score/n_end_t1",
+   "file": "cues/card",
    "cue_in": 0,
    "from": "end",
    "offset": -0.0003,
    "to": "end",
    "end_offset": -0.0003,
-   "db": -11,
+   "db": -10,
    "fin": 0.002,
    "fout": 0.6
   }

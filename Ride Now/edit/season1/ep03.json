@@ -6,11 +6,11 @@
    "name": "title",
    "clip": "ab0865fc",
    "in": 24.9,
-   "out": 29.9,
+   "out": 28.9,
    "fin": 10,
    "title": {
     "at": 0.8,
-    "dur": 3.7,
+    "dur": 3.0,
     "style": "center"
    },
    "bed": "b_rimwind"
@@ -18,7 +18,7 @@
   {
    "name": "shape",
    "clip": "622c4d8c",
-   "in": 10.4,
+   "in": 11.8,
    "out": 16.8
   },
   {
@@ -532,7 +532,7 @@
    "clip": "9d1b6b3d",
    "in": 14.0,
    "out": 16.6,
-   "grade": "eq=gamma=1.35"
+   "grade": "eq=gamma=1.35,colorbalance=rm=.05:bm=-.06,eq=gamma=0.88"
   },
   {
    "name": "six",
@@ -691,12 +691,12 @@
  ],
  "music": [
   {
-   "file": "cues/e3_mizan",
+   "file": "cues/e3_face",
    "cue_in": 0,
-   "from": "shape",
-   "offset": 0.04,
+   "from": "title",
+   "offset": 3.909,
    "to": "salaam",
-   "end_offset": -3.3383,
+   "end_offset": -3.3527,
    "db": -7,
    "fin": 0.002,
    "fout": 0.01
@@ -705,9 +705,9 @@
    "file": "cues/e3_terms",
    "cue_in": 0,
    "from": "terms",
-   "offset": 0.0017,
+   "offset": 0.0013,
    "to": "dont",
-   "end_offset": -1.3067,
+   "end_offset": -1.307,
    "db": -9,
    "fin": 0.002,
    "fout": 0.01
@@ -716,10 +716,10 @@
    "file": "cues/e3_toofan",
    "cue_in": 0,
    "from": "forehead",
-   "offset": 0.8783,
+   "offset": 0.878,
    "to": "scarf",
-   "end_offset": -0.7633,
-   "db": -6,
+   "end_offset": -0.7637,
+   "db": -9,
    "fin": 0.002,
    "fout": 0.01
   },
@@ -727,9 +727,9 @@
    "file": "cues/e3_hut",
    "cue_in": 0,
    "from": "hut",
-   "offset": -0.0667,
+   "offset": -0.067,
    "to": "shuts_eyes",
-   "end_offset": -0.4083,
+   "end_offset": -0.4087,
    "db": -8,
    "fin": 0.002,
    "fout": 0.01
@@ -738,10 +738,10 @@
    "file": "cues/e3_away",
    "cue_in": 0,
    "from": "bag",
-   "offset": -0.17,
+   "offset": -0.1703,
    "to": "specks",
-   "end_offset": -0.005,
-   "db": -3,
+   "end_offset": -0.0053,
+   "db": -4,
    "fin": 0.002,
    "fout": 0.01
   },
@@ -749,20 +749,31 @@
    "file": "cues/e3_ship",
    "cue_in": 0,
    "from": "jacket",
-   "offset": -0.1703,
+   "offset": -0.1707,
    "to": "boy",
-   "end_offset": -3.0287,
-   "db": -8,
+   "end_offset": -3.029,
+   "db": -10,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/boy_tune",
+   "cue_in": 0,
+   "from": "ektara",
+   "offset": 0.0433,
+   "to": "backs",
+   "end_offset": -3.0233,
+   "db": -6,
    "fin": 0.002,
    "fout": 0.01
   },
   {
    "file": "cues/e3_brothers",
    "cue_in": 0,
-   "from": "fahim86",
-   "offset": 0.0003,
+   "from": "with_us",
+   "offset": 1.7417,
    "to": "lens",
-   "end_offset": -0.0063,
+   "end_offset": -0.0067,
    "db": -4,
    "fin": 0.002,
    "fout": 0.01
@@ -771,21 +782,21 @@
    "file": "cues/e3_dark",
    "cue_in": 0,
    "from": "eyes",
-   "offset": 1.7667,
+   "offset": 1.7663,
    "to": "end",
-   "end_offset": -4.4,
-   "db": -7,
+   "end_offset": -4.4003,
+   "db": -10,
    "fin": 0.002,
    "fout": 0.01
   },
   {
-   "file": "new_score/n_end_t1",
+   "file": "cues/card",
    "cue_in": 0,
    "from": "end",
-   "offset": 0.0,
+   "offset": -0.0003,
    "to": "end",
-   "end_offset": 0.0,
-   "db": -7,
+   "end_offset": -0.0003,
+   "db": -10,
    "fin": 0.002,
    "fout": 0.6
   }

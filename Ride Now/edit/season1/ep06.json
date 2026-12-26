@@ -677,90 +677,70 @@
  ],
  "music": [
   {
-   "file": "new_score/m_valley_t1",
+   "file": "cues/e6_gate",
+   "cue_in": 0,
    "from": "title",
+   "offset": -0.1703,
    "to": "key",
-   "cue_in": 0,
-   "offset": 0.2,
-   "end_offset": 0.2,
-   "db": -7,
-   "fin": 0.02,
-   "fout": 1.6
-  },
-  {
-   "file": "score2/o1_camp",
-   "from": "hungry",
-   "to": "cup",
-   "cue_in": 1,
-   "offset": 0.3,
-   "end_offset": 0.3,
-   "db": -11,
-   "fin": 0.5,
-   "fout": 2.5
-  },
-  {
-   "file": "score2/s1_dawn",
-   "from": "map",
-   "to": "porch",
-   "cue_in": 2,
-   "offset": 1.0,
-   "end_offset": -1.6,
-   "db": -10,
-   "fin": 0.5,
-   "fout": 1.5
-  },
-  {
-   "file": "new_score/n_build_t1",
-   "from": "cutter",
-   "to": "inside",
-   "cue_in": 0,
-   "offset": 0,
-   "end_offset": 0,
-   "db": -7,
-   "fin": 0.05,
-   "fout": 0.4
-  },
-  {
-   "file": "new_score/m_strain_t1",
-   "from": "goesin",
-   "to": "push",
-   "cue_in": 2.2,
-   "offset": 0,
-   "end_offset": -0.25,
-   "db": -6,
-   "fin": 0.05,
-   "fout": 0.2
-  },
-  {
-   "file": "new_score/p_chase_t1",
-   "from": "gallop",
-   "to": "struck",
-   "cue_in": 9.5,
-   "offset": 0,
-   "end_offset": -2.8,
-   "db": -5,
-   "fin": 0.02,
-   "fout": 0.1
-  },
-  {
-   "file": "score2/o5b_brother",
-   "from": "embrace",
-   "to": "mad",
-   "cue_in": 9,
-   "offset": 0.6,
-   "end_offset": 0.3,
+   "end_offset": -0.0787,
    "db": -8,
-   "fin": 0.3,
-   "fout": 1.8
+   "fin": 0.002,
+   "fout": 0.01
   },
   {
-   "file": "new_score/n_end_t2",
-   "from": "end",
-   "to": "end",
-   "offset": 0.4,
-   "db": -30,
-   "fin": 0.02,
-   "fout": 1.5
+   "file": "cues/e6_supper",
+   "cue_in": 0,
+   "from": "hungry",
+   "offset": 0.6083,
+   "to": "fedus",
+   "end_offset": -4.1,
+   "db": -12,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e6_dawn",
+   "cue_in": 0,
+   "from": "map",
+   "offset": 0.5333,
+   "to": "porch",
+   "end_offset": -0.5083,
+   "db": -10,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e6_fire",
+   "cue_in": 0,
+   "from": "cutter",
+   "offset": -0.1,
+   "to": "push",
+   "end_offset": -0.3333,
+   "db": -2,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e6_ride",
+   "cue_in": 0,
+   "from": "gallop",
+   "offset": 0.0,
+   "to": "struck",
+   "end_offset": -1.725,
+   "db": 0,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e6_toofan",
+   "cue_in": 0,
+   "from": "embrace",
+   "offset": 0.5583,
+   "to": "mad",
+   "end_offset": -1.4583,
+   "db": -9,
+   "fin": 0.002,
+   "fout": 0.01
   }
  ],
  "fx": []

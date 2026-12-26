@@ -1,0 +1,626 @@
+{
+ "title": "The Bait",
+ "bed": "b_prairie",
+ "shots": [
+  {
+   "clip": "144c46f8",
+   "in": 0.05,
+   "out": 3.42,
+   "name": "scout"
+  },
+  {
+   "clip": "144c46f8",
+   "in": 3.65,
+   "out": 5.1,
+   "name": "legs"
+  },
+  {
+   "clip": "144c46f8",
+   "in": 6.75,
+   "out": 8.72,
+   "name": "leap"
+  },
+  {
+   "clip": "144c46f8",
+   "in": 9.65,
+   "out": 10.95,
+   "name": "fall"
+  },
+  {
+   "clip": "144c46f8",
+   "in": 13.92,
+   "out": 15.75,
+   "name": "kick"
+  },
+  {
+   "clip": "144c46f8",
+   "in": 19.5,
+   "out": 22.95,
+   "name": "drag"
+  },
+  {
+   "clip": "144c46f8",
+   "in": 23.6,
+   "out": 29.4,
+   "name": "boot"
+  },
+  {
+   "clip": "275a000c",
+   "in": 0.1,
+   "out": 3.7,
+   "name": "ektara",
+   "lead": 0.5
+  },
+  {
+   "clip": "52fd4a29",
+   "in": 3.78,
+   "out": 8.05,
+   "name": "wall"
+  },
+  {
+   "clip": "52fd4a29",
+   "in": 8.4,
+   "out": 11.45,
+   "name": "bread"
+  },
+  {
+   "clip": "52fd4a29",
+   "in": 11.95,
+   "out": 15.75,
+   "name": "eat",
+   "tail": 0.2,
+   "lines": [
+    {
+     "at": 13.45,
+     "to": 15.7,
+     "who": "Apurbo",
+     "text": "Aste kha. Keu nebe na."
+    }
+   ],
+   "sub": [
+    {
+     "at": 13.4,
+     "to": 15.73,
+     "text": "Eat slowly. Nobody will take it."
+    }
+   ]
+  },
+  {
+   "clip": "52fd4a29",
+   "in": 18.04,
+   "out": 19.54,
+   "name": "full"
+  },
+  {
+   "clip": "275a000c",
+   "in": 25.75,
+   "out": 29.85,
+   "name": "arrival",
+   "grade": "eq=gamma=1.2:contrast=1.08:brightness=-0.012:saturation=1.08",
+   "crop": "1600:900:0:120",
+   "xf": 15,
+   "gain": -3
+  },
+  {
+   "clip": "74cd6c0c",
+   "in": 0.1,
+   "out": 4.95,
+   "name": "rain",
+   "lead": 0.4
+  },
+  {
+   "clip": "74cd6c0c",
+   "in": 5.35,
+   "out": 9.1,
+   "name": "title",
+   "speed": 0.85,
+   "gain": -6,
+   "grade": "eq=brightness=0.012:gamma=1.1",
+   "title": {
+    "at": 0.35,
+    "dur": 3.95,
+    "style": "center"
+   }
+  },
+  {
+   "clip": "86c9b27f",
+   "in": 6.35,
+   "out": 8.95,
+   "name": "bowl"
+  },
+  {
+   "clip": "68daac47",
+   "in": 0.9,
+   "out": 4.27,
+   "name": "hand",
+   "tail": 0.3,
+   "lines": [
+    {
+     "at": 2.25,
+     "to": 4.18,
+     "who": "Sumit",
+     "text": "You have beautiful handwriting, Mister Udoy."
+    }
+   ]
+  },
+  {
+   "clip": "68daac47",
+   "in": 4.9,
+   "out": 8.1,
+   "name": "lawyer",
+   "lines": [
+    {
+     "at": 6.4,
+     "to": 7.4,
+     "who": "Udoy",
+     "text": "And you're still his lawyer."
+    }
+   ]
+  },
+  {
+   "clip": "68daac47",
+   "in": 8.7,
+   "out": 12.1,
+   "name": "somebody",
+   "lines": [
+    {
+     "at": 10.3,
+     "to": 11.1,
+     "who": "Sumit",
+     "text": "Somebody has to be."
+    }
+   ]
+  },
+  {
+   "clip": "fdf6e183",
+   "in": 2.1,
+   "out": 3.4,
+   "name": "papers"
+  },
+  {
+   "clip": "fdf6e183",
+   "in": 20.1,
+   "out": 24.85,
+   "name": "goat",
+   "lines": [
+    {
+     "at": 23.5,
+     "to": 24.3,
+     "who": "Sumit",
+     "text": "Overruled."
+    }
+   ]
+  },
+  {
+   "clip": "12939039",
+   "in": 0.08,
+   "out": 2.7,
+   "name": "plates"
+  },
+  {
+   "clip": "12939039",
+   "in": 6.9,
+   "out": 9.05,
+   "name": "morol",
+   "lines": [
+    {
+     "at": 8.0,
+     "to": 8.55,
+     "who": "Mizan",
+     "text": "Morol."
+    }
+   ]
+  },
+  {
+   "clip": "12939039",
+   "in": 9.25,
+   "out": 11.85,
+   "name": "notme",
+   "lines": [
+    {
+     "at": 10.6,
+     "to": 11.2,
+     "who": "Moral",
+     "text": "It wasn't me."
+    }
+   ]
+  },
+  {
+   "clip": "12939039",
+   "in": 12.35,
+   "out": 14.9,
+   "name": "knot"
+  },
+  {
+   "clip": "12939039",
+   "in": 19.2,
+   "out": 22.1,
+   "name": "peace",
+   "lines": [
+    {
+     "at": 20.65,
+     "to": 21.3,
+     "who": "Apurbo",
+     "text": "Peace, Moral?"
+    }
+   ]
+  },
+  {
+   "clip": "12939039",
+   "in": 22.75,
+   "out": 28.3,
+   "name": "problems",
+   "lines": [
+    {
+     "at": 24.05,
+     "to": 26.45,
+     "who": "Moral",
+     "text": "I don't like peace. I want problems."
+    }
+   ]
+  },
+  {
+   "clip": "1a4bf76d",
+   "in": 0.05,
+   "out": 4.75,
+   "name": "buggy",
+   "lead": 0.5
+  },
+  {
+   "clip": "1a4bf76d",
+   "in": 8.0,
+   "out": 8.95,
+   "name": "hatoff"
+  },
+  {
+   "clip": "1a4bf76d",
+   "in": 5.25,
+   "out": 7.6,
+   "name": "glove"
+  },
+  {
+   "clip": "1a4bf76d",
+   "in": 10.75,
+   "out": 11.95,
+   "name": "hatlow"
+  },
+  {
+   "clip": "1a4bf76d",
+   "in": 12.5,
+   "out": 17.8,
+   "name": "valley",
+   "lines": [
+    {
+     "at": 13.6,
+     "to": 17.1,
+     "who": "Pierce",
+     "text": "The book is your business, Mizan. The valley is mine."
+    }
+   ]
+  },
+  {
+   "clip": "1a4bf76d",
+   "in": 17.98,
+   "out": 21.65,
+   "name": "lapel",
+   "lines": [
+    {
+     "at": 18.8,
+     "to": 21.2,
+     "who": "Pierce",
+     "text": "Cleared. By the end of the week."
+    }
+   ],
+   "crop": "1456:819:314:20"
+  },
+  {
+   "clip": "86c9b27f",
+   "in": 0.15,
+   "out": 2.6,
+   "name": "wipe"
+  },
+  {
+   "clip": "fdf6e183",
+   "in": 8.0,
+   "out": 11.55,
+   "name": "reads"
+  },
+  {
+   "clip": "68daac47",
+   "in": 16.15,
+   "out": 20.85,
+   "name": "slip"
+  },
+  {
+   "clip": "f074ba96",
+   "in": 0.1,
+   "out": 3.9,
+   "name": "twofire",
+   "gain": -4
+  },
+  {
+   "clip": "f074ba96",
+   "in": 4.6,
+   "out": 7.65,
+   "name": "never",
+   "lines": [
+    {
+     "at": 6.3,
+     "to": 7.35,
+     "who": "Mizan",
+     "text": "It was never about the book."
+    }
+   ]
+  },
+  {
+   "clip": "f074ba96",
+   "in": 7.95,
+   "out": 11.7,
+   "name": "fahim",
+   "grade": "split[lp][lq];[lq]crop=240:200:735:530,eq=saturation=0.55:brightness=-0.006,format=yuva420p,geq=lum='p(X,Y)':cb='p(X,Y)':cr='p(X,Y)':a='255*clip(2.2*(1-hypot((X-120)/120,(Y-100)/100)),0,1)'[lr];[lp][lr]overlay=735:530",
+   "lines": [
+    {
+     "at": 10.2,
+     "to": 11.15,
+     "who": "Udoy",
+     "text": "It's about Fahim."
+    }
+   ]
+  },
+  {
+   "clip": "f074ba96",
+   "in": 11.95,
+   "out": 17.72,
+   "name": "late",
+   "lines": [
+    {
+     "at": 14.0,
+     "to": 17.55,
+     "who": "Mizan",
+     "text": "Fahim comes back for his people. Late. But he comes."
+    }
+   ]
+  },
+  {
+   "clip": "f074ba96",
+   "in": 17.95,
+   "out": 20.8,
+   "name": "looks"
+  },
+  {
+   "clip": "ea2acc23",
+   "in": 0.1,
+   "out": 3.9,
+   "name": "gate",
+   "grade": "eq=brightness=0.012:gamma=1.1",
+   "gain": -3
+  },
+  {
+   "clip": "ea2acc23",
+   "in": 5.3,
+   "out": 7.4,
+   "name": "rakib",
+   "grade": "eq=gamma=1.2:contrast=1.08:brightness=-0.012:saturation=1.08",
+   "gain": -4
+  },
+  {
+   "clip": "ea2acc23",
+   "in": 9.2,
+   "out": 13.55,
+   "name": "sentry",
+   "over": [
+    {
+     "clip": "ea2acc23",
+     "in": 20.0,
+     "out": 20.85,
+     "at": 3.2,
+     "db": -3,
+     "line": true
+    }
+   ]
+  },
+  {
+   "clip": "ea2acc23",
+   "in": 14.45,
+   "out": 16.2,
+   "name": "lamp"
+  },
+  {
+   "clip": "ea2acc23",
+   "in": 22.2,
+   "out": 25.35,
+   "name": "many",
+   "lines": [
+    {
+     "at": 24.05,
+     "to": 24.55,
+     "who": "Fahim",
+     "text": "Too many."
+    }
+   ]
+  },
+  {
+   "clip": "ea2acc23",
+   "in": 25.7,
+   "out": 29.8,
+   "name": "holds"
+  },
+  {
+   "clip": "fc13f85a",
+   "in": 0.3,
+   "out": 3.5,
+   "name": "ridge",
+   "grade": "eq=gamma=1.25:contrast=1.1:brightness=-0.012:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
+   "crop": "1100:619:330:330",
+   "gain": -6
+  },
+  {
+   "clip": "f074ba96",
+   "in": 21.25,
+   "out": 22.65,
+   "name": "pour",
+   "crop": "1440:810:200:268"
+  },
+  {
+   "clip": "fc13f85a",
+   "in": 6.1,
+   "out": 9.0,
+   "name": "pour2",
+   "grade": "eq=gamma=1.2:contrast=1.1:brightness=-0.012:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01"
+  },
+  {
+   "clip": "fc13f85a",
+   "in": 9.6,
+   "out": 12.6,
+   "name": "nothere",
+   "grade": "eq=gamma=1.2:contrast=1.1:brightness=-0.012:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
+   "lines": [
+    {
+     "at": 11.45,
+     "to": 12.25,
+     "who": "Rakib",
+     "text": "He's not here, bhai."
+    }
+   ]
+  },
+  {
+   "clip": "fc13f85a",
+   "in": 13.0,
+   "out": 16.5,
+   "name": "iknow",
+   "grade": "eq=gamma=1.2:contrast=1.1:brightness=-0.012:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
+   "lines": [
+    {
+     "at": 15.5,
+     "to": 16.0,
+     "who": "Fahim",
+     "text": "I know."
+    }
+   ]
+  },
+  {
+   "clip": "f074ba96",
+   "in": 24.1,
+   "out": 25.55,
+   "name": "handle"
+  },
+  {
+   "clip": "f074ba96",
+   "in": 26.0,
+   "out": 29.9,
+   "name": "steam"
+  },
+  {
+   "clip": "fc13f85a",
+   "in": 21.45,
+   "out": 24.6,
+   "name": "stone",
+   "grade": "eq=gamma=1.2:contrast=1.1:brightness=-0.012:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01"
+  },
+  {
+   "clip": "fc13f85a",
+   "in": 25.9,
+   "out": 29.95,
+   "name": "palm",
+   "grade": "eq=gamma=1.2:contrast=1.1:brightness=-0.012:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01"
+  },
+  {
+   "black": 0.8,
+   "name": "b1"
+  },
+  {
+   "card": "end",
+   "name": "end"
+  }
+ ],
+ "music": [
+  {
+   "file": "cues/e4_hunt",
+   "cue_in": 0,
+   "from": "scout",
+   "offset": 0.0,
+   "to": "boot",
+   "end_offset": -4.2667,
+   "db": -2,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/boy_call3",
+   "cue_in": 0,
+   "from": "wall",
+   "offset": 0.0,
+   "to": "bread",
+   "end_offset": -2.8417,
+   "db": -11,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e4_yard",
+   "cue_in": 0,
+   "from": "title",
+   "offset": -0.05,
+   "to": "title",
+   "end_offset": -0.1167,
+   "db": -9,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e4_buggy",
+   "cue_in": 0,
+   "from": "buggy",
+   "offset": 0.0633,
+   "to": "hatlow",
+   "end_offset": -0.545,
+   "db": -8,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e4_slip",
+   "cue_in": 0,
+   "from": "slip",
+   "offset": 1.9967,
+   "to": "slip",
+   "end_offset": -0.0117,
+   "db": -11,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e3_mizan",
+   "cue_in": 0,
+   "from": "fahim",
+   "offset": 3.12,
+   "to": "looks",
+   "end_offset": -0.8833,
+   "db": -12,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e4_pulse",
+   "cue_in": 0,
+   "from": "looks",
+   "offset": 2.775,
+   "to": "many",
+   "end_offset": -1.6833,
+   "db": -8,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e4_breath",
+   "cue_in": 0,
+   "from": "handle",
+   "offset": 0.0417,
+   "to": "steam",
+   "end_offset": -2.0533,
+   "db": -13,
+   "fin": 0.002,
+   "fout": 0.01
+  }
+ ]
+}

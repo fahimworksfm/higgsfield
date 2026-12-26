@@ -1,0 +1,754 @@
+{
+ "title": "The Kid",
+ "bed": "b_camp",
+ "shots": [
+  {
+   "name": "sit",
+   "clip": "7fff595c",
+   "in": 0.3,
+   "out": 3.7,
+   "bed": "b_camp"
+  },
+  {
+   "name": "pull",
+   "clip": "7fff595c",
+   "in": 5.0,
+   "out": 7.6
+  },
+  {
+   "name": "gazipur",
+   "clip": "7fff595c",
+   "in": 13.2,
+   "out": 17.12,
+   "lines": [
+    {
+     "at": 13.65,
+     "to": 15.15,
+     "who": "Moral",
+     "text": "I'm a Gazipur man."
+    },
+    {
+     "at": 16.3,
+     "to": 16.78,
+     "who": "Apurbo",
+     "text": "Bormi."
+    }
+   ]
+  },
+  {
+   "name": "brim",
+   "clip": "7fff595c",
+   "in": 20.72,
+   "out": 24.1,
+   "over": [
+    {
+     "clip": "7fff595c",
+     "in": 19.12,
+     "out": 19.9,
+     "at": 0.3,
+     "line": true
+    }
+   ]
+  },
+  {
+   "name": "sip",
+   "clip": "7fff595c",
+   "in": 25.0,
+   "out": 29.95,
+   "tail": 0.05
+  },
+  {
+   "name": "sleeper",
+   "clip": "cf7e7262",
+   "in": 0.1,
+   "out": 3.85,
+   "grade": "eq=gamma=1.15"
+  },
+  {
+   "name": "plea",
+   "clip": "cf7e7262",
+   "in": 4.35,
+   "out": 9.1,
+   "grade": "eq=gamma=1.15",
+   "lines": [
+    {
+     "at": 7.22,
+     "to": 8.1,
+     "who": "Apurbo",
+     "text": "Chol amar shathe."
+    }
+   ],
+   "sub": [
+    {
+     "at": 7.2,
+     "to": 8.6,
+     "text": "Come with me."
+    }
+   ]
+  },
+  {
+   "name": "fedme",
+   "clip": "cf7e7262",
+   "in": 10.25,
+   "out": 15.02,
+   "grade": "eq=gamma=1.15",
+   "lines": [
+    {
+     "at": 13.2,
+     "to": 14.45,
+     "who": "Moral",
+     "text": "Uni amake khaiyechhen."
+    }
+   ],
+   "sub": [
+    {
+     "at": 13.2,
+     "to": 14.85,
+     "text": "He fed me."
+    }
+   ]
+  },
+  {
+   "name": "count",
+   "clip": "cf7e7262",
+   "in": 15.13,
+   "out": 19.08,
+   "grade": "eq=gamma=1.15",
+   "crop": "1440:810:240:0",
+   "lines": [
+    {
+     "at": 17.3,
+     "to": 17.68,
+     "who": "Moral",
+     "text": "Ek..."
+    },
+    {
+     "at": 18.55,
+     "to": 19.0,
+     "who": "Moral",
+     "text": "Dui..."
+    }
+   ],
+   "sub": [
+    {
+     "at": 17.3,
+     "to": 19.07,
+     "text": "One... two..."
+    }
+   ]
+  },
+  {
+   "name": "eleven",
+   "clip": "cf7e7262",
+   "in": 19.3,
+   "out": 22.85,
+   "grade": "eq=gamma=1.15",
+   "lines": [
+    {
+     "at": 19.83,
+     "to": 21.05,
+     "who": "Moral",
+     "text": "Egaro..."
+    }
+   ],
+   "sub": [
+    {
+     "at": 19.8,
+     "to": 21.2,
+     "text": "Eleven..."
+    }
+   ]
+  },
+  {
+   "name": "bang",
+   "clip": "cf7e7262",
+   "in": 22.96,
+   "out": 24.35,
+   "gain": 8,
+   "bed": "b_camp",
+   "lead": 0
+  },
+  {
+   "name": "smoke",
+   "clip": "cf7e7262",
+   "in": 24.85,
+   "out": 29.95,
+   "grade": "eq=gamma=1.08",
+   "tail": 0.6
+  },
+  {
+   "name": "title",
+   "clip": "9c1910cb",
+   "in": 3.68,
+   "out": 8.18,
+   "speed": 0.9,
+   "grade": "eq=gamma=1.3:saturation=0.97",
+   "bed": "b_rimwind",
+   "title": {
+    "at": 0.45,
+    "dur": 4.0,
+    "style": "center"
+   }
+  },
+  {
+   "name": "hands",
+   "clip": "9c1910cb",
+   "in": 0.08,
+   "out": 1.45,
+   "grade": "eq=gamma=1.22:saturation=0.96",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "stone",
+   "clip": "fc13f85a",
+   "in": 21.45,
+   "out": 23.4,
+   "grade": "eq=gamma=1.2:contrast=1.08",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "heads",
+   "clip": "fc13f85a",
+   "in": 26.25,
+   "out": 27.75,
+   "grade": "eq=gamma=1.2:contrast=1.08",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "drop",
+   "clip": "9c1910cb",
+   "in": 8.29,
+   "out": 9.23,
+   "grade": "eq=gamma=1.08",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "slash",
+   "clip": "9c1910cb",
+   "in": 12.29,
+   "out": 13.75,
+   "grade": "eq=gamma=1.22:saturation=0.96",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "push",
+   "clip": "9c1910cb",
+   "in": 16.8,
+   "out": 18.55,
+   "grade": "eq=gamma=1.35:saturation=0.95",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "hang",
+   "clip": "9c1910cb",
+   "in": 20.76,
+   "out": 24.66,
+   "grade": "eq=gamma=1.22:saturation=0.96",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "knees",
+   "clip": "9c1910cb",
+   "in": 24.8,
+   "out": 29.95,
+   "grade": "eq=gamma=1.1",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "who",
+   "clip": "ffeb033a",
+   "in": 0.35,
+   "out": 3.72,
+   "grade": "eq=gamma=1.04:saturation=0.92",
+   "crop": "1440:810:160:0",
+   "bed": "b_rimwind",
+   "lines": [
+    {
+     "at": 2.28,
+     "to": 3.5,
+     "who": "Rakib",
+     "text": "Ke pathaise tore?"
+    }
+   ],
+   "sub": [
+    {
+     "at": 2.25,
+     "to": 3.7,
+     "text": "Who sent you?"
+    }
+   ]
+  },
+  {
+   "name": "nobody",
+   "clip": "ffeb033a",
+   "in": 4.35,
+   "out": 7.68,
+   "grade": "eq=gamma=1.04:saturation=0.92",
+   "bed": "b_rimwind",
+   "lines": [
+    {
+     "at": 5.28,
+     "to": 5.75,
+     "who": "Apurbo",
+     "text": "Nobody."
+    },
+    {
+     "at": 6.58,
+     "to": 7.6,
+     "who": "Apurbo",
+     "text": "I came by myself."
+    }
+   ]
+  },
+  {
+   "name": "little",
+   "clip": "ffeb033a",
+   "in": 7.85,
+   "out": 11.34,
+   "grade": "eq=gamma=1.04:saturation=0.92",
+   "bed": "b_rimwind",
+   "lines": [
+    {
+     "at": 10.33,
+     "to": 11.05,
+     "who": "Fahim",
+     "text": "Little brother."
+    }
+   ]
+  },
+  {
+   "name": "deri",
+   "clip": "ffeb033a",
+   "in": 12.7,
+   "out": 15.25,
+   "grade": "eq=gamma=1.04:saturation=0.92",
+   "bed": "b_rimwind",
+   "lines": [
+    {
+     "at": 13.68,
+     "to": 15.0,
+     "who": "Apurbo",
+     "text": "Onek deri korlen, bhai."
+    }
+   ],
+   "sub": [
+    {
+     "at": 13.65,
+     "to": 15.23,
+     "text": "You took a long time, brother."
+    }
+   ]
+  },
+  {
+   "name": "jani",
+   "clip": "ffeb033a",
+   "in": 15.35,
+   "out": 17.583333333333332,
+   "grade": "eq=gamma=1.04:saturation=0.92",
+   "bed": "b_rimwind",
+   "lines": [
+    {
+     "at": 16.9,
+     "to": 17.42,
+     "who": "Fahim",
+     "text": "Jani."
+    }
+   ],
+   "sub": [
+    {
+     "at": 16.7,
+     "to": 17.9,
+     "text": "I know."
+    }
+   ]
+  },
+  {
+   "name": "sumit",
+   "clip": "54db7c7c",
+   "in": 0.3,
+   "out": 4.0,
+   "xf": 8,
+   "grade": "eq=gamma=1.1",
+   "bed": "b_rimwind",
+   "lines": [
+    {
+     "at": 2.12,
+     "to": 3.22,
+     "who": "Apurbo",
+     "text": "Sumit bhai gave it to me."
+    }
+   ]
+  },
+  {
+   "name": "open",
+   "clip": "54db7c7c",
+   "in": 4.95,
+   "out": 8.9,
+   "grade": "eq=gamma=1.1",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "finger",
+   "clip": "54db7c7c",
+   "in": 9.6,
+   "out": 12.5,
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "ekdin",
+   "clip": "54db7c7c",
+   "in": 13.6,
+   "out": 17.9,
+   "grade": "eq=gamma=1.1",
+   "bed": "b_rimwind",
+   "lines": [
+    {
+     "at": 16.43,
+     "to": 17.58,
+     "who": "Rakib",
+     "text": "Ek din age."
+    }
+   ],
+   "sub": [
+    {
+     "at": 16.3,
+     "to": 17.9,
+     "text": "One day before the robbery."
+    }
+   ]
+  },
+  {
+   "name": "silent",
+   "clip": "54db7c7c",
+   "in": 18.08,
+   "out": 21.1,
+   "grade": "eq=gamma=1.12",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "look1",
+   "clip": "54db7c7c",
+   "in": 24.82,
+   "out": 26.3,
+   "grade": "eq=gamma=1.1",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "proud",
+   "clip": "54db7c7c",
+   "in": 23.72,
+   "out": 24.68,
+   "speed": 0.7,
+   "grade": "eq=gamma=1.1",
+   "aud": [
+    "54db7c7c",
+    27.6
+   ],
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "look2",
+   "clip": "54db7c7c",
+   "in": 26.3,
+   "out": 29.97,
+   "grade": "eq=gamma=1.1",
+   "bed": "b_rimwind",
+   "tail": 0.5
+  },
+  {
+   "name": "kneel",
+   "clip": "d51ffbd2",
+   "in": 1.4,
+   "out": 3.48,
+   "bed": "b_camp"
+  },
+  {
+   "name": "coat",
+   "clip": "d51ffbd2",
+   "in": 3.75,
+   "out": 6.4,
+   "bed": "b_camp"
+  },
+  {
+   "name": "boots",
+   "clip": "d51ffbd2",
+   "in": 9.0,
+   "out": 12.85,
+   "bed": "b_camp"
+  },
+  {
+   "name": "cold",
+   "clip": "d51ffbd2",
+   "in": 13.05,
+   "out": 16.7,
+   "bed": "b_camp",
+   "lines": [
+    {
+     "at": 13.83,
+     "to": 14.58,
+     "who": "Mizan",
+     "text": "You'll be cold."
+    }
+   ]
+  },
+  {
+   "name": "notme",
+   "clip": "d51ffbd2",
+   "in": 16.88,
+   "out": 19.5,
+   "grade": "eq=saturation=0.82",
+   "bed": "b_camp",
+   "lines": [
+    {
+     "at": 17.55,
+     "to": 18.55,
+     "who": "Moral",
+     "text": "It wasn't me."
+    }
+   ]
+  },
+  {
+   "name": "morol",
+   "clip": "d51ffbd2",
+   "in": 19.72,
+   "out": 24.4,
+   "bed": "b_camp",
+   "lines": [
+    {
+     "at": 21.62,
+     "to": 22.65,
+     "who": "Mizan",
+     "text": "Morol."
+    }
+   ]
+  },
+  {
+   "name": "alone",
+   "clip": "d51ffbd2",
+   "in": 24.7,
+   "out": 29.95,
+   "grade": "eq=saturation=0.86",
+   "bed": "b_camp",
+   "tail": 0.3
+  },
+  {
+   "name": "ride1",
+   "clip": "f790e054",
+   "in": 0.08,
+   "out": 2.72,
+   "bed": "b_prairie",
+   "lead": 0.35
+  },
+  {
+   "name": "keep",
+   "clip": "f790e054",
+   "in": 3.4,
+   "out": 6.92,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 5.68,
+     "to": 6.5,
+     "who": "Rakib",
+     "text": "Why'd he keep you?"
+    }
+   ]
+  },
+  {
+   "name": "paper",
+   "clip": "f790e054",
+   "in": 7.1,
+   "out": 10.67,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 8.85,
+     "to": 9.9,
+     "who": "Apurbo",
+     "text": "On the paper, I'm his."
+    }
+   ],
+   "over": [
+    {
+     "clip": "f790e054",
+     "in": 10.8,
+     "out": 11.6,
+     "at": 2.7,
+     "fade": 0.3,
+     "db": -3
+    }
+   ]
+  },
+  {
+   "name": "chacha",
+   "clip": "f790e054",
+   "in": 10.9,
+   "out": 16.75,
+   "bed": "b_prairie",
+   "crop": "1440:810:200:0",
+   "tail": 1.8,
+   "lines": [
+    {
+     "at": 11.85,
+     "to": 13.25,
+     "who": "Abdul Chacha",
+     "text": "Toder Amma bolechhen:"
+    },
+    {
+     "at": 14.05,
+     "to": 16.2,
+     "who": "Abdul Chacha",
+     "text": "ek chhele taka pathay, naam dey na."
+    },
+    {
+     "at": 17.17,
+     "to": 18.2,
+     "who": "Abdul Chacha",
+     "text": "Oke khete bolish."
+    }
+   ],
+   "sub": [
+    {
+     "at": 11.8,
+     "to": 13.55,
+     "text": "Your Amma said:"
+    },
+    {
+     "at": 14.0,
+     "to": 16.6,
+     "text": "One son sends money, and gives no name."
+    }
+   ]
+  },
+  {
+   "name": "nothim",
+   "clip": "f790e054",
+   "in": 18.72,
+   "out": 20.2,
+   "speed": 0.8,
+   "mute": true,
+   "bed": "b_prairie",
+   "sub": [
+    {
+     "at": 18.98,
+     "to": 20.1,
+     "text": "Tell him to eat."
+    }
+   ]
+  },
+  {
+   "name": "tomorrow",
+   "clip": "f790e054",
+   "in": 22.1,
+   "out": 26.2,
+   "bed": "b_prairie",
+   "grade": "colorbalance=rh=.10:bh=-.10,eq=saturation=0.85",
+   "lines": [
+    {
+     "at": 23.03,
+     "to": 24.5,
+     "who": "Apurbo",
+     "text": "The railroad wants the river valley."
+    },
+    {
+     "at": 25.03,
+     "to": 25.88,
+     "who": "Apurbo",
+     "text": "They ride tomorrow."
+    }
+   ]
+  },
+  {
+   "name": "rosa",
+   "clip": "f790e054",
+   "in": 26.42,
+   "out": 29.96,
+   "bed": "b_prairie",
+   "tail": 0.5,
+   "lines": [
+    {
+     "at": 27.5,
+     "to": 28.42,
+     "who": "Fahim",
+     "text": "Then we need Rosa."
+    }
+   ]
+  },
+  {
+   "black": 0.8,
+   "name": "black"
+  },
+  {
+   "card": "end",
+   "name": "end"
+  }
+ ],
+ "music": [
+  {
+   "file": "cues/e5_sly",
+   "cue_in": 0,
+   "from": "sleeper",
+   "offset": 0.28,
+   "to": "plea",
+   "end_offset": -2.12,
+   "db": -9,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e5_pulse",
+   "cue_in": 0,
+   "from": "title",
+   "offset": -0.0583,
+   "to": "stone",
+   "end_offset": -1.4217,
+   "db": -7,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e5_fight",
+   "cue_in": 0,
+   "from": "drop",
+   "offset": -0.0117,
+   "to": "hang",
+   "end_offset": -1.295,
+   "db": -2,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/boy_call2",
+   "cue_in": 0,
+   "from": "jani",
+   "offset": 2.1583,
+   "to": "sumit",
+   "end_offset": -1.0333,
+   "db": -11,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e5_page",
+   "cue_in": 0,
+   "from": "silent",
+   "offset": 0.002,
+   "to": "look2",
+   "end_offset": -0.9397,
+   "db": -11,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e5_road",
+   "cue_in": 0,
+   "from": "ride1",
+   "offset": -0.1693,
+   "to": "end",
+   "end_offset": -0.061,
+   "db": -7,
+   "fin": 0.002,
+   "fout": 0.01
+  }
+ ]
+}

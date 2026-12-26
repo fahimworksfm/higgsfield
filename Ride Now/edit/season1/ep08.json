@@ -1,0 +1,557 @@
+{
+ "title": "Dawn",
+ "bed": "b_rimwind",
+ "shots": [
+  {
+   "clip": "100394d7",
+   "in": 0.05,
+   "out": 2.5,
+   "name": "lantern",
+   "fin": 10,
+   "bed": null
+  },
+  {
+   "clip": "100394d7",
+   "in": 2.65,
+   "out": 7.81,
+   "name": "sale",
+   "bed": null,
+   "grade": "null[gx];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep08_1887.mkv',setpts=PTS-STARTPTS,format=yuv420p[ov];[gx]format=yuv420p[gy];[gy][ov]overlay=0:0:eof_action=repeat"
+  },
+  {
+   "clip": "100394d7",
+   "in": 8.13,
+   "out": 9.96,
+   "name": "flame",
+   "bed": null,
+   "tail": 0.9
+  },
+  {
+   "clip": "bb5c3931",
+   "in": 0.08,
+   "out": 4.6,
+   "name": "title",
+   "xf": 16,
+   "bed": "b_prairie",
+   "grade": "eq=gamma=1.15:saturation=0.72,colorbalance=rh=-.05:bh=.05",
+   "title": {
+    "at": 0.55,
+    "dur": 3.35,
+    "style": "left"
+   },
+   "over": [
+    {
+     "clip": "475255f4",
+     "in": 25.18,
+     "out": 25.74,
+     "at": 3.62,
+     "db": -5,
+     "line": true,
+     "fade": 0.05
+    }
+   ]
+  },
+  {
+   "clip": "71537b1c",
+   "in": 0.08,
+   "out": 4.85,
+   "name": "numbers",
+   "grade": "eq=saturation=0.94",
+   "lines": [
+    {
+     "at": 0.9,
+     "to": 1.7,
+     "who": "Udoy",
+     "text": "I kept the numbers."
+    },
+    {
+     "at": 3.2,
+     "to": 3.97,
+     "who": "Udoy",
+     "text": "They never added up."
+    }
+   ]
+  },
+  {
+   "clip": "71537b1c",
+   "in": 5.0,
+   "out": 7.6,
+   "name": "closes",
+   "grade": "eq=saturation=0.94"
+  },
+  {
+   "clip": "71537b1c",
+   "in": 8.35,
+   "out": 13.58,
+   "name": "burn",
+   "grade": "eq=saturation=0.94",
+   "lines": [
+    {
+     "at": 11.8,
+     "to": 13.25,
+     "who": "Cutter",
+     "text": "What's Pierce paying you to burn horses?"
+    }
+   ]
+  },
+  {
+   "clip": "71537b1c",
+   "in": 13.75,
+   "out": 17.29,
+   "name": "thought",
+   "grade": "eq=saturation=0.94",
+   "lines": [
+    {
+     "at": 15.1,
+     "to": 15.55,
+     "who": "Cutter",
+     "text": "Thought so."
+    }
+   ]
+  },
+  {
+   "clip": "71537b1c",
+   "in": 17.5,
+   "out": 20.0,
+   "name": "walk",
+   "grade": "eq=saturation=0.94"
+  },
+  {
+   "clip": "71537b1c",
+   "in": 20.17,
+   "out": 24.32,
+   "name": "hermano",
+   "grade": "eq=saturation=0.94",
+   "lines": [
+    {
+     "at": 21.6,
+     "to": 21.85,
+     "who": "Mateo",
+     "text": "Luis."
+    },
+    {
+     "at": 22.7,
+     "to": 23.1,
+     "who": "Mateo",
+     "text": "Hermano."
+    }
+   ],
+   "sub": [
+    {
+     "at": 22.65,
+     "to": 23.9,
+     "text": "Brother."
+    }
+   ]
+  },
+  {
+   "clip": "62327339",
+   "in": 0.08,
+   "out": 3.55,
+   "name": "ram",
+   "grade": "eq=gamma=1.10:saturation=0.95",
+   "bed": null
+  },
+  {
+   "clip": "62327339",
+   "in": 4.29,
+   "out": 5.35,
+   "name": "sparks",
+   "grade": "eq=gamma=1.10:saturation=0.95",
+   "bed": null
+  },
+  {
+   "clip": "62327339",
+   "in": 9.2,
+   "out": 11.92,
+   "name": "duck",
+   "grade": "eq=gamma=1.10:saturation=0.95",
+   "bed": null
+  },
+  {
+   "clip": "62327339",
+   "in": 16.62,
+   "out": 18.62,
+   "name": "punch",
+   "grade": "eq=gamma=1.10:saturation=0.95",
+   "bed": null
+  },
+  {
+   "clip": "62327339",
+   "in": 13.0,
+   "out": 15.62,
+   "name": "trough",
+   "grade": "eq=gamma=1.10:saturation=0.95",
+   "bed": null,
+   "gain": 2
+  },
+  {
+   "clip": "c01b8465",
+   "in": 0.08,
+   "out": 2.9,
+   "name": "slam",
+   "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02",
+   "bed": null,
+   "gain": 2,
+   "over": [
+    {
+     "clip": "62327339",
+     "in": 3.0,
+     "out": 3.5,
+     "at": 0.2,
+     "db": -3
+    }
+   ]
+  },
+  {
+   "clip": "c01b8465",
+   "in": 3.96,
+   "out": 6.2,
+   "name": "heads",
+   "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02",
+   "bed": null
+  },
+  {
+   "clip": "c01b8465",
+   "in": 8.0,
+   "out": 10.75,
+   "name": "boots",
+   "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02",
+   "bed": null
+  },
+  {
+   "clip": "62327339",
+   "in": 20.3,
+   "out": 21.82,
+   "name": "throw",
+   "grade": "eq=gamma=1.10:saturation=0.95",
+   "bed": null
+  },
+  {
+   "clip": "c01b8465",
+   "in": 6.4,
+   "out": 7.8,
+   "name": "heads2",
+   "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02",
+   "bed": null
+  },
+  {
+   "clip": "c01b8465",
+   "in": 11.75,
+   "out": 14.4,
+   "name": "lift",
+   "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02",
+   "bed": null
+  },
+  {
+   "clip": "c01b8465",
+   "in": 15.94,
+   "out": 17.75,
+   "name": "fall",
+   "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02",
+   "bed": null,
+   "gain": 3
+  },
+  {
+   "clip": "c01b8465",
+   "in": 19.66,
+   "out": 24.3,
+   "name": "saves",
+   "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02"
+  },
+  {
+   "clip": "62327339",
+   "in": 22.95,
+   "out": 24.5,
+   "name": "spent",
+   "grade": "eq=gamma=1.10:saturation=0.95,huesaturation=colors=r+m:saturation=-0.55:intensity=-0.25"
+  },
+  {
+   "clip": "c01b8465",
+   "in": 24.46,
+   "out": 29.9,
+   "name": "mercy",
+   "crop": "1728:972:96:0",
+   "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02"
+  },
+  {
+   "clip": "71537b1c",
+   "in": 24.54,
+   "out": 29.7,
+   "name": "book",
+   "grade": "eq=saturation=0.94"
+  },
+  {
+   "clip": "7b9d582d",
+   "in": 1.35,
+   "out": 4.05,
+   "name": "saddles",
+   "grade": "eq=gamma=1.18:contrast=1.06:saturation=0.76,colorbalance=rm=.03:bm=-.04"
+  },
+  {
+   "clip": "7b9d582d",
+   "in": 4.25,
+   "out": 6.5,
+   "name": "rope",
+   "grade": "eq=gamma=1.18:contrast=1.06:saturation=0.76,colorbalance=rm=.03:bm=-.04"
+  },
+  {
+   "clip": "7b9d582d",
+   "in": 7.3,
+   "out": 11.9,
+   "name": "notme",
+   "grade": "eq=gamma=1.18:contrast=1.06:saturation=0.76,colorbalance=rm=.03:bm=-.04",
+   "lines": [
+    {
+     "at": 9.0,
+     "to": 9.6,
+     "who": "Moral",
+     "text": "It wasn't me."
+    }
+   ]
+  },
+  {
+   "clip": "7b9d582d",
+   "in": 12.2,
+   "out": 17.1,
+   "name": "knot",
+   "grade": "eq=gamma=1.18:contrast=1.06:saturation=0.76,colorbalance=rm=.03:bm=-.04"
+  },
+  {
+   "clip": "bf7191d3",
+   "in": 0.75,
+   "out": 3.2,
+   "name": "gate",
+   "grade": "huesaturation=colors=r+m:saturation=-0.22",
+   "bed": null
+  },
+  {
+   "clip": "bf7191d3",
+   "in": 4.15,
+   "out": 7.7,
+   "name": "after",
+   "grade": "huesaturation=colors=r+m:saturation=-0.22",
+   "bed": null,
+   "tail": 0.9
+  },
+  {
+   "clip": "2fe6df08",
+   "in": 0.1,
+   "out": 3.5,
+   "name": "glasses",
+   "grade": "eq=gamma=1.06,colorbalance=rm=-.015:gm=.02:bm=-.01"
+  },
+  {
+   "clip": "2fe6df08",
+   "in": 3.7,
+   "out": 6.72,
+   "name": "braid",
+   "grade": "eq=gamma=1.06,colorbalance=rm=-.015:gm=.02:bm=-.01"
+  },
+  {
+   "clip": "2fe6df08",
+   "in": 6.88,
+   "out": 12.12,
+   "name": "smile",
+   "grade": "eq=gamma=1.06,colorbalance=rm=-.015:gm=.02:bm=-.01"
+  },
+  {
+   "clip": "2fe6df08",
+   "in": 12.3,
+   "out": 14.5,
+   "name": "bay",
+   "grade": "eq=gamma=1.06,colorbalance=rm=-.015:gm=.02:bm=-.01"
+  },
+  {
+   "clip": "2fe6df08",
+   "in": 14.68,
+   "out": 21.08,
+   "name": "hand",
+   "grade": "eq=gamma=1.06,colorbalance=rm=-.015:gm=.02:bm=-.01"
+  },
+  {
+   "clip": "bf7191d3",
+   "in": 7.9,
+   "out": 10.7,
+   "name": "side",
+   "grade": "null[gx];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep08_side_white.mkv',setpts=PTS-STARTPTS,format=yuv420p[ov];[gx]format=yuv420p[gy];[gy][ov]overlay=0:0:eof_action=repeat,huesaturation=colors=r+m:saturation=-0.22",
+   "bed": null,
+   "lead": 0.9
+  },
+  {
+   "clip": "bf7191d3",
+   "in": 14.25,
+   "out": 15.5,
+   "name": "teeth",
+   "grade": "huesaturation=colors=r+m:saturation=-0.22",
+   "bed": null
+  },
+  {
+   "clip": "bf7191d3",
+   "in": 23.42,
+   "out": 24.12,
+   "name": "looks",
+   "crop": "1440:810:0:0",
+   "grade": "null[gx];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep08_looks_white.mkv',setpts=PTS-STARTPTS,format=yuv420p[ov];[gx]format=yuv420p[gy];[gy][ov]overlay=0:0:eof_action=repeat,huesaturation=colors=r+m:saturation=-0.22",
+   "bed": null
+  },
+  {
+   "clip": "bf7191d3",
+   "in": 17.2,
+   "out": 21.1,
+   "name": "leap",
+   "grade": "null[gx];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep08_leap_white.mkv',setpts=PTS-STARTPTS,format=yuv420p[ov];[gx]format=yuv420p[gy];[gy][ov]overlay=0:0:eof_action=repeat,huesaturation=colors=r+m:saturation=-0.22",
+   "bed": null
+  },
+  {
+   "clip": "bf7191d3",
+   "in": 11.0,
+   "out": 13.05,
+   "name": "side2",
+   "grade": "null[gx];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep08_side2_white.mkv',setpts=PTS-STARTPTS,format=yuv420p[ov];[gx]format=yuv420p[gy];[gy][ov]overlay=0:0:eof_action=repeat,huesaturation=colors=r+m:saturation=-0.22",
+   "bed": null
+  },
+  {
+   "clip": "bf7191d3",
+   "in": 15.6,
+   "out": 16.95,
+   "name": "teeth2",
+   "grade": "huesaturation=colors=r+m:saturation=-0.22",
+   "bed": null,
+   "tail": 0.25
+  },
+  {
+   "clip": "2fe6df08",
+   "in": 21.4,
+   "out": 26.12,
+   "name": "wrote",
+   "bed": "b_dust",
+   "grade": "eq=saturation=0.85",
+   "tail": 1.0,
+   "lines": [
+    {
+     "at": 21.85,
+     "to": 22.5,
+     "who": "Agnes",
+     "text": "You wrote to me?"
+    },
+    {
+     "at": 23.55,
+     "to": 24.0,
+     "who": "Sumit",
+     "text": "Yes, ma'am."
+    },
+    {
+     "at": 24.9,
+     "to": 25.85,
+     "who": "Sumit",
+     "text": "He's at the old church."
+    },
+    {
+     "at": 26.25,
+     "to": 26.65,
+     "who": "Sumit",
+     "text": "Red Creek."
+    }
+   ]
+  },
+  {
+   "clip": "bf7191d3",
+   "in": 25.75,
+   "out": 29.95,
+   "name": "church",
+   "bed": "b_dust",
+   "grade": "eq=gamma=1.08",
+   "speed": 0.85,
+   "fout": 14
+  },
+  {
+   "black": 0.9,
+   "name": "black"
+  },
+  {
+   "card": "end",
+   "name": "end"
+  }
+ ],
+ "music": [
+  {
+   "file": "cues/e8_dawn",
+   "cue_in": 0,
+   "from": "title",
+   "offset": 0.2617,
+   "to": "title",
+   "end_offset": -0.9883,
+   "db": -12,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e8_step",
+   "cue_in": 0,
+   "from": "walk",
+   "offset": -0.0083,
+   "to": "trough",
+   "end_offset": -0.5083,
+   "db": -2,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e8_saw",
+   "cue_in": 0,
+   "from": "slam",
+   "offset": 0.2167,
+   "to": "fall",
+   "end_offset": -0.3917,
+   "db": -3,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e8_dry",
+   "cue_in": 0,
+   "from": "notme",
+   "offset": 2.8083,
+   "to": "knot",
+   "end_offset": -3.0417,
+   "db": -12,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e8_gallop",
+   "cue_in": 0,
+   "from": "gate",
+   "offset": 1.5683,
+   "to": "glasses",
+   "end_offset": -2.8483,
+   "db": -2,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e8_chase",
+   "cue_in": 0,
+   "from": "side",
+   "offset": -0.0053,
+   "to": "wrote",
+   "end_offset": -4.2553,
+   "db": 0,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e8_church",
+   "cue_in": 0,
+   "from": "church",
+   "offset": 0.6667,
+   "to": "end",
+   "end_offset": -0.0583,
+   "db": -10,
+   "fin": 0.002,
+   "fout": 0.01
+  }
+ ],
+ "fx": []
+}

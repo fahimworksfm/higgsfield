@@ -71,11 +71,13 @@
     "dur": 4.1,
     "style": "left"
    },
-   "bed": "b_prairie"
+   "bed": "b_prairie",
+   "crop": "1600:900:320:180",
+   "grade": "curves=all='0/0 0.6/0.42 1/0.78'"
   },
   {
    "clip": "94fa37a2",
-   "in": 0.2,
+   "in": 1.2,
    "out": 5.3,
    "name": "whistle"
   },
@@ -102,7 +104,7 @@
   },
   {
    "clip": "abd5e6fb",
-   "in": 7.2,
+   "in": 8.4,
    "out": 11.4,
    "name": "scary"
   },
@@ -470,7 +472,7 @@
    "out": 24.0,
    "name": "share",
    "bed": "b_creek2",
-   "grade": "eq=saturation=0.85"
+   "grade": "colorbalance=rs=.06:bs=-.08:rm=.05:bm=-.1,eq=gamma=0.8"
   },
   {
    "clip": "48cba7bc",
@@ -622,7 +624,7 @@
     {
      "at": 10.45,
      "to": 13.45,
-     "text": "Amma, my salaam. The tea is still sweet."
+     "text": "Amma, my salaam. The river is cold. The tea is still sweet."
     }
    ]
   },
@@ -675,7 +677,7 @@
    "from": "embrace",
    "offset": 0.8,
    "to": "whistle",
-   "end_offset": -4.0917,
+   "end_offset": -3.8917,
    "db": -8,
    "fin": 0.002,
    "fout": 0.01
@@ -684,9 +686,9 @@
    "file": "cues/e2_dust",
    "cue_in": 0,
    "from": "dust",
-   "offset": -0.0017,
+   "offset": -0.0013,
    "to": "sayswho",
-   "end_offset": -1.335,
+   "end_offset": -1.3347,
    "db": -12,
    "fin": 0.002,
    "fout": 0.01
@@ -695,9 +697,9 @@
    "file": "cues/e2_pass",
    "cue_in": 0,
    "from": "knows",
-   "offset": 0.8783,
+   "offset": 0.8787,
    "to": "cliff",
-   "end_offset": -4.7467,
+   "end_offset": -4.7463,
    "db": 0,
    "fin": 0.002,
    "fout": 0.01
@@ -706,9 +708,9 @@
    "file": "cues/e2_posse",
    "cue_in": 0,
    "from": "stopped",
-   "offset": 0.0003,
+   "offset": 0.0007,
    "to": "nobody",
-   "end_offset": -0.4413,
+   "end_offset": -0.441,
    "db": -5,
    "fin": 0.002,
    "fout": 0.01
@@ -717,9 +719,9 @@
    "file": "cues/e2_glasses",
    "cue_in": 0,
    "from": "glasses",
-   "offset": -0.17,
+   "offset": 2.0383,
    "to": "left1",
-   "end_offset": -3.87,
+   "end_offset": -1.6617,
    "db": -13,
    "fin": 0.002,
    "fout": 0.01
@@ -728,9 +730,9 @@
    "file": "cues/e2_family",
    "cue_in": 0,
    "from": "skyline",
-   "offset": -0.1667,
+   "offset": -0.1663,
    "to": "out1",
-   "end_offset": -1.0667,
+   "end_offset": -1.0663,
    "db": -7,
    "fin": 0.002,
    "fout": 0.01
@@ -739,21 +741,21 @@
    "file": "cues/e2_out",
    "cue_in": 0,
    "from": "out1",
-   "offset": -0.0003,
+   "offset": 0.0,
    "to": "letter",
-   "end_offset": -2.417,
+   "end_offset": -2.4167,
    "db": -2,
    "fin": 0.002,
    "fout": 0.01
   },
   {
-   "file": "new_score/n_end_t1",
+   "file": "cues/card",
    "cue_in": 0,
    "from": "end",
-   "offset": -0.0003,
+   "offset": 0.0,
    "to": "end",
-   "end_offset": -0.0003,
-   "db": -11,
+   "end_offset": 0.0,
+   "db": -10,
    "fin": 0.002,
    "fout": 0.6
   }

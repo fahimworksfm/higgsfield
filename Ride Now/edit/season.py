@@ -72,7 +72,11 @@ def segment(e, s):
     else: inp = ["-ss", f"{s['in']:.4f}", "-i", f"{W}/src/{s['clip']}.mp4"]; g.append(f"[0:v]{look(s)}[a]")
     v = "a"; k = 1; prev = e["shots"][s["i"] - 1] if s["i"] else None
     if s.get("xf") and prev and "clip" in prev:
-        m = s["xf"]; inp += ["-ss", f"{max(0, f24(prev['out']) / 24 - .005):.4f}", "-t", f"{m / 24 * prev.get('speed', 1) + .2:.3f}", "-i", f"{W}/src/{prev['clip']}.mp4"]
+        m = s["xf"]; o = max(0, f24(prev["out"]) / 24 - .005); d = m / 24 * prev.get("speed", 1) + .2
+        try: cuts = [c for c in json.load(open(f"{W}/info/{prev['clip']}.json"))["cuts"] if c > prev["in"] + .1 and c < o + d]
+        except (OSError, KeyError): cuts = []
+        if cuts: o = min(o, cuts[0] - .09); d = cuts[0] - .045 - o          # never dissolve out of the source's next shot: its last frame is held instead
+        inp += ["-ss", f"{o:.4f}", "-t", f"{d:.3f}", "-i", f"{W}/src/{prev['clip']}.mp4"]
         g.append(f"[1:v]{look(prev)},setpts=PTS-STARTPTS,tpad=stop=-1:stop_mode=clone[o];[a][o]blend=all_expr='A*min((N+1)/{m + 1},1)+B*(1-min((N+1)/{m + 1},1))':shortest=1,format=yuv420p[b]"); v = "b"; k = 2
     f = []
     if s.get("fin"): f.append(f"fade=t=in:s=0:n={s['fin']}")
@@ -164,7 +168,7 @@ def sound():
         add(mus, x, a); print(f"  music {a:6.1f}-{a + len(x) / SR:6.1f} {c['file']} from {c.get('cue_in', 0)}")
     put(f"{D}/stem_music.wav", mus); put(f"{D}/stem_clips.wav", y)
     mus = C.make_room(C.eq(mus, [(20, -12), (40, 0), (1500, 0), (2500, -2), (5000, -4), (20000, -7)]), y, speech, want=11, most=12, ease=.7); under = C.make_room(under, y, speech); fx = C.make_room(fx, y, speech, want=8, most=8, ease=.3)
-    o, rep = C.final_bus(y + under + mus + fx, -16.4, -1.5, 8.0); put(f"{D}/mix.wav", o); print(NN, "seconds", n / SR, rep)
+    o, rep = C.final_bus(y + under + mus + fx, e.get("lufs", -16.4), -1.5, 8.0); put(f"{D}/mix.wav", o); print(NN, "seconds", n / SR, rep)
 
 
 def encode(o, scale, a):
