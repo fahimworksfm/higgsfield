@@ -222,7 +222,7 @@ Prompts in `BONDS.md` and `BTS.md`. The creator hasn't said yet whether the P cl
 |---|---|---|
 | P1 (b35cb76a, done; seconds in BONDS.md) | Rakib races Toofan | before the end of Ep 3; at the latest before Ep 7. The best set-up for his death |
 | P2 (5c78ccdb, done; seconds in BONDS.md) | Udoy, Fahim and the trout | Ep 1 or 2 at a river; never Ep 10 (10D has the fishing) |
-| P3 | Moral and six cans | after he has been met (4G); needs dry ground and day |
+| P3 (4a18393b, done; seconds in BONDS.md) | Moral and the cans | after he has been met (4G); needs dry ground and day |
 | P4 | Apurbo and the dog | after 5A, or as an extra; L3 hides his face in Ep 3 |
 | P5 | Sumit in town, then Mizan's yard | early Ep 4, before 4C |
 | P6 | Niloy at every door | extra; never before 6C |

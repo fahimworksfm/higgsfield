@@ -67,6 +67,8 @@ Style: Roger Deakins hard sunlight, 35mm film grain, natural skin, realistic mot
 Sound (natural sound only, no music, no score): wind, leather creaking, six loud old revolver shots, dirt pattering, one stone knocking on wood, six cans falling one by one, a dog breathing.
 ```
 
+**P3 checked (job 4a18393b, 26 Dec UTC): very funny, no retake.** **0.0-4.1: the revolver hangs beside his open fingers as if it floats: drop it, or under 0.8 s** · one eye shut, the cheroot, he draws 4.3-7.4 (lay the first shot on the cut) · five bangs, the cans don't move 7.6-11.4 (dirt 8.0-9.6; hold the silence to 11.0) · looks at the gun, holsters it, kicks the stone 11.6-16.1 · the stone, the plank drops, the cans fall 16.3-19.4 (end about 18.5) · "Who did that?" 19.6-22.0 (words about 21-22, not confirmed by software) / "It was me." (23.4-23.9; the cheroot is in his mouth) to 24.4 · the dog, "Say nothing." 24.6-29.9 (words 27.2-27.9; about 24.8-28.6). There are five cans, not six, in every close shot: don't put a number in a title. He wears a gun belt here; in 5D the pistol is loose in his holster too.
+
 ## P4 · The duet (Apurbo and his dog)
 Attach: `@char_apurbo_v1`, `@prop_camp-dog`, `@prop_apurbo-s-ektara`
 ```
