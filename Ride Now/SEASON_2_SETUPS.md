@@ -157,9 +157,9 @@ Sound (natural sound only, no music, no score): fists, hard breathing, bodies hi
 ```
 
 ## S2 Ep 4 · 4A · The chase over river ice; Arafat and Fahim face to face (Seedance, 30 s)
-Attach: `@char_arafat`, `@char_fahim_v1`, `@prop_fahim-s-horse`
+Attach: `@char_arafat`, `@char_fahim_v1`, `@prop_fahim-s-horse`, `@loc_frozen-river`
 ```
-A wide frozen river between snowy red bluffs, American West, February 1900, hard grey daylight, wind. The chase always runs toward the LEFT; @char_arafat is always behind on the RIGHT. Handheld, low, close to the ice, jolting; ice dust flies at the lens. Fast shutter, real speed, never slow motion. Every shot starts in the middle of the action. Keep both faces, beards and hairstyles EXACTLY as in the reference photos. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@loc_frozen-river is the location: a wide frozen river below snowy red bluffs, American West, February 1900, hard grey daylight, wind. The chase always runs toward the LEFT; @char_arafat is always behind on the RIGHT. Handheld, low, close to the ice, jolting; ice dust flies at the lens. Fast shutter, real speed, never slow motion. Every shot starts in the middle of the action. Keep both faces, beards and hairstyles EXACTLY as in the reference photos. Nobody looks at the camera. No music. No on-screen text or subtitles.
 @char_fahim_v1: tan-brown duster, black flat-brim hat staying on his head, thick black curls under it, grey waistcoat, dark trousers, neck bare, full black beard, on @prop_fahim-s-horse, a very dark horse with a black mane. @char_arafat: thick straight black hair, full to the crown, NO HAT, full black beard, worn dark navy sailor's coat, dark grey trousers, cracked black boots, a long charcoal shawl with one thin cream stripe streaming behind him, on a plain brown horse. Both men ride with both hands low on the reins.
 Shot 1 (0–4s): Inches above the ice, the camera races backward: the hooves of @prop_fahim-s-horse hammer straight at the lens and almost over it, white cracks shooting out under each step, ice chips hitting the glass.
 Shot 2 (4–8s): Side-on, the camera races beside them at knee height, bumping over the ice: @char_fahim_v1 crouched low in front on the LEFT, @char_arafat four lengths behind on the RIGHT, the shawl flying, the gap closing.
