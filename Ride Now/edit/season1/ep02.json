@@ -3,6 +3,72 @@
  "bed": "b_rimwind",
  "shots": [
   {
+   "clip": "5c78ccdb",
+   "in": 0.9,
+   "out": 3.4,
+   "name": "fish_wait",
+   "bed": "b_creek",
+   "fin": 10
+  },
+  {
+   "clip": "5c78ccdb",
+   "in": 5.1,
+   "out": 7.45,
+   "name": "fish_ready",
+   "bed": "b_creek",
+   "lines": [
+    {
+     "at": 6.35,
+     "to": 7.1,
+     "who": "Udoy",
+     "text": "Whenever you're ready."
+    }
+   ]
+  },
+  {
+   "clip": "5c78ccdb",
+   "in": 9.0,
+   "out": 11.35,
+   "name": "fish_rock",
+   "bed": "b_creek"
+  },
+  {
+   "clip": "5c78ccdb",
+   "in": 13.2,
+   "out": 15.0,
+   "name": "fish_go",
+   "bed": "b_creek"
+  },
+  {
+   "clip": "5c78ccdb",
+   "in": 15.3,
+   "out": 17.7,
+   "name": "fish_pole",
+   "bed": "b_creek"
+  },
+  {
+   "clip": "5c78ccdb",
+   "in": 21.25,
+   "out": 24.6,
+   "name": "fish_sky",
+   "bed": "b_creek",
+   "lines": [
+    {
+     "at": 23.45,
+     "to": 24.1,
+     "who": "Udoy",
+     "text": "It's a good fish."
+    }
+   ]
+  },
+  {
+   "clip": "5c78ccdb",
+   "in": 26.05,
+   "out": 29.95,
+   "name": "fish_back",
+   "bed": "b_creek"
+  },
+  {
    "clip": "b35cb76a",
    "in": 0.1,
    "out": 3.3,
@@ -760,5 +826,12 @@
    "fout": 0.6
   }
  ],
- "fx": []
+ "fx": [
+  {
+   "file": "edl/ep02_drip.wav",
+   "shot": "fish_sky",
+   "offset": 0,
+   "db": -27
+  }
+ ]
 }
