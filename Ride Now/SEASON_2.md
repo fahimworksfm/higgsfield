@@ -34,13 +34,13 @@ Draft 2 scores: screenwriter 8.6, Critics B 8.6 (every seat 8 or more). Draft 3 
 2. Pierce fires at Arafat. Mizan is suddenly between them. The shot seems to have missed, and they win.
 3. Agnes saw Pierce fire on a man, and takes him. That is what ruins him; the 1887 papers finish it.
 4. Mizan sits down and pours two cups of tea. He drinks neither. Red spreads through the pale grey coat. "Did she eat?" Fahim holds him and says his name for the first time.
-5. The burial and the crew sheet in one scene: Fahim writes Arafat's name again, below the crossed-out one. In Mizan's coat, the money for Amma, already wrapped.
+5. Fahim goes to Nasreen's door and tells her, no words heard. Then the burial and the crew sheet in one scene: Fahim writes Arafat's name again, below the crossed-out one. In Mizan's coat, the money for Amma, already wrapped.
 6. Pierce, five seconds: his own face on the poster, his white gloves dirty.
-7. Six ride out, leading the white horse with an empty saddle.
+7. Six ride out. The white horse stays: Imran holds its rein.
 8. Amma's door, the knock.
 **Before it, make viewers fear something else:** that Fahim will die to pay his debt, or that Mizan will sell them again.
 **The burial (historian; have a religious scholar confirm before filming):** the same day, in his own coat, not washed, as for a man killed unjustly. Fahim leads the prayer, standing, in rows, facing east. Laid on his right side; three handfuls of earth from each man; one plain stone. No coffin, cross, flowers or wailing.
-**Mizan's wife and son, Nasreen and Imran (proposal; the creator asked, 26 Dec).** No finished Season 1 clip names or shows them, so Season 2 can reveal them: the brothers never knew. Elements exist: `@char_nasreen`, `@char_imran` (about 10, born in America). She knows what he did in 1887.
+**Mizan's secret family, Nasreen and Imran [creator, 26 Dec: decided; the beats below are proposals].** No finished Season 1 clip names or shows them, so Season 2 can reveal them: the brothers never knew. Elements exist: `@char_nasreen`, `@char_imran` (about 10, born in America). She knows what he did in 1887.
 - Ep 6: Pierce has them watched. That is his hold on Mizan, and why viewers will fear Mizan is selling his brothers again.
 - Ep 7: the brothers break Mizan out; he rides the wrong way, home. A boy opens the door. Rakib: "He has a son?"
 - Ep 8: with the brothers split, Arafat eats at Nasreen's table. Imran asks about the woman who fed his father.
