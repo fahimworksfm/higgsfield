@@ -8,6 +8,9 @@ Never shorten Apurbo to "Apu": in Bangla it means "big sister".
 
 **1C checked (job abca7304): excellent, no retake.** The nail 0.0-3.8 (the nail never goes in: use only one hit, about 2.4-3.0) · the hunters' faces 4.0-8.4 · Pierce, the paper blank 8.6-13.8 ("Twenty-five thousand dollars. Dead is acceptable." 9.3-12.6) · Arafat found between the shoulders 14.0-17.4 · Pierce and Arafat face to face 17.6-21.8 (crop the bottom: a rifle or cane end floats at the edge) · Arafat close, "You keep it." 22.0-25.8 (line about 24.5-25.2) · he rides away 26.0-29.9. Cut to black here.
 
+From the end of Season 1 Apurbo wears the old crushed hat Rakib gave him, not the flat cap (1D was filmed with the cap). From 6A Apurbo has Arafat's shawl; Arafat is then known by his navy coat.
+If the filter blocks 6A: in shot 1 replace the revolver with `one hand hidden under his coat`, and in shot 4 `His hand comes out from under his coat, empty.`
+
 ## S2 Ep 1 · 1A · "It wasn't me." Moral starts the fire (Seedance, 30 s)
 Attach: `@char_moral`, `@char_mateo_v1`
 ```
@@ -79,7 +82,7 @@ Sound (natural sound only, no music, no score): wind, two hammer blows, paper sh
 Attach: `@char_fahim_v1`, `@char_udoy_v1`, `@char_rakib_v1`, `@char_apurbo_v1`, `@char_sumit_v1`
 ```
 A white, silent plain in the American West, the first of February, 1900, just after sunrise, deep fresh snow, pale gold sun, breath steaming. It is the morning of Eid, far from home. Gentle, warm and quiet; the brothers are happy for once. Slow, smooth camera. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man has thick black hair to the crown. No weapon is seen. Nobody looks at the camera. No music. No on-screen text or subtitles.
-@char_fahim_v1: tan-brown duster, grey waistcoat, neck bare, black flat-brim hat. @char_udoy_v1: NO HAT, thick black wavy hair, big black beard, small round steel spectacles, dark brown tweed, green-and-white checked gamchha over his LEFT shoulder. @char_rakib_v1: NO HAT, thick short black hair, black wool coat, maroon shirt, dark brown trousers, blue-and-white checked gamchha at his neck. @char_apurbo_v1: flat cap, faded blue shirt, brown braces, a grey blanket round his shoulders. @char_sumit_v1: black three-piece suit, white wing collar, black bowler hat.
+@char_fahim_v1: tan-brown duster, grey waistcoat, neck bare, black flat-brim hat. @char_udoy_v1: NO HAT, thick black wavy hair, big black beard, small round steel spectacles, dark brown tweed, green-and-white checked gamchha over his LEFT shoulder. @char_rakib_v1: NO HAT, thick short black hair, black wool coat, maroon shirt, dark brown trousers, blue-and-white checked gamchha at his neck. @char_apurbo_v1: an old crushed dark brown felt hat with a wide limp brim, a little too big for him, faded blue shirt, brown braces, a grey blanket round his shoulders. @char_sumit_v1: black three-piece suit, white wing collar, black bowler hat.
 Shot 1 (0–5s): Very wide, high, still, from behind: on clean blankets laid on the snow one very tall man stands alone in front, leading the prayer, and four men stand shoulder to shoulder in one straight row behind him, hands folded in front at the waist, heads a little bowed, facing the low sun. Every man is bareheaded with thick black hair or has a plain cloth tied over his head; their hats and boots stand in a neat line beside the blankets.
 Shot 2 (5–9s): Close, gliding slowly along the row at hand height: three pairs of folded hands, only the backs of the hands, right over left, different sleeves, cold red knuckles, steaming breath above.
 Shot 3 (9–14s): The prayer is over, hats and boots back on. Medium shot: @char_rakib_v1 on the LEFT embraces @char_apurbo_v1 on the RIGHT chest to chest, first one shoulder, then the other, then lifts him right off the snow. Only @char_rakib_v1 speaks, laughing, in Bangla: "EED MOH-bah-rawk, AW-poor-boh!" The lips of @char_apurbo_v1 stay closed.
@@ -111,7 +114,7 @@ Sound (natural sound only, no music, no score): snow creaking, a small fire, tee
 Attach: `@char_fahim_v1`, `@char_rakib_v1`, `@char_apurbo_v1`, `@prop_fahim-s-horse`
 ```
 A white plain in the American West, February 1900, a sudden snowstorm, daylight nearly gone to grey, hard wind driving the snow from the RIGHT. The hunters attack from the RIGHT; the brothers fight and flee toward the LEFT. Handheld, close, breathless, shaken by every hoofbeat and blow; snow flies between the lens and the men in every shot. Fast shutter, real speed, never slow motion. Every shot starts in the middle of the action. Keep every face, beard and hairstyle EXACTLY as in the reference photos. No music. No on-screen text or subtitles. Nobody looks at the camera.
-@char_fahim_v1: tan-brown duster, black flat-brim hat, grey waistcoat, neck bare. @char_rakib_v1: NO HAT, thick short black hair, full to the crown, black wool coat, maroon shirt, dark brown trousers, blue-and-white checked gamchha at his neck, both hands empty. @char_apurbo_v1: flat cap, faded blue shirt, brown braces, a grey blanket tied round his shoulders.
+@char_fahim_v1: tan-brown duster, black flat-brim hat, grey waistcoat, neck bare. @char_rakib_v1: NO HAT, thick short black hair, full to the crown, black wool coat, maroon shirt, dark brown trousers, blue-and-white checked gamchha at his neck, both hands empty. @char_apurbo_v1: an old crushed dark brown felt hat with a wide limp brim, a little too big for him, faded blue shirt, brown braces, a grey blanket tied round his shoulders.
 THE HUNTERS: big, older, pale-skinned men in heavy fur-collared coats, hats tied down with scarves, fair or grey beards white with ice, on brown horses.
 Shot 1 (0–4s): Inches above the snow, racing backward: hooves burst out of the white straight at the lens, three of THE HUNTERS plunging forward at a hard, heavy gallop, snow exploding.
 Shot 2 (4–8s): Handheld, running beside him: @char_rakib_v1 pushes @char_apurbo_v1 along toward the LEFT, one arm round his back, both stumbling in snow over their ankles, a dark rider growing out of the storm close behind them on the RIGHT. He shouts: "Run, AW-poor-boh! Run!"
@@ -138,4 +141,37 @@ Shot 6 (21–26s): Close, looking up from the snow: @char_arafat crouches over h
 Shot 7 (26–30s): Extreme close-up: @char_rakib_v1 on his back in the snow, one brow swollen, his natural dark brown eyes slowly opening wide. He has understood. His lips stay closed.
 Style: photorealistic period film, 35mm, cold grey light, dark red on white, natural skin, fine grain, brutal and physical.
 Sound (natural sound only, no music, no score): fists, hard breathing, bodies hitting rock and snow, boots, wind, then near silence.
+```
+
+## S2 Ep 4 · 4A · The chase over river ice; Arafat and Fahim face to face (Seedance, 30 s)
+Attach: `@char_arafat`, `@char_fahim_v1`, `@prop_fahim-s-horse`
+```
+A wide frozen river between snowy red bluffs, American West, February 1900, hard grey daylight, wind. The chase always runs toward the LEFT; @char_arafat is always behind on the RIGHT. Handheld, low, close to the ice, jolting; ice dust flies at the lens. Fast shutter, real speed, never slow motion. Every shot starts in the middle of the action. Keep both faces, beards and hairstyles EXACTLY as in the reference photos. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_fahim_v1: tan-brown duster, black flat-brim hat staying on his head, thick black curls under it, grey waistcoat, dark trousers, neck bare, full black beard, on @prop_fahim-s-horse, a very dark horse with a black mane. @char_arafat: thick straight black hair, full to the crown, NO HAT, full black beard, worn dark navy sailor's coat, dark grey trousers, cracked black boots, a long charcoal shawl with one thin cream stripe streaming behind him, on a plain brown horse. Both men ride with both hands low on the reins.
+Shot 1 (0–4s): Inches above the ice, the camera races backward: the hooves of @prop_fahim-s-horse hammer straight at the lens and almost over it, white cracks shooting out under each step, ice chips hitting the glass.
+Shot 2 (4–8s): Side-on, the camera races beside them at knee height, bumping over the ice: @char_fahim_v1 crouched low in front on the LEFT, @char_arafat four lengths behind on the RIGHT, the shawl flying, the gap closing.
+Shot 3 (8–12s): Close, the camera shaking in his face with the ride: @char_fahim_v1 looks back over his shoulder to the RIGHT and freezes. His eyes go wide, the colour leaves his face, his shoulders drop. His lips stay closed.
+Shot 4 (12–16s): Low on the ice, the camera stumbling backward: the dark horse is already safely past on the LEFT, small in the distance. Between the horses the ice splits open in one long black line, water bursting up; the plain brown horse on the RIGHT sits back on its haunches and skids to a stop just before the edge, @char_arafat leaning back hard in the saddle.
+Shot 5 (16–20s): Wide and suddenly still: @char_fahim_v1 on the dark horse on the LEFT, turned back to face RIGHT; @char_arafat on the brown horse on the RIGHT, facing LEFT; ten feet of black moving water between them. Both horses stand on solid ice, steaming.
+Shot 6 (20–25s): Close-up, slowly pushing in: @char_arafat, snow in his beard, his eyes natural dark brown, looks LEFT across the water for a moment. The name is said "fah-HEEM". He says, very quietly, in English with a slight Bengali accent: "You grew old, Fahim."
+Shot 7 (25–30s): Tight close-up: @char_fahim_v1 opens his mouth to answer, and nothing comes. He closes it. His eyes, natural dark brown and wet, stay fixed to the RIGHT. Only the sound of one horse walking away over the ice.
+Style: photorealistic period film, 35mm, steel grey and white, natural skin, fine grain, violent, then silent.
+Sound (natural sound only, no music, no score): hooves on ice, cracking, hard breathing, water, then only wind and slow hooves.
+```
+
+## S2 Ep 6 · 6A · "Did you sleep in my place?" Arafat and Apurbo (Seedance, 30 s)
+Attach: `@char_arafat`, `@char_apurbo_v1`, `@prop_apurbo-s-ektara`
+```
+A ruined stone hut with half its roof gone, American West, February 1900, night, one small lantern on the floor, snow falling softly through the broken roof. Two men, very quiet. Nearly still camera, every shot a little closer than the last. Keep both faces, beards and hairstyles EXACTLY as in the reference photos. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_arafat, a tall, broad man: thick straight black hair, full to the crown, combed to one side, NO HAT, full black beard, worn dark navy sailor's coat, cream collarless shirt, one long charcoal shawl with one thin cream stripe, the only shawl in the scene. @char_apurbo_v1, a short man: thick black hair under an old crushed dark brown felt hat with a wide limp brim, a little too big for him, faded blue shirt, brown braces, black beard, a bruise on one cheek; @prop_apurbo-s-ektara lies on the floor beside him.
+@char_arafat is always on the RIGHT, @char_apurbo_v1 always on the LEFT.
+Shot 1 (0–4s): Wide: @char_apurbo_v1 sits on the floor against the wall on the LEFT, knees up, hands open; @char_arafat stands over him on the RIGHT, one old revolver hanging low at his side, pointing at the floor. The lantern between them.
+Shot 2 (4–9s): Medium close-up: @char_arafat, looking down to the LEFT. Only he speaks, low, in English with a slight Bengali accent: "The ship. You were the boy who hid on it?"
+Shot 3 (9–13s): Close-up: @char_apurbo_v1, frightened, looks up to the RIGHT and nods once. He says, small: "I was twelve."
+Shot 4 (13–18s): Close-up: @char_arafat. The revolver is already back under his coat. He crouches down, looking LEFT, until his face is level with the other man's, both hands empty on his knees. He asks, almost gently: "Did you sleep in my place?"
+Shot 5 (18–22s): Tight close-up: @char_apurbo_v1. He begins to understand who this is. His eyes, natural dark brown, fill, the lantern light only on his cheek; one tear runs into his beard. His lips part and stay silent.
+Shot 6 (22–26s): Tight close-up: @char_arafat looks at him for a long time, and the hardness leaves his face. For the first time, he smiles, very small and very tired, and draws the charcoal shawl down off his own shoulders. He says: "Good. It was a cold ship."
+Shot 7 (26–30s): Wide: on the RIGHT @char_arafat, seen from behind in only his navy coat, walks out through the open doorway into the falling snow and is gone. On the LEFT @char_apurbo_v1 still sits against the wall, the same charcoal shawl with its one thin cream stripe now round his shoulders, @prop_apurbo-s-ektara beside him, staring at the door.
+Style: photorealistic period film, 35mm, one small warm lantern in deep blue dark, soft falling snow, natural skin, fine grain, great tenderness under fear.
+Sound (natural sound only, no music, no score): snow, a lantern hissing, slow breathing, boots on stone, wind.
 ```
