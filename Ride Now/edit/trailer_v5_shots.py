@@ -1,4 +1,4 @@
-"""Trailer v5: every shot from the original Seedance clips with the season's colours; no Muse left; canyon run warmed to the canyon talk. Same length, words and music as v4.
+"""Trailer v5: every shot from the original Seedance clips with the season's colours; no Muse left except Amma sitting at 0:03, kept as in v4 (creator's choice); canyon run warmed to the canyon talk. Same length, words and music as v4.
 Then: python3 trailer.py --work SCRATCH/tr5w"""
 import json
 P='/tmp/claude-0/s/715059960935/scratchpad/'; N=P+'s1/src/'
@@ -9,7 +9,7 @@ for n in range(1,11):
         if s.get('clip') and 'movie=' not in (s.get('grade') or ''): G.setdefault(s['clip'],[]).append((s['in'],s['out'],s.get('grade') or ''))
 def season(c,t): return next((g for a,b,g in G.get(c,[]) if a-.6<=t<=b),'')
 CAN='colorbalance=rs=.05:rm=.08:rh=.03:bs=-.06:bm=-.10:bh=-.03,eq=saturation=0.74:gamma=1.10'; CAMP='eq=gamma=1.18:saturation=1.03'
-new=dict(write=('80b38430',.25,'eq=gamma=1.16:saturation=1.03'),amma=('56767240',21.3,'colorbalance=rm=.05:bm=-.06,eq=gamma=1.05:saturation=0.85'),photo=('9d1b6b3d',17.0,"hue=s=0,colorbalance=rs=.05:rm=.09:rh=.04:bs=-.05:bm=-.10:bh=-.06,curves=all='0/0 0.12/0.17 0.35/0.50 0.7/0.83 1/1'"),
+new=dict(write=('80b38430',.25,'eq=gamma=1.16:saturation=1.03'),photo=('9d1b6b3d',17.0,"hue=s=0,colorbalance=rs=.05:rm=.09:rh=.04:bs=-.05:bm=-.10:bh=-.06,curves=all='0/0 0.12/0.17 0.35/0.50 0.7/0.83 1/1'"),
  boat=('56767240',1.0,'colorbalance=rm=.05:rh=.04:bm=-.06:bh=-.05'),coins=('7e5307b9',7.88,''),glove=('100394d7',3.08,''),tea=('80b38430',9.0,CAMP),rider=('9aaa6f32',2.6,'eq=gamma=1.12'),
  boots=('80831fbe',11.75,'eq=saturation=0.92'),poster=('f07d71bd',4.6,'eq=gamma=0.95'),fahim=('6e044cea',8.72,CAMP),canyon=('2074d539',2.9,None),udoy_ride=('f574e5c1',9.0,CAN),behind=('f574e5c1',.2,CAN),look=('51f5ac76',1.0,''),
  skyline=('39006605',1.4,None),family=('48cba7bc',9.0417,None),plate=('7f73dced',7.6,''),gallop=('f574e5c1',11.15,CAN),strain=('08feeeff',7.6,'eq=saturation=0.8:gamma=0.9'),wallfall=('6aa454ff',16.9,'colorbalance=rm=.05:bm=-.06,eq=gamma=1.12:saturation=0.85'),
