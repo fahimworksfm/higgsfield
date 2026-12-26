@@ -13,6 +13,7 @@ Seedance 2.6, 30 seconds, 16:9, 1080p, sound on, prompt enhancement off. The dia
 | 6 | The spider bite (3) | **Keep**, take 1 |
 | 7 | My Names, second half of the narrated opening (0B) | **Keep**, take 1 |
 | 8 | Eight, best night ever, upside down (3-5) | Prompt ready |
+| 9 | Three tests, the mask (6) | Prompt ready |
 
 ## Clip 2: My Drawings
 
@@ -211,4 +212,26 @@ SHOT 8, 27-30s. Floor level, camera still. Fahim and Safura look up. Ozil drops 
 SOUND. A quiet cold room, wind at the window, soft breathing, a lamp click, a faint shimmer from the thread, a small snore, keys, one soft whump. No music. All speech is in English. Only the lines in quotes are spoken, each by the person named, with lips matching. No narrator.
 
 KEEP. Exactly one Ozil, one Fahim and one Safura; the other sleepers are only shapes under blankets. The lamp, the armchair and the sleepers are always below Ozil when he is on the ceiling. Hands have five fingers. No on-screen text, no captions, no subtitles, no logos, no mask, no web pattern.
+```
+
+## Clip 9: Three tests
+
+Attach `@char_ozil`, `@char_fahim`, `@char_makorsha_boy`.
+
+```
+Warm, very funny 3D animated family film, soft rounded cartoon shapes, hand-painted textures. A flat rooftop in Queens, New York, on a bright cold winter morning: patches of snow, a wide brick chimney, a satellite dish, puddles, low rooftops and an elevated train far away. Perfect comic timing, comedy played completely straight, quick clean cuts. All speech is in English. No music.
+
+OZIL is @char_ozil, a small 5-year-old boy, face and hair exactly as in his reference, bareheaded at first, in a red zip-up hoodie with one blue heart patch on his LEFT ELBOW, grey pajama trousers and navy rain boots.
+FAHIM is @char_fahim, a huge, very tall man with thick black hair and a full black beard, in a tan canvas work jacket. Calm, serious, deep quiet voice. He treats this like a job.
+THE CAP is the one worn in @char_makorsha_boy: a chunky maroon knitted balaclava with one mustard stripe and a pom-pom, showing only the eyes. This is the same boy as OZIL. There is never more than one boy.
+
+0-5s: Test one. Ozil stands on the side of the brick chimney, sideways, boots flat on the bricks, arms folded, completely relaxed. A bathrobe belt is tied round his waist, and Fahim holds the other end tightly in his fist, like a man holding a balloon. Fahim leans his own head sideways to look at him. Fahim says: "Okay. That's normal."
+5-9s: Test two. Ozil, on the ground, points one small hand at an empty can on the wall and strains with all his might, cheeks puffed. Nothing. A tiny glowing white thread flops out of his palm and droops to the floor like a wet noodle. They both look down at it.
+9-15s: Test three. Fahim solemnly holds up a pepper grinder and turns it once, crunch, under Ozil's nose. Ozil's nose twitches. His eyes water. A long, long pause. Fahim leans in closer to look. "Ah... ah... CHOO!" A huge blast of glowing white thread fills the picture.
+15-20s: Hard cut to silence. Fahim is wrapped flat against the chimney from his neck to his knees in thick glowing thread, arms pinned, hair blown straight back, face unchanged. The pepper grinder drops off the end of his fingers. Ozil looks up at him, guilty. Fahim says calmly: "Three rules. Nobody knows. Home by eight. And never in front of Khala."
+20-25s: Fahim, free again, bits of thread in his beard, kneels and pulls the cap down over Ozil's head, over his nose, and straightens the pom-pom with one finger. From inside, muffled by wool, Ozil says: "It's itchy." Fahim answers: "Every kid on this street has one. That's the point."
+25-30s: Ozil runs to a puddle and looks at his reflection: a tiny masked hero under a big blue sky. He slowly puts his fists on his hips. Behind him in the reflection, Fahim quietly does the same pose. Ozil roars like a very small monster: "RAAAR!" A fat grey pigeon on the wall falls off backwards in fright. Hold.
+
+Only the person named speaks each line, lips matching. Exactly one boy and one man. The thread is soft and harmless. Correct hands with five fingers. No cape, no web pattern, no emblem, no readable text, no subtitles, no logos.
+Sound: cold wind, a distant train, one small sad flop, a pepper grinder crunch, a giant sneeze, a pepper grinder rolling away, a puddle drip, one pigeon squawk.
 ```
