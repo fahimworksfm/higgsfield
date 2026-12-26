@@ -485,7 +485,8 @@
      "to": 18.95,
      "text": "Udoy. Don't go."
     }
-   ]
+   ],
+   "gain": -4
   },
   {
    "name": "book",
@@ -761,8 +762,8 @@
    "cue_in": 0,
    "from": "ektara",
    "offset": 0.0433,
-   "to": "backs",
-   "end_offset": -3.0233,
+   "to": "with_us",
+   "end_offset": -0.46,
    "db": -6,
    "fin": 0.002,
    "fout": 0.01

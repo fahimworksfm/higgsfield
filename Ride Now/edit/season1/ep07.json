@@ -194,7 +194,8 @@
    "out": 11.0,
    "name": "mound",
    "crop": "1440:810:330:120",
-   "tail": 0.6
+   "tail": 0.6,
+   "grade": "colorbalance=rm=.03:bm=-.07:bs=-.04,eq=gamma=0.8"
   },
   {
    "clip": "b35cb76a",
@@ -226,7 +227,8 @@
    "clip": "d0bf508d",
    "in": 3.95,
    "out": 7.95,
-   "name": "nod"
+   "name": "nod",
+   "gain": -4
   },
   {
    "clip": "d0bf508d",
@@ -303,7 +305,8 @@
    "in": 0.1,
    "out": 3.55,
    "name": "wash",
-   "bed": "b_creek2"
+   "bed": "b_creek2",
+   "grade": "huesaturation=colors=r+m:hue=14:saturation=-0.1,eq=gamma=0.85"
   },
   {
    "clip": "b8975431",
@@ -435,7 +438,8 @@
    "in": 17.2,
    "out": 20.95,
    "name": "jute",
-   "bed": "b_camp"
+   "bed": "b_camp",
+   "crop": "1280:720:320:0"
   },
   {
    "clip": "86c9b27f",
@@ -493,7 +497,8 @@
      "who": "Fahim",
      "text": "Never alone."
     }
-   ]
+   ],
+   "gain": -4
   },
   {
    "clip": "475255f4",

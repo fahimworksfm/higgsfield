@@ -392,7 +392,8 @@
    "clip": "54db7c7c",
    "in": 9.6,
    "out": 12.5,
-   "bed": "b_rimwind"
+   "bed": "b_rimwind",
+   "gain": -5
   },
   {
    "name": "ekdin",
@@ -520,7 +521,8 @@
      "who": "Mizan",
      "text": "Morol."
     }
-   ]
+   ],
+   "gain": -5
   },
   {
    "name": "alone",
@@ -702,7 +704,7 @@
    "offset": -0.0583,
    "to": "stone",
    "end_offset": -1.4217,
-   "db": -7,
+   "db": -9,
    "fin": 0.002,
    "fout": 0.01
   },
@@ -721,10 +723,10 @@
    "file": "cues/boy_call2",
    "cue_in": 0,
    "from": "jani",
-   "offset": 2.1583,
+   "offset": 2.1283,
    "to": "sumit",
-   "end_offset": -1.0333,
-   "db": -11,
+   "end_offset": -0.87,
+   "db": -9,
    "fin": 0.002,
    "fout": 0.01
   },
@@ -732,9 +734,9 @@
    "file": "cues/e5_page",
    "cue_in": 0,
    "from": "silent",
-   "offset": 0.002,
+   "offset": 0.0023,
    "to": "look2",
-   "end_offset": -0.9397,
+   "end_offset": -0.9393,
    "db": -11,
    "fin": 0.002,
    "fout": 0.01
@@ -743,9 +745,9 @@
    "file": "cues/e5_road",
    "cue_in": 0,
    "from": "ride1",
-   "offset": -0.1693,
+   "offset": -0.17,
    "to": "end",
-   "end_offset": -0.061,
+   "end_offset": -0.0617,
    "db": -7,
    "fin": 0.002,
    "fout": 0.01

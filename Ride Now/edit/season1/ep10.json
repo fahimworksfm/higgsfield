@@ -1,0 +1,765 @@
+{
+ "title": "The Last Ride",
+ "bed": "b_prairie",
+ "shots": [
+  {
+   "name": "title",
+   "clip": "bb5c3931",
+   "in": 9.1667,
+   "out": 13.75,
+   "fin": 14,
+   "title": {
+    "at": 0.5,
+    "dur": 3.6,
+    "style": "center"
+   },
+   "grade": "eq=gamma=1.1",
+   "bed": "b_rimwind",
+   "over": [
+    {
+     "clip": "100394d7",
+     "in": 8.05,
+     "out": 9.9,
+     "at": 2.0,
+     "db": -9,
+     "fade": 0.3
+    }
+   ]
+  },
+  {
+   "name": "balls",
+   "clip": "4f7b3920",
+   "in": 0.0833,
+   "out": 2.2917,
+   "bed": "b_creek"
+  },
+  {
+   "name": "breakfast",
+   "clip": "4f7b3920",
+   "in": 2.9583,
+   "out": 9.875,
+   "bed": "b_creek",
+   "lines": [
+    {
+     "at": 8.4,
+     "to": 9.1,
+     "who": "Rakib",
+     "text": "That's our breakfast."
+    }
+   ]
+  },
+  {
+   "name": "trout",
+   "clip": "4f7b3920",
+   "in": 10.0833,
+   "out": 12.0,
+   "bed": "b_creek"
+  },
+  {
+   "name": "zero",
+   "clip": "4f7b3920",
+   "in": 17.7083,
+   "out": 20.9583,
+   "bed": "b_creek",
+   "lines": [
+    {
+     "at": 18.8,
+     "to": 20.45,
+     "who": "Udoy",
+     "text": "Fish. Zero."
+    }
+   ]
+  },
+  {
+   "name": "flat",
+   "clip": "4f7b3920",
+   "in": 21.2917,
+   "out": 23.7917,
+   "bed": "b_creek"
+  },
+  {
+   "name": "one",
+   "clip": "4f7b3920",
+   "in": 25.0417,
+   "out": 29.7083,
+   "bed": "b_creek",
+   "lines": [
+    {
+     "at": 27.45,
+     "to": 27.8,
+     "who": "Rakib",
+     "text": "One."
+    }
+   ]
+  },
+  {
+   "name": "pour",
+   "clip": "b62d7665",
+   "in": 0.375,
+   "out": 2.5833,
+   "bed": "b_creek"
+  },
+  {
+   "name": "good",
+   "clip": "b62d7665",
+   "in": 8.0417,
+   "out": 12.375,
+   "bed": "b_creek",
+   "grade": "null[gtea2];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep10_tea2.mkv',setpts=PTS-STARTPTS,format=yuv420p[otea2];[gtea2]format=yuv420p[htea2];[htea2][otea2]overlay=0:0:eof_action=repeat",
+   "lines": [
+    {
+     "at": 11.85,
+     "to": 12.1,
+     "who": "Rakib",
+     "text": "Good."
+    }
+   ]
+  },
+  {
+   "name": "drinks",
+   "clip": "b62d7665",
+   "in": 13.4167,
+   "out": 16.5,
+   "bed": "b_creek"
+  },
+  {
+   "name": "strong",
+   "clip": "b62d7665",
+   "in": 16.9583,
+   "out": 21.9583,
+   "bed": "b_creek",
+   "lines": [
+    {
+     "at": 21.05,
+     "to": 21.7,
+     "who": "Cutter",
+     "text": "Strong."
+    }
+   ]
+  },
+  {
+   "name": "tastes",
+   "clip": "b62d7665",
+   "in": 22.2917,
+   "out": 26.2083,
+   "bed": "b_creek",
+   "over": [
+    {
+     "clip": "100394d7",
+     "in": 8.05,
+     "out": 9.9,
+     "at": 2.35,
+     "db": -3,
+     "fade": 0.3
+    }
+   ],
+   "tail": 0
+  },
+  {
+   "name": "loco",
+   "clip": "7e5307b9",
+   "in": 0.0417,
+   "out": 4.5833,
+   "grade": "colorbalance=rm=.008:bm=-.012:rh=.022:bh=-.035",
+   "bed": null
+  },
+  {
+   "name": "rods",
+   "clip": "7e5307b9",
+   "in": 4.8333,
+   "out": 5.9167,
+   "bed": null
+  },
+  {
+   "name": "fahim",
+   "clip": "23ac23e0",
+   "in": 0.0833,
+   "out": 4.25,
+   "bed": null
+  },
+  {
+   "name": "rosa",
+   "clip": "7e5307b9",
+   "in": 10.8333,
+   "out": 13.4167,
+   "bed": null
+  },
+  {
+   "name": "rakib",
+   "clip": "23ac23e0",
+   "in": 12.0833,
+   "out": 15.4167,
+   "bed": null
+  },
+  {
+   "name": "fire",
+   "clip": "7e5307b9",
+   "in": 8.4167,
+   "out": 9.5,
+   "crop": "1760:990:0:40",
+   "bed": null
+  },
+  {
+   "name": "grab",
+   "clip": "23ac23e0",
+   "in": 5.1667,
+   "out": 7.5833,
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "boots",
+   "clip": "23ac23e0",
+   "in": 7.9583,
+   "out": 11.75,
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "kid",
+   "clip": "7e5307b9",
+   "in": 15.75,
+   "out": 17.375,
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "brakeman",
+   "clip": "23ac23e0",
+   "in": 17.2917,
+   "out": 20.0,
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "club",
+   "clip": "23ac23e0",
+   "in": 20.2083,
+   "out": 21.75,
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "leap",
+   "clip": "23ac23e0",
+   "in": 23.4583,
+   "out": 29.0833,
+   "bed": null
+  },
+  {
+   "name": "duck",
+   "clip": "23ac23e0",
+   "in": 21.9583,
+   "out": 22.8333,
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "roar",
+   "clip": "5447646b",
+   "in": 0.75,
+   "out": 2.5833,
+   "bed": null,
+   "grade": "huesaturation=colors=r+m:saturation=-0.25,colorbalance=rh=.04:bh=-.05",
+   "gain": -2
+  },
+  {
+   "name": "lift",
+   "clip": "5447646b",
+   "in": 3.7917,
+   "out": 7.3333,
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "empty",
+   "clip": "5447646b",
+   "in": 7.4167,
+   "out": 7.8333,
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "sand",
+   "clip": "5447646b",
+   "in": 7.9583,
+   "out": 11.2083,
+   "grade": "colorbalance=rm=-.03:rh=-.03,eq=saturation=.92",
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "soles",
+   "clip": "060cfa7f",
+   "in": 15.875,
+   "out": 19.4167,
+   "bed": null
+  },
+  {
+   "name": "niloy",
+   "clip": "060cfa7f",
+   "in": 20.0833,
+   "out": 25.9583,
+   "gain": -4,
+   "lines": [
+    {
+     "at": 23.0,
+     "to": 24.35,
+     "who": "Niloy",
+     "text": "Is this the one to San Francisco?"
+    },
+    {
+     "at": 25.3,
+     "to": 25.55,
+     "who": "Rakib",
+     "text": "No."
+    }
+   ],
+   "bed": null
+  },
+  {
+   "name": "reach",
+   "clip": "060cfa7f",
+   "in": 8.7083,
+   "out": 9.9583,
+   "crop": "1120:630:360:450",
+   "bed": null
+  },
+  {
+   "name": "pin",
+   "clip": "5447646b",
+   "in": 12.5,
+   "out": 15.2083,
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "gap",
+   "clip": "5447646b",
+   "in": 16.0833,
+   "out": 17.5833,
+   "grade": "eq=saturation=.85:contrast=.96",
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "run",
+   "clip": "060cfa7f",
+   "in": 12.9167,
+   "out": 14.6667,
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "gap2",
+   "clip": "5447646b",
+   "in": 17.9583,
+   "out": 18.9583,
+   "grade": "eq=saturation=.85:contrast=.96",
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "jump",
+   "clip": "5447646b",
+   "in": 21.4167,
+   "out": 24.4583,
+   "grade": "colorbalance=rm=.008:bm=-.012:rh=.022:bh=-.035",
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "lands",
+   "clip": "5447646b",
+   "in": 25.0,
+   "out": 28.7083,
+   "bed": null,
+   "crop": "1440:810:240:0"
+  },
+  {
+   "name": "alone",
+   "clip": "060cfa7f",
+   "in": 26.1667,
+   "out": 29.9167,
+   "grade": "null[gcar];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep10_car.mkv',setpts=PTS-STARTPTS,format=yuv420p[ocar];[gcar]format=yuv420p[hcar];[hcar][ocar]overlay=0:0:eof_action=repeat",
+   "bed": null
+  },
+  {
+   "name": "clerks",
+   "clip": "7e5307b9",
+   "in": 26.0833,
+   "out": 29.7083,
+   "bed": "b_prairie",
+   "gain": -3
+  },
+  {
+   "name": "mind",
+   "clip": "7a66860a",
+   "in": 4.5,
+   "out": 8.0,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 5.55,
+     "to": 7.75,
+     "who": "Rosa",
+     "text": "Afternoon, gentlemen. Mind your step."
+    }
+   ]
+  },
+  {
+   "name": "sack",
+   "clip": "7a66860a",
+   "in": 8.625,
+   "out": 12.625,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 11.45,
+     "to": 12.45,
+     "who": "Fahim",
+     "text": "For eighteen eighty-seven."
+    }
+   ]
+  },
+  {
+   "name": "widows",
+   "clip": "7a66860a",
+   "in": 14.2917,
+   "out": 18.1667,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 15.15,
+     "to": 17.55,
+     "who": "Udoy",
+     "text": "Forty-one widows. Forty-one shares."
+    }
+   ]
+  },
+  {
+   "name": "comeback",
+   "clip": "7a66860a",
+   "in": 19.0,
+   "out": 21.75,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 20.2,
+     "to": 21.5,
+     "who": "Rosa",
+     "text": "The railroad will come back."
+    }
+   ]
+  },
+  {
+   "name": "sowill",
+   "clip": "7a66860a",
+   "in": 22.4167,
+   "out": 25.0417,
+   "bed": "b_prairie",
+   "grade": "split[ga][gb];[gb]hue=s=0.25,format=yuva420p,geq=lum='p(X,Y)':cb='p(X,Y)':cr='p(X,Y)':a='255*between(X,760,960)*clip((Y-120)/30,0,1)*lte(Y,640)*clip((960-X)/40,0,1)'[gm];[ga][gm]overlay=0:0",
+   "lines": [
+    {
+     "at": 23.85,
+     "to": 24.4,
+     "who": "Fahim",
+     "text": "So will we."
+    }
+   ]
+  },
+  {
+   "name": "shake",
+   "clip": "7a66860a",
+   "in": 25.2083,
+   "out": 29.9583,
+   "bed": "b_prairie",
+   "fout": 16
+  },
+  {
+   "black": 0.8,
+   "name": "black1"
+  },
+  {
+   "name": "twonotes",
+   "clip": "82e0ef07",
+   "in": 0.0417,
+   "out": 4.5833,
+   "bed": "b_prairie",
+   "gain": -4,
+   "fin": 10,
+   "lines": [
+    {
+     "at": 0.45,
+     "to": 1.5,
+     "who": "Rakib",
+     "text": "(two notes)",
+     "db": -3
+    }
+   ]
+  },
+  {
+   "name": "nothorse",
+   "clip": "82e0ef07",
+   "in": 4.7083,
+   "out": 9.2917,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 6.05,
+     "to": 6.8,
+     "who": "Rakib",
+     "text": "That's not a horse."
+    }
+   ]
+  },
+  {
+   "name": "write",
+   "clip": "82e0ef07",
+   "in": 9.4167,
+   "out": 13.8333,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 9.95,
+     "to": 10.95,
+     "who": "Rosa",
+     "text": "You'll write this time?"
+    },
+    {
+     "at": 12.75,
+     "to": 13.4,
+     "who": "Fahim",
+     "text": "Udoy will."
+    }
+   ]
+  },
+  {
+   "name": "where",
+   "clip": "82e0ef07",
+   "in": 14.1667,
+   "out": 18.7917,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 14.75,
+     "to": 15.35,
+     "who": "Sumit",
+     "text": "Where to?"
+    },
+    {
+     "at": 17.05,
+     "to": 18.3,
+     "who": "Fahim",
+     "text": "Somewhere they've never heard of us."
+    }
+   ]
+  },
+  {
+   "name": "lastentry",
+   "clip": "82e0ef07",
+   "in": 21.2917,
+   "out": 26.25,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 22.95,
+     "to": 23.65,
+     "who": "Udoy",
+     "text": "Last entry."
+    },
+    {
+     "at": 25.15,
+     "to": 25.75,
+     "who": "Udoy",
+     "text": "For all of us."
+    }
+   ]
+  },
+  {
+   "name": "riders",
+   "clip": "82e0ef07",
+   "in": 26.375,
+   "out": 29.9583,
+   "speed": 0.72,
+   "bed": "b_prairie",
+   "grade": "null[griders];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep10_riders.mkv',setpts=PTS-STARTPTS,format=yuv420p[oriders];[griders]format=yuv420p[hriders];[hriders][oriders]overlay=0:0:eof_action=repeat",
+   "fout": 22
+  },
+  {
+   "black": 1.5,
+   "name": "black2"
+  },
+  {
+   "name": "onefire",
+   "clip": "d02f9233",
+   "in": 0.0833,
+   "out": 3.5,
+   "bed": "b_camp",
+   "fin": 16,
+   "grade": "huesaturation=colors=y+r:saturation=-0.35:strength=1.5,eq=gamma_r=.97"
+  },
+  {
+   "name": "blanket",
+   "clip": "d02f9233",
+   "in": 3.7917,
+   "out": 5.7917,
+   "bed": "b_camp",
+   "grade": "eq=gamma=1.12"
+  },
+  {
+   "name": "reads",
+   "clip": "d02f9233",
+   "in": 7.2917,
+   "out": 11.5,
+   "bed": "b_camp",
+   "grade": "huesaturation=colors=y+r:saturation=-0.35:strength=1.5,eq=gamma_r=.97"
+  },
+  {
+   "name": "arafat",
+   "clip": "d02f9233",
+   "in": 16.5,
+   "out": 18.75,
+   "bed": "b_camp",
+   "lines": [
+    {
+     "at": 17.5,
+     "to": 18.35,
+     "who": "Udoy",
+     "text": "Arafat?"
+    }
+   ]
+  },
+  {
+   "name": "cup",
+   "clip": "d02f9233",
+   "in": 12.0833,
+   "out": 15.0833,
+   "bed": "b_camp",
+   "gain": -3
+  },
+  {
+   "name": "asleep",
+   "clip": "d02f9233",
+   "in": 5.7083,
+   "out": 7.0417,
+   "bed": "b_camp",
+   "gain": -5,
+   "grade": "eq=gamma=1.12"
+  },
+  {
+   "name": "putaway",
+   "clip": "d02f9233",
+   "in": 19.2917,
+   "out": 24.3333,
+   "bed": "b_camp",
+   "gain": -6,
+   "lines": [
+    {
+     "at": 23.05,
+     "to": 23.6,
+     "who": "Fahim",
+     "text": "Put it away."
+    }
+   ]
+  },
+  {
+   "name": "rider",
+   "clip": "d02f9233",
+   "in": 24.5,
+   "out": 29.9583,
+   "bed": null,
+   "grade": "curves=all='0/0.015 0.12/0.2 0.4/0.5 1/1'",
+   "gain": 3,
+   "tail": 0.9
+  },
+  {
+   "black": 1.6,
+   "name": "black3"
+  },
+  {
+   "card": "end",
+   "name": "end"
+  }
+ ],
+ "music": [
+  {
+   "file": "cues/e10_breath",
+   "cue_in": 0,
+   "from": "title",
+   "offset": 0.3,
+   "to": "title",
+   "end_offset": -1.9833,
+   "db": -8,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e10_camp",
+   "cue_in": 0,
+   "from": "trout",
+   "offset": 0.0117,
+   "to": "zero",
+   "end_offset": -1.855,
+   "db": -6,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e10_train",
+   "cue_in": 0,
+   "from": "fahim",
+   "offset": 2.2417,
+   "to": "roar",
+   "end_offset": -1.3417,
+   "db": -3,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e10_roof",
+   "cue_in": 0,
+   "from": "leap",
+   "offset": 5.6197,
+   "to": "soles",
+   "end_offset": -3.2637,
+   "db": -2,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e10_jump",
+   "cue_in": 0,
+   "from": "niloy",
+   "offset": 5.8603,
+   "to": "jump",
+   "end_offset": -0.0247,
+   "db": -3,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e10_hand",
+   "cue_in": 0,
+   "from": "shake",
+   "offset": 1.7,
+   "to": "shake",
+   "end_offset": 0.0,
+   "db": -7,
+   "fin": 0.002,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e10_brothers",
+   "cue_in": 0,
+   "from": "write",
+   "offset": 4.3833,
+   "to": "onefire",
+   "end_offset": -3.2917,
+   "db": -3,
+   "fin": 0.002,
+   "fout": 0.01
+  }
+ ],
+ "fx": []
+}

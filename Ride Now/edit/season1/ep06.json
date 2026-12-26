@@ -137,12 +137,6 @@
    "bed": "b_prairie"
   },
   {
-   "name": "arrive",
-   "clip": "03ed05e3",
-   "in": 0.1,
-   "out": 4.3
-  },
-  {
    "name": "rosa",
    "clip": "03ed05e3",
    "in": 4.95,
@@ -184,7 +178,8 @@
    "name": "shut",
    "clip": "03ed05e3",
    "in": 25.75,
-   "out": 29.95
+   "out": 29.95,
+   "gain": -4
   },
   {
    "name": "tortilla",
@@ -283,7 +278,8 @@
      "at": 24.82,
      "to": 25.42,
      "who": "Rakib",
-     "text": "(two notes)"
+     "text": "(two notes)",
+     "db": -3
     },
     {
      "at": 27.55,
@@ -513,7 +509,8 @@
      "at": 8.62,
      "to": 9.22,
      "who": "Rakib",
-     "text": "(two notes)"
+     "text": "(two notes)",
+     "db": -2
     }
    ],
    "grade": "format=yuv420p,split[p][q];[q]crop=110:200:1298:434,lutyuv=v='min(val,143)',format=yuva420p,geq=lum='p(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='255*clip(2.5-2.5*hypot((X-55)/55,(Y-100)/100),0,1)'[r];[p][r]overlay=1298:434,format=yuv420p",
@@ -691,9 +688,9 @@
    "file": "cues/e6_supper",
    "cue_in": 0,
    "from": "hungry",
-   "offset": 0.6083,
+   "offset": 0.6087,
    "to": "fedus",
-   "end_offset": -4.1,
+   "end_offset": -4.0997,
    "db": -12,
    "fin": 0.002,
    "fout": 0.01
@@ -702,9 +699,9 @@
    "file": "cues/e6_dawn",
    "cue_in": 0,
    "from": "map",
-   "offset": 0.5333,
+   "offset": 0.5337,
    "to": "porch",
-   "end_offset": -0.5083,
+   "end_offset": -0.508,
    "db": -10,
    "fin": 0.002,
    "fout": 0.01
@@ -713,9 +710,9 @@
    "file": "cues/e6_fire",
    "cue_in": 0,
    "from": "cutter",
-   "offset": -0.1,
+   "offset": -0.0997,
    "to": "push",
-   "end_offset": -0.3333,
+   "end_offset": -0.333,
    "db": -2,
    "fin": 0.002,
    "fout": 0.01
@@ -724,9 +721,9 @@
    "file": "cues/e6_ride",
    "cue_in": 0,
    "from": "gallop",
-   "offset": 0.0,
+   "offset": 0.0003,
    "to": "struck",
-   "end_offset": -1.725,
+   "end_offset": -1.7247,
    "db": 0,
    "fin": 0.002,
    "fout": 0.01
@@ -735,9 +732,9 @@
    "file": "cues/e6_toofan",
    "cue_in": 0,
    "from": "embrace",
-   "offset": 0.5583,
+   "offset": 0.5587,
    "to": "mad",
-   "end_offset": -1.4583,
+   "end_offset": -1.458,
    "db": -9,
    "fin": 0.002,
    "fout": 0.01

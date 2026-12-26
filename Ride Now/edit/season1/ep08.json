@@ -45,7 +45,7 @@
      "in": 25.18,
      "out": 25.74,
      "at": 3.62,
-     "db": -5,
+     "db": -3.5,
      "line": true,
      "fade": 0.05
     }
@@ -162,6 +162,14 @@
   },
   {
    "clip": "62327339",
+   "in": 20.3,
+   "out": 21.82,
+   "name": "throw",
+   "grade": "eq=gamma=1.10:saturation=0.95",
+   "bed": null
+  },
+  {
+   "clip": "62327339",
    "in": 9.2,
    "out": 11.92,
    "name": "duck",
@@ -175,6 +183,13 @@
    "name": "punch",
    "grade": "eq=gamma=1.10:saturation=0.95",
    "bed": null
+  },
+  {
+   "clip": "62327339",
+   "in": 22.95,
+   "out": 24.5,
+   "name": "spent",
+   "grade": "eq=gamma=1.10:saturation=0.95,huesaturation=colors=r+m:saturation=-0.55:intensity=-0.25"
   },
   {
    "clip": "62327339",
@@ -220,14 +235,6 @@
    "bed": null
   },
   {
-   "clip": "62327339",
-   "in": 20.3,
-   "out": 21.82,
-   "name": "throw",
-   "grade": "eq=gamma=1.10:saturation=0.95",
-   "bed": null
-  },
-  {
    "clip": "c01b8465",
    "in": 6.4,
    "out": 7.8,
@@ -254,24 +261,17 @@
   },
   {
    "clip": "c01b8465",
-   "in": 19.66,
-   "out": 24.3,
-   "name": "saves",
-   "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02"
-  },
-  {
-   "clip": "62327339",
-   "in": 22.95,
-   "out": 24.5,
-   "name": "spent",
-   "grade": "eq=gamma=1.10:saturation=0.95,huesaturation=colors=r+m:saturation=-0.55:intensity=-0.25"
-  },
-  {
-   "clip": "c01b8465",
    "in": 24.46,
    "out": 29.9,
    "name": "mercy",
    "crop": "1728:972:96:0",
+   "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02"
+  },
+  {
+   "clip": "c01b8465",
+   "in": 19.66,
+   "out": 24.3,
+   "name": "saves",
    "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02"
   },
   {
@@ -380,19 +380,10 @@
   },
   {
    "clip": "bf7191d3",
-   "in": 14.25,
+   "in": 13.55,
    "out": 15.5,
    "name": "teeth",
    "grade": "huesaturation=colors=r+m:saturation=-0.22",
-   "bed": null
-  },
-  {
-   "clip": "bf7191d3",
-   "in": 23.42,
-   "out": 24.12,
-   "name": "looks",
-   "crop": "1440:810:0:0",
-   "grade": "null[gx];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep08_looks_white.mkv',setpts=PTS-STARTPTS,format=yuv420p[ov];[gx]format=yuv420p[gy];[gy][ov]overlay=0:0:eof_action=repeat,huesaturation=colors=r+m:saturation=-0.22",
    "bed": null
   },
   {
@@ -482,7 +473,7 @@
    "offset": 0.2617,
    "to": "title",
    "end_offset": -0.9883,
-   "db": -12,
+   "db": -8,
    "fin": 0.002,
    "fout": 0.01
   },
@@ -492,7 +483,7 @@
    "from": "walk",
    "offset": -0.0083,
    "to": "trough",
-   "end_offset": -0.5083,
+   "end_offset": -0.55,
    "db": -2,
    "fin": 0.002,
    "fout": 0.01
@@ -501,9 +492,9 @@
    "file": "cues/e8_saw",
    "cue_in": 0,
    "from": "slam",
-   "offset": 0.2167,
+   "offset": 0.22,
    "to": "fall",
-   "end_offset": -0.3917,
+   "end_offset": -0.3883,
    "db": -3,
    "fin": 0.002,
    "fout": 0.01
@@ -515,7 +506,7 @@
    "offset": 2.8083,
    "to": "knot",
    "end_offset": -3.0417,
-   "db": -12,
+   "db": -8,
    "fin": 0.002,
    "fout": 0.01
   },
@@ -548,7 +539,7 @@
    "offset": 0.6667,
    "to": "end",
    "end_offset": -0.0583,
-   "db": -10,
+   "db": -6,
    "fin": 0.002,
    "fout": 0.01
   }

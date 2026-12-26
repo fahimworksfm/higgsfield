@@ -1,0 +1,7 @@
+m('score2/s1_dawn','title','title',offset=.4,end_offset=.3,cue_in=3.6,db=-9,fin=.4,fout=1.2)
+m('score2/o1_camp','trout','flat',cue_in=.95,db=-8,fout=1.0,end_offset=-.1)
+m('new_score/n_chase_t2','fahim','duck',offset=2.25,cue_in=0,db=1,fin=.2,fout=.25,end_offset=1.6)
+m('new_score/p_fight_t2','roar','sand',offset=1.55,cue_in=0,db=1,fin=.1,fout=.06)
+m('new_score/n_race_t1','reach','jump',cue_in=6.35,db=1,end_offset=.9,fout=.8)
+m('new_score/m_end_t1','shake','black1',db=-8,end_offset=.2,fout=1.2)
+m('new_score/m_valley_t2','where','black2',offset=.33,cue_in=2.78,db=-3,end_offset=-.1,fout=2.6)

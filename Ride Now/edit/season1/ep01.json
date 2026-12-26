@@ -378,7 +378,8 @@
      "at": 4.55,
      "to": 5.32,
      "who": "Udoy",
-     "text": "Allah re!"
+     "text": "Allah re!",
+     "db": -1.2
     }
    ],
    "sub": [
@@ -505,7 +506,8 @@
    "clip": "851d4cf7",
    "in": 24.65,
    "out": 28.6,
-   "bed": "b_rimwind"
+   "bed": "b_rimwind",
+   "gain": -4
   },
   {
    "name": "silhouette",
@@ -627,7 +629,7 @@
    "offset": 4.6987,
    "to": "fall",
    "end_offset": -0.1347,
-   "db": 0,
+   "db": -1.5,
    "fin": 0.002,
    "fout": 0.01
   },

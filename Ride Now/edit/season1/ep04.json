@@ -6,43 +6,50 @@
    "clip": "144c46f8",
    "in": 0.05,
    "out": 3.42,
-   "name": "scout"
+   "name": "scout",
+   "gain": -3
   },
   {
    "clip": "144c46f8",
    "in": 3.65,
    "out": 5.1,
-   "name": "legs"
+   "name": "legs",
+   "gain": -3
   },
   {
    "clip": "144c46f8",
    "in": 6.75,
    "out": 8.72,
-   "name": "leap"
+   "name": "leap",
+   "gain": -3
   },
   {
    "clip": "144c46f8",
    "in": 9.65,
    "out": 10.95,
-   "name": "fall"
+   "name": "fall",
+   "gain": -3
   },
   {
    "clip": "144c46f8",
    "in": 13.92,
    "out": 15.75,
-   "name": "kick"
+   "name": "kick",
+   "gain": -3
   },
   {
    "clip": "144c46f8",
    "in": 19.5,
    "out": 22.95,
-   "name": "drag"
+   "name": "drag",
+   "gain": -3
   },
   {
    "clip": "144c46f8",
    "in": 23.6,
    "out": 29.4,
-   "name": "boot"
+   "name": "boot",
+   "gain": -3
   },
   {
    "clip": "275a000c",
@@ -541,7 +548,7 @@
    "offset": 0.0,
    "to": "boot",
    "end_offset": -4.2667,
-   "db": -2,
+   "db": -4,
    "fin": 0.002,
    "fout": 0.01
   },
@@ -551,8 +558,8 @@
    "from": "wall",
    "offset": 0.0,
    "to": "bread",
-   "end_offset": -2.8417,
-   "db": -11,
+   "end_offset": -3.0217,
+   "db": -8,
    "fin": 0.002,
    "fout": 0.01
   },
@@ -607,7 +614,7 @@
    "offset": 2.775,
    "to": "many",
    "end_offset": -1.6833,
-   "db": -8,
+   "db": -11,
    "fin": 0.002,
    "fout": 0.01
   },

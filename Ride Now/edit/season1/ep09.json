@@ -133,7 +133,8 @@
     "at": 0.45,
     "dur": 3.6,
     "style": "left"
-   }
+   },
+   "hflip": true
   },
   {
    "name": "church",
@@ -225,7 +226,8 @@
      "who": "Agnes",
      "text": "Don't get up."
     }
-   ]
+   ],
+   "crop": "1296:729:0:200"
   },
   {
    "name": "sumit",
@@ -593,13 +595,13 @@
    "fout": 0.01
   },
   {
-   "file": "cues/e9_papers",
+   "file": "cues/e9_pierce",
    "cue_in": 0,
-   "from": "pierce",
-   "offset": 1.4833,
+   "from": "black",
+   "offset": 0.0467,
    "to": "end",
-   "end_offset": -0.05,
-   "db": -9,
+   "end_offset": -0.04,
+   "db": -10,
    "fin": 0.002,
    "fout": 0.01
   }

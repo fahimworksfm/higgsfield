@@ -667,7 +667,7 @@
    "offset": -0.0003,
    "to": "title",
    "end_offset": -4.8503,
-   "db": -2,
+   "db": -3.5,
    "fin": 0.002,
    "fout": 0.01
   },
@@ -700,7 +700,7 @@
    "offset": 0.8787,
    "to": "cliff",
    "end_offset": -4.7463,
-   "db": 0,
+   "db": -1.5,
    "fin": 0.002,
    "fout": 0.01
   },
@@ -744,7 +744,7 @@
    "offset": 0.0,
    "to": "letter",
    "end_offset": -2.4167,
-   "db": -2,
+   "db": -3.5,
    "fin": 0.002,
    "fout": 0.01
   },
