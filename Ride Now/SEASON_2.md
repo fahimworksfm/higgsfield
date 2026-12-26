@@ -1,12 +1,12 @@
 # Season 2: "The Seventh Name" (draft 2, 26 Dec 2026)
-**[creator]** Arafat is version 3: he arrives with Pierce's hunters and everyone expects revenge, but he took the job because it was the only way to find his brothers. **Everything else is a proposal, not locked.**
+**[creator]** Arafat is version 3: he arrives with Pierce's hunters and everyone expects revenge, but he took the job because it was the only way to find his brothers. **He is Amma's real son.** Everything else is a proposal, not locked.
 Draft 1 was reviewed: screenwriter 8, Critics B 7.7 (6.5 to 8.5), Bengali historian: plausible with two fixes. Draft 2 merges their notes and has not been scored.
 
 **The question:** Season 1 asked who sold us. Season 2 asks who we left behind.
 **The twist:** Mizan wrote the seventh name in hope. Fahim crossed it out, and let Mizan be blamed.
 
 ## 1886 (proposal)
-1. Arafat is Amma's own son, a seaman, away until the last night; only Fahim and Mizan met him. (**Waiting for the creator's yes.**)
+1. Arafat is Amma's own son, a seaman, away until the last night; only Fahim and Mizan met him. **[creator, 26 Dec: yes, he is Amma's real son.]**
 2. That night Fahim gets into trouble on the docks. Arafat steps in and the police take him instead.
 3. Fahim goes back for him and fails. The ship is leaving and four others depend on it. He sails.
 4. At sea they find Apurbo. Mizan writes a clean copy of the crew list, the boy on it, and Arafat last, in case he follows on the next ship. (The broker stayed in Calcutta, so this is Mizan's own copy: the loose sheet in 9C and 10F.)
