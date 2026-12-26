@@ -1,0 +1,105 @@
+# Season 2: Seedance setups (draft)
+Order of the story: 1A, 1B, 1D, 1C (last scene of Episode 1), then 2A, 2B. Reviewed by Crew 1; riding and fights by the outlaw, Eid by the historian (a religious scholar should still confirm it).
+Never shorten Apurbo to "Apu": in Bangla it means "big sister".
+
+**1B checked (job a2a8f3e0): excellent, all seven usable.** Fahim turns back 0.0-3.4 · Sumit into the heat 3.6-8.8 · the hen and the hands 9.0-12.2 · Sumit runs with her 12.6-17.4 (line about 16.0-17.3) · the reach 17.6-21.4 · on the horse 22.0-25.4 (the hen faces us; Fahim's lips move longer than the two written words, check the line by ear) · the river 25.6-28.2, then the fire dies down at the bank to 29.9.
+
+## S2 Ep 1 · 1A · "It wasn't me." Moral starts the fire (Seedance, 30 s)
+Attach: `@char_moral`, `@char_mateo_v1`
+```
+American high plains, winter 1899, late afternoon, low golden sun, hard wind, tall dry yellow grass all round a rough camp of hired riders: a wagon, saddles. Handheld, always moving, quick and funny but played completely serious. The fire always spreads from the RIGHT; the escape is always toward the LEFT. Real speed, never slow motion. Keep both faces, beards and hairstyles EXACTLY as in the reference photos. Nobody looks at the camera. No music. No on-screen text or subtitles. Nobody is hurt.
+@char_moral, a short man, much shorter than @char_mateo_v1: thick black curly hair in full view, NO HAT, thin moustache and short beard, faded olive-green collarless shirt with rolled sleeves, dark mustard cloth at his neck, old cream canvas braces, dark grey patched trousers, brown boots.
+@char_mateo_v1: black charro jacket with silver buttons, red sash, black sombrero on his head in every shot, a hard, dusty face. The other riders are pale-skinned, older men with fair or grey beards and hats pulled low.
+Shot 1 (0–5s): The camera pushes fast through a half circle of standing riders, past their elbows, to @char_moral sitting on a crate on the LEFT, a tin cup of coffee in one hand, a lit cheroot in the other. He looks up at all of them. Before anyone speaks he says: "It wasn't me."
+Shot 2 (5–9s): Very low, looking up past the crate: @char_mateo_v1 on the RIGHT towers over us, one short piece of rope lying across his open palm, one small neat knot in its middle. With two fingers he gives the short end one tug; the knot slips open and the rope lies straight and flat. Only he speaks, slow and quiet, with a Mexican accent: "Nobody asked you yet."
+Shot 3 (9–12s): Extreme close-up of @char_moral, pushing in fast: his eyes go to one side, then the other. He swallows. His lips stay closed.
+Shot 4 (12–15s): Ground level, close, on the RIGHT edge of the camp: a glowing cheroot drops into dry yellow grass and rolls to a stop. A small flame stands up, the wind catches it, and it races away through the grass toward the LEFT, growing.
+Shot 5 (15–20s): Medium shot: @char_moral on the LEFT, standing now, the tin cup still in his hand, his other hand empty, looks past the lens to the RIGHT. Orange light grows on his face. Behind him two riders drop their cups and run. He says, very small: "That wasn't me either."
+Shot 6 (20–25s): The camera races backward just ahead of him: @char_moral sprints toward the LEFT straight through the camp, arms pumping, eyes wide, riders running in every direction behind him, the wagon canvas and the grass on fire on the RIGHT, sparks blowing past the lens.
+Shot 7 (25–30s): Very wide, high: the whole plain under dark orange smoke, late afternoon, a long line of fire and black smoke driving across it from the RIGHT, and far ahead of it on the LEFT one tiny man running alone.
+Style: photorealistic period film, 35mm, natural colour, fine grain, dry deadpan comedy.
+Sound (natural sound only, no music, no score): wind, a fire crackling and then roaring, men shouting far off, running boots, panting.
+```
+
+## S2 Ep 1 · 1B · Prairie fire: Sumit goes back for the hen (Seedance, 30 s, 1080p, Unlimited)
+Attach: `@char_sumit_v1`, `@char_fahim_v1`, `@prop_fahim-s-horse`
+```
+American high plains, winter 1899, late afternoon turned dark orange by smoke. A wall of prairie fire races through tall dry yellow grass, always coming from the RIGHT, driven by hard wind; the men always flee toward the LEFT. Handheld, close, shaken by every hoofbeat and gust; smoke, sparks and burning grass blow between the lens and the men. Fast shutter, real speed, never slow motion. Every shot starts in the middle of the action. Keep every face, beard and hairstyle EXACTLY as in the reference photos.
+@char_sumit_v1: black three-piece suit grey with ash, white wing collar, black bowler hat on his head in every shot, black trousers, black shoes, neat black beard. @char_fahim_v1: long tan-brown duster, black flat-brim hat on his head in every shot, grey waistcoat, dark trousers, neck bare, full black beard, riding @prop_fahim-s-horse, a very dark horse. One small live brown hen. Nobody looks at the camera. No music. No on-screen text or subtitles.
+Shot 1 (0–4s): Low in the grass, the camera racing backward: @char_fahim_v1 gallops straight at the lens, flames taller than the horse close behind him on the RIGHT, then hauls the frightened horse round hard, back toward the fire, and shouts: "Sumit! Leave it!"
+Shot 2 (4–9s): Shoulder height, running beside him: @char_sumit_v1 sprints the wrong way, toward the fire on the RIGHT, one hand holding his bowler down, coughing, one arm up against the heat. Beyond him the flames fill the RIGHT side of the frame.
+Shot 3 (9–13s): Ground level, close: a small wooden crate already lying open in the grass, a brown hen standing beside it, the wall of flames thirty yards behind her and coming fast, sparks falling round her. Two hands in black sleeves and white cuffs come in from the LEFT and scoop her up against a black waistcoat.
+Shot 4 (13–18s): The camera flies backward just ahead of him: @char_sumit_v1 runs toward the LEFT, the hen held tight under his left arm, his right arm pumping, the wall of fire filling the frame well behind him, gaining, burning grass flying past his shoulders. He yells at the hen, furious: "This is your fault!"
+Shot 5 (18–22s): Side-on, tracking fast, the fire roaring on the RIGHT: @char_sumit_v1 runs toward the LEFT, the hen under his left arm. The dark horse with @char_fahim_v1 comes up beside him, slowing to a trot; he leans far down out of the saddle, his left arm stretched toward the running man's right hand, closer and closer. The shot ends just before their hands meet.
+Shot 6 (22–26s): Close, shaking with the gallop: @char_sumit_v1 already sits behind @char_fahim_v1 on the horse, the hen's head sticking up between them, blinking, fire behind on the RIGHT. Only @char_fahim_v1 speaks, not turning round: "A chicken?" The other man's lips stay closed.
+Shot 7 (26–30s): Low and still in a wide, shallow river with broad bare sandbars: the dark horse with both men plunges off the low bank and past the lens toward the LEFT, water exploding over it. Far behind them the flames reach the bare sand and sink, sparks hissing out in the water.
+Style: photorealistic period film, 35mm, natural colour, deep orange fire against dark smoke, fine grain, urgent and physical.
+Sound (natural sound only, no music, no score): roaring fire, hard wind, hooves pounding, coughing, a hen clucking, water crashing.
+```
+Last words: "water crashing."
+
+## S2 Ep 1 · 1D · The morning after the fire (river camp; between 1B and 1C) (Seedance, 30 s)
+Attach: `@char_fahim_v1`, `@char_udoy_v1`, `@char_sumit_v1`, `@char_apurbo_v1`, `@char_moral`
+```
+A wide shallow river with sandbars on the American plains, winter 1899, cold grey early morning after a prairie fire: the far bank burnt black and smoking, thin ash falling like snow. Dry, deadpan comedy between tired men, played completely serious. Locked, wide, symmetrical frames and slow push-ins. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man has thick black hair to the crown. All five have grey ash on their clothes and a few smudges on their faces. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_fahim_v1: tan-brown duster, black flat-brim hat, grey waistcoat, dark trousers, neck bare. @char_udoy_v1: NO HAT, thick black wavy hair, big black beard, small round steel spectacles, dark brown tweed suit, green-and-white checked gamchha over his LEFT shoulder. @char_sumit_v1: black three-piece suit, white wing collar, black bowler hat. @char_apurbo_v1: flat cap, faded blue shirt, brown braces, brown trousers. @char_moral: NO HAT, thick black curly hair, olive-green collarless shirt, mustard neck cloth, cream braces, dark grey trousers.
+Shot 1 (0–4s): Wide and still: a black burnt plain, smoke rising, ash falling into the river; on a pale sandbar in front, a small fire with a black coffee pot and four tiny seated men.
+Shot 2 (4–8s): Medium shot, straight on: @char_sumit_v1 sits very upright on a log, his face smudged with grey ash, a clean brown hen sitting calmly on his knees. He wipes one speck of ash off the hen with a white handkerchief, and does not wipe his own face.
+Shot 3 (8–13s): Medium two-shot: @char_udoy_v1 on the LEFT with one lens of his spectacles covered in grey ash, @char_fahim_v1 on the RIGHT with a tin cup. Only @char_udoy_v1 speaks: "Forty miles of grass. Who burns forty miles of grass?" The lips of @char_fahim_v1 stay closed.
+Shot 4 (13–17s): Low and wide: out of the smoke on the LEFT @char_moral walks slowly through the shallow water toward the fire, grey with ash from head to foot, his face clearly recognisable, one brace hanging loose, an empty tin cup still in his hand.
+Shot 5 (17–22s): @char_moral stands dripping by the fire, looking at nobody. A long silence. Then he says: "Is there coffee?"
+Shot 6 (22–26s): Close-up, slowly pushing in: @char_apurbo_v1, his oldest friend, looks at him, then at the black plain behind, then at him again, and closes his eyes. His lips stay closed.
+Shot 7 (26–30s): Medium shot, still: @char_moral large on the LEFT, a full cup in his hands, looks straight ahead and drinks. Beyond him on the RIGHT, out of focus, four men round the fire slowly turn their heads and look at him.
+Style: photorealistic period film, 35mm, cold grey light, one small warm fire, natural colour, fine grain, long pauses.
+Sound (natural sound only, no music, no score): slow water, a small fire, a hen clucking softly, wet boots, coffee being poured.
+```
+
+## S2 Ep 1 · 1C · The hunters, and the man in the shawl (last scene of the episode) (Seedance, 30 s)
+Attach: `@char_arafat`, `@char_colonel_v1`
+```
+A small American railway town, winter 1899, blue dusk, light snow falling, oil lamps, a plank wall beside a railway platform. Quiet, cold and threatening; every shot moves slowly closer to one man. Keep both faces, beards and hairstyles EXACTLY as in the reference photos. Nobody looks at the camera. No music. No on-screen text or subtitles; no writing is ever readable, the poster is seen only from behind or from the edge.
+@char_colonel_v1: silver hair, neat silver mutton chops, dove-grey three-piece suit, grey top hat, white kid gloves, a silver-topped cane. @char_arafat, a tall, broad man: thick straight black hair, full to the crown, combed to one side, in full view, NO HAT, full black beard, worn dark navy sailor's coat, cream collarless shirt, dark grey trousers, cracked black riding boots, a long charcoal shawl with one thin cream stripe round his shoulders, both hands bare and empty.
+THE HUNTERS: ten rough, older, pale-skinned men with fair or grey beards, hats and long coats, rifles resting on their shoulders.
+Shot 1 (0–4s): Extreme close-up: a nail already half driven into a plank wall through the corner of a sheet of paper, only that blank corner in view. A small hammer in a white kid glove strikes it twice, hard; the paper shivers in the wind.
+Shot 2 (4–9s): The camera glides along five of THE HUNTERS from LEFT to RIGHT, lamplight on their beards, breath steaming, snow on their hats, all staring at the wall, greedy.
+Shot 3 (9–14s): Medium shot, slowly pushing in: @char_colonel_v1 on the RIGHT, both gloves on his cane, says pleasantly: "Twenty-five thousand dollars. Dead is acceptable." Behind him the men laugh low.
+Shot 4 (14–18s): Over the shoulders of the laughing men, the camera moves between them and finds @char_arafat standing alone at the back on the LEFT, snow on his dark hair, not laughing, perfectly still, his lips closed.
+Shot 5 (18–22s): @char_colonel_v1 on the RIGHT, @char_arafat on the LEFT, face to face, @char_arafat looking past him at the wall. Only @char_colonel_v1 speaks, curious: "And you? What will you do with the money?" The lips of @char_arafat stay closed.
+Shot 6 (22–26s): Tight close-up of @char_arafat, his eyes natural dark brown, fixed on the wall to the RIGHT, lamplight on his cheek only, snow falling between. After a long moment he says, low and calm, in English with a slight Bengali accent: "You keep it."
+Shot 7 (26–30s): Low, from behind, in falling snow: @char_arafat on a dark horse, the long shawl now drawn up over his head and shoulders, only a dark shape, rides slowly away from us down the empty street toward open country.
+Style: photorealistic period film, 35mm, natural colour, cold blue dusk, one warm lamp, shallow focus, fine grain.
+Sound (natural sound only, no music, no score): wind, two hammer blows, paper shivering, low laughter, slow hooves in snow, a lamp creaking.
+```
+
+## S2 Ep 2 · 2A · Eid in the snow (Seedance, 30 s)
+Attach: `@char_fahim_v1`, `@char_udoy_v1`, `@char_rakib_v1`, `@char_apurbo_v1`, `@char_sumit_v1`
+```
+A white, silent plain in the American West, the first of February, 1900, just after sunrise, deep fresh snow, pale gold sun, breath steaming. It is the morning of Eid, far from home. Gentle, warm and quiet; the brothers are happy for once. Slow, smooth camera. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man has thick black hair to the crown. No weapon is seen. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_fahim_v1: tan-brown duster, grey waistcoat, neck bare, black flat-brim hat. @char_udoy_v1: NO HAT, thick black wavy hair, big black beard, small round steel spectacles, dark brown tweed, green-and-white checked gamchha over his LEFT shoulder. @char_rakib_v1: NO HAT, thick short black hair, black wool coat, maroon shirt, dark brown trousers, blue-and-white checked gamchha at his neck. @char_apurbo_v1: flat cap, faded blue shirt, brown braces, a grey blanket round his shoulders. @char_sumit_v1: black three-piece suit, white wing collar, black bowler hat.
+Shot 1 (0–5s): Very wide, high, still, from behind: on clean blankets laid on the snow one very tall man stands alone in front, leading the prayer, and four men stand shoulder to shoulder in one straight row behind him, hands folded in front at the waist, heads a little bowed, facing the low sun. Every man is bareheaded with thick black hair or has a plain cloth tied over his head; their hats and boots stand in a neat line beside the blankets.
+Shot 2 (5–9s): Close, gliding slowly along the row at hand height: three pairs of folded hands, only the backs of the hands, right over left, different sleeves, cold red knuckles, steaming breath above.
+Shot 3 (9–14s): The prayer is over, hats and boots back on. Medium shot: @char_rakib_v1 on the LEFT embraces @char_apurbo_v1 on the RIGHT chest to chest, first one shoulder, then the other, then lifts him right off the snow. Only @char_rakib_v1 speaks, laughing, in Bangla: "EED moo-BAH-rahk, AW-poor-boh!" The lips of @char_apurbo_v1 stay closed.
+Shot 4 (14–19s): @char_udoy_v1 kneels at a small fire, stirring a black pot of sweet milk with thin broken noodles in it, a dented open milk tin beside the fire, steam covering his spectacles completely. He cannot see at all. He holds a full spoon out proudly to the wrong side, to nobody.
+Shot 5 (19–23s): @char_sumit_v1, eyes closed, tastes from a tin bowl. A long pause. He opens his eyes, and they are wet. He says quietly: "It tastes like home." 
+Shot 6 (23–27s): Medium close-up: @char_fahim_v1 stands apart on the RIGHT with an untouched bowl in his hands, watching the others on the LEFT, almost smiling. His lips stay closed. The almost-smile goes.
+Shot 7 (27–30s): What he sees: far away on the white horizon a thin line of dark riders, tiny, not moving. Snow begins to fall.
+Style: photorealistic period film, 35mm, pale gold and white, soft morning light, natural skin, fine grain.
+Sound (natural sound only, no music, no score): wind over snow, breath, boots crunching, a small fire, a pot bubbling, men laughing softly, then only wind.
+```
+
+## S2 Ep 2 · 2B · Attack in the snow (Seedance, 30 s)
+Attach: `@char_fahim_v1`, `@char_rakib_v1`, `@char_apurbo_v1`, `@prop_fahim-s-horse`
+```
+A white plain in the American West, February 1900, a sudden snowstorm, daylight nearly gone to grey, hard wind driving the snow from the RIGHT. The hunters attack from the RIGHT; the brothers fight and flee toward the LEFT. Handheld, close, breathless, shaken by every hoofbeat and blow; snow flies between the lens and the men in every shot. Fast shutter, real speed, never slow motion. Every shot starts in the middle of the action. Keep every face, beard and hairstyle EXACTLY as in the reference photos. No music. No on-screen text or subtitles. Nobody looks at the camera.
+@char_fahim_v1: tan-brown duster, black flat-brim hat, grey waistcoat, neck bare. @char_rakib_v1: NO HAT, thick short black hair, full to the crown, black wool coat, maroon shirt, dark brown trousers, blue-and-white checked gamchha at his neck, both hands empty. @char_apurbo_v1: flat cap, faded blue shirt, brown braces, a grey blanket tied round his shoulders.
+THE HUNTERS: big, older, pale-skinned men in heavy fur-collared coats, hats tied down with scarves, fair or grey beards white with ice, on brown horses.
+Shot 1 (0–4s): Inches above the snow, racing backward: hooves burst out of the white straight at the lens, three of THE HUNTERS plunging forward at a hard, heavy gallop, snow exploding.
+Shot 2 (4–8s): Handheld, running beside him: @char_rakib_v1 pushes @char_apurbo_v1 along toward the LEFT, one arm round his back, both stumbling in snow over their ankles, a dark rider growing out of the storm close behind them on the RIGHT. He shouts: "Run, AW-poor-boh! Run!"
+Shot 3 (8–12s): Close, violent: @char_rakib_v1 already hangs with both hands from the arm and coat of a mounted hunter, boots dragging in the snow; the hunter is pulled sideways out of the saddle and falls past the lens into deep snow, white everywhere.
+Shot 4 (12–17s): On the ground: @char_rakib_v1 and the hunter roll and punch in the snow, blood on his cut lip, red drops on white; the camera rolls and shakes with them. The hunter breaks loose and crawls away, holding his ribs.
+Shot 5 (17–21s): Handheld, low, shaken: @char_fahim_v1 on @prop_fahim-s-horse, a very dark horse, cuts hard across from the LEFT in front of two hunters, swinging a big sheet of pale wagon canvas over his head; it cracks open in the wind like a sail, right in front of their horses. The horses on the RIGHT shy and rear, and one rider pitches off into the deep snow and scrambles up on his hands and knees.
+Shot 6 (21–26s): Close on @char_apurbo_v1, alone, turning on the spot in the white, breath steaming, the camera circling him fast the other way. He can see nobody. ("bhai" is one quick syllable that rhymes with "my".) He shouts: "RAH-keeb bhai!" Only wind.
+Shot 7 (26–30s): His point of view: a tall dark shape stands in the falling snow, a long shawl over his head and shoulders, perfectly still, no face visible. A white gust fills the whole frame. When it clears there is only falling snow.
+Style: photorealistic period film, 35mm, grey-white storm, dark figures, natural colour, fine grain, frightening and physical.
+Sound (natural sound only, no music, no score): howling wind, muffled hooves, hard breathing, blows, canvas cracking like a whip, a horse snorting in fear, then only wind.
+```
