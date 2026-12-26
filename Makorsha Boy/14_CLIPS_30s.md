@@ -16,6 +16,9 @@ Seedance 2.6, 30 seconds, 16:9, 1080p, sound on, prompt enhancement off. The dia
 | 9 | Three tests, the mask (6) | **Keep**, take 1 |
 | 10 | Right above you (11B) | **Keep**, take 1. In the edit, trim about 0:02-0:03, where Suraya looks straight up at the ceiling |
 | 11 | Suraya in the rain (14) | Prompt ready |
+| 12 | Bad masks, one: bandana, goggles, embroidered (6, inside clip 9 at 0:20) | Prompt ready |
+| 13 | Bad masks, two: cardboard, patchwork (6, straight after clip 12) | Prompt ready |
+| 14 | Whose child are you? The monkey cap works (6B, after first flight) | Prompt ready |
 
 ## Clip 2: My Drawings
 
@@ -279,4 +282,62 @@ THE HERO is @char_makorsha_boy, a tiny 5-year-old, identical to his reference: c
 
 Only the named person speaks each line, lips matching. Suraya must almost understand, but not quite. Suraya is an adult but very short. Exactly one Suraya and one masked boy. Correct hands with five fingers. No web pattern, no emblem, no cape, no readable signs, no subtitles, no logos.
 Sound: heavy rain, passing cars, wet slippers, then the street noise fades until only rain and breathing remain, two soft pats on wet wool.
+```
+
+## Clip 12: Bad masks, one
+
+Attach `@char_ozil`, `@char_fahim`, `@suraya`, `@mask_bandana`, `@mask_goggles`, `@mask_flower`.
+
+```
+Very funny, fast 3D animated family adventure, soft rounded cartoon shapes, hand-painted textures, bright cold winter day in Queens, New York, patches of snow. Three short episodes joined by hard cuts. Big energetic action, then a dead stop for the joke. Comedy played completely straight. All speech is in English. No music.
+
+OZIL is @char_ozil, a small 5-year-old boy with black curly hair, red zip-up hoodie with one blue heart patch on his LEFT ELBOW, grey pajama trousers, navy rain boots. He is the same single boy in every episode; only his mask changes.
+FAHIM is @char_fahim, his uncle, a huge, very tall man with a full black beard, tan canvas jacket, holding a small notebook and a pencil. Deep, calm, serious.
+SURAYA is @suraya, exactly like her reference: his tiny 25-year-old aunt with huge round glasses and one long braid. Very loud, very high-pitched.
+
+0-10s: MASK ONE, exactly as in @mask_bandana: a red and white checked cloth tied over his hair with two eye holes. A crate tips over at the top of a steep snowy street and dozens of oranges bounce downhill. Ozil sprints after them, leaps over a bench, runs four steps sideways along a brick wall, slides on his knees through the snow and catches the very last orange in one hand. Perfect hero pose. An old shopkeeper with a grey bob and a white coat, her back turned the whole time, takes the orange without looking up and says: "Thank you, Ozil." His shoulders drop. Behind a bin, Fahim slowly crosses something out in his notebook.
+10-20s: MASK TWO, exactly as in @mask_goggles: blue swimming goggles and a long striped scarf wrapped over his nose. He charges heroically across a snowy rooftop, scarf streaming, but the goggles fog up completely white. Running blind, he bursts through a washing line. The end of his scarf catches on a hook, pulls tight, and spins him like a spinning top, unrolling the scarf, until he shoots off and lands head first in a deep soft snowdrift, only his boots sticking out. Three children walk past. All three wave at the boots and say together: "Hi, Ozil!" Fahim crosses out another line.
+20-30s: MASK THREE, exactly as in @mask_flower: a cream cloth eye mask embroidered with flowers and peacock feathers. Inside the house he tiptoes along a hallway, rolls across the floor, springs off a sofa and lands in the living room doorway, fists on hips. Suraya, folding laundry, looks up. A long silence. She shrieks with laughter: "OZIL! Is that my PILLOWCASE?" She holds up an embroidered pillowcase with a mask-shaped hole cut out of it and looks at us through the hole. In the doorway behind Ozil, Fahim very slowly hides a pair of scissors behind his back. Hold.
+
+Only the named person speaks each line, lips matching. Exactly one Ozil in every shot, always with only one mask. His real eyes are always visible. All falls are soft and harmless. Correct hands with five fingers. No cape, no web pattern, no emblem, no readable text, no subtitles, no logos.
+Sound: bouncing oranges, running boots, a scarf zipping, one soft snow whump, a pencil scratch after each failure, her huge high laugh.
+```
+
+## Clip 13: Bad masks, two
+
+Attach `@char_ozil`, `@char_fahim`, `@suraya`, `@mask_cardboard`, `@mask_patch`.
+
+```
+Very funny, fast 3D animated family adventure, soft rounded cartoon shapes, hand-painted textures, cold winter afternoon on a steep snowy street of small houses and shops in Queens, New York. Two short episodes joined by a hard cut. Big energetic action, then a dead stop for the joke. Comedy played completely straight. All speech is in English. No music.
+
+OZIL is @char_ozil, a small 5-year-old boy with black curly hair, red zip-up hoodie with one blue heart patch on his LEFT ELBOW, grey pajama trousers, navy rain boots. He is the same single boy throughout; only his mask changes.
+FAHIM is @char_fahim, his uncle, a huge, very tall man with a full black beard, tan canvas jacket. Deep, calm, serious.
+SURAYA is @suraya, exactly like her reference: his tiny 25-year-old aunt with huge round glasses, one long braid, teal cardigan. Very loud, very high-pitched.
+
+0-16s: MASK FOUR, exactly as in @mask_cardboard: a square of brown cardboard with two eye holes, scribbled with yellow, blue and red crayon, held on with string. A shopping cart full of groceries breaks loose at the top of the icy hill and races down. A fat grey pigeon is sitting in it, unbothered. Ozil chases it, jumps, lands inside on top of the bread, and they fly downhill together, weaving between a snowman and a parked car, snow spraying up on both sides, the camera racing right beside them. He throws both boots down, they grip the road like glue, and the cart grinds round in a huge spinning skid and stops one inch from a wall. Silence. He stands up in the cart, fists on hips. A lump of snow falls off a branch onto his head; the wet cardboard slowly folds down over his nose like a soggy pancake. Windows and doors open all along the street, one after another: "Good job, Ozil!" "Careful, Ozil!" "OZIL! Say hi to your mother!" The pigeon looks at him.
+16-30s: MASK FIVE, exactly as in @mask_patch: a homemade patchwork cloth mask over his nose and mouth, held on by elastic loops round his ears. Behind a wall, Fahim kneels and straightens it, pleased: "Good. This one covers your nose." A man walks past eating a hot snack covered in pepper. A little cloud of pepper drifts over the wall. Ozil's eyes water. "Ah... ah..." Fahim's face changes: "No. No, no, no, Ozil..." "CHOO!" The mask shoots off his face like a stone from a slingshot, flies all the way across the street, bounces off a lamp post and lands flat across Suraya's huge glasses as she walks along with her shopping bags. She stops dead, blind, arms out. Without a moment of doubt she shouts to the whole sky: "OZIL!" Every bird on the street takes off. Across the road, two heads, one huge and one tiny, sink slowly down behind the wall. Hold.
+
+Only the named person speaks each line, lips matching; the neighbours' lines come from the windows. Exactly one Ozil, always with only one mask. His real eyes are always visible until the cardboard folds. Nobody is hurt. No glowing thread in this scene. Correct hands with five fingers. No cape, no web pattern, no emblem, no readable text, no subtitles, no logos.
+Sound: cart wheels rattling faster and faster, spraying ice, one long skid, a wet cardboard flop, windows opening, a giant sneeze, elastic twang, a metal ping, wings.
+```
+
+## Clip 14: Whose child are you?
+
+Attach `@char_makorsha_boy`, `@char_ozil`, `@char_fahim`, `@suraya`.
+
+```
+Joyful, thrilling, then very funny 3D animated superhero adventure for families, soft rounded cartoon shapes, hand-painted textures. Blue winter dusk on a busy avenue of low shops in Queens, New York, warm windows, strings of coloured lights, light snow. Fast, playful camera that chases the hero. All speech is in English. No music.
+
+THE HERO is @char_makorsha_boy, a tiny 5-year-old, identical to his reference: chunky maroon knitted balaclava with one mustard stripe and a pom-pom, only his big brown eyes showing, red zip-up hoodie, one blue heart patch on his LEFT ELBOW, grey pajama trousers, navy rain boots. Without the balaclava his face is @char_ozil. This is one single boy. Smooth glowing white threads shoot from his hands.
+FAHIM is @char_fahim, his uncle, a huge, very tall man with a full black beard, tan canvas jacket. He knows the secret.
+SURAYA is @suraya, exactly like her reference: his tiny 25-year-old aunt with huge round glasses and one long braid, teal cardigan. Very loud, very high-pitched. She does not know the secret.
+
+0-4s: Fahim is at the top of a tall ladder, hanging coloured lights across the avenue. Suraya stands below, pointing: "Left! No, my left!" The ladder creaks, tips and begins to fall. She screams.
+4-11s: A red blur drops from a rooftop. The hero swings low over the traffic on a glowing thread, runs along the side of a moving bus, leaps, and fires a thread from each hand. One catches the ladder, one catches Fahim by the back of his jacket. The whole string of lights swings out and wraps around them in a glittering spiral. Everything stops. Fahim hangs in the air like a sack, one foot off the ground, turning slowly, perfectly calm.
+11-18s: The hero lands right in front of Suraya. She bends down until her huge glasses almost touch his mask. She looks at one eye. Then the other eye. He stops breathing. Behind her, Fahim, still hanging, squeezes his eyes shut. She gasps: "What a brave little boy! Whose child are you?" The hero's eyes go wide with joy: it works.
+18-23s: She spins round and shouts down the avenue, hands round her mouth: "OZIL! OZIL, come quick! There's a real hero! OZIL!" The hero looks left, looks right, panics, and zips straight up out of the picture on a thread.
+23-30s: "OZIL! Where is that boy? OZIIIIL!" Ozil, bareheaded, face as @char_ozil, hair sticking up, strolls round the corner with his hands in his pockets, out of breath, trying to look bored: "Yes, Khala?" She throws up her hands: "You MISSED him!" Ozil says: "Aw, man." Behind them Fahim, still hanging in the lights, slowly turns past. A tiny maroon pom-pom is sticking out of Ozil's back pocket. Hold.
+
+Only the named person speaks each line, lips matching. The hero and Ozil never appear in the same shot. Exactly one boy, one Fahim, one Suraya. Suraya is an adult but very short. Correct hands with five fingers. No cape, no web pattern, no emblem, no readable signs, no subtitles, no logos.
+Sound: a creaking ladder, a scream, threads snapping tight, a bus, tinkling lights, then silence and one slow rope creak.
 ```

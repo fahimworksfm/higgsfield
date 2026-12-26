@@ -19,7 +19,7 @@ Animated short film. December, Jamaica, Queens.
 **The name:** nobody in Queens can say Makorsha. Mackerel Boy. Macaroni Boy. At the end the whole avenue gets it right.
 **The egg:** a surprise egg opens into two halves. Ozil keeps the toy, somebody he loves gets the chocolate. It is "give me half", long before anyone says it.
 **How the webs work:** small ones come from his hands. Big ones still need a sneeze.
-**Names:** Ozil at school, and from Nana. Ozilla at home. Aiya from Safura. Pushpee only from Fahim. Suraya always says Ozilla; when she is truly frightened, she says Ozil. Makorsha (spider) Boy to the neighborhood.
+**Names:** Ozil at school, and from Nana. Ozilla at home. Aiya from Safura. Pushpee only from Fahim. Suraya says Ozilla when she is happy, and OZIL! when he is in trouble or she is frightened. Makorsha (spider) Boy to the neighborhood.
 
 ---
 
@@ -163,6 +163,8 @@ Three tests. Ozil sticks to a wall, a bathrobe belt tied round his waist, the ot
 
 > **FAHIM:** Three rules. Nobody knows. Home by eight. And never, *ever*, in front of Khala.
 
+**The bad masks.** Five homemade masks, five big rescues, and everybody still knows him. A checked bandana: "Thank you, Ozil." Goggles and a scarf: "Hi, Ozil!" An embroidered one: "OZIL! Is that my PILLOWCASE?" Crayoned cardboard: the whole street shouts his name. A patchwork one, until he sneezes: "OZIL!" Fahim crosses them all out.
+
 Fahim pulls a maroon monkey cap down over the boy's head, nose and all.
 
 > **OZIL:** It's itchy.
@@ -185,6 +187,19 @@ Try one: he swings like a dropped spoon and ends up in a washing line, wearing N
 > **OZIL:** AGAIN!
 >
 > **FAHIM:** *(on his back, getting his breath)* Small ones, hands. Big ones, sneeze. Got it.
+
+**6B. EXT. HILLSIDE AVENUE – DUSK. WHOSE CHILD ARE YOU?**
+Fahim's ladder falls. The hero catches it, and Fahim, in a swing of coloured lights. Suraya puts her glasses to his mask and looks into one eye, then the other.
+
+> **SURAYA:** What a brave little boy! Whose child are you?
+
+It works. Then she turns round and shouts for Ozil to come and see. He has to vanish, and stroll back.
+
+> **OZIL:** Yes, Khala?
+>
+> **SURAYA:** You MISSED him!
+
+---
 
 **7. INT. HALLWAY – MORNING, THEN CLASSROOM**
 Suraya gets him ready for school, the way she has every morning of his life.
