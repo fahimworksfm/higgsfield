@@ -13,7 +13,8 @@ Seedance 2.6, 30 seconds, 16:9, 1080p, sound on, prompt enhancement off. The dia
 | 6 | The spider bite (3) | **Keep**, take 1 |
 | 7 | My Names, second half of the narrated opening (0B) | **Keep**, take 1 |
 | 8 | Eight, best night ever, upside down (3-5) | Prompt ready |
-| 9 | Three tests, the mask (6) | Prompt ready |
+| 9 | Three tests, the mask (6) | **Keep**, take 1 |
+| 10 | Right above you (11B) | Prompt ready |
 
 ## Clip 2: My Drawings
 
@@ -234,4 +235,26 @@ THE CAP is the one worn in @char_makorsha_boy: a chunky maroon knitted balaclava
 
 Only the person named speaks each line, lips matching. Exactly one boy and one man. The thread is soft and harmless. Correct hands with five fingers. No cape, no web pattern, no emblem, no readable text, no subtitles, no logos.
 Sound: cold wind, a distant train, one small sad flop, a pepper grinder crunch, a giant sneeze, a pepper grinder rolling away, a puddle drip, one pigeon squawk.
+```
+
+## Clip 10: Right above you
+
+Attach `@char_makorsha_boy`, `@char_ozil`, `@suraya`, `@safura`.
+
+```
+Very funny, tense hide-and-seek comedy, 3D animated family film, soft rounded cartoon shapes, hand-painted textures. Night, a small crowded living room in an old rented house in Queens, New York: peeling pale blue walls, a white plaster ceiling, a brown sofa, coats on hooks, and one open kitchen doorway glowing deep amber with drifting steam, nobody visible inside. Clear, simple staging, perfect comic timing. All speech is in English. No music.
+
+THE BOY is @char_makorsha_boy, a tiny 5-year-old in a chunky maroon knitted balaclava with one mustard stripe and a pom-pom, only his big brown eyes showing, red zip-up hoodie, one blue heart patch on his LEFT ELBOW, grey pajama trousers, navy rain boots. Without the balaclava his face is @char_ozil. This is one single boy.
+SURAYA is @suraya, exactly like her reference: a tiny 25-year-old woman with huge round glasses, one long braid, teal cardigan. Very loud, very high-pitched, cheerful, fast.
+SAFURA is @safura, exactly like her reference: a tiny 2-year-old girl in a lavender sleepsuit with two pigtails sticking up.
+
+0-5s: Suraya walks into the room holding up one small sock, looking behind the sofa and under a cushion. She calls: "Ozilla? Where is he?" The camera glides slowly up past her head to the ceiling. The masked boy is stuck flat to the ceiling on his back, directly above her, arms and legs spread, eyes enormous, not breathing.
+5-10s: Safura toddles in, looks straight up, and her whole face lights up. She points at the ceiling with one tiny finger, bouncing: "Aiya! Up! Up!" On the ceiling, the boy shakes his head very fast.
+10-16s: Suraya, looking only at Safura, melts: "Up? Okay. Up you go!" She lifts the toddler high into the air above her head. Safura rises, thrilled, until she is nose to nose with her brother on the ceiling. She pats his woolly face with one little hand. He puts one finger to his mask: shhh.
+16-20s: Close-up: one of his navy boots slips off his foot and falls. A thin glowing white thread shoots down from his hand and catches the boot in the air, one inch above Suraya's hair. It hangs there, turning slowly. Suraya feels something. Her smile fades. Her eyes slowly begin to look up.
+20-24s: From the glowing kitchen comes a sharp sound of a wooden spoon on a pot: TAP TAP. Suraya spins round toward the kitchen. A plate of cut mango slides out along the floor through the doorway all by itself and stops at her feet. She frowns at it, puzzled, with Safura on her hip.
+24-30s: She turns back round. Ozil is sitting on the sofa, bareheaded, face as @char_ozil, hair messy, legs crossed, calmly eating a piece of mango, wearing only one boot. He says: "Hi, Khala." Suraya looks at him, at the plate, at the sofa. Behind her, the other boot drops from the ceiling, thud. Nobody moves. Safura grins and whispers: "Up." Hold.
+
+Only the named person speaks each line, lips matching. Suraya never sees him on the ceiling. The boy never appears in two places at once. The grandmother in the kitchen is never seen: only light, steam and sound. Correct hands with five fingers. No web pattern, no emblem, no readable text, no subtitles, no logos.
+Sound: soft footsteps, a floorboard creak, tiny bare feet, the zing of a thread, bangles jingling, two sharp spoon taps, a plate sliding on wood, one boot thud.
 ```
