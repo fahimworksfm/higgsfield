@@ -392,6 +392,34 @@
    "out": 29.95
   },
   {
+   "name": "thekey",
+   "clip": "ae33a17c",
+   "in": 0.4,
+   "out": 4.4,
+   "lines": [
+    {
+     "at": 2.9,
+     "to": 3.75,
+     "who": "Fahim",
+     "text": "You kept the key there."
+    }
+   ]
+  },
+  {
+   "name": "youlooked",
+   "clip": "ae33a17c",
+   "in": 5.6,
+   "out": 9.0,
+   "lines": [
+    {
+     "at": 7.3,
+     "to": 7.9,
+     "who": "Rosa",
+     "text": "You looked."
+    }
+   ]
+  },
+  {
    "name": "torches",
    "clip": "ad0e6ec9",
    "in": 0.08,
@@ -400,10 +428,24 @@
    "bed": null
   },
   {
+   "name": "runsout",
+   "clip": "ae33a17c",
+   "in": 9.9,
+   "out": 12.6,
+   "bed": null
+  },
+  {
    "name": "thrown",
    "clip": "ad0e6ec9",
    "in": 4.5,
    "out": 6.35,
+   "bed": null
+  },
+  {
+   "name": "mask",
+   "clip": "9a2ef244",
+   "in": 4.35,
+   "out": 8.3,
    "bed": null
   },
   {
@@ -464,9 +506,9 @@
   },
   {
    "name": "horses",
-   "clip": "ad0e6ec9",
-   "in": 17.0,
-   "out": 18.5,
+   "clip": "ae33a17c",
+   "in": 13.3,
+   "out": 14.8,
    "bed": null
   },
   {
@@ -498,6 +540,30 @@
    "in": 5.7,
    "out": 7.62,
    "bed": null
+  },
+  {
+   "name": "rakibbhai",
+   "clip": "ae33a17c",
+   "in": 17.0,
+   "out": 20.6,
+   "bed": null,
+   "lines": [
+    {
+     "at": 17.1,
+     "to": 20.5,
+     "who": "Apurbo",
+     "text": "Rakib bhai!",
+     "db": 2
+    }
+   ],
+   "sub": [
+    {
+     "at": 17.3,
+     "to": 20.5,
+     "text": "Brother Rakib!"
+    }
+   ],
+   "tail": 0.35
   },
   {
    "name": "whistle",
@@ -592,6 +658,20 @@
    "clip": "f1399b0b",
    "in": 24.72,
    "out": 29.85,
+   "bed": null
+  },
+  {
+   "name": "rosabarn",
+   "clip": "ae33a17c",
+   "in": 21.0,
+   "out": 23.7,
+   "bed": null
+  },
+  {
+   "name": "cross",
+   "clip": "ae33a17c",
+   "in": 26.6,
+   "out": 29.9,
    "bed": null
   },
   {

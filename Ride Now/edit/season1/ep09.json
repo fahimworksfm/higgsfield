@@ -114,15 +114,15 @@
   },
   {
    "name": "charge",
-   "clip": "bf0b0be6",
-   "in": 0.75,
-   "out": 3.75
+   "clip": "4c4c44b9",
+   "in": 1.75,
+   "out": 4.75
   },
   {
    "name": "pew",
-   "clip": "bf0b0be6",
-   "in": 3.9167,
-   "out": 5.9167
+   "clip": "4c4c44b9",
+   "in": 6.4,
+   "out": 8.4
   },
   {
    "name": "apple",
@@ -404,24 +404,60 @@
   },
   {
    "name": "sap",
-   "clip": "56767240",
-   "in": 11.5,
-   "out": 13.9167,
-   "xf": 20,
+   "clip": "8d10344a",
+   "in": 1.4,
+   "out": 3.8167,
+   "bed": null,
+   "xf": 20
+  },
+  {
+   "name": "plates",
+   "clip": "8d10344a",
+   "in": 4.1,
+   "out": 7.7,
+   "bed": null
+  },
+  {
+   "name": "bhalo",
+   "clip": "8d10344a",
+   "in": 8.9,
+   "out": 13.15,
+   "bed": null,
+   "lines": [
+    {
+     "at": 12.35,
+     "to": 12.75,
+     "who": "Mizan",
+     "text": "Bhalo."
+    }
+   ],
+   "sub": [
+    {
+     "at": 12.2,
+     "to": 13.15,
+     "text": "Good."
+    }
+   ]
+  },
+  {
+   "name": "holdsit",
+   "clip": "8d10344a",
+   "in": 13.45,
+   "out": 16.6,
    "bed": null
   },
   {
    "name": "home",
-   "clip": "56767240",
-   "in": 15.0,
-   "out": 19.0,
+   "clip": "8d10344a",
+   "in": 25.6,
+   "out": 29.6,
    "bed": null
   },
   {
    "name": "cuffs",
-   "clip": "7f73dced",
-   "in": 25.4167,
-   "out": 27.75,
+   "clip": "4c4c44b9",
+   "in": 18.0,
+   "out": 21.2,
    "mute": true,
    "over": [
     {
@@ -484,10 +520,9 @@
   },
   {
    "name": "ledger",
-   "clip": "2fe6df08",
-   "in": 27.4583,
-   "out": 29.9583,
-   "grade": "colorbalance=rm=.05:bm=-.09,eq=gamma=0.88",
+   "clip": "4c4c44b9",
+   "in": 24.9,
+   "out": 27.4,
    "bed": "b_prairie"
   },
   {
@@ -576,7 +611,7 @@
    "file": "cues/e9_home",
    "cue_in": 0,
    "from": "cups",
-   "offset": 0.0417,
+   "offset": 11.0417,
    "to": "home",
    "end_offset": -0.025,
    "db": -8,

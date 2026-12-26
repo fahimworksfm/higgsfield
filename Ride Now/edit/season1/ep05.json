@@ -340,6 +340,65 @@
    ]
   },
   {
+   "name": "m_boy",
+   "clip": "c1d97875",
+   "in": 1.0,
+   "out": 3.0,
+   "bed": null,
+   "lead": 0.35
+  },
+  {
+   "name": "m_reach",
+   "clip": "c1d97875",
+   "in": 5.9,
+   "out": 7.9,
+   "bed": null
+  },
+  {
+   "name": "m_bhai",
+   "clip": "c1d97875",
+   "in": 8.7,
+   "out": 11.4,
+   "bed": null,
+   "lines": [
+    {
+     "at": 9.8,
+     "to": 11.3,
+     "who": "Boy",
+     "text": "Bhai!"
+    }
+   ],
+   "sub": [
+    {
+     "at": 9.75,
+     "to": 11.4,
+     "text": "Brother!"
+    }
+   ]
+  },
+  {
+   "name": "m_hands",
+   "clip": "c1d97875",
+   "in": 11.7,
+   "out": 14.4,
+   "bed": null
+  },
+  {
+   "name": "m_turns",
+   "clip": "c1d97875",
+   "in": 17.0,
+   "out": 19.9,
+   "bed": null
+  },
+  {
+   "name": "m_alone",
+   "clip": "c1d97875",
+   "in": 26.2,
+   "out": 28.8,
+   "bed": null,
+   "tail": 0.5
+  },
+  {
    "name": "jani",
    "clip": "ffeb033a",
    "in": 15.35,
@@ -581,6 +640,97 @@
    "bed": "b_prairie"
   },
   {
+   "name": "growl",
+   "clip": "7cdef445",
+   "in": 0.7,
+   "out": 3.9,
+   "bed": "b_prairie"
+  },
+  {
+   "name": "hold",
+   "clip": "7cdef445",
+   "in": 4.7,
+   "out": 7.5,
+   "bed": "b_prairie"
+  },
+  {
+   "name": "nothungry",
+   "clip": "7cdef445",
+   "in": 9.1,
+   "out": 11.8,
+   "lines": [
+    {
+     "at": 10.4,
+     "to": 11.05,
+     "who": "Apurbo",
+     "text": "I'm not hungry."
+    }
+   ],
+   "bed": "b_prairie"
+  },
+  {
+   "name": "ammasays",
+   "clip": "7cdef445",
+   "in": 12.75,
+   "out": 15.2,
+   "lines": [
+    {
+     "at": 13.65,
+     "to": 14.6,
+     "who": "Fahim",
+     "text": "Amma says eat."
+    }
+   ],
+   "bed": "b_prairie"
+  },
+  {
+   "name": "takes",
+   "clip": "7cdef445",
+   "in": 16.0,
+   "out": 20.7,
+   "bed": "b_prairie"
+  },
+  {
+   "name": "slowly",
+   "clip": "7cdef445",
+   "in": 22.1,
+   "out": 25.58,
+   "lines": [
+    {
+     "at": 22.8,
+     "to": 23.55,
+     "who": "Rakib",
+     "text": "Aste kha."
+    },
+    {
+     "at": 24.45,
+     "to": 25.5,
+     "who": "Rakib",
+     "text": "Keu nebe na."
+    }
+   ],
+   "sub": [
+    {
+     "at": 22.75,
+     "to": 24.2,
+     "text": "Eat slowly."
+    },
+    {
+     "at": 24.4,
+     "to": 25.58,
+     "text": "Nobody will take it."
+    }
+   ],
+   "bed": "b_prairie"
+  },
+  {
+   "name": "rideon",
+   "clip": "7cdef445",
+   "in": 25.85,
+   "out": 29.0,
+   "bed": "b_prairie"
+  },
+  {
    "name": "tomorrow",
    "clip": "f790e054",
    "in": 22.1,
@@ -688,10 +838,21 @@
    "cue_in": 0,
    "from": "ride1",
    "offset": -0.17,
+   "to": "paper",
+   "end_offset": -0.33,
+   "db": -7,
+   "fin": 0.002,
+   "fout": 0.05
+  },
+  {
+   "file": "cues/e5_road_nochacha",
+   "cue_in": 9.6,
+   "from": "tomorrow",
+   "offset": -2.155,
    "to": "end",
    "end_offset": -0.0617,
    "db": -7,
-   "fin": 0.002,
+   "fin": 0.01,
    "fout": 0.01
   }
  ]

@@ -156,11 +156,77 @@
    "tail": 0
   },
   {
+   "name": "cup",
+   "clip": "1462822c",
+   "in": 1.5,
+   "out": 3.5,
+   "bed": "b_creek"
+  },
+  {
+   "name": "stopit",
+   "clip": "1462822c",
+   "in": 4.3,
+   "out": 6.9,
+   "lines": [
+    {
+     "at": 4.95,
+     "to": 5.75,
+     "who": "Rosa",
+     "text": "Where do you stop it?"
+    }
+   ],
+   "bed": "b_creek"
+  },
+  {
+   "name": "wedont",
+   "clip": "1462822c",
+   "in": 9.2,
+   "out": 11.3,
+   "lines": [
+    {
+     "at": 10.1,
+     "to": 10.5,
+     "who": "Fahim",
+     "text": "We don't."
+    }
+   ],
+   "bed": "b_creek"
+  },
+  {
+   "name": "slide",
+   "clip": "1462822c",
+   "in": 12.2,
+   "out": 16.0,
+   "bed": "b_creek"
+  },
+  {
+   "name": "ours",
+   "clip": "1462822c",
+   "in": 21.0,
+   "out": 23.8,
+   "lines": [
+    {
+     "at": 21.6,
+     "to": 22.25,
+     "who": "Fahim",
+     "text": "That one's ours."
+    }
+   ],
+   "bed": "b_creek"
+  },
+  {
+   "name": "tremble",
+   "clip": "1462822c",
+   "in": 26.5,
+   "out": 29.4,
+   "tail": 0,
+   "bed": "b_creek"
+  },
+  {
    "name": "loco",
-   "clip": "7e5307b9",
-   "in": 0.0417,
-   "out": 4.5833,
-   "grade": "colorbalance=rm=.008:bm=-.012:rh=.022:bh=-.035",
+   "clip": "378e8ca0",
+   "in": 0.1,
+   "out": 4.6417,
    "bed": null
   },
   {
@@ -186,9 +252,9 @@
   },
   {
    "name": "rakib",
-   "clip": "23ac23e0",
-   "in": 12.0833,
-   "out": 15.4167,
+   "clip": "378e8ca0",
+   "in": 5.1,
+   "out": 8.4333,
    "bed": null
   },
   {
@@ -240,9 +306,16 @@
    "gain": -2
   },
   {
+   "name": "flies",
+   "clip": "378e8ca0",
+   "in": 8.77,
+   "out": 12.94,
+   "bed": null
+  },
+  {
    "name": "leap",
    "clip": "23ac23e0",
-   "in": 23.4583,
+   "in": 27.625,
    "out": 29.0833,
    "bed": null
   },
@@ -256,11 +329,10 @@
   },
   {
    "name": "roar",
-   "clip": "5447646b",
-   "in": 0.75,
-   "out": 2.5833,
+   "clip": "378e8ca0",
+   "in": 13.95,
+   "out": 15.7833,
    "bed": null,
-   "grade": "huesaturation=colors=r+m:saturation=-0.25,colorbalance=rh=.04:bh=-.05",
    "gain": -2
   },
   {
@@ -335,10 +407,9 @@
   },
   {
    "name": "gap",
-   "clip": "5447646b",
-   "in": 16.0833,
-   "out": 17.5833,
-   "grade": "eq=saturation=.85:contrast=.96",
+   "clip": "378e8ca0",
+   "in": 16.2,
+   "out": 17.7,
    "bed": null,
    "gain": -2
   },
@@ -352,19 +423,17 @@
   },
   {
    "name": "gap2",
-   "clip": "5447646b",
-   "in": 17.9583,
-   "out": 18.9583,
-   "grade": "eq=saturation=.85:contrast=.96",
+   "clip": "378e8ca0",
+   "in": 18.75,
+   "out": 19.75,
    "bed": null,
    "gain": -2
   },
   {
    "name": "jump",
-   "clip": "5447646b",
-   "in": 21.4167,
-   "out": 24.4583,
-   "grade": "colorbalance=rm=.008:bm=-.012:rh=.022:bh=-.035",
+   "clip": "378e8ca0",
+   "in": 20.0,
+   "out": 23.0417,
    "bed": null,
    "gain": -2
   },
@@ -378,10 +447,9 @@
   },
   {
    "name": "alone",
-   "clip": "060cfa7f",
-   "in": 26.1667,
-   "out": 29.9167,
-   "grade": "null[gcar];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep10_car.mkv',setpts=PTS-STARTPTS,format=yuv420p[ocar];[gcar]format=yuv420p[hcar];[hcar][ocar]overlay=0:0:eof_action=repeat",
+   "clip": "378e8ca0",
+   "in": 26.1,
+   "out": 29.85,
    "bed": null
   },
   {
@@ -577,13 +645,34 @@
    ]
   },
   {
+   "name": "saddle",
+   "clip": "6c1388fc",
+   "in": 0.6,
+   "out": 5.7,
+   "bed": "b_prairie"
+  },
+  {
+   "name": "takesrein",
+   "clip": "6c1388fc",
+   "in": 6.6,
+   "out": 10.9,
+   "bed": "b_prairie"
+  },
+  {
+   "name": "beside",
+   "clip": "6c1388fc",
+   "in": 11.35,
+   "out": 13.95,
+   "crop": "1280:720:640:150",
+   "bed": "b_prairie"
+  },
+  {
    "name": "riders",
-   "clip": "82e0ef07",
-   "in": 26.375,
-   "out": 29.9583,
-   "speed": 0.72,
+   "clip": "6c1388fc",
+   "in": 22.2,
+   "out": 27.1,
    "bed": "b_prairie",
-   "grade": "null[griders];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep10_riders5.mkv',setpts=PTS-STARTPTS,format=yuv420p[oriders];[griders]format=yuv420p[hriders];[hriders][oriders]overlay=0:0:eof_action=repeat",
+   "grade": "null[gfive];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep10_fifth.mkv',setpts=PTS-STARTPTS,format=yuv420p[ofive];[gfive]format=yuv420p[hfive];[hfive][ofive]overlay=0:0:eof_action=repeat",
    "fout": 22
   },
   {
@@ -720,7 +809,7 @@
    "file": "cues/e10_roof",
    "cue_in": 0,
    "from": "leap",
-   "offset": 5.6197,
+   "offset": 1.453,
    "to": "soles",
    "end_offset": -3.2637,
    "db": -2,
@@ -752,8 +841,8 @@
   {
    "file": "cues/e10_brothers",
    "cue_in": 0,
-   "from": "write",
-   "offset": 4.3833,
+   "from": "saddle",
+   "offset": 2.4,
    "to": "onefire",
    "end_offset": -3.2917,
    "db": -3,

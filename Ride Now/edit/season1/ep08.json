@@ -201,6 +201,27 @@
    "gain": 2
   },
   {
+   "name": "yard",
+   "clip": "73614fc7",
+   "in": 0.8,
+   "out": 3.5,
+   "grade": "eq=gamma=1.12:saturation=0.95"
+  },
+  {
+   "name": "nod",
+   "clip": "73614fc7",
+   "in": 5.2,
+   "out": 8.8,
+   "grade": "eq=gamma=1.12:saturation=0.95"
+  },
+  {
+   "name": "looksup",
+   "clip": "73614fc7",
+   "in": 9.7,
+   "out": 12.5,
+   "grade": "eq=gamma=1.12:saturation=0.95"
+  },
+  {
    "clip": "c01b8465",
    "in": 0.08,
    "out": 2.9,
@@ -268,11 +289,32 @@
    "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02"
   },
   {
+   "name": "breath",
+   "clip": "73614fc7",
+   "in": 13.0,
+   "out": 15.9,
+   "grade": "eq=gamma=1.12:saturation=0.95"
+  },
+  {
+   "name": "letsgo",
+   "clip": "73614fc7",
+   "in": 17.3,
+   "out": 21.6,
+   "grade": "eq=gamma=1.12:saturation=0.95"
+  },
+  {
    "clip": "c01b8465",
    "in": 19.66,
    "out": 24.3,
    "name": "saves",
    "grade": "eq=saturation=0.92,colorbalance=rm=-.015:bm=.02"
+  },
+  {
+   "name": "lost",
+   "clip": "73614fc7",
+   "in": 25.8,
+   "out": 28.9,
+   "grade": "eq=gamma=1.12:saturation=0.95"
   },
   {
    "clip": "71537b1c",
@@ -311,11 +353,47 @@
    ]
   },
   {
-   "clip": "7b9d582d",
-   "in": 12.2,
-   "out": 17.1,
    "name": "knot",
-   "grade": "eq=gamma=1.18:contrast=1.06:saturation=0.76,colorbalance=rm=.03:bm=-.04"
+   "clip": "cb6521e2",
+   "in": 0.4,
+   "out": 4.6,
+   "grade": "eq=saturation=0.84:gamma=0.94,colorbalance=rh=-.03:bm=.04:bh=.06"
+  },
+  {
+   "name": "mz_clean",
+   "clip": "cb6521e2",
+   "in": 5.2,
+   "out": 8.7,
+   "grade": "eq=saturation=0.84:gamma=0.94,colorbalance=rh=-.03:bm=.04:bh=.06"
+  },
+  {
+   "name": "mz_book",
+   "clip": "cb6521e2",
+   "in": 11.4,
+   "out": 15.0,
+   "grade": "eq=saturation=0.84:gamma=0.94,colorbalance=rh=-.03:bm=.04:bh=.06"
+  },
+  {
+   "name": "mz_up",
+   "clip": "cb6521e2",
+   "in": 15.35,
+   "out": 18.7,
+   "grade": "eq=saturation=0.84:gamma=0.94,colorbalance=rh=-.03:bm=.04:bh=.06"
+  },
+  {
+   "name": "mz_away",
+   "clip": "cb6521e2",
+   "in": 19.4,
+   "out": 23.4,
+   "grade": "eq=saturation=0.84:gamma=0.94,colorbalance=rh=-.03:bm=.04:bh=.06"
+  },
+  {
+   "name": "follows",
+   "clip": "cb6521e2",
+   "in": 25.0,
+   "out": 26.9,
+   "grade": "eq=saturation=0.84:gamma=0.94,colorbalance=rh=-.03:bm=.04:bh=.06",
+   "bed": null
   },
   {
    "clip": "bf7191d3",
@@ -505,7 +583,7 @@
    "from": "notme",
    "offset": 2.8083,
    "to": "knot",
-   "end_offset": -3.0417,
+   "end_offset": -2.3334,
    "db": -8,
    "fin": 0.002,
    "fout": 0.01

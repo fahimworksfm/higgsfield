@@ -245,6 +245,20 @@
    "hflip": true
   },
   {
+   "name": "hands",
+   "clip": "9a2ef244",
+   "in": 16.5,
+   "out": 19.7,
+   "bed": "b_creek2"
+  },
+  {
+   "name": "kneels",
+   "clip": "9a2ef244",
+   "in": 21.4,
+   "out": 25.5,
+   "bed": "b_creek2"
+  },
+  {
    "clip": "6b60ab3d",
    "in": 12.2,
    "out": 14.85,
@@ -262,10 +276,10 @@
    "gain": 4
   },
   {
-   "clip": "0fd25f98",
-   "in": 0.05,
-   "out": 2.75,
    "name": "creek",
+   "clip": "472a9c6e",
+   "in": 1.88,
+   "out": 4.5883,
    "bed": null,
    "gain": 4
   },
@@ -294,11 +308,17 @@
    "grade": "lut3d=file='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep07_red.cube'"
   },
   {
-   "clip": "6b60ab3d",
-   "in": 20.35,
-   "out": 24.55,
+   "name": "lives",
+   "clip": "472a9c6e",
+   "in": 18.75,
+   "out": 23.3,
+   "bed": "b_creek2"
+  },
+  {
    "name": "scarf",
-   "grade": "eq=gamma=1.45:contrast=1.06:saturation=0.8"
+   "clip": "472a9c6e",
+   "in": 23.8,
+   "out": 29.6
   },
   {
    "clip": "b8975431",
