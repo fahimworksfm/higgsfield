@@ -4,6 +4,8 @@ Never shorten Apurbo to "Apu": in Bangla it means "big sister".
 
 **1B checked (job a2a8f3e0): excellent, all seven usable.** Fahim turns back 0.0-3.4 · Sumit into the heat 3.6-8.8 · the hen and the hands 9.0-12.2 · Sumit runs with her 12.6-17.4 (line about 16.0-17.3) · the reach 17.6-21.4 · on the horse 22.0-25.4 (the hen faces us; Fahim's lips move longer than the two written words, check the line by ear) · the river 25.6-28.2, then the fire dies down at the bank to 29.9.
 
+**1A checked (job 6b9b5e76): excellent, no retake.** Through the riders to Moral 0.0-4.8 ("It wasn't me." about 3.9-4.7) · Mateo and the rope 5.0-8.4 (the knot is not readable, the open rope hangs from his palm; "Nobody asked you yet." 7.4-8.3) · Moral's eyes 8.6-11.4 · the cheroot catches 12.0-14.8 · "That wasn't me either." 15.0-20.0 (line 18.8-19.6) · the run 20.2-25.0 (one saddled horse stands near the wagon until the end; leave by 23.0 if it worries anyone) · the fire from above 25.3-29.9, Moral a tiny dot on the LEFT.
+
 ## S2 Ep 1 · 1A · "It wasn't me." Moral starts the fire (Seedance, 30 s)
 Attach: `@char_moral`, `@char_mateo_v1`
 ```
