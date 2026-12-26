@@ -28,7 +28,8 @@ Unchecked: the screenwriter wants Arafat sent to the Andaman prison islands. A d
 | 9 | Pierce takes Rosa's valley. Udoy burns the ledger. Rakib comes back | the valley | Apurbo's dog and a guard |
 | 10 | Seven brothers ride together for the first time | last fight with Pierce | one small one, early |
 
-**Who dies (proposal):** Mizan, saving Arafat. Screenwriter yes; Critics B 5 of 7. Nobody wants Arafat to die.
+**Who dies [creator, 26 Dec: decided]:** Mizan, saving Arafat, in Ep 10. Screenwriter yes; Critics B 5 of 7. Nobody wants Arafat to die.
+**His death (proposal):** Pierce aims at Arafat; Mizan steps in front. Fahim holds him, as Rakib held Toofan. He never says sorry and never explains. He asks only: "Did she eat?" They bury him themselves, Muslim rites, facing the qibla; Fahim says his name for the first time since Season 1 began. In his coat: the last money for Amma, already wrapped. On the crew sheet Fahim writes Arafat's name again, below the crossed-out one.
 **Last scene:** Amma's door in Bengal. A knock. She sets out a plate. We do not see who it is. (Critics B 7 of 7.)
 **Don't give the twist away:** no friendly seventh cup in Ep 2; Fahim's face stays unreadable in Ep 4; Mizan never says who crossed the name out before Ep 7.
 **Apurbo's story:** he lived the life Arafat lost.
