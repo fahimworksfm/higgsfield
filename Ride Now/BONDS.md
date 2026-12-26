@@ -47,6 +47,8 @@ Style: Roger Deakins natural light, 35mm film grain, realistic water and fish, t
 Sound (natural sound only, no music, no score): a fast river, birds, a line humming tight, a fish flapping twice on wet grass, water dripping from a wet man, one splash.
 ```
 
+**P2 checked (job 5c78ccdb, 26 Dec UTC): excellent, no retake.** Wide, Udoy waits 0.0-3.8 (about 2.5 is enough) · "Whenever you're ready." 4.0-7.4 (words 6.3-7.0) · Fahim behind the boulder lifts the trout 7.6-11.4 (the line is already there: start at 9.0) · the trout in his hands, gone with a splash 11.6-15.0 (13.0-15.0 is enough) · the pole bends, the trout lands 15.2-19.7 (end about 17.5) · Udoy looks at the fish, at Fahim; Fahim studies the sky 20.0-24.4 ("It's a good fish." about 22.9-24.0, not confirmed by software) · the gamchha round his neck, the trout flips back in 24.6-29.9 (flip 27.2-27.7, splash about 28.3; both look at the water). Udoy wears his full suit; Fahim's shirt looks nearly dry, the puddle tells it: add dripping.
+
 ## P3 · Six cans (Moral and Apurbo)
 Attach: `@char_moral`, `@char_apurbo_v1`, `@prop_camp-dog`
 ```
