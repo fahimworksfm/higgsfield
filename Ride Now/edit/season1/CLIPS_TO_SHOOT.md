@@ -1,5 +1,7 @@
 # Ride Now: clips to shoot
 
+**Already cut into the episodes: 1 to 7, 9 to 13, 16 and 17** (see NEW_CLIPS_CUT.md). Still to shoot: 8 (new words, the first version was blocked), 14, and 15 if you like.
+
 ## 1. The river: he lives · Episode 7 · must
 **Now:** Fahim stops Rakib's fist, but we only see an arm. The man looks dead, and your crew never kills. Rakib is also dry a moment after the river.
 **With the clip:** We see Fahim's face as they stop the punch, the man crawls out alive, and the scarf goes round a neck that's still wet.
@@ -172,7 +174,7 @@ Sound (natural sound only, no music, no score, no musical tones): an iron ladle 
 
 ## 8. Forty-one doors · Episode 10 · nice
 **Now:** “Forty-one widows. Forty-one shares.” But we never see one door.
-**With the clip:** Four women find a bundle on their step at dawn, and nobody signs it.
+**With the clip:** Four homes find a bundle on their step at dawn, and nobody signs it.
 **In the edit:** 9 to 12 seconds, right after the handshake at sunset.
 If you shoot only one of these six, shoot this one.
 
@@ -181,15 +183,15 @@ Attach: @char_apurbo_v1, @char_udoy_v1, @prop_udoy-s-horse
 Keep both men's faces and hair EXACTLY as in their reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles; no lettering or numbers anywhere. No weapon is seen. Nobody speaks.
 @char_udoy_v1: thick black wavy hair full to the crown, NO HAT, big beard, small ROUND steel spectacles, old dark brown tweed suit, green-and-white checked gamchha over his own LEFT shoulder. @prop_udoy-s-horse is his horse.
 @char_apurbo_v1: a grown man of about 25, short, a short beard, his own thick black hair full to the crown, NO HAT, faded blue shirt, brown braces.
-Each woman appears in one shot only, alone; they are four different women, plain, tired, dignified, with natural faces and simple clothes worn by years of work. THE BUNDLE is a small heavy parcel of plain undyed cloth tied with string, the size of a loaf of bread, the same in every shot, never opened.
+Four different homes. No resident's face is ever seen: only hands, sleeves, a skirt, a back, a shape in a doorway; plain clothes worn by years of work. THE BUNDLE is a small heavy parcel of plain undyed cloth tied with string, the size of a loaf of bread, the same in every shot, never opened.
 The American West, 1899, very early morning, cold pale light turning gold, long shadows, mist lying low, poor small houses far apart along an empty dirt road. The riders always leave toward the RIGHT. Seven separate shots with clean cuts, 30 seconds. The camera is still in every shot. Quiet, like a secret.
 Shot 1 (0–4s): Close, no faces, at the height of a worn wooden doorstep: a man's brown hand in a rolled blue shirt sleeve sets THE BUNDLE down on the step without a sound, and goes away.
-Shot 2 (4–8s): Medium shot, side-on: a plain plank door opens. A Black woman of about fifty, a grey shawl, a white head cloth, looks out at the empty road first, and only then down at her step.
-Shot 3 (8–12s): Medium shot: a low adobe house, a blue wooden door already open. An old Mexican woman in black sits down slowly on her own doorstep beside THE BUNDLE and lays her flat hand on it, as if it were a sleeping animal.
-Shot 4 (12–16s): Close-up: a thin red-haired woman of about forty in a faded brown dress, standing in her doorway, looking down. She isn't smiling and she isn't crying. She lifts her eyes and looks far away to the RIGHT.
-Shot 5 (16–20s): Low, from inside a dark room, looking out through an open door: a Chinese woman of about forty in a plain dark blue jacket stands in the bright doorway with her back to us, THE BUNDLE held in both arms against her chest, looking out.
+Shot 2 (4–8s): Low and close, at the height of the step: a plain plank door opens inward; the hem of a grey skirt and a pair of cracked old boots stop at the sill. THE BUNDLE lies in front of them. The boots don't move.
+Shot 3 (8–12s): Close, no faces: the doorstep of a low adobe house, a blue wooden door behind. An old brown hand with a thin black cuff comes down slowly and lies flat on THE BUNDLE, as if it were a sleeping animal, and stays there.
+Shot 4 (12–16s): Close, no faces: two thin freckled hands in faded brown sleeves hold THE BUNDLE against an apron. One hand lets go, and wipes itself slowly on the apron, twice.
+Shot 5 (16–20s): Low, from inside a dark room, looking out through an open door: the dark shape of someone small in a plain long jacket stands in the bright doorway with their back to us, THE BUNDLE held in both arms against the chest, looking out at the road.
 Shot 6 (20–24s): Medium shot, moving gently with him: @char_udoy_v1 rides at a walk toward the RIGHT, a closed notebook under his arm. He doesn't turn round. He takes one deep breath and lets it go. His lips stay closed.
-Shot 7 (24–30s): Wide, still, from behind the first house: one small open door on the LEFT, a woman standing in it, and far down the long road on the RIGHT two tiny riders going away into the low sun. They don't look back. Hold.
+Shot 7 (24–30s): Wide, still, from behind the first house: one small open door on the LEFT, a tiny dark figure standing in it, seen from behind, and far down the long road on the RIGHT two tiny riders going away into the low sun. They don't look back. Hold.
 Style: Roger Deakins natural light, cold blue turning to pale gold, 35mm film grain, natural skin, realistic motion, the faces exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): early birds, one far rooster, wood touching wood, a latch, a door hinge, wind, two horses walking away.
 ```
