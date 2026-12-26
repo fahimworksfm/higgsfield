@@ -364,7 +364,7 @@ On his back is a warm tiffin that Nini left by the door. He sets it on the hood,
 **14. EXT. HILLSIDE AVENUE – RAIN**
 Suraya, in house slippers, glasses streaming, stopping strangers. She was the one minding him tonight. A tiny masked shape lands in front of her.
 
-> **SURAYA:** Makorsha Boy! Please. My boy. I raised him in these hands. He's this small. He's afraid of dogs. He's afraid of the dark.
+> **SURAYA:** Makorsha Boy! Please. My boy, Ozil. He's this small. He's afraid of the dark.
 >
 > **OZIL** *(deep voice, cracking)*: Go home, ma'am. He's coming.
 

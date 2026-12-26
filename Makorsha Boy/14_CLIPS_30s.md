@@ -14,7 +14,8 @@ Seedance 2.6, 30 seconds, 16:9, 1080p, sound on, prompt enhancement off. The dia
 | 7 | My Names, second half of the narrated opening (0B) | **Keep**, take 1 |
 | 8 | Eight, best night ever, upside down (3-5) | Prompt ready |
 | 9 | Three tests, the mask (6) | **Keep**, take 1 |
-| 10 | Right above you (11B) | Prompt ready |
+| 10 | Right above you (11B) | **Keep**, take 1. In the edit, trim about 0:02-0:03, where Suraya looks straight up at the ceiling |
+| 11 | Suraya in the rain (14) | Prompt ready |
 
 ## Clip 2: My Drawings
 
@@ -257,4 +258,25 @@ SAFURA is @safura, exactly like her reference: a tiny 2-year-old girl in a laven
 
 Only the named person speaks each line, lips matching. Suraya never sees him on the ceiling. The boy never appears in two places at once. The grandmother in the kitchen is never seen: only light, steam and sound. Correct hands with five fingers. No web pattern, no emblem, no readable text, no subtitles, no logos.
 Sound: soft footsteps, a floorboard creak, tiny bare feet, the zing of a thread, bangles jingling, two sharp spoon taps, a plate sliding on wood, one boot thud.
+```
+
+## Clip 11: Suraya in the rain
+
+Attach `@suraya`, `@char_makorsha_boy`.
+
+```
+Deeply emotional 3D animated family film, soft rounded cartoon shapes, hand-painted textures. Night, heavy cold rain on a glowing avenue of low shops in Queens, New York, coloured light broken on the wet ground, umbrellas hurrying past. Slow, quiet, honest acting. Long looks and real pauses. The camera stays close and gentle. All speech is in English. No music.
+
+SURAYA is @suraya, exactly like her reference: a tiny 25-year-old woman with huge round glasses and one long braid, teal cardigan over cream clothes, grey house slippers. She is soaked through, no coat, no umbrella, glasses streaming with rain. Usually loud and cheerful; tonight her high voice is hoarse and breaking.
+THE HERO is @char_makorsha_boy, a tiny 5-year-old, identical to his reference: chunky maroon knitted balaclava with one mustard stripe and a pom-pom, dripping wet, only his big brown eyes showing, red zip-up hoodie with the hood hanging down his back, one blue heart patch on his LEFT ELBOW, grey pajama trousers, navy rain boots. The balaclava never comes off. He is her nephew. She does not know it.
+
+0-6s: Suraya hurries through the crowd in her wet slippers, stopping strangers, holding her hand low to show a child's height. She calls: "Ozil! OZIL!" People shake their heads and pass. She stops alone in the middle of the pavement, turning in a circle, lost.
+6-8s: A soft splash behind her. She turns. The tiny masked hero stands there in the rain, looking up at her. His eyes are full of guilt.
+8-16s: She drops to her knees in the water in front of him, face to face, and takes hold of his sleeves. She says: "Makorsha Boy. Please. My boy, Ozil. He's this small." Her voice breaks. "He's afraid of the dark."
+16-20s: Extreme close-up of his brown eyes, brimming. He wants to tell her. He swallows, and makes his small voice as deep as he can, but it cracks: "Go home, ma'am. He's coming."
+20-26s: She nods, crying with relief. Without thinking, her hands do what they do every morning: they lift his wet hood up over the woolly cap, pull his zip up to his chin, and pat his head twice, gently. Pat. Pat. Then her hands stop in the air. She looks at her own hands. She looks at his eyes. One long second of silence, only rain.
+26-30s: She shakes her head, gets up, and runs for home, slippers splashing. He stands alone, very small, his hood up, watching her go. Slowly he puts his own hand on top of his head, exactly where hers was. Hold.
+
+Only the named person speaks each line, lips matching. Suraya must almost understand, but not quite. Suraya is an adult but very short. Exactly one Suraya and one masked boy. Correct hands with five fingers. No web pattern, no emblem, no cape, no readable signs, no subtitles, no logos.
+Sound: heavy rain, passing cars, wet slippers, then the street noise fades until only rain and breathing remain, two soft pats on wet wool.
 ```
