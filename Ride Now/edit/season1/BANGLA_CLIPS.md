@@ -135,27 +135,25 @@ Style: Roger Deakins natural light, amber and blue, shallow focus, 35mm film gra
 Sound (natural sound only, no music, no score, no musical tones): one sigh, a dog eating, light wind; near silence under the line.
 ```
 
-## 8. Morol at the gate · Episode 5 · 30 s
-- চল আমার সাথে। (Come with me.)
+## 8. Over the wall · Episode 5 · 30 s
 - উনি আমাকে খাইয়েছেন। (He (respected) fed me.)
-- এক... দুই... (One... two...)
-- এগারো... (Eleven...)
-Morol's face is seen while counting. In the old clip we mostly see a back and a belt.
+A new scene in place of “Morol at the gate”. No gate, no counting, no pistol. Morol helps Apurbo over the wall, nearly gets away with it, and then leans on the plates.
 
 Attach: @char_apurbo_v1 @char_moral @prop_apurbo-s-ektara @loc_mission-courtyard-night
 ```
 Keep every face and hairstyle EXACTLY as in the reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. The only spoken words are the lines written below; each line is said once in its shot, by one person, with the whole mouth in clear view and in focus, and the last second of the shot is silent. Bangla lines are in standard Bangladeshi Bengali, not Hindi, not Nepali: t and d soft with the tongue on the teeth, r a light tap, eh always short as in get, ah always long as in father, the stress on the capitals.
-@char_apurbo_v1: a grown man of about 25, short, a short beard, a worn flat cap, faded blue shirt with rolled sleeves, brown braces, a thin grey scarf, @prop_apurbo-s-ektara, a small one-string instrument, slung on his back.
+@char_apurbo_v1: a grown man of about 25, short, a short beard, a worn flat cap, faded blue shirt with rolled sleeves, brown braces, @prop_apurbo-s-ektara, a small one-string instrument, slung on his back by a cord.
 @char_moral: a little taller, thick black curly hair, NO HAT, thin moustache and short beard, faded olive-green collarless shirt with rolled sleeves, a dark mustard cloth at his neck, old cream canvas braces, dark grey trousers.
-American West, 1899, the dead of night, @loc_mission-courtyard-night: the fire burned down to red embers, sleeping men under blankets far behind, a dark gateway on the LEFT. @char_moral is always on the LEFT, @char_apurbo_v1 always on the RIGHT. Both faces are clearly readable in warm ember light and cold moonlight. No weapon is seen. Six separate shots with clean cuts, 30 seconds. Everything is whispered, tense, handheld and close.
-Shot 1 (0–5s): Medium two-shot, side-on, at the gateway: @char_apurbo_v1 holds out one open hand and whispers, quick and pleading, "CHAWL AH-mahr SHAH-teh." (CHAWL rhymes with hall, ends on the L; AH-mahr has one short m; clear sh; soft t, never an English th; one quick breath, weight on CHAWL. It means: Come with me. Never spoken in English.) The lips of @char_moral stay closed.
-Shot 2 (5–9s): Close-up of @char_apurbo_v1, looking LEFT. He whispers it once more, almost without hope "CHAWL AH-mahr SHAH-teh."
-Shot 3 (9–15s): Close-up of @char_moral, looking RIGHT, his eyes shining. He wants to go. He shakes his head and whispers "OO-nee AH-mah-keh KYE-eh-chen." (KYE rhymes with my and starts with a puff of breath, never a throaty h; keh short, never kay; chen as in the name Chen; small pause before KYE, weight on it. It means: He (respected) fed me. Never spoken in English.)
-Shot 4 (15–21s): Medium close-up from the front: @char_moral has turned his back on the gateway and squeezed his eyes shut like a child playing hide and seek. In a loud whisper, slowly, he counts "ACK... DOO-ee..." (ACK as in back; DOO-ee is one glide, soft d, tongue on the teeth; a clear beat after each number. It means: One... two. Never spoken in English.) Behind him, out of focus, @char_apurbo_v1 runs out through the arch into the dark.
-Shot 5 (21–26s): Close-up of @char_moral, eyes still shut, chin up, very proud of himself. He goes on counting "AG-ah-roh..." (AG as in bag, hard g; tapped r; weight on AG, last vowel trails off; proud. It means: Eleven. Never spoken in English.)
-Shot 6 (26–30s): The same close-up: he opens one eye and looks LEFT to see if his friend is gone. His lips stay closed.
-Style: Roger Deakins natural light, 35mm film grain, natural skin, realistic motion, the faces exactly as in the references. Red ember light against deep blue moonlight.
-Sound (natural sound only, no music, no score, no musical tones): snoring far off, crickets, quick breath, bare whispers close to us, feet running away on dirt.
+American West, 1899, the dead of night, @loc_mission-courtyard-night. In every shot the same corner of the courtyard: a pale adobe wall a little higher than a man, a rough wooden table against it with a tall leaning stack of tin plates and cups, two small lanterns in arches behind, the fire burned down to red embers, men asleep on the ground under blankets with their hats over their faces. COLOUR PALETTE, the same in every shot: warm amber lantern light on pale brown adobe, deep blue night sky. Both faces are clearly readable. @char_moral is on the RIGHT, @char_apurbo_v1 on the LEFT, close to the wall. No weapon is seen. Seven separate shots with clean cuts, 30 seconds. Comedy played completely straight; everything as quiet as possible until the last shot.
+Shot 1 (0–5s): Medium two-shot at the foot of the wall: @char_moral stands with his back against the adobe and his fingers locked together to make a step. @char_apurbo_v1 sets one boot in his hands, then stops, takes hold of his sleeve and tips his head toward the top of the wall: you too. Both men's lips stay closed.
+Shot 2 (5–11s): Close-up of @char_moral, looking LEFT, his eyes shining. He wants to go. He looks once toward the sleeping house on the RIGHT, shakes his head, and whispers "OO-nee AH-mah-keh KYE-eh-chen." (KYE rhymes with my and starts with a puff of breath, never a throaty h; keh short, never kay; chen as in the name Chen; small pause before KYE, weight on it. It means: He (respected) fed me. Never spoken in English.)
+Shot 3 (11–14s): Medium shot, side-on: @char_moral heaves with all his strength, his cheeks blown out; @char_apurbo_v1 goes up and lies on his stomach across the top of the wall. The one string of the instrument on his back catches on the edge of the wall and gives one loud, clear TWANG.
+Shot 4 (14–18s): Wide, still: both men are frozen exactly as they are, one on top of the wall, one below it with his arms still up. In the foreground a sleeping man slowly lifts the hat off his face.
+Shot 5 (18–22s): Medium close-up of @char_moral, looking RIGHT at the man who woke. Without blinking, he hooks one thumb under his own canvas braces, pulls it out a long way and lets go: it snaps against his chest. He does it once more, as if he does this every night. His lips stay closed.
+Shot 6 (22–25s): The foreground man again: he looks, sighs, and puts the hat back over his face. Behind him, out of focus, @char_apurbo_v1 drops away behind the wall and is gone.
+Shot 7 (25–30s): Medium shot of @char_moral, alone, enormously proud of himself. He lets out his breath and leans back with one elbow on the table. The whole tower of tin plates and cups goes over with a tremendous crash. Behind him every man jumps up out of his blanket and a torch flares. He does not turn round; he only closes his eyes. Hold.
+Style: Roger Deakins natural light, 35mm film grain, natural skin, realistic motion, the faces exactly as in the references. Warm lantern light against deep blue night.
+Sound (natural sound only, no music, no score, no musical tones except the single plucked string in shot 3): snoring, crickets, cloth on adobe, one whispered line close to us, one plucked string, a long silence, two snaps of canvas, a great clatter of tin, shouting men, a dog barking.
 ```
 
 ## 9. The torch on the ridge · Episode 5 · 30 s
