@@ -1,6 +1,6 @@
-# Season 2: "The Seventh Name" (draft 2, 26 Dec 2026)
+# Season 2: "The Seventh Name" (draft 3, 26 Dec 2026)
 **[creator]** Arafat is version 3: he arrives with Pierce's hunters and everyone expects revenge, but he took the job because it was the only way to find his brothers. **He is Amma's real son.** Everything else is a proposal, not locked.
-Draft 1 was reviewed: screenwriter 8, Critics B 7.7 (6.5 to 8.5), Bengali historian: plausible with two fixes. Draft 2 merges their notes and has not been scored.
+Draft 2 scores: screenwriter 8.6, Critics B 8.6 (every seat 8 or more). Draft 3 merges their notes and the historian's, and has not been scored.
 
 **The question:** Season 1 asked who sold us. Season 2 asks who we left behind.
 **The twist:** Mizan wrote the seventh name in hope. Fahim crossed it out, and let Mizan be blamed.
@@ -12,7 +12,7 @@ Draft 1 was reviewed: screenwriter 8, Critics B 7.7 (6.5 to 8.5), Bengali histor
 4. At sea they find Apurbo. Mizan writes a clean copy of the crew list, the boy on it, and Arafat last, in case he follows on the next ship. (The broker stayed in Calcutta, so this is Mizan's own copy: the loose sheet in 9C and 10F.)
 5. Before landing, the officers will count six men. Fahim crosses out the seventh.
 6. Amma dictates a letter: did my son reach you? It comes west with Abdul Chacha. Fahim never answers and never tells anyone.
-Unchecked: the screenwriter wants Arafat sent to the Andaman prison islands. A dock brawl looks too small a crime for that; ask the historian before using it.
+**Arafat's years:** about 5 to 7 years in Alipore jail, Calcutta, for grievous hurt; free about 1892-93, back to sea, in America by the mid-1890s. Not the Andamans: that was for far graver crimes and few came back. (Historian; sentence length is a guess.)
 
 ## Ten episodes (every one needs its own fight and its own joke)
 | Ep | Story | Action | Comedy |
@@ -22,16 +22,28 @@ Unchecked: the screenwriter wants Arafat sent to the Andaman prison islands. A d
 | 3 | The hunter in the shawl speaks Bangla | Arafat beats Rakib | Udoy's snowshoes |
 | 4 | Arafat and Fahim face to face. The others blame Mizan for the crossed-out name | chase over river ice | Sumit bargains over a mule |
 | 5 | Half the episode is 1887, told by Mizan, who leaves something out: "Ask Fahim what he owes me." | the 1887 train robbery | six young men, one disguise |
-| 6 | Arafat has Apurbo at gunpoint and lets him go. Why he really came | escape from Pierce's camp | Moral hides in plain sight |
+| 6 | Arafat has Apurbo at gunpoint and lets him go. He asks about the ship: "Did you sleep in my place?" Why he really came | escape from Pierce's camp | Moral hides in plain sight |
 | 7 | Prison break for Mizan. Fahim confesses; Arafat hears it | the break | Sumit is Mizan's lawyer; Moral wrecks the quiet plan; Niloy is asleep in the next cell |
-| 8 | Fahim against Arafat. "Why didn't you tell her?" Rakib leaves | brothers' fight | the foal won't stop following Rakib |
-| 9 | Pierce takes Rosa's valley. Udoy burns the ledger. Rakib comes back | the valley | Apurbo's dog and a guard |
-| 10 | Seven brothers ride together for the first time | last fight with Pierce | one small one, early |
+| 8 | "Why didn't you tell her?" Fahim will not hit back. Arafat hits him until he can't. Rakib leaves | one-sided, unlike the church fight in S1 Ep 9 | the foal won't stop following Rakib |
+| 9 | Pierce comes for Rosa's valley. This time the brothers set the trap: Udoy leads it, his ledger is the bait, and he burns it himself. Rakib comes back | won by wit, unlike the ranch raid in S1 Ep 6 | Apurbo's dog and a guard |
+| 10 | Seven brothers ride together, for the first and last time, into the fight | last fight with Pierce | one, in the first minute |
 
 **Who dies [creator, 26 Dec: decided]:** Mizan, saving Arafat, in Ep 10. Screenwriter yes; Critics B 5 of 7. Nobody wants Arafat to die.
-**His death (proposal):** Pierce aims at Arafat; Mizan steps in front. Fahim holds him, as Rakib held Toofan. He never says sorry and never explains. He asks only: "Did she eat?" They bury him themselves, Muslim rites, facing the qibla; Fahim says his name for the first time since Season 1 began. In his coat: the last money for Amma, already wrapped. On the crew sheet Fahim writes Arafat's name again, below the crossed-out one.
-**Pierce [creator, 26 Dec: decided]:** he loses everything and lives. **How (proposal):** Sumit and Agnes bring out the 1887 papers; his railroad disowns him; the last $25,000 poster carries his own face; he walks away alone, his white gloves dirty. Fahim's crew never kills.
+**Episode 10 in order (proposal), about 5 minutes:**
+1. The seven ride together into the fight.
+2. Pierce fires at Arafat. Mizan is suddenly between them. The shot seems to have missed, and they win.
+3. Agnes saw Pierce fire on a man, and takes him. That is what ruins him; the 1887 papers finish it.
+4. Mizan sits down and pours two cups of tea. He drinks neither. Red spreads through the pale grey coat. "Did she eat?" Fahim holds him and says his name for the first time.
+5. The burial and the crew sheet in one scene: Fahim writes Arafat's name again, below the crossed-out one. In Mizan's coat, the money for Amma, already wrapped.
+6. Pierce, five seconds: his own face on the poster, his white gloves dirty.
+7. Six ride out, leading the white horse with an empty saddle.
+8. Amma's door, the knock.
+**Before it, make viewers fear something else:** that Fahim will die to pay his debt, or that Mizan will sell them again.
+**The burial (historian; have a religious scholar confirm before filming):** the same day, in his own coat, not washed, as for a man killed unjustly. Fahim leads the prayer, standing, in rows, facing east. Laid on his right side; three handfuls of earth from each man; one plain stone. No coffin, cross, flowers or wailing.
+**Pierce [creator, 26 Dec: decided]:** he loses everything and lives. **How:** see Episode 10, beats 3 and 6. Fahim's crew never kills.
 **Last scene:** Amma's door in Bengal. A knock. She sets out a plate. We do not see who it is. (Critics B 7 of 7.)
 **Don't give the twist away:** no friendly seventh cup in Ep 2; Fahim's face stays unreadable in Ep 4; Mizan never says who crossed the name out before Ep 7.
 **Apurbo's story:** he lived the life Arafat lost.
+**Udoy and Apurbo need more build-up:** plant the ledger as something hunters want from Ep 2; give Apurbo his ship scene in Ep 6.
+**1887 in Ep 5 must not look like the finale train of Season 1:** rain, night, a standing train, a trap.
 **Open:** who plays Arafat, how he looks and speaks, how Mizan's money and Amma's letter come out.
