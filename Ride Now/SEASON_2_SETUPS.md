@@ -10,6 +10,8 @@ Never shorten Apurbo to "Apu": in Bangla it means "big sister".
 
 **1D checked (job aa107d7d): lovely, no retake.** Wide, four small men 0.0-3.8 · Sumit cleans the hen, not himself 4.0-8.0 · Udoy's line 8.6-11.9, Fahim listening (8.2-12.4) · Moral out of the smoke 13.8-16.4 (12.6-13.6 is empty water: trim) · Moral grey with ash, "Is there coffee?" 16.6-21.8 (line about 20.6-21.6) · Apurbo looks and closes his eyes 22.0-26.0 · Moral drinks, the others behind 26.3-29.9. Moral's face is very grey: warm it a little in the grade.
 
+**2B checked (job 0ba5a1e3): excellent, no retake.** Three hunters out of the white 0.3-4.0 · Rakib pushes Apurbo, "Run!" 4.3-7.8 · Rakib hangs from the rider and pulls him down 8.0-11.0 (white 11.2-12.0 hides a cut) · the fight, blood on snow 12.3-15.0; the hunter crawls away 15.0-16.8 · Fahim and the canvas, two riders down 17.0-20.4 · Apurbo alone, turning, his shout 24.3-25.3 (20.6-25.7) · the figure in the shawl 26.0-26.9, gone in the white by 27.2. Cut by 28.0; the rest is empty.
+
 Apurbo wears his flat cap in Season 2, because 1D was filmed and 2B submitted that way. The old crushed hat Rakib gave him appears only on the reward poster (that is how the railroad saw him on the train); he can wear it again later as a keepsake. From 6A Apurbo has Arafat's shawl; Arafat is then known by his navy coat.
 If the filter blocks 6A: in shot 1 replace the revolver with `one hand hidden under his coat`, and in shot 4 `His hand comes out from under his coat, empty.`
 
