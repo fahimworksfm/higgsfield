@@ -40,6 +40,12 @@ Draft 2 scores: screenwriter 8.6, Critics B 8.6 (every seat 8 or more). Draft 3 
 8. Amma's door, the knock.
 **Before it, make viewers fear something else:** that Fahim will die to pay his debt, or that Mizan will sell them again.
 **The burial (historian; have a religious scholar confirm before filming):** the same day, in his own coat, not washed, as for a man killed unjustly. Fahim leads the prayer, standing, in rows, facing east. Laid on his right side; three handfuls of earth from each man; one plain stone. No coffin, cross, flowers or wailing.
+**Mizan's wife and son, Nasreen and Imran (proposal; the creator asked, 26 Dec).** No finished Season 1 clip names or shows them, so Season 2 can reveal them: the brothers never knew. Elements exist: `@char_nasreen`, `@char_imran` (about 10, born in America). She knows what he did in 1887.
+- Ep 6: Pierce has them watched. That is his hold on Mizan, and why viewers will fear Mizan is selling his brothers again.
+- Ep 7: the brothers break Mizan out; he rides the wrong way, home. A boy opens the door. Rakib: "He has a son?"
+- Ep 8: with the brothers split, Arafat eats at Nasreen's table. Imran asks about the woman who fed his father.
+- Ep 9: Nasreen helps set the trap; she knows Pierce's habits better than anyone.
+- Ep 10: Fahim goes to her door himself and tells her, as he never told Amma. Imran takes the white horse's rein.
 **Pierce [creator, 26 Dec: decided]:** he loses everything and lives. **How:** see Episode 10, beats 3 and 6. Fahim's crew never kills.
 **Last scene:** Amma's door in Bengal. A knock. She sets out a plate. We do not see who it is. (Critics B 7 of 7.)
 **Don't give the twist away:** no friendly seventh cup in Ep 2; Fahim's face stays unreadable in Ep 4; Mizan never says who crossed the name out before Ep 7.
