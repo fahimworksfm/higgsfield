@@ -12,7 +12,7 @@ Never shorten Apurbo to "Apu": in Bangla it means "big sister".
 
 **2B checked (job 0ba5a1e3): excellent, no retake.** Three hunters out of the white 0.3-4.0 · Rakib pushes Apurbo, "Run!" 4.3-7.8 · Rakib hangs from the rider and pulls him down 8.0-11.0 (white 11.2-12.0 hides a cut) · the fight, blood on snow 12.3-15.0; the hunter crawls away 15.0-16.8 · Fahim and the canvas, two riders down 17.0-20.4 · Apurbo alone, turning, his shout 24.3-25.3 (20.6-25.7) · the figure in the shawl 26.0-26.9, gone in the white by 27.2. Cut by 28.0; the rest is empty.
 
-**2A checked (job 52efb9db): warm and lovely; two spots to repair in the edit, no retake.** Wide prayer 0.0-4.4 (Fahim stands to one side instead of in front, and hats are on: replace with a corrected still) · folded hands 4.6-8.8 · Rakib hugs and lifts Apurbo 9.0-13.4 · Udoy cooks, lost in the steam 13.6-18.1 · Sumit, "It tastes like home." 18.3-22.8 (line about 21.3-22.3) · Fahim with the bowl 23.0-26.4 (the four still stand in the prayer row behind him: crop to the right half) · the riders on the horizon 26.6-30.0.
+**2A checked (job 52efb9db): the prayer must be remade; the rest is good.** Wide prayer 0.0-4.4 **not usable** (creator, 26 Dec: half the men face the wrong way and the cloths lie behind them: remake below) · folded hands 4.6-8.8 · Rakib hugs and lifts Apurbo 9.0-13.4 · Udoy cooks, lost in the steam 13.6-18.1 · Sumit, "It tastes like home." 18.3-22.8 (line about 21.3-22.3) · Fahim with the bowl 23.0-26.4 (the four still stand in the prayer row behind him: crop to the right half) · the riders on the horizon 26.6-30.0.
 **Kit made 26 Dec:** use shawl `eb339f8e` (thin stripe), door `68f1c3cb`, kitchen `16ffc22f`. Still to make: `loc_nasreen-house`, the reward poster.
 
 Apurbo wears his flat cap in Season 2, because 1D was filmed and 2B submitted that way. The old crushed hat Rakib gave him appears only on the reward poster (that is how the railroad saw him on the train); he can wear it again later as a keepsake. From 6A Apurbo has Arafat's shawl; Arafat is then known by his navy coat.
@@ -240,3 +240,35 @@ Shot 7 (26–30s): Close insert, still: the two tin cups on the flat stone, full
 Style: photorealistic period film, 35mm, late golden light, natural skin, fine grain, restrained and tender.
 Sound (natural sound only, no music, no score): a small fire, tea being poured, wind in grass, one man's breath, then only wind.
 ```
+
+## Eid prayer, step 1: the correct picture (Nano Banana, 16:9, no attachments)
+```
+Photorealistic wide view of a flat, empty, snow-covered plain in the American West, February 1900, just after sunrise, the low pale gold sun on the horizon in the centre. Five Bengali Muslim men are praying outdoors on the snow. The camera is high behind them, as if from a second-floor window, a little to the left, looking down at an angle, so the snow and the mats beyond their feet are clearly visible, with the horizon and the sun near the top of the picture. All five men face the same way: straight away from us, toward the sun. We see only their backs, their heels and the backs of their heads.
+Five long, narrow woven blankets are used as prayer mats. There are exactly five mats, one for each man, each lying lengthwise and pointing toward the sun. Farther from us, alone in the centre, is the leader's mat; nearer to us are four mats side by side in one straight row, almost touching. Each man stands in dark wool socks on the end of his mat that is nearest to us. The rest of his mat, long and completely empty, lies on the snow between him and the sun, beyond his feet, where he will kneel and put his forehead down. Between the men and the camera there is only bare snow.
+The leader stands alone on the front mat: a very tall, broad man in a long tan-brown coat. The four men in the row behind him stand shoulder to shoulder, from left to right: a man in a dark brown tweed suit with a green-and-white checked cloth over his left shoulder; a man in a black wool coat with a blue-and-white checked cloth round his neck; a shorter man in a faded blue shirt with brown braces crossed on his back; a man in a black suit. All five are bareheaded, with thick black hair full to the crown. All stand straight and still, their hands placed one over the other just below the waist, right hand over left, hidden from us, heads a little bowed.
+Five pairs of boots stand together in a small neat group at the far left edge of the picture. 35mm film look, pale gold and white, long soft shadows falling toward us, natural colour, fine grain. No text.
+```
+
+## Eid prayer, step 2 (Seedance, 10 s, 1080p). Start image only, no Elements
+```
+A white, silent snow plain in the American West, February 1900, just after sunrise. Five men pray together on the morning of Eid. Quiet and dignified. Everything exactly as in the start image: five men, five mats, every man seen from behind, facing away from us toward the sun, his mat stretched out on the snow in front of him. Slow, smooth camera. All lips closed, nobody speaks. No music. No on-screen text or subtitles.
+Shot 1 (0–6s): The start image comes to life. All five men stay standing in their places, their backs to us, heads a little bowed, steam rising from their breath, coats and cloths moving a little in the wind. The camera glides very slowly forward and keeps the same direction.
+Shot 2 (6–10s): Close, from the side, low at the height of the snow: one man alone, the leader in the long tan-brown coat, thick loose black curls, already in prostration on his woven mat: knees and toes on the mat, forehead and nose touching the cloth, both palms flat on the cloth beside his head, elbows raised off the ground, back low, his face hidden against the mat. The mat runs from LEFT to RIGHT, his knees on the LEFT end, his head toward the RIGHT, toward the low sun. He stays down, perfectly still. Loose snow drifts past.
+Style: photorealistic period film, 35mm, pale gold and white, soft morning light, natural colour, fine grain.
+Sound (natural sound only, no music, no score): wind over snow, breath, cloth moving, then only wind.
+```
+
+## S2 Ep 1 · 1C redo · Pierce and the real poster
+### Step 1 · Nano Banana, 16:9. Attach: 1 the finished poster picture, 2 `@char_colonel_v1`
+```
+Photorealistic medium shot, a small American railway town, winter 1899, blue dusk, light snow falling. The man of image 2 stands on the RIGHT with his back to the rough brown plank wall of image 1: exactly his face, silver hair, neat silver mutton chops, dove-grey three-piece suit, grey top hat, both white-gloved hands resting one over the other on top of a silver-topped cane. He looks past the camera to the LEFT, pleasant and cold, his lips closed. On the wall behind him, on the LEFT, hangs exactly the poster of image 1, the whole poster in view and clear of his body, with the same words, the same five engraved portraits, the same nail. He is in sharp focus; the poster is a little soft, with "WANTED" and "$25,000" still easy to read. Warm amber lamplight from the left, cold blue shadow on the right. 35mm film look, natural colour, fine grain. Only this one man, the wall and the poster.
+```
+### Step 2 · Seedance, 10 s, 1080p. Start image: the picture from step 1, no Elements
+```
+A plank wall in a small American railway town, winter 1899, blue dusk, light snow falling, warm lamplight from the left. Cold and threatening. Everything exactly as in the start image: the same man, the same face, the same poster in the same place. The poster is old printed paper nailed flat to the wall; it stays perfectly still and slightly out of focus. Nobody looks at the camera. No music. No subtitles.
+Shot 1 (0–6s): The camera is locked still. The silver-haired man in the grey top hat stands on the RIGHT, both white gloves on his cane, the poster behind him on the LEFT. He looks past the camera to the LEFT, toward a crowd that is off screen, and says pleasantly, in clear, educated American English: "Twenty-five thousand dollars. Dead is acceptable." Then his lips close. Snow falls between him and the lens. Off screen, men laugh low.
+Shot 2 (6–10s): Tight close-up of the same man, only his face and hat brim, dark blurred planks behind him. He listens to the laughter, looking to the LEFT. A very small, polite smile, which never reaches his eyes. His lips stay closed.
+Style: photorealistic period film, 35mm, natural colour, cold blue dusk, one warm lamp, shallow focus, fine grain.
+Sound (natural sound only, no music, no score): wind, low laughter, a lamp creaking.
+```
+Edit: the filmed hammer hit (1C 2.4-3.0, tight on the nail) · poster still, slow push, 2.5 s · the hunters (1C 4.0-8.4) · new Pierce shot 1 · poster still, close, sliding along the five faces, 3-4 s, laughter under it · new shot 2 · Arafat (1C 14.0 onward). Snow and grain over the stills.
