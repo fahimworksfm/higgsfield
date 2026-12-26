@@ -225,5 +225,5 @@ Prompts in `BONDS.md` and `BTS.md`. The creator hasn't said yet whether the P cl
 | P3 (4a18393b, done; seconds in BONDS.md) | Moral and the cans | after he has been met (4G); needs dry ground and day |
 | P4 (483744f0, done; seconds in BONDS.md) | Apurbo and the dog | after 5A, or as an extra; L3 hides his face in Ep 3 |
 | P5 (6bd4ed22, done; seconds in BONDS.md) | Sumit in town, then Mizan's yard | early Ep 4, before 4C |
-| P6 | Niloy at every door | extra; never before 6C |
+| P6 (09481c1a, done; seconds in BONDS.md) | Niloy at every door | extra; never before 6C |
 | BV6, BV7 | actor interviews | not in the story |
