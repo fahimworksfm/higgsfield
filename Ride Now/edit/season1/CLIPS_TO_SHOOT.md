@@ -107,15 +107,15 @@ Attach: @char_rakib_v1, @char_udoy_v1, @char_fahim_v1, @prop_rakib-s-horse, @pro
 @char_rakib_v1: his own thick short black hair, full to the crown, NO HAT, never a hat; black wool coat, maroon shirt and waistcoat, a gamchha with bold red-and-white checks at his neck, grey with dust; on @prop_rakib-s-horse, the black-and-white paint.
 @char_udoy_v1: thick black wavy hair, NO HAT, never bald, big black beard, small ROUND steel spectacles, dark brown tweed suit, a gamchha with bold green-and-white checks at his neck; on @prop_udoy-s-horse, the red-brown chestnut.
 @char_fahim_v1: very tall and broad, black flat-brim hat, long brown duster of dull worn cotton CANVAS, never leather, never shiny, grey waistcoat, a gamchha with bold blue-and-white checks at his throat; on @prop_fahim-s-horse, the very dark horse.
-Cinematic western, 1899 American frontier, the floor of @loc_granite-canyon. In EVERY shot the background is the same: a sheer wall of tall, straight, thin, blue-grey basalt columns, standing side by side like organ pipes, and a shallow clear creek over grey gravel. No trees, no pines, no green, no smooth cliff. The canyon floor lies in cool blue shade; only the very top of the wall has warm gold sun. The three horses stand in the creek, all heads pointing RIGHT. From left to right: @char_rakib_v1, @char_udoy_v1, @char_fahim_v1. So @char_rakib_v1 looks RIGHT, @char_fahim_v1 looks LEFT. Seven separate shots with clean cuts, 30 seconds.
+Cinematic western, 1899 American frontier, the floor of @loc_granite-canyon. In EVERY shot the background is the same: a sheer wall of tall, straight, thin grey basalt columns, standing side by side like organ pipes, and a shallow clear creek over grey gravel. No trees, no pines, no green, no smooth cliff. COLOUR PALETTE, the same in every shot: muted grey-brown stone, brown leather, natural skin; soft shade on the canyon floor, a thin edge of warm gold sun only on the very top of the walls, the sky pale cream. Never teal, never bright blue, never green. The three horses stand in the creek, all heads pointing RIGHT. From left to right: @char_rakib_v1, @char_udoy_v1, @char_fahim_v1. So @char_rakib_v1 looks RIGHT, @char_fahim_v1 looks LEFT. Seven separate shots with clean cuts, 30 seconds.
 Shot 1 (0–4s): Close-up at eye level: @char_udoy_v1, looking a little to the LEFT, his spectacles crooked. A brown hand in a black wool sleeve comes in from the LEFT and gently sets them straight. He lets it happen. His lips stay closed.
-Shot 2 (4–8s): Close, no faces: a young man's dark brown hand in a black wool sleeve, from the LEFT, holds out a piece of flat bread; a young man's dark brown hand in a brown tweed sleeve, from the RIGHT, takes it. Smooth brown skin, only the backs of the hands seen. The blue-grey columns soft behind.
+Shot 2 (4–8s): Close, no faces: a young man's dark brown hand in a black wool sleeve, from the LEFT, holds out a piece of flat bread; a young man's dark brown hand in a brown tweed sleeve, from the RIGHT, takes it. Smooth brown skin, only the backs of the hands seen. The grey columns soft behind.
 Shot 3 (8–13s): Medium close-up: @char_rakib_v1 on the paint horse, looking RIGHT, the warmth gone from his face. He says: "You left Apurbo with Mizan, Fahim. Twelve years."
 Shot 4 (13–17s): Medium close-up: @char_fahim_v1 on the very dark horse, his face clear under the hat, looking LEFT. He says quietly: "I left him alive."
 Shot 5 (17–21s): Close-up, tighter than before: @char_rakib_v1, looking RIGHT, hard and quiet. He says: "You left him."
 Shot 6 (21–25s): Close-up: @char_udoy_v1 between them. His eyes go to the LEFT, then to the RIGHT, then down. His lips stay closed.
 Shot 7 (25–30s): Later, the shade deeper, a little gold light from the rim on his face: close-up of @char_rakib_v1, looking UP to the RIGHT at the top of the canyon wall. He says flatly: "No. That's family." Hold.
-Style: Roger Deakins natural light, cool blue shade with a thin edge of gold, shallow focus, 35mm film grain, natural brown skin, realistic motion, the faces exactly as in the references.
+Style: Roger Deakins natural light, soft neutral shade with a thin edge of gold, shallow focus, 35mm film grain, natural brown skin, realistic motion, the faces exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): the creek over stones, horses blowing, saddle leather, wind high up; near silence under the lines.
 ```
 
@@ -267,7 +267,7 @@ Sound (natural sound only, no music, no score, no musical tones): rope fibres cr
 **Now:** Fahim's coat is leather, then cloth, and the canyon keeps changing.
 **With the clip:** One coat and one canyon through the whole chase.
 **In the edit:** Shoot it only after the canyon quarrel, with the same look.
-
+Skip this one. “One canyon, one light” (number 14) replaces it.
 
 Attach: @char_fahim_v1, @char_udoy_v1, @char_niloy_v1, @prop_fahim-s-horse, @prop_udoy-s-horse, @prop_mizan-s-horse, @prop_udoy-s-journal, @loc_granite-canyon
 ```
@@ -306,4 +306,99 @@ Shot 4 (18–24s): Medium wide, still, from the door: @char_mizan-no-hat_v1 on t
 Shot 5 (24–30s): Close, no faces: a very large brown hand in a worn brown canvas sleeve, from the LEFT, holds out @prop_udoy-s-journal, a thick old red-brown leather ledger closed with a leather strap, red dust on its cover. A brown hand in a dark brown tweed sleeve, from the RIGHT, takes it and wipes the cover once with the thumb.
 Style: Roger Deakins natural light, white sun shafts against deep shadow, 35mm film grain, realistic weight, never slow motion, the faces exactly as in the references.
 Sound (natural sound only, no music, no score, no musical tones): one hard breath, boots on boards, wood breaking, paper falling, then quiet, a skirt brushing the floor, one small clink of iron, wind.
+```
+
+## 14. One canyon, one light · Trailer and Episode 2 · must
+**Now:** The canyon is bright blue in one shot, green-brown in the next, and the thirty riders come through a different canyon with a forest on top. Rakib pushes the boulder against a sunny blue sky while everyone else is in shade.
+**With the clip:** One stone wall, one light and one set of clothes for the whole chase.
+**In the edit:** Replaces seven shots in the trailer and most of the chase in Episode 2. I've already toned the blue down in the edit, but I can't change the place.
+This replaces “RIDE!” (number 12). Shoot this one, and skip 12.
+
+Attach: @char_udoy_v1, @char_fahim_v1, @char_rakib_v1, @prop_udoy-s-horse, @prop_fahim-s-horse, @prop_mizan-s-horse, @prop_udoy-s-journal, @loc_granite-canyon
+```
+Keep every face and hairstyle EXACTLY as in the reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or seen. Nobody speaks.
+@char_udoy_v1: thick black wavy hair, NO HAT, never bald, big black beard, small ROUND thin steel spectacles, dark brown tweed suit, a gamchha with bold green-and-white checks at his neck; on @prop_udoy-s-horse, the red-brown chestnut. Under one arm he holds @prop_udoy-s-journal, a thick worn brown leather ledger.
+@char_fahim_v1: very tall and broad, black flat-brim hat, long brown duster of dull worn cotton CANVAS, never leather, grey waistcoat, a gamchha with bold blue-and-white checks at his throat; on @prop_fahim-s-horse, the very dark horse.
+@char_rakib_v1: his own thick short black hair, full to the crown, NO HAT, short black beard, old black wool coat, maroon shirt and waistcoat, a gamchha with bold red-and-white checks at his neck.
+Cinematic western, 1899 American frontier, afternoon, @loc_granite-canyon. In EVERY shot the background is the same place: sheer walls of tall, straight, thin grey basalt columns standing side by side like organ pipes, a shallow clear creek over grey gravel. No trees, no forest, no grass, no smooth cliff, no blue sky. COLOUR PALETTE, the same in every shot: muted grey-brown stone, brown leather, pale dust, natural skin; soft shade on the canyon floor, a thin edge of warm gold sun only on the very top of the walls, the sky pale cream. Never teal, never bright blue, never green. Everybody on horseback rides from LEFT to RIGHT. Seven separate shots with clean cuts, 30 seconds, all action, never slow motion.
+Shot 1 (0–5s): Very wide, high, from the top of the wall: far below, about thirty dark riders come at a gallop up the creek between the two walls of columns, a long cloud of pale dust behind them, @prop_mizan-s-horse, pure white, in the middle. No faces.
+Shot 2 (5–9s): Medium shot, side-on, racing beside him: @char_udoy_v1 bent low over the ledger, looks back once over his shoulder to the LEFT, frightened. The grey columns streak past behind him.
+Shot 3 (9–13s): Medium shot, side-on, racing beside him: @char_fahim_v1 leans forward over the neck of the very dark horse, his canvas coat flying, looking ahead to the RIGHT. The same grey columns streak past.
+Shot 4 (13–16s): Very low, at the water: the legs of two horses, one red-brown and one very dark, crash through the creek past the lens; water and gravel fly.
+Shot 5 (16–21s): Low angle, close, on the top edge of the same wall of columns: @char_rakib_v1, alone and on foot, pushes with his whole shoulder against a huge grey boulder; his teeth are clenched, the veins of his neck stand out. Behind him only the tops of the grey columns and pale cream sky. The boulder begins to move.
+Shot 6 (21–26s): Wide, from the canyon floor: great grey rocks and broken columns come down across the canyon in a burst of pale dust and close it. Far behind the dust the small dark riders rein in hard. Nobody is hit.
+Shot 7 (26–30s): Wide, still, later, the dust settling: high above, on the straight black edge of the wall of columns, a line of about twelve small riders walks slowly along the rim, dark against the pale cream sky. Hold.
+Style: Roger Deakins natural light, shallow focus, 35mm film grain, natural brown skin, realistic motion, the faces exactly as in the references. Fast shutter, realistic horses with real weight.
+Sound (natural sound only, no music, no score, no musical tones): hooves in water echoing between stone walls, horses breathing, a man straining, stone grinding, a great fall of rock, then only the creek.
+```
+
+## 15. Amma’s lamp · Trailer and Episode 9 · must
+**Now:** The trailer’s shots of Amma and the covered plate were made in Muse. I’ve put the house in the rain and two tin cups there for now, but Amma herself is gone, and nobody eats from one plate when Mizan’s line says so.
+**With the clip:** Amma again, and many hands in one plate. She waits with a lamp, without a word about money.
+**In the edit:** Two shots in the trailer. In Episode 9 it can follow “We ate it anyway.”
+
+
+Attach: @loc_home-pond, @loc_home-lamp
+```
+No faces anywhere in this clip: people appear only as hands, or from behind. Nobody looks at the camera. Nobody speaks. No music. No on-screen text or subtitles. No modern objects.
+AMMA: a thin old Bengali woman in a plain white cotton sari with no pattern and no coloured border, its end drawn over her head; her wrists are bare, no bangles, no rings. She is seen only from behind, or as brown old hands.
+Rural Bengal, around 1880. The house is exactly the thatched mud hut beside the green pond in @loc_home-pond, and the lamp is exactly the one in @loc_home-lamp. COLOUR PALETTE, the same in every shot: warm amber lamplight and low gold evening sun, brown earth, soft dark green, white cotton; gentle and faded like a memory. Never blue, never bright green. Seven separate shots with clean cuts, 30 seconds. The camera is still in every shot. Quiet and ordinary; it should hurt only a little.
+Shot 1 (0–5s): Medium wide from behind: AMMA sits on the earth step in the doorway of the hut, her back to us, looking out over the pond and the path beyond it in the last gold light. She does not move; only the end of her sari stirs.
+Shot 2 (5–10s): Close, from straight above: one very big round brass plate of white rice and yellow dal on a straw mat. The brown right hands of several young men and boys eat from it at the same time, reaching in from all sides, quick and hungry, white and off-white cotton sleeves at the edge of the frame.
+Shot 3 (10–14s): The same plate, closer: two young brown hands reach for the last piece of fried fish together, and both stop. One of them breaks the piece in two and pushes the bigger half across.
+Shot 4 (14–18s): Close, low: AMMA's old hand with a bare wrist puts one more spoon of rice on the plate, although nobody asked. A young hand comes in as if to say enough; she gives one spoon more.
+Shot 5 (18–22s): Years later. The same mat, the same big brass plate, one small portion of rice under a smaller plate turned over it, a brass tumbler of water beside it. No hands, nobody. The gold light moves off the mat.
+Shot 6 (22–26s): Close: AMMA's old hands set the small burning lamp down on the earth step outside the door and turn it a little, so that its light falls on the path.
+Shot 7 (26–30s): Very wide from the far side of the pond, dusk: the dark hut, one small amber light in front of its door, and beside it the small white shape of AMMA, sitting. The light trembles in the water. Hold.
+Style: Roger Deakins natural light, warm and soft, shallow focus, 35mm film grain, natural skin, realistic motion.
+Sound (natural sound only, no music, no score, no musical tones): evening insects, a far doyel bird, fingers on a brass plate, a spoon, a lamp set down on earth, slow water.
+```
+
+## 16. “Amma says eat.” · Episode 5 · must
+**Now:** Abdul Chacha is out. But in Episode 9 Fahim tells Mizan “She says eat”, and now nothing explains it.
+**With the clip:** A family joke instead of a messenger. The brothers tease Apurbo into eating with Amma’s own words, so “She says eat” later hurts by itself. It’s also the funny moment on the road.
+**In the edit:** About 12 seconds, after “On the paper, I’m his.”
+“Aste kha. Keu nebe na.” is what Apurbo tells the dog in Episode 4. Here we find out where he learned it.
+
+Attach: @char_rakib_v1, @char_apurbo_v1, @char_fahim_v1, @prop_old-hat, @prop_rakib-s-horse, @prop_fahim-s-horse
+```
+Keep every face and hairstyle EXACTLY as in the reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or seen. The only spoken words are the lines written below, low and plain; English with a slight old western accent, the Bangla line in standard Bangladeshi Bengali, not Hindi, not Nepali. One speaker in each shot; everybody else's lips stay closed.
+@char_rakib_v1: his own thick short black hair, full to the crown, NO HAT, short black beard, old black wool coat, maroon waistcoat, a gamchha with bold red-and-white checks at his neck, a thin grey scarf with a dry dark stain tied round his own LEFT forearm over the sleeve.
+@char_apurbo_v1: a grown man of about 25, short, a short beard, faded blue shirt with rolled sleeves, brown braces, both palms wrapped in strips of pale cloth, on his head @prop_old-hat, a crushed old dark brown felt hat, far too big for him, pushed back so that his eyes are clear.
+@char_fahim_v1: very tall and broad, old black flat-brim hat, long worn brown canvas duster, grey waistcoat, a gamchha with bold blue-and-white checks at his neck, on @prop_fahim-s-horse, the very dark horse.
+@prop_rakib-s-horse is the black-and-white paint: @char_rakib_v1 rides in front, @char_apurbo_v1 sits close behind him on the same horse, just behind the saddle; two men, one horse, four legs.
+Cinematic western, 1899 American frontier, first light before sunrise on an empty dirt road. COLOUR PALETTE, the same in every shot: soft peach and cream sky, dry olive grass, pale ground mist, brown and black clothes; never blue. Both horses walk slowly toward the RIGHT, side by side; everybody looks RIGHT unless written. Seven separate shots with clean cuts, 30 seconds. Tired men; comedy played completely straight.
+Shot 1 (0–4s): Medium two-shot, side-on, moving with them: @char_rakib_v1 in front, @char_apurbo_v1 behind him. In the silence a stomach growls, long and loud. @char_apurbo_v1 looks away at the grass as if it was the horse.
+Shot 2 (4–8s): Close: without turning round, @char_rakib_v1 holds a piece of flat bread back over his own shoulder and waits.
+Shot 3 (8–12s): Close-up of @char_apurbo_v1, looking at the bread. Proud and stiff, he says: "I'm not hungry."
+Shot 4 (12–16s): Close-up of @char_fahim_v1, his eyes on the road ahead. Flat, like a law, he says: "Amma says eat."
+Shot 5 (16–21s): Close-up of @char_apurbo_v1. He has not heard those words since he was a boy. His face gives way; he takes the bread and bites off far too much. His lips are closed over it.
+Shot 6 (21–26s): Close-up of @char_rakib_v1, looking ahead, one corner of his mouth moving. Softly, he says "AH-steh KAH. KEH-oo NEH-beh nah." (a true s in AH-steh; KAH starts with a puff, never a throaty h; KEH-oo is one glide; NEH as in net; soft t; pause after KAH. It means: Eat slowly, nobody will take it. Never spoken in English.)
+Shot 7 (26–30s): Wide from behind: the two horses and three men walk away down the pale road into the mist; the man at the back is still chewing, his big hat nodding. Hold.
+Style: Roger Deakins natural light, shallow focus, 35mm film grain, natural brown skin, realistic motion, the faces exactly as in the references. Soft low light.
+Sound (natural sound only, no music, no score, no musical tones): two horses walking, saddle leather, one loud empty stomach, bread tearing, first birds, wind in grass.
+```
+
+## 17. Five riders and a white horse · Episode 10 and trailer · must
+**Now:** The last ride shows six riders in hats. Mizan has been arrested, so there should be five, and Rakib and Udoy never wear hats. The clip came out with the wrong number.
+**With the clip:** Five brothers ride, and Mizan’s white horse walks with them, saddled and empty. One picture tells us they’re missing a brother and keeping the place.
+**In the edit:** Replaces the last ride in Episode 10 and the same shot in the trailer.
+If you’d rather have Mizan free, tell me before you shoot this one.
+
+Attach: @char_fahim_v1, @char_rakib_v1, @char_udoy_v1, @char_sumit_v1, @char_apurbo_v1, @prop_mizan-s-horse, @prop_fahim-s-horse
+```
+Keep every face and hairstyle EXACTLY as in the reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. No weapon is drawn or seen. Nobody speaks.
+@char_fahim_v1: very tall and broad, old black flat-brim hat, long worn brown canvas duster, on @prop_fahim-s-horse, the very dark horse.
+@char_rakib_v1: his own thick short black hair, NO HAT, old black wool coat, a gamchha with bold blue-and-white checks at his neck, on a plain bay horse.
+@char_udoy_v1: thick black wavy hair, NO HAT, big black beard, small ROUND steel spectacles, dark brown tweed suit, on a red-brown chestnut.
+@char_sumit_v1: old black suit, black bowler hat, on a brown horse.
+@char_apurbo_v1: short, thick messy black hair, NO HAT, faded blue shirt, brown braces, on a small brown horse.
+@prop_mizan-s-horse is the pure white horse, with its saddle and bridle on and NOBODY in the saddle, in every shot.
+The American Southwest, 1899, the last gold light on a high grassy ridge above an open plain. COLOUR PALETTE, the same in every shot: deep gold and amber, brown grass, dark silhouettes, the sky pale gold; never blue. Four separate shots with clean cuts, 24 seconds. Quiet.
+Shot 1 (0–5s): Close: the empty saddle of the white horse, side-on, its worn leather in the low sun. A very large brown hand in a worn canvas sleeve comes in and rests on it for a moment, then takes the white horse by its long rein.
+Shot 2 (5–9s): Close-up of @char_fahim_v1 in the saddle, looking down to the LEFT at the white horse beside him, then ahead to the RIGHT. His lips stay closed.
+Shot 3 (9–14s): Medium wide, side-on, the five men on their horses in a line at the edge of the ridge, facing RIGHT: @char_udoy_v1, @char_rakib_v1, @char_apurbo_v1, @char_sumit_v1 and in front @char_fahim_v1, who leads the riderless white horse. They start to walk.
+Shot 4 (14–24s): Very wide, still, from behind, the sun low in front of them: exactly six horses and only FIVE riders walk away from us in one long uneven line, each clearly apart from the next. The horse at the RIGHT end of the line is white, and its saddle is empty. Two riders wear hats, three are bareheaded. Dust glows round them. They grow small. Hold.
+Style: Roger Deakins natural light, shallow focus, 35mm film grain, natural brown skin, realistic motion, the faces exactly as in the references.
+Sound (natural sound only, no music, no score, no musical tones): wind in dry grass, a horse blowing, saddle leather, hooves walking away.
 ```

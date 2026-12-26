@@ -182,25 +182,6 @@ Style: Roger Deakins natural light, 35mm film grain, natural skin, realistic mot
 Sound (natural sound only, no music, no score, no musical tones): hard breathing, a torch flame fluttering, crickets starting again; near silence under the lines.
 ```
 
-## 10. Abdul Chacha's message · Episode 5 · 24 s
-- তোদের আম্মা বলেছেন: এক ছেলে টাকা পাঠায়, নাম দেয় না। (Your Amma said: one son sends money, and doesn't give a name.)
-- ওকে খেতে বলিস। (Tell him to eat.)
-It's the longest Bangla line of the season, so it's now split into two shots, with a second take of the most important part.
-
-Attach: @char_abdul-chacha @char_fahim_v1
-```
-Keep every face and hairstyle EXACTLY as in the reference photos in every shot. Nobody looks at the camera. No music. No on-screen text or subtitles. The only spoken words are the lines written below; each line is said once in its shot, by one person, with the whole mouth in clear view and in focus, and the last second of the shot is silent. Bangla lines are in standard Bangladeshi Bengali, not Hindi, not Nepali: t and d soft with the tongue on the teeth, r a light tap, eh always short as in get, ah always long as in father, the stress on the capitals.
-@char_abdul-chacha: an old Bengali peddler, exactly as in his reference photo, white beard, white cap, sitting on the driver's bench of a small old wooden wagon with a patched canvas cover, the reins loose in his hands.
-@char_fahim_v1: very tall and broad, old black flat-brim hat, long worn brown canvas duster, a gamchha with bold blue-and-white checks at his neck.
-Cinematic western, 1899 American frontier, first light before sunrise on an empty dirt road: cold blue air turning to soft peach, olive grass, ground mist. The wagon stands on the RIGHT and the old man looks LEFT; @char_fahim_v1 sits on his horse on the LEFT and looks RIGHT. Everybody is still. Four separate shots with clean cuts, 24 seconds.
-Shot 1 (0–9s): Medium close-up of @char_abdul-chacha, chest up, looking LEFT. Gently, without hurry, like a man delivering a letter he has learned by heart, with a pause after the first three words, he says "TOH-dehr AHM-mah BOH-leh-chen... ACK CHEH-leh TAH-kah PAH-tie... NAHM DEH-ay nah." (AHM-mah holds a long m; soft t and d in TOH-dehr; harder t in TAH-kah; PAH-tie with a puff on tie; DEH-ay is one quick glide, NOT the English day; pauses at the dots, weight on ACK and NAHM. It means: Your Amma said: one son sends money, and doesn't give a name. Never spoken in English.)
-Shot 2 (9–13s): Close-up of @char_fahim_v1, looking RIGHT. He understands who that son is. His lips stay closed.
-Shot 3 (13–18s): Close-up of @char_abdul-chacha, his eyes warm. Softly, as a mother would say it, he says "OH-keh KEH-teh BOH-leesh." (OH-keh is not the English okay: last vowel short as in get; KEH starts with a puff; soft t, never a d; ends in a clear sh; weight on KEH, tender. It means: Tell him to eat. Never spoken in English.)
-Shot 4 (18–24s): Tighter on his old face, the first sun on it. He says it again, slower "OH-keh KEH-teh BOH-leesh." and gives one small nod.
-Style: Roger Deakins natural light, 35mm film grain, natural skin, realistic motion, the faces exactly as in the references. Soft low light.
-Sound (natural sound only, no music, no score, no musical tones): one mule bell, first birds, wind in grass; near silence under the lines.
-```
-
 ## 11. See, he's eating · Episode 7 · 14 s
 - দেখো... খাচ্ছে। (Look... he's eating.)
 

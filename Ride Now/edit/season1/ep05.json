@@ -569,57 +569,6 @@
      "who": "Apurbo",
      "text": "On the paper, I'm his."
     }
-   ],
-   "over": [
-    {
-     "clip": "f790e054",
-     "in": 10.8,
-     "out": 11.6,
-     "at": 2.7,
-     "fade": 0.3,
-     "db": -3
-    }
-   ]
-  },
-  {
-   "name": "chacha",
-   "clip": "f790e054",
-   "in": 10.9,
-   "out": 16.75,
-   "bed": "b_prairie",
-   "crop": "1440:810:200:0",
-   "tail": 1.8,
-   "lines": [
-    {
-     "at": 11.85,
-     "to": 13.25,
-     "who": "Abdul Chacha",
-     "text": "Toder Amma bolechhen:"
-    },
-    {
-     "at": 14.05,
-     "to": 16.2,
-     "who": "Abdul Chacha",
-     "text": "ek chhele taka pathay, naam dey na."
-    },
-    {
-     "at": 17.17,
-     "to": 18.2,
-     "who": "Abdul Chacha",
-     "text": "Oke khete bolish."
-    }
-   ],
-   "sub": [
-    {
-     "at": 11.8,
-     "to": 13.55,
-     "text": "Your Amma said:"
-    },
-    {
-     "at": 14.0,
-     "to": 16.6,
-     "text": "One son sends money, and gives no name."
-    }
    ]
   },
   {
@@ -629,14 +578,7 @@
    "out": 20.2,
    "speed": 0.8,
    "mute": true,
-   "bed": "b_prairie",
-   "sub": [
-    {
-     "at": 18.98,
-     "to": 20.1,
-     "text": "Tell him to eat."
-    }
-   ]
+   "bed": "b_prairie"
   },
   {
    "name": "tomorrow",
@@ -742,7 +684,7 @@
    "fout": 0.01
   },
   {
-   "file": "cues/e5_road",
+   "file": "cues/e5_road_nochacha",
    "cue_in": 0,
    "from": "ride1",
    "offset": -0.17,

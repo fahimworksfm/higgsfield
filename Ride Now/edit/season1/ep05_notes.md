@@ -39,3 +39,7 @@ Runtime 2:47.5 (2:41 of picture, 0.8 s black, 5.5 s card). 49 shots. Cut list: e
 - Apurbo ends this episode in the big dark felt hat, palms bandaged; Rakib's left forearm bound with the boy's grey scarf.
 - Mule (Ep 6) follows "They ride tomorrow. / Then we need Rosa." and one short black.
 - Ep 9: "On the paper, I'm yours." answers "On the paper, I'm his."; "She says eat." answers "Tell him to eat."
+
+## Change, 26 Dec
+- Abdul Chacha is out of the story (creator's decision). The road ends on Fahim's silent look; the episode runs 2:38. `ep05_no_chacha.py` shortens the road cue inside its own pause.
+- Clip 16, "Amma says eat", in CLIPS_TO_SHOOT.md would plant "She says eat." for Episode 9 instead.

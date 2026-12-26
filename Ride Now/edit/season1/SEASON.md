@@ -258,3 +258,6 @@ Who knows what: Udoy has suspected since 1887 and says so only in Ep 8. Sumit ha
 10. **Two exits from the barn, two entries, three "I know" at the pool, two "Jas na":** one of each, chosen above.
 11. **C-graded shots used on purpose:** ffeb033a 25-29.4 (the bald frames are before it), bf0b0be6 18.2-18.8 (0.6 s only), 7e5307b9 22.7-24.8 (crop left so the coupled train is not seen). If any looks wrong in the cut, drop it; nothing depends on it.
 12. **Length:** if an episode drags, cut in this order: Ep 1 beat 8's Niloy; Ep 2 the shadow; Ep 3 ship's collar; Ep 4 Niloy, then the ribbon; Ep 5 the peach; Ep 6 Doc and tortilla; Ep 10 the grasshopper. Never a HOLD.
+
+## Change, 26 Dec
+Abdul Chacha and his message are cut from Episode 5. Lines above that mention him no longer apply. Clips 14 to 17 in CLIPS_TO_SHOOT.md are proposals: one canyon, Amma's lamp, "Amma says eat", five riders and an empty saddle.
