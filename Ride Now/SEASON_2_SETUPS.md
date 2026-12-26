@@ -12,6 +12,9 @@ Never shorten Apurbo to "Apu": in Bangla it means "big sister".
 
 **2B checked (job 0ba5a1e3): excellent, no retake.** Three hunters out of the white 0.3-4.0 · Rakib pushes Apurbo, "Run!" 4.3-7.8 · Rakib hangs from the rider and pulls him down 8.0-11.0 (white 11.2-12.0 hides a cut) · the fight, blood on snow 12.3-15.0; the hunter crawls away 15.0-16.8 · Fahim and the canvas, two riders down 17.0-20.4 · Apurbo alone, turning, his shout 24.3-25.3 (20.6-25.7) · the figure in the shawl 26.0-26.9, gone in the white by 27.2. Cut by 28.0; the rest is empty.
 
+**2A checked (job 52efb9db): warm and lovely; two spots to repair in the edit, no retake.** Wide prayer 0.0-4.4 (Fahim stands to one side instead of in front, and hats are on: replace with a corrected still) · folded hands 4.6-8.8 · Rakib hugs and lifts Apurbo 9.0-13.4 · Udoy cooks, lost in the steam 13.6-18.1 · Sumit, "It tastes like home." 18.3-22.8 (line about 21.3-22.3) · Fahim with the bowl 23.0-26.4 (the four still stand in the prayer row behind him: crop to the right half) · the riders on the horizon 26.6-30.0.
+**Kit made 26 Dec:** use shawl `eb339f8e` (thin stripe), door `68f1c3cb`, kitchen `16ffc22f`. Still to make: `loc_nasreen-house`, the reward poster.
+
 Apurbo wears his flat cap in Season 2, because 1D was filmed and 2B submitted that way. The old crushed hat Rakib gave him appears only on the reward poster (that is how the railroad saw him on the train); he can wear it again later as a keepsake. From 6A Apurbo has Arafat's shawl; Arafat is then known by his navy coat.
 If the filter blocks 6A: in shot 1 replace the revolver with `one hand hidden under his coat`, and in shot 4 `His hand comes out from under his coat, empty.`
 
