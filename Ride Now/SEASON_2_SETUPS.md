@@ -188,3 +188,52 @@ Shot 7 (26–30s): Wide: on the RIGHT @char_arafat, seen from behind in only his
 Style: photorealistic period film, 35mm, one small warm lantern in deep blue dark, soft falling snow, natural skin, fine grain, great tenderness under fear.
 Sound (natural sound only, no music, no score): snow, a lantern hissing, slow breathing, boots on stone, wind.
 ```
+
+## S2 Ep 7 · 7A · "I did." Fahim confesses; Arafat hears it (Seedance, 30 s)
+Attach: `@char_fahim_v1`, `@char_udoy_v1`, `@char_rakib_v1`, `@char_mizan_v1`, `@char_arafat`
+```
+Inside a dark, half-ruined stable at night, American West, March 1900, heavy rain outside, one lantern hanging from a beam, water dripping. Four tired men inside after a night ride, one man outside. Very quiet, very tense; every shot closer than the last. Keep every face, beard and hairstyle EXACTLY as in the reference photos. At most two faces in a shot. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_fahim_v1: tan-brown duster dark with rain, black flat-brim hat, grey waistcoat, neck bare. @char_udoy_v1: NO HAT, thick black wavy hair, big black beard, small round steel spectacles, dark brown tweed, green-and-white checked gamchha over his LEFT shoulder. @char_rakib_v1: NO HAT, thick short black hair, black wool coat, maroon shirt, blue-and-white checked gamchha at his neck. @char_mizan_v1: long full black beard, pale grey frock coat dirty from jail, light grey wide-brim hat, dusty but keeping its shape, both hands bare. @char_arafat: thick straight black hair, full to the crown, NO HAT, full black beard, dark navy sailor's coat.
+Shot 1 (0–5s): @char_rakib_v1 on the LEFT holds @char_mizan_v1 by the coat against a wooden post on the RIGHT, face to face. Only @char_rakib_v1 speaks, shaking with anger: "You crossed his name out! You left him there!" The other man looks back at him, his lips closed.
+Shot 2 (5–9s): Close-up: @char_mizan_v1, calm, tired, turns his head slowly away to the RIGHT, toward somebody else, and waits. His lips stay closed.
+Shot 3 (9–13s): What he is looking at: @char_fahim_v1 alone in the dark on the RIGHT, his back against the stable wall, looking at the ground, rain on his hat brim.
+Shot 4 (13–19s): Close-up, slowly pushing in: @char_fahim_v1 lifts his eyes. He says, very low: "He didn't cross it out." A long breath. "I did."
+Shot 5 (19–22s): Close-up: @char_udoy_v1, an old folded paper held at his chest in one hand. With the other hand he slowly takes off his round spectacles and lowers his eyes. His lips stay closed.
+Shot 6 (22–26s): Outside in the rain, seen through a broken plank in the stable wall, lantern light in stripes across his face: @char_arafat stands very close to the wood, listening. He has heard every word. His lips stay closed. His eyes close.
+Shot 7 (26–30s): Wide, from behind the men, their faces turned away from us: @char_rakib_v1 on the LEFT, his hands fallen open at his sides, stares across at @char_fahim_v1, who still stands against the wall on the RIGHT. Neither moves. The lantern swings between them. Beyond them the big door has blown open on the empty dark and the rain.
+Style: photorealistic period film, 35mm, one warm lantern in deep wet dark, natural skin, fine grain, great stillness.
+Sound (natural sound only, no music, no score): heavy rain, water dripping, a lantern creaking, slow breathing.
+```
+
+## S2 Ep 8 · 8A · Fahim will not hit back (Seedance, 30 s)
+Attach: `@char_arafat`, `@char_fahim-no-hat_v1`
+```
+A muddy empty field at first light, American West, March 1900, cold rain, grey sky. A bitter fight between two brothers; only one of them is fighting. @char_arafat is always on the RIGHT, @char_fahim-no-hat_v1 always on the LEFT. Shots 1 to 4 are handheld and very close, the camera jolting with every blow; shots 5 to 7 are still. Rain and mud on the lens. Fast shutter, real speed, never slow motion. Bare hands only. Keep both faces, beards and hairstyles EXACTLY as in the reference photos. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_arafat: thick straight black hair, full to the crown, NO HAT, full black beard, dark navy sailor's coat, cream collarless shirt, dark grey trousers. @char_fahim-no-hat_v1: a thick mass of loose black curls, full to the crown, NO HAT, full black beard, muddy tan-brown duster, grey waistcoat, neck bare, his arms hanging at his sides.
+Shot 1 (0–4s): The camera runs with him, close behind his shoulder: @char_arafat is already charging through the rain toward the LEFT, mud flying from his boots, straight at @char_fahim-no-hat_v1, who stands waiting, arms down. The first blow lands as he arrives.
+Shot 2 (4–8s): The camera stumbles backward in front of him: a second blow turns the head of @char_fahim-no-hat_v1 aside, rain flying from his curls, blood at his lip. He staggers one step toward us, turns his face back and stands up straight. His hands stay down.
+Shot 3 (8–12s): The camera shakes in his face: @char_arafat, teeth bared, a vein standing in his neck, rain running into his beard, shouts to the LEFT: "Hit me!"
+Shot 4 (12–16s): The camera is dragged down with them: @char_arafat drives his shoulder into his chest, and @char_fahim-no-hat_v1 drops hard onto his knees in the mud, brown water bursting up over the lens. His arms still hang at his sides.
+Shot 5 (16–21s): Close-up, the camera suddenly still: @char_fahim-no-hat_v1 on his knees in the rain, a bruise darkening round one eye, a little blood at his lip, looking up to the RIGHT. He says, hardly a voice: "I came back for you."
+Shot 6 (21–25s): Close-up: @char_arafat above him, his fist raised, shaking. His mouth trembles and his eyes, natural dark brown, fill. He says, his voice cracking: "Why didn't you tell her?"
+Shot 7 (25–30s): Wide and still in the rain: the raised hand opens and drops to his side. @char_arafat sinks to his knees in the mud on the RIGHT. Two men kneel facing each other in a huge grey field, not touching.
+Style: photorealistic period film, 35mm, cold grey light, mud and rain, natural skin, fine grain, brutal, then heartbroken.
+Sound (natural sound only, no music, no score): rain, blows, hard breathing, boots in mud, then only rain.
+```
+
+## S2 Ep 10 · 10B · Two cups of tea (Mizan dies) (Seedance, 30 s)
+Attach: `@char_mizan_v1`, `@char_fahim-no-hat_v1`
+```
+A wide, empty green valley, American West, early spring 1900, late golden light, a few thin columns of smoke far away, a small campfire in the grass with a blackened tea kettle. Very quiet. Almost still camera, every shot a little closer than the last. Keep both faces, beards and hairstyles EXACTLY as in the reference photos. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_mizan_v1: long full black beard, pale grey frock coat buttoned closed, clean until shot 5, black waistcoat, light grey wide-brim hat, both hands bare. @char_fahim-no-hat_v1: a thick mass of loose black curls, full to the crown, NO HAT, full black beard, a fading bruise round one eye, dusty tan-brown duster, grey waistcoat, neck bare.
+@char_mizan_v1 is always on the LEFT, @char_fahim-no-hat_v1 always on the RIGHT.
+Shot 1 (0–4s): Wide: @char_mizan_v1 sits down slowly on the grass by the small fire, with great care, like an old man, his back against a saddle; the wide valley golden behind him.
+Shot 2 (4–8s): Close insert: two tin cups on a flat stone, the first already full and steaming. A bare brown hand in a pale grey sleeve is pouring tea from the black kettle into the second. The thin stream trembles, and a few drops fall on the stone.
+Shot 3 (8–12s): Medium two-shot: @char_fahim-no-hat_v1 sits down on the RIGHT, tired and relieved. @char_mizan_v1 on the LEFT looks at the cups. The two full cups stand between them, untouched. Both men's lips stay closed.
+Shot 4 (12–17s): Close-up: @char_mizan_v1, very pale, looking far away over the valley, says softly, in English with a slight Bengali accent: "Tell her... I ate."
+Shot 5 (17–20s): Close insert: the side of the buttoned pale grey coat, rising and falling with his breath. A dark red patch, already the size of a coin, soaks slowly outward through the cloth to the size of a palm.
+Shot 6 (20–26s): Close two-shot: @char_fahim-no-hat_v1 kneels on the RIGHT with @char_mizan_v1 already lying back against his chest, head to the LEFT, his hat still on, his own open palm flat over the red patch. The eyes of @char_mizan_v1 are open, natural dark brown, looking up at the sky, a very small smile, his lips closed. ("bhai" is ONE quick syllable that rhymes with "my", like "bye" with a breathy b; the name is said "MEE-zahn".) Only @char_fahim-no-hat_v1 speaks, his voice breaking: "Bhai." A breath. "MEE-zahn bhai."
+Shot 7 (26–30s): Close insert, still: the two tin cups on the flat stone, full, steam still rising from them, golden light, grass moving behind.
+Style: photorealistic period film, 35mm, late golden light, natural skin, fine grain, restrained and tender.
+Sound (natural sound only, no music, no score): a small fire, tea being poured, wind in grass, one man's breath, then only wind.
+```

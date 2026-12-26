@@ -33,7 +33,7 @@ Draft 3 scores: screenwriter 8.8, Critics B 8.7 (every seat 8 or more). Draft 4 
 1. The seven ride together into the fight.
 2. Pierce fires at Arafat. Mizan is suddenly between them. The shot seems to have missed, and they win.
 3. Agnes saw Pierce fire on a man, and takes him. That is what ruins him; the 1887 papers finish it.
-4. Mizan sits down and pours two cups of tea. He drinks neither. Red spreads through the pale grey coat. "Did she eat?" Fahim holds him and says his name for the first time.
+4. Mizan sits down and pours two cups of tea. He drinks neither. Red spreads through the pale grey coat. "Tell her... I ate." (it answers Amma's message; the two full cups make it his last lie) Fahim holds him and says his name for the first time.
 5. Fahim goes to Nasreen's door and tells her. Then the burial and the crew sheet in one scene: Fahim writes Arafat's name again, below the crossed-out one. In Mizan's coat, the money for Amma, already wrapped.
 6. Pierce, five seconds: his own face on the poster, his white gloves dirty.
 7. Six ride out. The white horse stays: Imran holds its rein.
