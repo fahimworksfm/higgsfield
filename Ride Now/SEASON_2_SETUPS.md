@@ -6,6 +6,8 @@ Never shorten Apurbo to "Apu": in Bangla it means "big sister".
 
 **1A checked (job 6b9b5e76): excellent, no retake.** Through the riders to Moral 0.0-4.8 ("It wasn't me." about 3.9-4.7) · Mateo and the rope 5.0-8.4 (the knot is not readable, the open rope hangs from his palm; "Nobody asked you yet." 7.4-8.3) · Moral's eyes 8.6-11.4 · the cheroot catches 12.0-14.8 · "That wasn't me either." 15.0-20.0 (line 18.8-19.6) · the run 20.2-25.0 (one saddled horse stands near the wagon until the end; leave by 23.0 if it worries anyone) · the fire from above 25.3-29.9, Moral a tiny dot on the LEFT.
 
+**1C checked (job abca7304): excellent, no retake.** The nail 0.0-3.8 (the nail never goes in: use only one hit, about 2.4-3.0) · the hunters' faces 4.0-8.4 · Pierce, the paper blank 8.6-13.8 ("Twenty-five thousand dollars. Dead is acceptable." 9.3-12.6) · Arafat found between the shoulders 14.0-17.4 · Pierce and Arafat face to face 17.6-21.8 (crop the bottom: a rifle or cane end floats at the edge) · Arafat close, "You keep it." 22.0-25.8 (line about 24.5-25.2) · he rides away 26.0-29.9. Cut to black here.
+
 ## S2 Ep 1 · 1A · "It wasn't me." Moral starts the fire (Seedance, 30 s)
 Attach: `@char_moral`, `@char_mateo_v1`
 ```
@@ -80,13 +82,29 @@ A white, silent plain in the American West, the first of February, 1900, just af
 @char_fahim_v1: tan-brown duster, grey waistcoat, neck bare, black flat-brim hat. @char_udoy_v1: NO HAT, thick black wavy hair, big black beard, small round steel spectacles, dark brown tweed, green-and-white checked gamchha over his LEFT shoulder. @char_rakib_v1: NO HAT, thick short black hair, black wool coat, maroon shirt, dark brown trousers, blue-and-white checked gamchha at his neck. @char_apurbo_v1: flat cap, faded blue shirt, brown braces, a grey blanket round his shoulders. @char_sumit_v1: black three-piece suit, white wing collar, black bowler hat.
 Shot 1 (0–5s): Very wide, high, still, from behind: on clean blankets laid on the snow one very tall man stands alone in front, leading the prayer, and four men stand shoulder to shoulder in one straight row behind him, hands folded in front at the waist, heads a little bowed, facing the low sun. Every man is bareheaded with thick black hair or has a plain cloth tied over his head; their hats and boots stand in a neat line beside the blankets.
 Shot 2 (5–9s): Close, gliding slowly along the row at hand height: three pairs of folded hands, only the backs of the hands, right over left, different sleeves, cold red knuckles, steaming breath above.
-Shot 3 (9–14s): The prayer is over, hats and boots back on. Medium shot: @char_rakib_v1 on the LEFT embraces @char_apurbo_v1 on the RIGHT chest to chest, first one shoulder, then the other, then lifts him right off the snow. Only @char_rakib_v1 speaks, laughing, in Bangla: "EED moo-BAH-rahk, AW-poor-boh!" The lips of @char_apurbo_v1 stay closed.
+Shot 3 (9–14s): The prayer is over, hats and boots back on. Medium shot: @char_rakib_v1 on the LEFT embraces @char_apurbo_v1 on the RIGHT chest to chest, first one shoulder, then the other, then lifts him right off the snow. Only @char_rakib_v1 speaks, laughing, in Bangla: "EED MOH-bah-rawk, AW-poor-boh!" The lips of @char_apurbo_v1 stay closed.
 Shot 4 (14–19s): @char_udoy_v1 kneels at a small fire, stirring a black pot of sweet milk with thin broken noodles in it, a dented open milk tin beside the fire, steam covering his spectacles completely. He cannot see at all. He holds a full spoon out proudly to the wrong side, to nobody.
 Shot 5 (19–23s): @char_sumit_v1, eyes closed, tastes from a tin bowl. A long pause. He opens his eyes, and they are wet. He says quietly: "It tastes like home." 
 Shot 6 (23–27s): Medium close-up: @char_fahim_v1 stands apart on the RIGHT with an untouched bowl in his hands, watching the others on the LEFT, almost smiling. His lips stay closed. The almost-smile goes.
 Shot 7 (27–30s): What he sees: far away on the white horizon a thin line of dark riders, tiny, not moving. Snow begins to fall.
 Style: photorealistic period film, 35mm, pale gold and white, soft morning light, natural skin, fine grain.
 Sound (natural sound only, no music, no score): wind over snow, breath, boots crunching, a small fire, a pot bubbling, men laughing softly, then only wind.
+```
+
+## S2 Ep 2 · 2C · Niloy, a blanket and nothing else (comedy, before the attack) (Seedance, 30 s)
+Attach: `@char_niloy_v1`, `@char_sumit_v1`, `@char_udoy_v1`
+```
+A snowy camp among bare cottonwood trees beside a steaming hot spring, American West, February 1900, bright cold morning. Odd, funny camera angles, played completely serious. Keep every face, beard and hairstyle EXACTLY as in the reference photos. @char_niloy_v1 is always wrapped from his neck to his ankles in one thick grey wool blanket, held shut like a heavy robe. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_niloy_v1: thick wavy black hair, NO HAT, full black beard, narrow oval thin steel spectacles, the grey blanket, bare feet. @char_sumit_v1: black three-piece suit, white wing collar, black bowler hat, neat black beard. @char_udoy_v1: NO HAT, thick black wavy hair, big black beard, small round steel spectacles, dark brown tweed suit, green-and-white checked gamchha over his LEFT shoulder.
+Shot 1 (0–4s): Ground level in the snow: two bare feet walk calmly past the lens from RIGHT to LEFT, leaving neat footprints, the hem of a grey blanket trailing behind.
+Shot 2 (4–9s): Medium two-shot by a small fire: @char_sumit_v1 on the LEFT and @char_udoy_v1 on the RIGHT, wrapped to the ears, shivering hard. Both slowly turn their heads to follow something passing behind the camera. Their lips stay closed.
+Shot 3 (9–14s): The camera slides in from the side, tilted, and stops: @char_niloy_v1 stands in the snow in his blanket, perfectly warm, steam rising off his shoulders. Only he speaks, pleasantly: "Good morning. Has anyone seen a goat?"
+Shot 4 (14–18s): Close-up: @char_sumit_v1, frost on his beard, looks him slowly up and down. He asks: "Where are your trousers?"
+Shot 5 (18–22s): Wide: on a small snowy rise behind them a shaggy brown goat stands proudly in profile, chewing, a pair of dark brown trousers hanging out of its mouth.
+Shot 6 (22–26s): Close-up, very slow push-in: @char_niloy_v1 looks at the goat for a long time. He nods, as if that is fair. He says: "She was cold."
+Shot 7 (26–30s): Very wide, high, still: a white valley; the tiny brown goat trots away toward the LEFT, and a tiny man in a grey blanket walks after it, in no hurry at all.
+Style: photorealistic period film, 35mm, bright snow light, natural colour, fine grain, dry deadpan comedy.
+Sound (natural sound only, no music, no score): snow creaking, a small fire, teeth chattering, water bubbling, a goat chewing.
 ```
 
 ## S2 Ep 2 · 2B · Attack in the snow (Seedance, 30 s)
@@ -104,4 +122,20 @@ Shot 6 (21–26s): Close on @char_apurbo_v1, alone, turning on the spot in the w
 Shot 7 (26–30s): His point of view: a tall dark shape stands in the falling snow, a long shawl over his head and shoulders, perfectly still, no face visible. A white gust fills the whole frame. When it clears there is only falling snow.
 Style: photorealistic period film, 35mm, grey-white storm, dark figures, natural colour, fine grain, frightening and physical.
 Sound (natural sound only, no music, no score): howling wind, muffled hooves, hard breathing, blows, canvas cracking like a whip, a horse snorting in fear, then only wind.
+```
+
+## S2 Ep 3 · 3B · Arafat beats Rakib (Seedance, 30 s)
+Attach: `@char_arafat`, `@char_rakib_v1`
+```
+A narrow frozen gully between red rock walls, American West, February 1900, grey late afternoon, light snow falling. A brutal, close fist fight between two strong men. @char_arafat always fights from the RIGHT, @char_rakib_v1 from the LEFT. Handheld, inches from the fists, the camera jolts with every blow; snow and breath fly across the lens. Fast shutter, real speed, never slow motion. Every shot starts in the middle of the action. Bare hands only, no weapon. Keep both faces, beards and hairstyles EXACTLY as in the reference photos. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_arafat, a tall, broad man, taller than the other: thick straight black hair, full to the crown, combed to one side, NO HAT, full black beard, worn dark navy sailor's coat, cream collarless shirt, dark grey trousers, cracked black boots, a long charcoal shawl with one thin cream stripe crossed over his chest and tied at his back, so the stripe always shows. @char_rakib_v1: thick short black hair, full to the crown, NO HAT, short black beard, black wool coat, maroon shirt, dark brown trousers, brown boots, blue-and-white checked gamchha at his neck.
+Shot 1 (0–4s): Racing sideways with them: @char_rakib_v1 charges in from the LEFT and drives his shoulder into the chest of @char_arafat; both crash back against the rock on the RIGHT, snow falling on them.
+Shot 2 (4–8s): The camera shaking right in his face: @char_rakib_v1, teeth bared, swings hard; a dark navy sleeve knocks the blow aside, and a fist comes back from the RIGHT and snaps his head round, blood on his lip.
+Shot 3 (8–12s): The camera stumbles backward ahead of him, low, looking up: @char_arafat fills the frame, calm, not even breathing hard, snow on his black hair, stepping forward. He does not look angry. His lips stay closed.
+Shot 4 (12–17s): The camera whirls with them and falls with them: @char_arafat already has @char_rakib_v1 off his feet, turns, and slams him flat on his back; snow bursts up over the lens.
+Shot 5 (17–21s): Ground level: @char_rakib_v1, blood on his mouth and in the snow, pushes himself up on shaking arms, once, and falls. Two cracked black boots stop beside his head.
+Shot 6 (21–26s): Close, looking up from the snow: @char_arafat crouches over him, snow falling between them, and looks at the blue-and-white cloth at his neck. Only @char_arafat speaks, very low, in standard Bangladeshi Bengali, not Hindi, not Nepali; every "ah" is the long "a" of "father", the T has a small puff of breath, never the English "th"; then a short pause, and "bhai" is one quick syllable that rhymes with "my": "AHR OO-tish nah... bhai." 
+Shot 7 (26–30s): Extreme close-up: @char_rakib_v1 on his back in the snow, one brow swollen, his natural dark brown eyes slowly opening wide. He has understood. His lips stay closed.
+Style: photorealistic period film, 35mm, cold grey light, dark red on white, natural skin, fine grain, brutal and physical.
+Sound (natural sound only, no music, no score): fists, hard breathing, bodies hitting rock and snow, boots, wind, then near silence.
 ```
