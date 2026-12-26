@@ -19,6 +19,7 @@ for k,s in S.items():
     if k not in new and s.get('src') and k not in('eight','train','coupling','card','fire'):
         c=s['src'].split('/')[-1][:8]
         if c in G: s['src']=N+c+'.mp4'; s['grade']=season(c,s['in']) or s.get('grade') or ''
+S['eight'].update(src=P+'s1/edl/riders_five.mkv',**{'in':.12})   # five riders: Mizan is under arrest (season1/ep10_five.py)
 def fx(c,a,b,at,g,fi=.04,fo=.3): return {'src':N+c+'.mp4','in':a,'out':b,'at':round(at,3),'gain_db':g,'fade_in':fi,'fade_out':fo}
 F=[e for e in d['sfx'] if '49864a79' not in e['src'] and 'EP02_production' not in e['src'] and 'V8_fx' not in e['src']]   # old mixes: the shots' own sound is used
 F+=[fx('7e5307b9',7.88,9.6,S['coins'].get('at',12.75),-14,.3),fx('7f73dced',7.6,9.2,44.79,-10,.15),fx('23ac23e0',23.95,25.1,61.0,-5),fx('5447646b',22.3,24.0,68.55,-4)]

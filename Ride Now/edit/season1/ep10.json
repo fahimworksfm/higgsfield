@@ -583,7 +583,7 @@
    "out": 29.9583,
    "speed": 0.72,
    "bed": "b_prairie",
-   "grade": "null[griders];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep10_riders.mkv',setpts=PTS-STARTPTS,format=yuv420p[oriders];[griders]format=yuv420p[hriders];[hriders][oriders]overlay=0:0:eof_action=repeat",
+   "grade": "null[griders];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep10_riders5.mkv',setpts=PTS-STARTPTS,format=yuv420p[oriders];[griders]format=yuv420p[hriders];[hriders][oriders]overlay=0:0:eof_action=repeat",
    "fout": 22
   },
   {

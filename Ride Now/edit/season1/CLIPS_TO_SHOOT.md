@@ -380,10 +380,10 @@ Sound (natural sound only, no music, no score, no musical tones): two horses wal
 ```
 
 ## 17. Five riders and a white horse · Episode 10 and trailer · must
-**Now:** The last ride shows six riders in hats. Mizan has been arrested, so there should be five, and Rakib and Udoy never wear hats. The clip came out with the wrong number.
+**Now:** The clip of the last ride came out with six riders in hats. Mizan has been arrested, so there should be five, and Rakib and Udoy never wear hats. I’ve painted out the sixth, but the white horse still isn’t there and everyone still wears a hat.
 **With the clip:** Five brothers ride, and Mizan’s white horse walks with them, saddled and empty. One picture tells us they’re missing a brother and keeping the place.
 **In the edit:** Replaces the last ride in Episode 10 and the same shot in the trailer.
-If you’d rather have Mizan free, tell me before you shoot this one.
+You picked this ending, so it’s ready to shoot. Until then, I’ve painted out the sixth rider.
 
 Attach: @char_fahim_v1, @char_rakib_v1, @char_udoy_v1, @char_sumit_v1, @char_apurbo_v1, @prop_mizan-s-horse, @prop_fahim-s-horse
 ```

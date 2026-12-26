@@ -33,3 +33,6 @@ Runtime 3:26.4 (picture 3:17, blacks 3.9, card 5.5). 60 shots. Source: plan/ep10
 - Morning tea to late-afternoon train has only the whistle to carry it. Nobody says "we rob it"; Ep 9's last line must.
 - Fahim's bruise is heavy at the tea and lighter later. The dark figure may read as standing, not riding.
 - "(two notes)" in `lines` is a whistle, not a caption.
+
+## Change, 26 Dec
+- The last ride showed six riders; Mizan is under arrest, so it now shows five (`ep10_five.py`, local paint-out, also used in the trailer). Clip 17 replaces it: five riders and the white horse with an empty saddle.

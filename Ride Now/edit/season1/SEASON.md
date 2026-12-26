@@ -261,3 +261,5 @@ Who knows what: Udoy has suspected since 1887 and says so only in Ep 8. Sumit ha
 
 ## Change, 26 Dec
 Abdul Chacha and his message are cut from Episode 5. Lines above that mention him no longer apply. Clips 14 to 17 in CLIPS_TO_SHOOT.md are proposals: one canyon, Amma's lamp, "Amma says eat", five riders and an empty saddle.
+
+**Ending (creator's choice, 26 Dec):** Mizan is arrested. Five brothers ride, and Mizan's white horse walks with them under an empty saddle (clip 17). Until it is shot, the sixth rider is painted out (`ep10_five.py`).
