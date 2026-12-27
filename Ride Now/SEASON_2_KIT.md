@@ -58,3 +58,67 @@ Photorealistic interior of the same poor dockside lodging house as image 1, with
 Photorealistic wide view of a narrow dockside lane in Calcutta, Bengal, 1886, night, light monsoon rain. Wet brick paving, old plastered brick warehouses on the left, stacked jute bales and barrels on the right, two oil lamps on wooden posts. At the far end the river, and one large black-hulled steamship with a few lit portholes and a sloping wooden gangway. Camera at eye level, looking down the lane to the ship. An empty lane, no people, no animals, every wall plain. 35mm film look, deep blue night, warm lamplight on wet brick, natural colour, fine grain.
 ```
 Also save the finished picture of the seven names (NB4 in EP10_SETUPS.md) as `prop_seven-names`; do not make a new one.
+
+## S2 · Safety Elements for the fight scenes (Nano Banana, free)
+Every people picture: 16:9, plain mid-grey background, waist up, same studio look as the existing Elements.
+
+1 · save `@char_arafat-no-shawl` · attach `@char_arafat`
+```
+Edit this photo. Remove the shawl completely: his neck and shoulders are bare of any scarf, so the wide collar of the dark navy sailor's coat and the cream collarless shirt show clearly. Change nothing else: the same man, exactly the same face, beard, thick straight black hair combed to one side, body, coat, light, grey background and framing. Photorealistic. No text.
+```
+2 · save `@char_mizan-buttoned` · attach `@char_mizan_v1`
+```
+Edit this photo. His pale grey frock coat is now closed edge to edge with one straight row of plain dark grey buttons from waist to collar, one smooth unbroken front of pale grey wool. Under the beard, only the white collar and the small black ribbon tie show above the top button. Change nothing else: the same man, exactly the same face, long black beard, light grey wide-brim hat, light, grey background and framing. The coat is clean. Photorealistic. No text.
+```
+3 · save `@char_colonel-muddy` · attach `@char_colonel_v1`
+```
+Edit this photo. His top hat is gone: thick silver hair, blown out of place. His grey suit is dusty, torn at one shoulder seam and splashed with dried mud, his black cravat pulled loose. His arms hang down at his sides, his hands below the edge of the picture. Change nothing else: the same man, exactly the same face, silver mutton chops, light and grey background. Photorealistic. No text.
+```
+4 · save `@char_apurbo-shawl` · attach Image 1 = `@char_apurbo_v1`, Image 2 = `@prop_arafat-shawl`, Image 3 = `@prop_apurbo-s-ektara`
+```
+Edit Image 1. The same man, exactly the same face, full black beard, flat cap, faded blue shirt and brown braces. Round his shoulders he now wears the charcoal wool shawl with one thin cream stripe from Image 2, and he hugs the one-stringed gourd ektara from Image 3 upright under his own left arm (the right side of the picture), its shape and size exactly as in Image 3. Waist up, the same light and grey background as Image 1. Photorealistic. No text.
+```
+5 · save `@char_moral-fur-hat` · attach `@char_moral`
+```
+Edit this photo. He now wears a huge, old, brown fur trapper's hat, a little too big for him, its ear flaps hanging loose, his black curls showing under the front edge. Change nothing else: the same man, exactly the same face, short beard, olive-green shirt, mustard neck cloth, light, background and framing. Photorealistic. No text.
+```
+6 · save `@char_fahim-1887` · attach `@char_fahim-young_v2`
+```
+Edit this photo. Over the cream shirt he now wears a heavy dark brown wool work coat, open at the front, American West, 1887. Change nothing else: the same young man, exactly the same face, light moustache, thick wavy black hair, no hat, light and grey background. Wider picture, 16:9, waist up. Photorealistic. No text.
+```
+7 · save `@char_rakib-1887` · attach `@char_rakib-young_v2`
+```
+Edit this photo. Over the cream shirt he now wears a short black wool work jacket, open at the front, American West, 1887. Change nothing else: the same young man, exactly the same face, light moustache, thick black hair, no hat, light and grey background. Wider picture, 16:9, waist up. Photorealistic. No text.
+```
+8 · save `@char_udoy-1887` · attach `@char_udoy-young_v2`
+```
+Edit this photo. Over the cream shirt he now wears a dark green wool work coat, open at the front, American West, 1887. Change nothing else: the same young man, exactly the same face, light stubble, small round steel spectacles, thick wavy black hair, no hat, light and grey background. Wider picture, 16:9, waist up. Photorealistic. No text.
+```
+9 · save `@char_mizan-1887` · attach `@char_mizan-young_v2`
+```
+Edit this photo. Over the cream shirt he now wears a pale grey wool coat, open at the front, American West, 1887. Change nothing else: the same young man, exactly the same face, short neat black beard, thick black hair swept back, no hat, light and grey background. Wider picture, 16:9, waist up. Photorealistic. No text.
+```
+10 · save `@loc_train-1887` · attach nothing
+```
+Photorealistic wide shot, 16:9, 35mm film look. Night, heavy rain, American West, 1887. View from a raised position at one end of a short railroad train standing still, looking along the single track, which runs away from us along the top of a high earth bank. The train is in the centre: one wooden payroll car nearest to us, its side door on the RIGHT side of the car standing open with one lit oil lantern hanging beside it, then a gap, then dark wooden freight cars. On the RIGHT of the train, wet gravel, mud and flat dark ground. On the LEFT of the train, a narrow strip of gravel, then the bank drops steeply to a wide black river far below, clearly visible. Deep blue darkness, one warm lantern, rain. No people, no writing.
+```
+11 · save `@loc_rain-field` · attach nothing
+```
+Photorealistic wide shot, 16:9, 35mm film look. An empty, flat, muddy field at first light, American West, March 1900. Cold steady rain, puddles, flattened dead grass, brown mud, low heavy grey cloud, one broken wooden fence far away on the right, a faint line of bare trees on the horizon. Cold grey light, no sun. No people, no animals, no writing.
+```
+12 · save `@loc_valley-night` · attach `@loc_golden-valley`
+```
+Use this valley as the place: the same rocky hill on the left and the same slope of long dry grass. Now it is a clear moonlit night in early spring, 1900, deep blue, every shape still easy to see. At the bottom of the slope lies a low, wide hollow of flat grass; above it on the right stands a small old wooden water gate with a long lever, holding back dark water behind an earth bank. Clear blue moonlight on the hill, the grass and the water is the only light. Photorealistic wide shot, 16:9, 35mm film look. No people, no animals, no writing.
+```
+13 · save `@loc_battle-valley` · attach nothing
+```
+Photorealistic wide shot, 16:9, 35mm film look. A wide green valley of short spring grass, American West, early spring 1900, low blue hills far away, soft low golden late afternoon light, wide open grass all round. Across the middle of the valley, seen from the side, stands a line of six old wooden freight wagons with pale canvas covers, with wide gaps between them, their long wooden shafts lying low across the gaps. The nearest wagon leans on a broken wheel, one corner of its pale canvas torn loose and hanging. A little dust in the air. No people, no animals, no writing.
+```
+14 · save `@char_rakib-blue` · attach `@char_rakib_v1`
+```
+Edit this photo. The checked cotton cloth tied at his neck is now blue and white, small even checks in clear medium blue and white, the same knot, folds and size. Change nothing else: the same man, exactly the same face, thick short black hair, short black beard, black wool coat, maroon shirt, light, grey background and framing. Photorealistic. No text.
+```
+15 · save `@char_udoy-gamchha` · attach `@char_udoy_v1`
+```
+Edit this photo. A long soft cotton cloth with small green and white checks now lies folded over his own left shoulder (the right side of the picture), one end hanging down his chest and the other behind his back. Change nothing else: the same man, exactly the same face, thick black wavy hair, big black beard, small round steel spectacles, dark brown tweed coat and waistcoat, cream shirt, light, grey background and framing. Photorealistic. No text.
+```
