@@ -5,6 +5,7 @@ Seedance 2.6, 16:9, 1080p, sound on. Clips 12 to 15 are English lines with "bhai
 ## 1. By the river: “Fahim bhai” and “Twelve years” · Episode 1 · 26 s
 - ফাহিম ভাই। (Brother Fahim.)
 - বারো বছর, ভাই। বারো বছর কেউ আসেনি। (Twelve years, brother. For twelve years no one came.)
+**Shot (b8a5cbd5). "Twelve years" is in Episode 1, from shot 4.**
 Shot 4 is a second take of “Twelve years”, closer. I use the better one.
 
 Attach: @char_udoy_v1 @prop_udoy-s-journal @char_fahim_v1 @loc_river-camp

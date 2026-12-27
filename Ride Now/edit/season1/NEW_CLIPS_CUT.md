@@ -26,3 +26,6 @@ Not used, and why
 - Clip 8 “Forty-one doors” was blocked by the site and has no video.
 
 Music: every replaced shot inside a cue has its old length. The Episode 5 road cue now stops before the bread and comes back as they ride on. The Episode 9 home cue starts on the burned rice. The last song in Episode 10 starts as the hand takes the empty horse's rein.
+
+## Episode 1, 27 Dec: the "Twelve years" line
+Only shot `baro` changed: clip b8a5cbd5, 21.2-26.95 (the close second take; Udoy lifts his eyes at the end), graded to the shots around it. The episode is 0.7 s longer. Everything else is the same.
