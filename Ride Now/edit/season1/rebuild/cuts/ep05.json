@@ -1,0 +1,912 @@
+{
+ "title": "The Kid",
+ "bed": "b_camp",
+ "shots": [
+  {
+   "black": 0.6,
+   "name": "b0",
+   "over": [
+    {
+     "clip": "c1d97875",
+     "in": 3.9,
+     "out": 4.75,
+     "at": 0.05,
+     "db": -9,
+     "fade": 0.25
+    }
+   ]
+  },
+  {
+   "name": "bhai",
+   "clip": "c1d97875",
+   "in": 9.05,
+   "out": 11.45,
+   "bed": null,
+   "lines": [
+    {
+     "at": 9.8,
+     "to": 11.3,
+     "who": "Boy",
+     "text": "Bhai!"
+    }
+   ],
+   "sub": [
+    {
+     "at": 9.75,
+     "to": 11.4,
+     "text": "Brother!"
+    }
+   ]
+  },
+  {
+   "name": "fist",
+   "clip": "c1d97875",
+   "in": 12.3,
+   "out": 13.75,
+   "bed": null,
+   "aud": [
+    "c1d97875",
+    4.3
+   ],
+   "tail": 0.03
+  },
+  {
+   "name": "slip",
+   "clip": "9c1910cb",
+   "in": 20.8,
+   "out": 21.7083,
+   "speed": 0.6,
+   "smooth": true,
+   "mute": true,
+   "grade": "eq=gamma=1.25:saturation=0.95",
+   "bed": null,
+   "move": [
+    1.0,
+    0.5,
+    0.5,
+    1.02,
+    0.6,
+    0.5
+   ],
+   "ease": false,
+   "over": [
+    {
+     "clip": "9c1910cb",
+     "in": 21.08,
+     "out": 21.45,
+     "at": 0.55,
+     "db": -10
+    }
+   ]
+  },
+  {
+   "name": "slam",
+   "clip": "9c1910cb",
+   "in": 21.7083,
+   "out": 24.6,
+   "grade": "eq=gamma=1.25:saturation=0.95",
+   "bed": null,
+   "gain": 0,
+   "lead": 0.02,
+   "move": [
+    1.02,
+    0.6,
+    0.5,
+    1.1,
+    0.66,
+    0.52
+   ],
+   "shake": [
+    [
+     0.17,
+     9,
+     0.35
+    ]
+   ],
+   "over": [
+    {
+     "clip": "9c1910cb",
+     "in": 21.84,
+     "out": 22.22,
+     "at": 0.13,
+     "db": 8,
+     "fade": 0.03
+    }
+   ]
+  },
+  {
+   "name": "title",
+   "clip": "c1d97875",
+   "in": 24.25,
+   "out": 29.92,
+   "bed": null,
+   "title": {
+    "at": 1.2,
+    "dur": 3.9,
+    "style": "center"
+   },
+   "tail": 0.3,
+   "gain": -3
+  },
+  {
+   "name": "knees",
+   "clip": "9c1910cb",
+   "in": 24.85,
+   "out": 29.95,
+   "grade": "eq=gamma=1.12",
+   "bed": null,
+   "gain": -3,
+   "move": [
+    1.0,
+    0.5,
+    0.5,
+    1.1,
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "name": "who",
+   "clip": "ffeb033a",
+   "in": 0.95,
+   "out": 3.72,
+   "grade": "eq=gamma=1.0:contrast=1.05:saturation=0.86,colorbalance=bs=.05:bm=.05:rm=-.02",
+   "bed": "b_rimwind",
+   "lines": [
+    {
+     "at": 2.28,
+     "to": 3.5,
+     "who": "Rakib",
+     "text": "Ke pathaise tore?"
+    }
+   ],
+   "sub": [
+    {
+     "at": 2.2,
+     "to": 3.7,
+     "text": "Who sent you?"
+    }
+   ],
+   "crop": "1440:810:200:0"
+  },
+  {
+   "name": "nobody",
+   "clip": "ffeb033a",
+   "in": 4.45,
+   "out": 7.67,
+   "grade": "eq=gamma=1.0:contrast=1.05:saturation=0.86,colorbalance=bs=.05:bm=.05:rm=-.02",
+   "bed": "b_rimwind",
+   "lines": [
+    {
+     "at": 5.28,
+     "to": 5.75,
+     "who": "Apurbo",
+     "text": "Nobody."
+    },
+    {
+     "at": 6.58,
+     "to": 7.6,
+     "who": "Apurbo",
+     "text": "I came by myself."
+    }
+   ]
+  },
+  {
+   "name": "little",
+   "clip": "ffeb033a",
+   "in": 7.85,
+   "out": 11.34,
+   "grade": "eq=gamma=1.0:contrast=1.05:saturation=0.86,colorbalance=bs=.05:bm=.05:rm=-.02",
+   "bed": "b_rimwind",
+   "move": [
+    1,
+    0.5,
+    0.5,
+    1.07,
+    0.58,
+    0.42
+   ],
+   "lines": [
+    {
+     "at": 10.33,
+     "to": 11.05,
+     "who": "Fahim",
+     "text": "Little brother."
+    }
+   ],
+   "gain": -2
+  },
+  {
+   "name": "deri",
+   "clip": "ffeb033a",
+   "in": 12.2,
+   "out": 15.25,
+   "grade": "eq=gamma=1.0:contrast=1.05:saturation=0.86,colorbalance=bs=.05:bm=.05:rm=-.02",
+   "bed": "b_rimwind",
+   "tail": 0.03,
+   "lines": [
+    {
+     "at": 13.68,
+     "to": 15.0,
+     "who": "Apurbo",
+     "text": "Onek deri korlen, bhai."
+    }
+   ],
+   "sub": [
+    {
+     "at": 13.6,
+     "to": 15.23,
+     "text": "You took a long time, brother."
+    }
+   ]
+  },
+  {
+   "name": "m_reach",
+   "clip": "c1d97875",
+   "in": 5.95,
+   "out": 7.9,
+   "bed": null,
+   "lead": 0.03,
+   "gain": 4,
+   "grade": "eq=gamma=1.1"
+  },
+  {
+   "name": "m_face",
+   "clip": "c1d97875",
+   "in": 16.9,
+   "out": 19.95,
+   "bed": null,
+   "lead": 0.03,
+   "over": [
+    {
+     "clip": "c1d97875",
+     "in": 9.65,
+     "out": 11.4,
+     "at": 0.35,
+     "db": -2,
+     "fade": 0.12
+    },
+    {
+     "clip": "c1d97875",
+     "in": 3.9,
+     "out": 6.9,
+     "at": 0,
+     "db": -6,
+     "fade": 0.2
+    }
+   ]
+  },
+  {
+   "name": "jani",
+   "clip": "ffeb033a",
+   "in": 15.35,
+   "out": 17.92,
+   "grade": "eq=gamma=1.2:contrast=1.05:saturation=0.86,colorbalance=bs=.05:bm=.05:rm=-.02",
+   "bed": "b_rimwind",
+   "lines": [
+    {
+     "at": 16.9,
+     "to": 17.42,
+     "who": "Fahim",
+     "text": "Jani."
+    }
+   ],
+   "sub": [
+    {
+     "at": 16.8,
+     "to": 17.92,
+     "text": "I know."
+    }
+   ]
+  },
+  {
+   "name": "search",
+   "clip": "4df09272",
+   "in": 21.7,
+   "out": 23.95,
+   "bed": "b_rimwind",
+   "crop": "896:504:1016:520",
+   "grade": "eq=gamma=1.25",
+   "over": [
+    {
+     "clip": "9c1910cb",
+     "in": 4.2,
+     "out": 6.5,
+     "at": 0,
+     "db": -3,
+     "fade": 0.3
+    }
+   ],
+   "mute": true
+  },
+  {
+   "name": "give",
+   "clip": "54db7c7c",
+   "in": 0.4,
+   "out": 4.45,
+   "grade": "eq=gamma=1.12",
+   "bed": "b_rimwind",
+   "lines": [
+    {
+     "at": 2.12,
+     "to": 3.22,
+     "who": "Apurbo",
+     "text": "Sumit bhai gave it to me."
+    }
+   ]
+  },
+  {
+   "name": "open",
+   "clip": "54db7c7c",
+   "in": 5.0,
+   "out": 8.7,
+   "grade": "eq=gamma=1.12",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "finger",
+   "clip": "54db7c7c",
+   "in": 9.25,
+   "out": 11.75,
+   "bed": "b_rimwind",
+   "gain": -5
+  },
+  {
+   "name": "ekdin",
+   "clip": "54db7c7c",
+   "in": 14.2,
+   "out": 17.9,
+   "grade": "eq=gamma=1.12",
+   "bed": "b_rimwind",
+   "tail": 0.03,
+   "move": [
+    1,
+    0.5,
+    0.5,
+    1.05,
+    0.62,
+    0.42
+   ],
+   "lines": [
+    {
+     "at": 16.43,
+     "to": 17.58,
+     "who": "Rakib",
+     "text": "Ek din age."
+    }
+   ],
+   "sub": [
+    {
+     "at": 16.3,
+     "to": 17.9,
+     "text": "One day before the robbery."
+    }
+   ]
+  },
+  {
+   "name": "sleeve",
+   "clip": "100394d7",
+   "in": 3.2,
+   "out": 6.6,
+   "bed": null,
+   "lead": 0.03,
+   "tail": 0.05,
+   "grade": "eq=gamma=1.15:saturation=0.85,colorbalance=gm=-.04:bm=.03",
+   "move": [
+    1,
+    0.5,
+    0.5,
+    1.12,
+    0.22,
+    0.62
+   ]
+  },
+  {
+   "name": "stone",
+   "clip": "54db7c7c",
+   "in": 18.05,
+   "out": 21.12,
+   "grade": "eq=gamma=1.14:contrast=1.05",
+   "bed": "b_rimwind",
+   "move": [
+    1,
+    0.5,
+    0.5,
+    1.06,
+    0.6,
+    0.45
+   ],
+   "gain": -5
+  },
+  {
+   "name": "flinch",
+   "clip": "54db7c7c",
+   "in": 24.85,
+   "out": 26.6,
+   "grade": "eq=gamma=1.12",
+   "bed": "b_rimwind"
+  },
+  {
+   "name": "proud",
+   "clip": "54db7c7c",
+   "in": 23.75,
+   "out": 24.7,
+   "speed": 0.5,
+   "smooth": true,
+   "grade": "eq=gamma=1.12",
+   "aud": [
+    "54db7c7c",
+    27.6
+   ],
+   "bed": "b_rimwind",
+   "gain": -5
+  },
+  {
+   "name": "stare",
+   "clip": "54db7c7c",
+   "in": 26.6,
+   "out": 29.97,
+   "grade": "eq=gamma=1.12",
+   "bed": "b_rimwind",
+   "tail": 0.03,
+   "move": [
+    1,
+    0.5,
+    0.5,
+    1.08,
+    0.68,
+    0.35
+   ],
+   "gain": -6
+  },
+  {
+   "name": "kneel",
+   "clip": "d51ffbd2",
+   "in": 1.45,
+   "out": 3.46,
+   "bed": "b_camp",
+   "lead": 0.04,
+   "grade": "eq=gamma=1.15"
+  },
+  {
+   "name": "stuff",
+   "clip": "d51ffbd2",
+   "in": 4.0,
+   "out": 6.95,
+   "bed": "b_camp",
+   "grade": "eq=gamma=1.2"
+  },
+  {
+   "name": "boots",
+   "clip": "d51ffbd2",
+   "in": 8.25,
+   "out": 12.85,
+   "bed": "b_camp",
+   "lead": 0.7,
+   "gain": 2,
+   "grade": "eq=gamma=1.15"
+  },
+  {
+   "name": "cold",
+   "clip": "d51ffbd2",
+   "in": 13.05,
+   "out": 16.72,
+   "bed": "b_camp",
+   "grade": "eq=gamma=1.1",
+   "lines": [
+    {
+     "at": 13.83,
+     "to": 14.58,
+     "who": "Mizan",
+     "text": "You'll be cold."
+    }
+   ]
+  },
+  {
+   "name": "notme",
+   "clip": "d51ffbd2",
+   "in": 16.95,
+   "out": 19.4,
+   "grade": "eq=saturation=0.8:gamma=1.1",
+   "bed": "b_camp",
+   "lines": [
+    {
+     "at": 17.55,
+     "to": 18.55,
+     "who": "Moral",
+     "text": "It wasn't me."
+    }
+   ]
+  },
+  {
+   "name": "cup",
+   "clip": "d51ffbd2",
+   "in": 19.78,
+   "out": 24.4,
+   "bed": "b_camp",
+   "lines": [
+    {
+     "at": 21.62,
+     "to": 22.65,
+     "who": "Mizan",
+     "text": "Morol."
+    }
+   ],
+   "gain": -5
+  },
+  {
+   "name": "alone",
+   "clip": "d51ffbd2",
+   "in": 24.75,
+   "out": 29.92,
+   "grade": "eq=saturation=0.84:gamma=1.12",
+   "bed": "b_camp",
+   "move": [
+    1,
+    0.5,
+    0.5,
+    1.08,
+    0.6,
+    0.42
+   ],
+   "gain": -4
+  },
+  {
+   "name": "mist",
+   "clip": "f790e054",
+   "in": 0.1,
+   "out": 2.72,
+   "speed": 0.7,
+   "smooth": true,
+   "bed": "b_prairie",
+   "mute": true,
+   "over": [
+    {
+     "clip": "f790e054",
+     "in": 0.05,
+     "out": 2.75,
+     "at": 0,
+     "db": -6,
+     "fade": 0.3
+    }
+   ]
+  },
+  {
+   "name": "growl",
+   "clip": "7cdef445",
+   "in": 0.6,
+   "out": 3.95,
+   "bed": "b_prairie",
+   "gain": -3
+  },
+  {
+   "name": "hold",
+   "clip": "7cdef445",
+   "in": 4.4,
+   "out": 7.62,
+   "bed": "b_prairie"
+  },
+  {
+   "name": "nothungry",
+   "clip": "7cdef445",
+   "in": 8.7,
+   "out": 11.85,
+   "bed": "b_prairie",
+   "grade": "colorbalance=rh=.05:bh=-.05",
+   "lines": [
+    {
+     "at": 10.4,
+     "to": 11.05,
+     "who": "Apurbo",
+     "text": "I'm not hungry."
+    }
+   ]
+  },
+  {
+   "name": "ammasays",
+   "clip": "7cdef445",
+   "in": 12.6,
+   "out": 15.2,
+   "bed": "b_prairie",
+   "grade": "colorbalance=rh=.05:bh=-.05",
+   "lines": [
+    {
+     "at": 13.65,
+     "to": 14.6,
+     "who": "Fahim",
+     "text": "Amma says eat."
+    }
+   ]
+  },
+  {
+   "name": "takes",
+   "clip": "7cdef445",
+   "in": 15.8,
+   "out": 20.85,
+   "bed": "b_prairie",
+   "grade": "colorbalance=rh=.05:bh=-.05"
+  },
+  {
+   "name": "slowly",
+   "clip": "7cdef445",
+   "in": 21.8,
+   "out": 25.58,
+   "bed": "b_prairie",
+   "grade": "colorbalance=rh=.05:bh=-.05",
+   "lines": [
+    {
+     "at": 22.8,
+     "to": 23.55,
+     "who": "Rakib",
+     "text": "Aste kha."
+    },
+    {
+     "at": 24.45,
+     "to": 25.5,
+     "who": "Rakib",
+     "text": "Keu nebe na."
+    }
+   ],
+   "sub": [
+    {
+     "at": 22.75,
+     "to": 24.2,
+     "text": "Eat slowly."
+    },
+    {
+     "at": 24.4,
+     "to": 25.58,
+     "text": "Nobody will take it."
+    }
+   ]
+  },
+  {
+   "name": "keep",
+   "clip": "f790e054",
+   "in": 3.0,
+   "out": 6.95,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 5.68,
+     "to": 6.5,
+     "who": "Rakib",
+     "text": "Why'd he keep you?"
+    }
+   ]
+  },
+  {
+   "name": "paper",
+   "clip": "f790e054",
+   "in": 7.12,
+   "out": 10.68,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 8.33,
+     "to": 9.9,
+     "who": "Apurbo",
+     "text": "On the paper, I'm his."
+    }
+   ]
+  },
+  {
+   "name": "nothim",
+   "clip": "f790e054",
+   "in": 18.75,
+   "out": 20.25,
+   "speed": 0.7,
+   "smooth": true,
+   "mute": true,
+   "bed": "b_prairie"
+  },
+  {
+   "name": "rideon",
+   "clip": "7cdef445",
+   "in": 25.85,
+   "out": 29.92,
+   "bed": "b_prairie",
+   "gain": -2
+  },
+  {
+   "name": "tomorrow",
+   "clip": "f790e054",
+   "in": 22.2,
+   "out": 26.2,
+   "bed": "b_prairie",
+   "grade": "colorbalance=rh=.10:bh=-.10,eq=saturation=0.85",
+   "lines": [
+    {
+     "at": 23.03,
+     "to": 24.5,
+     "who": "Apurbo",
+     "text": "The railroad wants the river valley."
+    },
+    {
+     "at": 25.03,
+     "to": 25.88,
+     "who": "Apurbo",
+     "text": "They ride tomorrow."
+    }
+   ]
+  },
+  {
+   "name": "rosa",
+   "clip": "f790e054",
+   "in": 26.42,
+   "out": 29.96,
+   "bed": "b_prairie",
+   "tail": 0.02,
+   "lines": [
+    {
+     "at": 27.5,
+     "to": 28.42,
+     "who": "Fahim",
+     "text": "Then we need Rosa."
+    }
+   ]
+  },
+  {
+   "name": "ranch",
+   "clip": "9cdaac2c",
+   "in": 2.4,
+   "out": 6.15,
+   "bed": "b_prairie",
+   "tail": 0.02,
+   "grade": "eq=gamma=1.15"
+  },
+  {
+   "name": "torch",
+   "clip": "9a2ef244",
+   "in": 0.2,
+   "out": 3.82,
+   "bed": null,
+   "lead": 0.5,
+   "tail": 0.02,
+   "ramp": [
+    [
+     0.2,
+     1
+    ],
+    [
+     1.6,
+     1
+    ],
+    [
+     2.3,
+     0.6
+    ],
+    [
+     3.82,
+     0.6
+    ]
+   ],
+   "smooth": true,
+   "grade": "lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep05_torch.cube"
+  },
+  {
+   "black": 1.2,
+   "name": "black"
+  },
+  {
+   "card": "end",
+   "name": "end"
+  }
+ ],
+ "music": [
+  {
+   "file": "cues/boy_tune",
+   "cue_in": 0,
+   "from": "title",
+   "offset": 1.7,
+   "to": "title",
+   "end_offset": 0.3,
+   "db": -10,
+   "fin": 0.01,
+   "fout": 1.2
+  },
+  {
+   "file": "cues/e5_page",
+   "cue_in": 0,
+   "from": "sleeve",
+   "offset": 0.1,
+   "to": "flinch",
+   "end_offset": -0.2,
+   "db": -9,
+   "fin": 0.01,
+   "fout": 1.0
+  },
+  {
+   "file": "cues/e5_road_nochacha",
+   "cue_in": 0,
+   "from": "mist",
+   "offset": 0.2,
+   "to": "growl",
+   "end_offset": -1.9,
+   "db": -8,
+   "fin": 0.01,
+   "fout": 1.2
+  },
+  {
+   "file": "cues/e9_home",
+   "cue_in": 0,
+   "from": "ammasays",
+   "offset": 2.05,
+   "to": "slowly",
+   "end_offset": 0,
+   "db": -8,
+   "fin": 0.01,
+   "fout": 1.0
+  },
+  {
+   "file": "cues/e4_hunt",
+   "cue_in": 4.75,
+   "from": "torch",
+   "offset": 0.05,
+   "to": "torch",
+   "end_offset": 0,
+   "db": -4,
+   "fin": 0.002,
+   "fout": 0.03
+  },
+  {
+   "file": "cues/card",
+   "cue_in": 0,
+   "from": "end",
+   "offset": 0.0,
+   "to": "end",
+   "end_offset": 0,
+   "db": -8,
+   "fin": 0.01,
+   "fout": 0.5
+  }
+ ],
+ "lufs": -17,
+ "fx": [
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/thunder_low.wav",
+   "shot": "fist",
+   "offset": 0.95,
+   "db": -14,
+   "dur": 0.5,
+   "fout": 0.02
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/human_heartbeat.wav",
+   "shot": "slip",
+   "offset": 0.05,
+   "db": -11,
+   "dur": 1.42,
+   "fout": 0.05
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/wrist_slap_grip.wav",
+   "shot": "slam",
+   "offset": 0.17,
+   "db": -8
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/sub_impact.wav",
+   "shot": "slam",
+   "offset": 0.17,
+   "db": -8,
+   "dur": 1.0,
+   "fout": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/gallop_one.wav",
+   "shot": "torch",
+   "offset": -0.35,
+   "db": -13,
+   "dur": 5.1,
+   "fin": 0.3,
+   "fout": 0.03
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/torch_whoosh.wav",
+   "shot": "torch",
+   "offset": 1.55,
+   "db": -9
+  }
+ ]
+}
