@@ -167,14 +167,30 @@ Attach: `@char_arafat`, `@char_fahim_v1`, `@prop_fahim-s-horse`, `@prop_arafat-s
 @loc_frozen-river is the location: a wide frozen river below snowy red bluffs, American West, February 1900, hard grey daylight, wind. The chase always runs toward the LEFT; @char_arafat is always behind on the RIGHT. Handheld, low, close to the ice, jolting; ice dust flies at the lens. Fast shutter, real speed, never slow motion. Every shot starts in the middle of the action. Keep both faces, beards and hairstyles EXACTLY as in the reference photos. Nobody looks at the camera. No music. No on-screen text or subtitles.
 @char_fahim_v1: tan-brown duster, black flat-brim hat staying on his head, thick black curls under it, grey waistcoat, dark trousers, neck bare, full black beard, on @prop_fahim-s-horse, a very dark horse with a black mane. @char_arafat: thick straight black hair, full to the crown, NO HAT, full black beard, worn dark navy sailor's coat, dark grey trousers, cracked black boots, a long charcoal shawl with one thin cream stripe streaming behind him, on @prop_arafat-s-horse, a plain brown horse with a black mane. Both men ride with both hands low on the reins.
 Shot 1 (0–4s): Inches above the ice, the camera races backward: the hooves of @prop_fahim-s-horse hammer straight at the lens and almost over it, white cracks shooting out under each step, ice chips hitting the glass.
-Shot 2 (4–8s): Side-on, the camera races beside them at knee height, bumping over the ice: @char_fahim_v1 crouched low in front on the LEFT, @char_arafat four lengths behind on the RIGHT, the shawl flying, the gap closing.
+Shot 2 (4–8s): The camera races beside them at knee height over the ice, starting on @char_fahim_v1 crouched low in front on the LEFT, then lets him pull ahead until @char_arafat thunders into the frame from the RIGHT, the shawl flying, so close that ice chips hit the glass.
 Shot 3 (8–12s): Close, the camera shaking in his face with the ride: @char_fahim_v1 looks back over his shoulder to the RIGHT and freezes. His eyes go wide, the colour leaves his face, his shoulders drop. His lips stay closed.
-Shot 4 (12–16s): Low on the ice, the camera stumbling backward: the dark horse is already safely past on the LEFT, small in the distance. Between the horses the ice splits open in one long black line, water bursting up; the plain brown horse on the RIGHT sits back on its haunches and skids to a stop just before the edge, @char_arafat leaning back hard in the saddle.
+Shot 4 (12–16s): The camera slides fast backward on its belly over the ice, tilting hard as it cracks: the dark horse is already safely past on the LEFT, small in the distance. Between the horses the ice splits open in one long black line, water bursting up; the plain brown horse on the RIGHT sits back on its haunches and skids to a stop just before the edge, @char_arafat leaning back hard in the saddle.
 Shot 5 (16–20s): Wide and suddenly still: @char_fahim_v1 on the dark horse on the LEFT, turned back to face RIGHT; @char_arafat on the brown horse on the RIGHT, facing LEFT; ten feet of black moving water between them. Both horses stand on solid ice, steaming.
 Shot 6 (20–25s): Close-up, slowly pushing in: @char_arafat, snow in his beard, his eyes natural dark brown, looks LEFT across the water for a moment. The name is said "fah-HEEM". He says, very quietly, in English with a slight Bengali accent: "You grew old, Fahim."
 Shot 7 (25–30s): Tight close-up: @char_fahim_v1 opens his mouth to answer, and nothing comes. He closes it. His eyes, natural dark brown and wet, stay fixed to the RIGHT. Only the sound of one horse walking away over the ice.
 Style: photorealistic period film, 35mm, steel grey and white, natural skin, fine grain, violent, then silent.
 Sound (natural sound only, no music, no score): hooves on ice, cracking, hard breathing, water, then only wind and slow hooves.
+```
+
+## S2 Ep 5 · 5A · 1887: the trap at the train (Seedance, 30 s)
+Attach: `@char_fahim-young_v2`, `@char_rakib-young_v2`, `@char_udoy-young_v2`, `@char_mizan-young_v2`, `@loc_railcar-1887`
+```
+Night, heavy rain, American West, 1887. @loc_railcar-1887 is the location: a railroad payroll car standing still on a dark track. Four young robbers walk into a trap. Violent, wet and fast; the camera is as frightened as they are; rain and mud on the lens. Never slow motion, real speed, fast shutter. Every shot starts in the middle of the action and is cut before it ends. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man's hair is thick and full to the crown. Nobody looks at the camera. No music. No on-screen text or subtitles.
+Take only the faces and hair from the photos; the clothes are these. @char_fahim-young_v2: a very tall, broad young man, short black hair, NO HAT, light moustache, a dark brown work coat. @char_rakib-young_v2: short black hair swept back, NO HAT, light moustache, a black work jacket. @char_udoy-young_v2: NO HAT, thick wavy black hair, small round steel spectacles, a dark green work coat. @char_mizan-young_v2: short black hair, short neat black beard, NO HAT, a pale grey wool coat. THE RAILROAD MEN: a dozen pale-skinned men in black oilcloth coats and dripping hats, with lanterns and long guns.
+Shot 1 (0–4s): The camera falls out of the open car door with the box: a small iron-bound chest drops straight at the lens into the mud; @char_fahim-young_v2 and @char_rakib-young_v2 jump down after it, one on each side, laughing.
+Shot 2 (4–8s): The camera spins once round @char_udoy-young_v2, who turns the other way: out of the black rain lanterns light up one after another, all along the near side of the track, until there is a long curved wall of THE RAILROAD MEN. The smile leaves his face.
+Shot 3 (8–12s): Gunfire. The camera dives flat under the train with @char_fahim-young_v2 and @char_rakib-young_v2, crawling fast over the wet rails toward the LEFT between the iron wheels; sparks burst off the wheel rims right beside the lens.
+Shot 4 (12–16s): The camera runs behind them on the far side: the wooden wall of the car on the RIGHT splinters outward in a row of bursts as the shots come through it from the other side, chasing them, one step behind @char_rakib-young_v2.
+Shot 5 (16–20s): Everything stops. Close, the rain pouring: @char_mizan-young_v2 stands completely still under the edge of the car roof, dry, in warm lantern light, his arms at his sides, his eyes on the ground, while dark coats run past him and nobody touches him. His lips stay closed.
+Shot 6 (20–25s): The camera whips round to what is behind him: @char_fahim-young_v2, on the run, looks back over his shoulder to the RIGHT into the rain and the glare of the lanterns; he sees only a pale grey sleeve, no face, and cannot tell whose. @char_udoy-young_v2 grabs his sleeve and tears him away.
+Shot 7 (25–30s): The camera goes over the edge with them: three dark figures leap from the embankment toward the LEFT into the night, the lens falling with them, straight down into a black river; the water closes over it.
+Style: photorealistic period film, 35mm, natural skin, fine grain, black rain, yellow lanterns, muzzle flashes.
+Sound (natural sound only, no music, no score): heavy rain, a chest hitting mud, lantern shutters clicking open, gunfire, splintering wood, running boots, then deep water.
 ```
 
 ## S2 Ep 6 · 6A · "Did you sleep in my place?" Arafat and Apurbo (Seedance, 30 s)
@@ -194,6 +210,22 @@ Style: photorealistic period film, 35mm, one small warm lantern in deep blue dar
 Sound (natural sound only, no music, no score): snow, a lantern hissing, slow breathing, boots on stone, wind.
 ```
 
+## S2 Ep 6 · 6B · Out of Pierce's camp (Seedance, 30 s)
+Attach: `@char_arafat`, `@char_apurbo_v1`, `@char_moral`, `@loc_hunters-camp`, `@prop_arafat-s-horse`
+```
+@loc_hunters-camp is the location: a hunters' winter camp at blue dusk, February 1900, one big campfire, snow falling. Two men and one very calm cook escape through the middle of it. Wild, breathless and a little funny; the camera crashes through the camp with them. Never slow motion, real speed, fast shutter. Every shot starts in the middle of the action and is cut before it ends. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man's hair is thick and full to the crown. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_arafat: a tall, broad man, thick straight black hair combed to one side, NO HAT, full black beard, dark navy sailor's coat, cream collarless shirt, dark grey trousers, cracked black riding boots. @char_apurbo_v1: a short man, flat cap, short black beard, a bruise on one cheek, faded blue shirt, a charcoal shawl with one cream stripe round his shoulders. @char_moral: a very short man, olive-green shirt, mustard neck cloth, a huge borrowed fur hat, a thin cigar in his mouth. THE HUNTERS: rough, older, pale-skinned bearded men in fur coats.
+Shot 1 (0–4s): The camera bursts through the side of a tent with them: canvas rips open on the lens and @char_arafat charges out toward the LEFT, pulling @char_apurbo_v1 behind him by the sleeve.
+Shot 2 (4–8s): The camera races ahead of them, backward, between the two rows of tents: @char_arafat runs straight at the lens, and knocks a tent pole flying with his shoulder; behind him the whole tent drops on two of THE HUNTERS, arms and boots struggling under the canvas.
+Shot 3 (8–12s): Sudden calm, perfectly still camera: @char_moral stands at the campfire stirring the pot, cigar in his mouth, sniffing the soup. Two of THE HUNTERS rush past behind him with rifles and do not look at him. He points his ladle calmly to the RIGHT, the wrong way, and says: "They went that way."
+Shot 4 (12–16s): The camera lies low at the horse line: the rope is already down, and a dozen frightened horses stampede straight at the lens, over it and past it, snow exploding.
+Shot 5 (16–20s): The camera is carried low at the side of @prop_arafat-s-horse as it gallops LEFT: @char_arafat, already in the saddle, leans far down, one arm stretched out toward @char_apurbo_v1, who sprints beside the horse, reaching up. The shot ends just before they touch.
+Shot 6 (20–25s): The camera lies in the snow behind the campfire: @prop_arafat-s-horse leaps the low burning edge of the campfire and goes over the lens, both men on its back, sparks and snow bursting up.
+Shot 7 (25–30s): The camera, strapped to the horse and looking back at them: @char_arafat bent low, @char_apurbo_v1 holding on behind him, wide-eyed, then laughing out loud; behind them the camp shrinks to one burning light in the snow.
+Style: photorealistic period film, 35mm, natural skin, fine grain, cold blue snow, orange fire.
+Sound (natural sound only, no music, no score): ripping canvas, shouting men under cloth, a ladle on an iron pot, stampeding hooves, a horse snorting, fire, wind.
+```
+
 ## S2 Ep 7 · 7A · "I did." Fahim confesses; Arafat hears it (Seedance, 30 s)
 Attach: `@char_fahim_v1`, `@char_udoy_v1`, `@char_rakib_v1`, `@char_mizan_v1`, `@char_arafat`
 ```
@@ -210,13 +242,29 @@ Style: photorealistic period film, 35mm, one warm lantern in deep wet dark, natu
 Sound (natural sound only, no music, no score): heavy rain, water dripping, a lantern creaking, slow breathing.
 ```
 
+## S2 Ep 7 · 7B · The quiet prison break (Seedance, 30 s)
+Attach: `@char_fahim_v1`, `@char_moral`, `@char_mizan_v1`, `@char_niloy_v1`, `@loc_jail`
+```
+@loc_jail is the location: a small stone frontier jail at night, March 1900, heavy rain outside. The plan was to be quiet. Fast, loud and funny, then dangerous; the camera is thrown about by the blast. Never slow motion, real speed, fast shutter. Every shot starts in the middle of the action and is cut before it ends. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man's hair is thick and full to the crown. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_fahim_v1: long tan-brown duster, grey waistcoat, neck bare, black flat-brim hat that stays on, full black beard. @char_moral: a very short man, olive-green shirt, mustard neck cloth, cream braces, a thin cigar. @char_mizan_v1: long full black beard, pale grey frock coat buttoned closed, light grey wide-brim hat, both hands bare, the coat dusty from jail. @char_niloy_v1: narrow oval glasses, dusty white shirt, trousers. GUARDS: pale-skinned men in dark coats.
+Shot 1 (0–4s): Outside in the rain, the camera rushes along the wet stone wall at knee height beside a hissing spark and stops at a neat pile of small wooden kegs at the far, empty end of the jail. @char_moral, on the LEFT, pats the top one, very pleased. @char_fahim_v1, on the RIGHT, whispers: "I said a little."
+Shot 2 (4–8s): The camera runs away with them, backward, both men sprinting straight at the lens; behind them the whole end wall blows out in dust, stones and orange light, and the blast throws them and the lens into the mud.
+Shot 3 (8–12s): Inside, the camera flies through the hole with the smoke, past an empty wrecked cell and a thick inner wall, and stops at a bed at the other end: @char_niloy_v1 sleeps under a blanket of white dust. He opens one eye and asks: "Morning already?"
+Shot 4 (12–16s): The camera whips to the next cell: out of the dust @char_mizan_v1 steps calmly over the broken stones, puts on his hat and brushes one sleeve.
+Shot 5 (16–20s): The heavy door on the RIGHT bursts open and GUARDS pour in; the camera whirls round @char_fahim_v1 as he swings an iron cell door on its hinge and it sweeps two of them off their feet.
+Shot 6 (20–25s): In the rain, the camera races at knee height beside galloping hooves, mud hitting the lens, then rises to the riders: @char_mizan_v1 on the LEFT and @char_fahim_v1 on the RIGHT, bent low side by side, white flashes in the dark behind them.
+Shot 7 (25–30s): The camera stands low on the wet road: the riders burst past on both sides of the lens toward us and are gone. Then @char_niloy_v1 runs out of the smoke alone, wrapped in the blanket, waving: "Wait for me!"
+Style: photorealistic period film, 35mm, natural skin, fine grain, black rain, orange blast, lantern light.
+Sound (natural sound only, no music, no score): rain, a hissing fuse, a huge blast, stones falling, ringing silence, an iron door, shouting, hooves in mud.
+```
+
 ## S2 Ep 8 · 8A · Fahim will not hit back (Seedance, 30 s)
 Attach: `@char_arafat`, `@char_fahim-no-hat_v1`
 ```
 A muddy empty field at first light, American West, March 1900, cold rain, grey sky. A bitter fight between two brothers; only one of them is fighting. @char_arafat is always on the RIGHT, @char_fahim-no-hat_v1 always on the LEFT. Shots 1 to 4 are handheld and very close, the camera jolting with every blow; shots 5 to 7 are still. Rain and mud on the lens. Fast shutter, real speed, never slow motion. Bare hands only. Keep both faces, beards and hairstyles EXACTLY as in the reference photos. Nobody looks at the camera. No music. No on-screen text or subtitles.
 @char_arafat: thick straight black hair, full to the crown, NO HAT, full black beard, dark navy sailor's coat, cream collarless shirt, dark grey trousers. @char_fahim-no-hat_v1: a thick mass of loose black curls, full to the crown, NO HAT, full black beard, muddy tan-brown duster, grey waistcoat, neck bare, his arms hanging at his sides.
 Shot 1 (0–4s): The camera runs with him, close behind his shoulder: @char_arafat is already charging through the rain toward the LEFT, mud flying from his boots, straight at @char_fahim-no-hat_v1, who stands waiting, arms down. The first blow lands as he arrives.
-Shot 2 (4–8s): The camera stumbles backward in front of him: a second blow turns the head of @char_fahim-no-hat_v1 aside, rain flying from his curls, blood at his lip. He staggers one step toward us, turns his face back and stands up straight. His hands stay down.
+Shot 2 (4–8s): The camera moves exactly with his body, close in front of his face, so his face stays still in the frame while the whole field jerks and tilts behind him: a second blow turns the head of @char_fahim-no-hat_v1 aside, rain flying from his curls, blood at his lip. He staggers, turns his face back and stands up straight. His hands stay down.
 Shot 3 (8–12s): The camera shakes in his face: @char_arafat, teeth bared, a vein standing in his neck, rain running into his beard, shouts to the LEFT: "Hit me!"
 Shot 4 (12–16s): The camera is dragged down with them: @char_arafat drives his shoulder into his chest, and @char_fahim-no-hat_v1 drops hard onto his knees in the mud, brown water bursting up over the lens. His arms still hang at his sides.
 Shot 5 (16–21s): Close-up, the camera suddenly still: @char_fahim-no-hat_v1 on his knees in the rain, a bruise darkening round one eye, a little blood at his lip, looking up to the RIGHT. He says, hardly a voice: "I came back for you."
@@ -224,6 +272,54 @@ Shot 6 (21–25s): Close-up: @char_arafat above him, his fist raised, shaking. H
 Shot 7 (25–30s): Wide and still in the rain: the raised hand opens and drops to his side. @char_arafat sinks to his knees in the mud on the RIGHT. Two men kneel facing each other in a huge grey field, not touching.
 Style: photorealistic period film, 35mm, cold grey light, mud and rain, natural skin, fine grain, brutal, then heartbroken.
 Sound (natural sound only, no music, no score): rain, blows, hard breathing, boots in mud, then only rain.
+```
+
+## S2 Ep 9 · 9A · Udoy's trap (Seedance, 30 s)
+Attach: `@char_udoy_v1`, `@char_rakib_v1`, `@prop_udoy-s-journal`, `@prop_camp-dog`, `@loc_golden-valley`
+```
+A black night, early spring 1900, lit only by torches and lanterns, in the valley of @loc_golden-valley; use only the shape of the land from the picture, never its daylight. Thirty riders gallop into a trap made by one quiet man with a book. Clever, fast and huge; the camera moves like a chain reaction, one thing setting off the next. Never slow motion, real speed, fast shutter. Every shot starts in the middle of the action and is cut before it ends. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man's hair is thick and full to the crown. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_udoy_v1: NO HAT, thick black wavy hair, big black beard, small round steel spectacles, dark brown tweed, green-and-white checked gamchha over his LEFT shoulder. @char_rakib_v1: NO HAT, thick short black hair, short black beard, black wool coat, maroon shirt, dark brown trousers, blue-and-white checked gamchha at his neck. PIERCE'S RIDERS: pale-skinned men in dark coats and hats with torches and rifles.
+Shot 1 (0–4s): The camera is charged: low in the grass, a wall of PIERCE'S RIDERS gallops straight at the lens and over it, torches streaming, the ground shaking.
+Shot 2 (4–8s): The camera rushes forward from the riders' side toward one small lantern: @char_udoy_v1 stands completely alone in their path, holding up @prop_udoy-s-journal, calm, lantern light on his cheek. He does not move.
+Shot 3 (8–13s): Close: @char_udoy_v1 lifts the glass of the lantern and puts the loose pages of the book into the flame. It catches. He looks to the RIGHT at the riders and says quietly: "You came for this?" He throws it, burning, high to the LEFT.
+Shot 4 (13–17s): The camera flies with the burning book, turning over and over with it through the dark, and lands with it in a line of oil: fire races away through the grass in a great curve, and the whole line of frightened horses swings away from it, down into the low ground.
+Shot 5 (17–21s): The camera races low beside the line of fire to a wooden water gate: @char_rakib_v1, teeth bared, throws his whole weight on the lever; the gate breaks open and black water bursts at the lens.
+Shot 6 (21–25s): The camera is swept along with the flood at knee height: the galloping line hits the water, the horses plunge to a stop on their feet in great walls of spray, and two of PIERCE'S RIDERS fly over their horses' necks into the mud, torches hissing out.
+Shot 7 (25–30s): Low in the mud: @prop_camp-dog already has a rifle by its strap in his teeth and proudly drags it away to the LEFT, past the empty reaching hand of one muddy rider on the RIGHT. The camera whips up to @char_udoy_v1, who pushes his spectacles up his nose with one finger.
+Style: photorealistic period film, 35mm, natural skin, fine grain, black night, orange fire, wet mud.
+Sound (natural sound only, no music, no score): thundering hooves, a book catching fire, a line of flame rushing, a wooden gate breaking, a wall of water, men splashing, one small bark.
+```
+
+## S2 Ep 10 · 10A · The seven ride (Seedance, 30 s)
+Attach: `@char_fahim_v1`, `@char_arafat`, `@char_mizan_v1`, `@prop_fahim-s-horse`, `@prop_mizan-s-horse`
+```
+A wide green valley, American West, early spring 1900, low golden light, wind, dust. Brothers ride together for the first and last time, straight at a long line of armed men. Huge, joyful and terrifying; the camera is inside the charge. Never slow motion, real speed, fast shutter. Every shot starts in the middle of the action and is cut before it ends. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man's hair is thick and full to the crown. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_fahim_v1: long tan-brown duster, grey waistcoat, neck bare, black flat-brim hat that stays on, full black beard, on @prop_fahim-s-horse, the very dark horse. @char_arafat: a tall, broad man, thick straight black hair combed to one side, NO HAT, full black beard, dark navy sailor's coat, cream collarless shirt, dark grey trousers, cracked black riding boots, on a plain brown horse with a black mane. @char_mizan_v1: long full black beard, pale grey frock coat buttoned closed, light grey wide-brim hat, both hands bare, on @prop_mizan-s-horse, the white horse. The other brothers are seen only from behind: one in a black wool coat with thick short black hair, one in dark brown tweed with thick wavy black hair, one in a black suit and bowler hat, one short man in a blue shirt and flat cap. PIERCE'S MEN: pale-skinned men in dark coats behind a line of wagons.
+Shot 1 (0–4s): Under the horses: the camera races at the height of the hooves, inside the charge, dark legs, white legs and brown legs hammering past the lens on both sides, earth flying over it.
+Shot 2 (4–8s): The camera rises out of the dust behind them: one line of riders side by side, seen from behind, the white horse, the very dark horse and the brown horse in the middle, two riders on each side of them, galloping away from us toward the wagons, coats flying.
+Shot 3 (8–12s): The camera races sideways along the line: @char_mizan_v1 on the white horse on the LEFT, @char_arafat on the brown horse on the RIGHT, stirrup to stirrup. They look at each other for one second. @char_mizan_v1 laughs.
+Shot 4 (12–16s): From behind the wagons, the camera shakes in the smoke: PIERCE'S MEN squint into the low blinding sun behind the riders, their rifles flashing wild and high; out of the smoke the dark chest of @prop_fahim-s-horse fills the frame and jumps the low wooden shaft between two wagons, right over the lens.
+Shot 5 (16–20s): The camera whirls with @char_arafat: he leans out of the saddle at full gallop, catches the flapping corner of a wagon cover already torn loose and rips it away; the great white cloth sweeps two of PIERCE'S MEN off their feet and swallows the lens.
+Shot 6 (20–25s): The camera ducks under the neck of the white horse and comes up on @char_fahim_v1, who drops from the saddle onto two of PIERCE'S MEN and takes them down with him into the grass.
+Shot 7 (25–30s): @char_fahim_v1 and @char_arafat find themselves back to back, @char_fahim_v1 on the LEFT, @char_arafat on the RIGHT, fists up, breathing hard, dust all round. The camera circles them fast, once. Only @char_fahim_v1 speaks, out of breath: "You took your time, brother." The lips of @char_arafat stay closed.
+Style: photorealistic period film, 35mm, natural skin, fine grain, golden dust, green grass, gun smoke.
+Sound (natural sound only, no music, no score): thundering hooves, wind, rifle fire, wood breaking, cloth cracking, fists, hard breathing.
+```
+
+## S2 Ep 10 · 10C · The shot (Seedance, 30 s)
+Attach: `@char_mizan_v1`, `@char_arafat`, `@char_colonel_v1`, `@char_fahim-no-hat_v1`, `@prop_mizan-s-horse`
+```
+A green valley, American West, early spring 1900, low golden light through drifting gun smoke, a broken wagon. The fight is almost over. One man is not finished. Every camera move leads to one shot. Never slow motion, real speed, fast shutter. Every shot starts in the middle of the action and is cut before it ends. Keep every face, beard and hairstyle EXACTLY as in the reference photos; every man's hair is thick and full to the crown. Nobody looks at the camera. No music. No on-screen text or subtitles.
+@char_mizan_v1: long full black beard, pale grey frock coat buttoned closed, light grey wide-brim hat, both hands bare, on @prop_mizan-s-horse, the white horse. @char_arafat: a tall, broad man, thick straight black hair combed to one side, NO HAT, full black beard, dark navy sailor's coat, cream collarless shirt, dark grey trousers, cracked black riding boots. @char_fahim-no-hat_v1: long tan-brown duster, grey waistcoat, neck bare, NO HAT, a thick mass of loose black curls full to the crown, full black beard, a fading bruise round one eye. @char_colonel_v1: silver hair, silver mutton chops, NO HAT now, dove-grey suit torn and muddy, white kid gloves dirty.
+Shot 1 (0–4s): The camera circles @char_arafat fast: he throws a last hired man over his hip into the grass, straightens up, breathing hard, and turns his back to the RIGHT. He thinks it is over.
+Shot 2 (4–8s): The camera pushes through the spokes of a broken wagon wheel: behind it @char_colonel_v1 on one knee, hair in his eyes, shaking with rage, a small revolver rising in his dirty white glove, pointing past the lens to the LEFT.
+Shot 3 (8–11s): The camera flies along the line from the revolver to the LEFT, low over the grass, through the smoke, straight to the broad back of @char_arafat, who does not know.
+Shot 4 (11–15s): The camera races beside the white horse at full gallop: @char_mizan_v1 has seen it. He kicks his feet free and throws himself out of the saddle toward the LEFT, the long tails of his buttoned pale coat flying behind him.
+Shot 5 (15–18s): One white flash on the RIGHT, one shot, just as @char_mizan_v1 flies between the gun and @char_arafat. The camera is knocked off its feet with them: he crashes into @char_arafat, and both roll over through the grass, sky, ground, sky, the light grey hat rolling beside them.
+Shot 6 (18–23s): Suddenly still, close: both lie in the grass, face to face, @char_arafat on the RIGHT staring, @char_mizan_v1 on the LEFT. A long breath. Then @char_mizan_v1 smiles and says, a little breathless: "He missed." One bare hand brushes the grass off his coat, then stays there, flat against his side. The coat is clean.
+Shot 7 (23–30s): Low, from behind @char_colonel_v1 on his knees: @char_fahim-no-hat_v1 walks straight at him out of the smoke, the camera stumbling backward with every step; the revolver points at him and clicks, and clicks again, empty; his boot sends the revolver spinning away past the lens. He stands over him, fists shaking, and does not strike.
+Style: photorealistic period film, 35mm, natural skin, fine grain, golden smoke, green grass, one white flash.
+Sound (natural sound only, no music, no score): hard breathing, a small click, hooves, wind, one single gunshot, bodies hitting grass, then ringing silence, slow boots.
 ```
 
 ## S2 Ep 10 · 10B · Two cups of tea (Mizan dies) (Seedance, 30 s)

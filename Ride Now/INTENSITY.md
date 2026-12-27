@@ -22,7 +22,7 @@ Action is motion; serious talk is stillness getting closer. Bodies still, frames
 5. **Stumbles backward:** in front of him, retreating as he comes at us, the danger collapsing behind him.
 6. **Shakes in his face:** tight close-up, sparks or dust in front of the lens.
 
-Never a camera that floats or flies. One move a shot. Quiet scenes stay quiet, so that these hit.
+Never a camera that floats or flies (Season 1). **Season 2 fights (creator, 27 Dec UTC: "i want crazy camera works"):** one bold move per shot is wanted: circling, whipping round, diving under a train, flying with a thrown thing. It must follow something that really moves. One move a shot. Quiet scenes stay quiet, so that these hit.
 **Next uses:** Ep 8 brawl and chase · Ep 9 the brothers' fight · Ep 10 the train, two clips.
 
 ## Niloy's camera (creator, 24 Dec: funny camera moves and framings for him)
