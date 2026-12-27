@@ -8,11 +8,14 @@ epNN.json  {"title": "...", "bed": "b_camp", "shots": [...], "music": [...], "fx
 shot   clip,in,out,name; optional speed, crop ("w:h:x:y"), hflip, grade (ffmpeg), fin/fout (frames from/to black), xf (frames of dissolve from the shot before),
        gain (dB), mute, aud [clip, in] (other sound), lead / tail (s: its sound starts before / runs on after its picture), bed,
        lines [{at,to,who,text}], sub [{at,to,text}], over [{clip,in,out,at,db}] (at: s from the shot's start), title {at,dur,style}
+       move [z0,x0,y0,z1,x1,y1] slow camera push or drift: zoom >= 1, centre 0-1 of the frame, eased (add "ease": false for constant)
+       ramp [[clip s, speed], ...] speed glides between the points (first point = in, last = out); smooth: true (with ramp or speed) makes real in-between frames for slow motion; check it for warping
+       shake [[at, pixels, dur], ...] at = s from the shot's start, a hit that dies away
        or {"black": s} or {"card": "end"}
 music  {file, cue_in, from, offset, to, end_offset, db, fin, fout, duck}   from/to: shot names; end = end of "to" + end_offset
 fx     {file, in, dur, shot, offset, db, fin, fout}
 """
-import json, os, subprocess, sys, hashlib
+import json, os, subprocess, sys, hashlib, threading
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 import cinematic as C
@@ -32,9 +35,35 @@ def load():
     e = json.load(open(f"{W}/edl/ep{NN}.json")); at = 0
     for i, s in enumerate(e["shots"]):
         s["i"] = i; s.setdefault("name", f"s{i}")
-        s["n"] = f24(s["black"]) if "black" in s else f24(s.get("dur", END)) if "card" in s else max(1, f24((s["out"] - s["in"]) / s.get("speed", 1)))
+        s["n"] = f24(s["black"]) if "black" in s else f24(s.get("dur", END)) if "card" in s else max(1, f24(when(s, s["out"])))
         s["t"] = at / 24; at += s["n"]
     e["n"] = at; return e
+
+
+def curve(s):
+    """(source seconds, output seconds) along a shot whose speed glides."""
+    if "_c" not in s:
+        k = np.array(s["ramp"], float); x = np.linspace(s["in"], s["out"], 1201); v = np.interp((x[1:] + x[:-1]) / 2, k[:, 0], k[:, 1]); s["_c"] = (x, np.r_[0, np.cumsum(np.diff(x) / v)])
+    return s["_c"]
+
+
+def when(s, t):
+    """Where a moment of the clip falls inside the finished shot."""
+    if not s.get("ramp"): return (t - s["in"]) / s.get("speed", 1)
+    x, y = curve(s); return float(np.interp(t, x, y))
+
+
+LIVE = ("smooth", "move", "shake", "ramp")                                       # shots built frame by frame in glide()
+
+
+def camera(s, i):
+    """Affine (output pixel -> source pixel) of the push, drift and hits at frame i."""
+    sh = s.get("shake") or []; m = s.get("move") or ([1.03, .5, .5, 1.03, .5, .5] if sh else [1, .5, .5, 1, .5, .5]); u = min(i / max(1, s["n"] - 1), 1); e = u if s.get("ease") is False else u * u * (3 - 2 * u)
+    z, x, y = (m[k] + (m[k + 3] - m[k]) * e for k in range(3)); X, Y = np.clip(1920 * x - 960 / z, 0, 1920 - 1920 / z), np.clip(1080 * y - 540 / z, 0, 1080 - 1080 / z)
+    for t, a, d in sh:
+        q = i / 24 - t
+        if 0 <= q < d: X += a * np.exp(-q * 5 / d) * np.sin(q * 71 + .6); Y += .8 * a * np.exp(-q * 5 / d) * np.sin(q * 89 + 1)
+    return np.array([[1 / z, 0, X], [0, 1 / z, Y]], np.float64)
 
 
 def title_png(text, no, style):
@@ -65,25 +94,62 @@ def look(s):
     return ",".join(vf + ["format=yuv420p"])
 
 
+GATE = threading.Lock(); GATES = {}
+
+
+def glide(s):
+    with GATE: one = GATES.setdefault(id(s), threading.Lock())
+    with one: return glide_one(s)
+
+
+def glide_one(s):
+    """The shot cropped, retimed (smooth: with real in-between frames, optical flow) and moved, as a 1920x1080 file that plays at 24."""
+    import cv2; cv2.setNumThreads(2)
+    key = [s["clip"], s["in"], s["out"], s.get("ramp"), s.get("speed", 1), s["n"], s.get("smooth"), s.get("move"), s.get("ease"), s.get("shake"), s.get("crop"), s.get("hflip")]; o = f"{W}/seg/g_{hashlib.md5(json.dumps(key).encode()).hexdigest()[:16]}.mkv"
+    if os.path.exists(o): return o
+    src = f"{W}/src/{s['clip']}.mp4"; sz = [int(z) for z in subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height", "-of", "csv=p=0", src], capture_output=True, text=True).stdout.strip().strip(",").split(",")]; w, h = sz
+    N = f24(s["out"] - s["in"]) + 1; rd = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-ss", f"{s['in']:.4f}", "-i", src, "-frames:v", str(N), "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], stdout=subprocess.PIPE)
+    tmp = f"{o}.{os.getpid()}.mkv"; wr = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1920x1080", "-r", "24", "-i", "-", "-vf", "scale=out_color_matrix=bt709", *X264, "-crf", "10", tmp], stdin=subprocess.PIPE)
+    nxt = lambda: (lambda b: np.frombuffer(b, np.uint8).reshape(h, w, 3) if len(b) == w * h * 3 else None)(rd.stdout.read(w * h * 3))
+    box = [int(float(z)) for z in s["crop"].replace("crop=", "").split(":")] if s.get("crop") else None
+    A, B, k = nxt(), nxt(), 0; flow = None; dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST); g = lambda f: cv2.cvtColor(cv2.resize(f, (w // 2, h // 2), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY); gx, gy = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
+    for i in range(s["n"]):
+        t = (np.interp(i / 24, curve(s)[1], curve(s)[0]) - s["in"]) * 24 if s.get("ramp") else i * s.get("speed", 1); t = float(t)
+        while B is not None and int(t) > k: A, B, k, flow = B, nxt(), k + 1, None
+        u = float(t - k)
+        if not s.get("smooth"): f = B if B is not None and u >= .5 else A
+        elif B is None or u < .04: f = A
+        elif u > .96: f = B
+        else:
+            if flow is None: a, b = g(A), g(B); up = lambda z: cv2.resize(z, (w, h)) * 2; flow = up(dis.calc(a, b, None)), up(dis.calc(b, a, None))
+            p = cv2.remap(A, gx - u * flow[0][..., 0], gy - u * flow[0][..., 1], cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); q = cv2.remap(B, gx - (1 - u) * flow[1][..., 0], gy - (1 - u) * flow[1][..., 1], cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); f = cv2.addWeighted(p, 1 - u, q, u, 0)
+        if box: f = f[box[3]:box[3] + box[1], box[2]:box[2] + box[0]]
+        if s.get("hflip"): f = f[:, ::-1]
+        if f.shape[:2] != (1080, 1920): k2 = max(1920 / f.shape[1], 1080 / f.shape[0]); f = cv2.resize(f, (round(f.shape[1] * k2), round(f.shape[0] * k2)), interpolation=cv2.INTER_LANCZOS4); f = f[(f.shape[0] - 1080) // 2:][:1080, (f.shape[1] - 1920) // 2:][:, :1920]
+        if s.get("move") or s.get("shake"): f = cv2.warpAffine(np.ascontiguousarray(f), camera(s, i), (1920, 1080), flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REPLICATE)
+        wr.stdin.write(np.ascontiguousarray(f).tobytes())
+    wr.stdin.close(); wr.wait(); rd.stdout.close(); rd.kill(); rd.wait(); os.rename(tmp, o); return o
+
+
 def segment(e, s):
     n = s["n"]; os.makedirs(D, exist_ok=True); os.makedirs(f"{W}/seg", exist_ok=True); inp = []; g = []
     if "black" in s: inp = ["-f", "lavfi", "-i", "color=black:s=1920x1080:r=24"]; g.append("[0:v]setsar=1,format=yuv420p[a]")
     elif "card" in s: inp = ["-ss", "11.45", "-i", P + "crew5/design/endA.mp4"]; g.append(f"[0:v]scale=1920:1080,fps=24,setsar=1,fade=t=out:s={n - 12}:n=12,format=yuv420p[a]")
-    else: inp = ["-ss", f"{s['in']:.4f}", "-i", f"{W}/src/{s['clip']}.mp4"]; g.append(f"[0:v]{look(s)}[a]")
+    else: live = any(s.get(z) for z in LIVE); inp = ["-i", glide(s)] if live else ["-ss", f"{s['in']:.4f}", "-i", f"{W}/src/{s['clip']}.mp4"]; g.append(f"[0:v]{look({z: s[z] for z in s if z in ('grade',)} if live else s)}[a]")
     v = "a"; k = 1; prev = e["shots"][s["i"] - 1] if s["i"] else None
     if s.get("xf") and prev and "clip" in prev:
         m = s["xf"]; o = max(0, f24(prev["out"]) / 24 - .005); d = m / 24 * prev.get("speed", 1) + .2
         try: cuts = [c for c in json.load(open(f"{W}/info/{prev['clip']}.json"))["cuts"] if c > prev["in"] + .1 and c < o + d]
         except (OSError, KeyError): cuts = []
         if cuts: o = min(o, cuts[0] - .09); d = cuts[0] - .045 - o          # never dissolve out of the source's next shot: its last frame is held instead
-        inp += ["-ss", f"{o:.4f}", "-t", f"{d:.3f}", "-i", f"{W}/src/{prev['clip']}.mp4"]
-        g.append(f"[1:v]{look(prev)},setpts=PTS-STARTPTS,tpad=stop=-1:stop_mode=clone[o];[a][o]blend=all_expr='A*min((N+1)/{m + 1},1)+B*(1-min((N+1)/{m + 1},1))':shortest=1,format=yuv420p[b]"); v = "b"; k = 2
+        pl = any(prev.get(z) for z in LIVE); inp += ["-ss", f"{prev['n'] / 24 - .06:.4f}", "-i", glide(prev)] if pl else ["-ss", f"{o:.4f}", "-t", f"{d:.3f}", "-i", f"{W}/src/{prev['clip']}.mp4"]
+        g.append(f"[1:v]{look({z: prev[z] for z in prev if z == 'grade'} if pl else prev)},setpts=PTS-STARTPTS,tpad=stop=-1:stop_mode=clone[o];[a][o]blend=all_expr='A*min((N+1)/{m + 1},1)+B*(1-min((N+1)/{m + 1},1))':shortest=1,format=yuv420p[b]"); v = "b"; k = 2
     f = []
     if s.get("fin"): f.append(f"fade=t=in:s=0:n={s['fin']}")
     if s.get("fout"): f.append(f"fade=t=out:s={n - s['fout']}:n={s['fout']}")
     texts = ""
     for j, u in enumerate(s.get("sub") or []):
-        q = s.get("speed", 1); a, b = max(0, (u["at"] - s["in"]) / q), min(n / 24, (u["to"] - s["in"]) / q); t = f"{D}/{s['i']}_{j}_{hashlib.md5(u['text'].encode()).hexdigest()[:6]}.txt"; open(t, "w").write(u["text"]); texts += u["text"]
+        a, b = max(0, when(s, u["at"])), min(n / 24, when(s, u["to"])); t = f"{D}/{s['i']}_{j}_{hashlib.md5(u['text'].encode()).hexdigest()[:6]}.txt"; open(t, "w").write(u["text"]); texts += u["text"]
         al = f"if(lt(t,{a:.3f}),0,if(lt(t,{a + .12:.3f}),(t-{a:.3f})/.12,if(lt(t,{b - .12:.3f}),1,if(lt(t,{b:.3f}),({b:.3f}-t)/.12,0))))"
         f.append(f"drawtext=fontfile='{HERE}/fonts/SourceSerif4.ttf':textfile='{t}':fontsize=54:fontcolor=white:borderw=1:bordercolor=black@.45:shadowx=2:shadowy=2:shadowcolor=black@.6:x=(w-tw)/2:y=952:alpha='{al}'")
     if s.get("title"):
@@ -135,10 +201,12 @@ def sound():
         i, a0 = s["aud"] if s.get("aud") else (s["clip"], s["in"]); d = s["n"] / 24; v = s.get("speed", 1)
         pre = min(s.get("lead", 0 if hard(L[q - 1] if q else None) else .10), a0); post = s.get("tail", .45 if hard(L[q + 1] if q + 1 < len(L) else None) else .10)
         x = clip(i)[S(a0 - pre):S(a0 + (d + post) * v)].copy() if v == 1 else dec(f"{W}/src/{i}.mp4", "-ss", f"{max(0, a0 - pre):.3f}", "-t", f"{(d + post) * v + pre:.3f}", af=f"atempo={v}")
+        if s.get("ramp") and not s.get("aud"):
+            cx, cy = curve(s); u = np.arange(int((pre + d + post) * SR)) / SR - pre; at = np.where(u < 0, a0 + u, np.where(u > cy[-1], cx[-1] + u - cy[-1], np.interp(u, cy, cx))); src = clip(i); j = np.clip(at * SR, 0, len(src) - 2); k = j.astype(int); w = (j - k)[:, None].astype(np.float32); x = src[k] * (1 - w) + src[k + 1] * w
         quiet = np.percentile([db(x[z:z + 4800]) for z in range(0, max(1, len(x) - 4800), 4800)] or [-60], 80)
         g = np.full(len(x), (np.clip(-22 - quiet, -8, 0) if quiet > -24 else np.clip(-27 - quiet, -8, 5)) + s.get("gain", 0), float)
         for l in (s.get("lines") or []) if not s.get("aud") else []:
-            a, b = (l["at"] - a0) / v + pre, (l["to"] - a0) / v + pre; u = x[S(max(0, a)):S(b)]
+            a, b = when(s, l["at"]) + pre, when(s, l["to"]) + pre; u = x[S(max(0, a)):S(b)]
             if len(u) < 4800: continue
             lev = np.percentile([db(u[z:z + 2400]) for z in range(0, len(u) - 2400, 1200)], 70); g[max(0, S(a - .08)):S(b + .12)] = np.clip(-19.5 + l.get("db", 0) - lev, -9, 10)
             speech.append((s["t"] + a - pre, s["t"] + b - pre))
