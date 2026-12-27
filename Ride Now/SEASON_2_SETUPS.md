@@ -20,6 +20,8 @@ Never shorten Apurbo to "Apu": in Bangla it means "big sister".
 Apurbo wears his flat cap in Season 2, because 1D was filmed and 2B submitted that way. The old crushed hat Rakib gave him appears only on the reward poster (that is how the railroad saw him on the train); he can wear it again later as a keepsake. From 6A Apurbo has Arafat's shawl; Arafat is then known by his navy coat.
 If the filter blocks 6A: in shot 1 replace the revolver with `one hand hidden under his coat`, and in shot 4 `His hand comes out from under his coat, empty.`
 
+**Checked 27 Dec UTC: ice chase (dd94501d) and Eid remake (87fa4ed2) both good.** Eid: every man faces the same way on his mat; use 0-5.4 (standing), 5.6-10 (leader's prostration), 10.3-16.6 (four men kneel), 17-30 as needed. It replaces the wrong prayer shots in 2A. Ice chase: 0-3.4 hooves, 3.6-7.4 chase, 7.6-11.4 Fahim looks back, 13.3-15.4 ice breaks (skip 11.6-13.2, he is still far away), 15.6-17.5 the gap, 19.6-24.3 "You grew old, Fahim.", 24.6-27 or 29-30 Fahim, silent.
+
 ## S2 Ep 1 · 1A · "It wasn't me." Moral starts the fire (Seedance, 30 s)
 Attach: `@char_moral`, `@char_mateo_v1`
 ```
