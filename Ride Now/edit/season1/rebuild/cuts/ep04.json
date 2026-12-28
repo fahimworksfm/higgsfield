@@ -877,89 +877,84 @@
 ],
 "music": [
 {
-"file": "cues/e4_hunt",
-"cue_in": 0.33,
+"file": "cues/n_ep04_hunt",
 "from": "scout",
+"offset": 0,
 "to": "leap",
 "end_offset": 0.1,
-"db": -4,
-"fin": 0.05,
+"db": -2,
+"fin": 0.003,
+"fout": 0.01
+},
+{
+"file": "cues/n_ep04_title",
+"from": "boot",
+"offset": 3.75,
+"to": "boot",
+"end_offset": 0.4,
+"db": -9,
+"fin": 0.003,
+"fout": 0.2
+},
+{
+"file": "cues/n_ep04_boy",
+"from": "wall",
+"offset": 0,
+"to": "eat",
+"end_offset": 0,
+"db": -11,
+"fin": 0.003,
+"fout": 0.01
+},
+{
+"file": "cues/n_ep04_buggy",
+"from": "glove",
+"offset": -2.17,
+"to": "valley",
+"end_offset": 0,
+"db": -8,
+"fin": 0.003,
 "fout": 0.03
 },
 {
-"file": "cues/e4_yard",
-"from": "boot",
-"offset": 3.6,
-"to": "boot",
-"end_offset": 0.6,
-"db": -9,
-"fin": 0.002,
-"fout": 1.0
-},
-{
-"file": "cues/boy_call3",
-"from": "wall",
-"to": "eat",
-"end_offset": -3.4,
-"db": -9,
-"fin": 0.04,
-"fout": 0.4
-},
-{
-"file": "cues/e4_buggy",
-"from": "buggy",
-"offset": 1.5,
-"to": "valley",
-"end_offset": -4.4,
-"db": -7,
-"fin": 0.02,
-"fout": 1.4
-},
-{
-"file": "cues/e4_pulse",
+"file": "cues/n_ep04_heart",
 "from": "gate",
+"offset": 0,
 "to": "sentry",
-"end_offset": -0.4,
-"db": -10,
-"fin": 0.002,
-"fout": 0.4
+"end_offset": 0,
+"db": -11,
+"fin": 0.003,
+"fout": 0.01
 },
 {
-"file": "score2/o3_mizan",
-"cue_in": 0,
-"from": "handle",
-"offset": 0.1,
+"file": "cues/n_ep04_coat",
+"from": "jacket",
+"offset": 0,
 "to": "steam",
-"db": -7,
-"fin": 0.05,
-"fout": 1.0
-},
-{
-"file": "cues/e4_slip",
-"from": "slip",
-"offset": 2.2,
-"to": "slip",
-"end_offset": 0.9,
-"db": -10,
-"fin": 0.002,
-"fout": 0.4
-},
-{
-"file": "cues/e5_pulse",
-"from": "slab",
-"offset": -0.1,
-"to": "slab",
+"end_offset": 0,
 "db": -8,
-"fin": 0.002,
-"fout": 0.05
+"fin": 0.003,
+"fout": 0.01
 },
 {
-"file": "cues/e5_fight",
-"from": "drop",
+"file": "cues/n_ep04_page",
+"from": "rice",
+"offset": -1.2,
+"to": "rice",
+"end_offset": 0,
+"db": -9,
+"fin": 0.003,
+"fout": 0.01
+},
+{
+"file": "cues/n_ep04_slab",
+"from": "slab",
+"offset": -0.058,
 "to": "push",
-"db": -3,
-"fin": 0.002,
-"fout": 0.06
+"end_offset": 0,
+"db": -1,
+"fin": 0.003,
+"fout": 0.01
 },
 {
 "file": "cues/card",

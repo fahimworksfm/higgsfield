@@ -1046,7 +1046,7 @@
    "to": "shuts_eyes",
    "offset": -0.03,
    "end_offset": 0,
-   "db": -9,
+   "db": -11,
    "fin": 0.004,
    "fout": 0.05,
    "from": "hut"
@@ -1068,7 +1068,7 @@
    "to": "hands86",
    "offset": 0,
    "end_offset": 0,
-   "db": -5,
+   "db": -6,
    "fin": 0.004,
    "fout": 0.01,
    "from": "fahim86"
@@ -1079,7 +1079,7 @@
    "to": "end",
    "offset": 0,
    "end_offset": 0,
-   "db": -11,
+   "db": -15,
    "fin": 0.004,
    "fout": 0.05,
    "from": "end"

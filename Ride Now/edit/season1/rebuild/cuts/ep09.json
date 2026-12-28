@@ -1,0 +1,913 @@
+{
+ "title": "Forty-One",
+ "bed": "b_rimwind",
+ "lufs": -18,
+ "shots": [
+  {
+   "black": 1.3,
+   "name": "dark"
+  },
+  {
+   "name": "door",
+   "clip": "a19e624f",
+   "in": 0.0417,
+   "out": 1.875,
+   "gain": -3,
+   "grade": "eq=gamma=1.06",
+   "tail": 0.3
+  },
+  {
+   "name": "hand",
+   "clip": "a19e624f",
+   "in": 4.7083,
+   "out": 5.5417,
+   "grade": "eq=gamma=1.10"
+  },
+  {
+   "name": "box",
+   "clip": "a19e624f",
+   "in": 5.75,
+   "out": 8.9167,
+   "grade": "eq=gamma=1.10",
+   "move": [
+    1,
+    0.5,
+    0.5,
+    1.06,
+    0.42,
+    0.4
+   ]
+  },
+  {
+   "name": "apple",
+   "clip": "2279a52a",
+   "in": 0.0833,
+   "out": 4.3333,
+   "title": {
+    "at": 0.45,
+    "dur": 3.6,
+    "style": "left"
+   },
+   "hflip": true
+  },
+  {
+   "name": "read",
+   "clip": "a19e624f",
+   "in": 10.6,
+   "out": 12.6,
+   "grade": "eq=gamma=1.18",
+   "lines": [
+    {
+     "at": 11.35,
+     "to": 11.85,
+     "who": "Fahim",
+     "text": "Read them.",
+     "db": 0
+    }
+   ],
+   "gain": -5
+  },
+  {
+   "name": "letter",
+   "clip": "a19e624f",
+   "in": 12.7917,
+   "out": 19.25,
+   "grade": "eq=gamma=1.10",
+   "lines": [
+    {
+     "at": 13.4,
+     "to": 16.0,
+     "who": "Mizan",
+     "text": "My husband was killed on the railroad.",
+     "db": 0
+    },
+    {
+     "at": 16.85,
+     "to": 18.75,
+     "who": "Mizan",
+     "text": "They tell me you paid for his stone.",
+     "db": 0
+    }
+   ],
+   "gain": -6
+  },
+  {
+   "name": "fortyone",
+   "clip": "a19e624f",
+   "in": 20.625,
+   "out": 23.6667,
+   "grade": "eq=gamma=1.28:saturation=0.86",
+   "over": [
+    {
+     "clip": "a19e624f",
+     "in": 19.35,
+     "out": 20.53,
+     "at": 0.1,
+     "line": true
+    }
+   ],
+   "lines": [
+    {
+     "at": 22.68,
+     "to": 23.4,
+     "who": "Fahim",
+     "text": "Forty-one.",
+     "db": 0
+    }
+   ]
+  },
+  {
+   "name": "ours",
+   "clip": "a19e624f",
+   "in": 24.7,
+   "out": 27.95,
+   "grade": "eq=gamma=1.10",
+   "move": [
+    1,
+    0.5,
+    0.5,
+    1.05,
+    0.4,
+    0.4
+   ],
+   "lines": [
+    {
+     "at": 26.55,
+     "to": 27.7,
+     "who": "Mizan",
+     "text": "That was ours.",
+     "db": 0
+    }
+   ],
+   "gain": -6
+  },
+  {
+   "name": "charge",
+   "clip": "e9bf0b0be6",
+   "in": 0.75,
+   "out": 3.7917,
+   "ramp": [
+    [
+     0.75,
+     1.1
+    ],
+    [
+     2.15,
+     1.1
+    ],
+    [
+     2.45,
+     0.4
+    ],
+    [
+     3.3,
+     0.4
+    ],
+    [
+     3.79,
+     1.0
+    ]
+   ],
+   "smooth": true
+  },
+  {
+   "name": "pew",
+   "clip": "e9bf0b0be6",
+   "in": 3.9167,
+   "out": 5.625,
+   "shake": [
+    [
+     0.95,
+     10,
+     0.5
+    ]
+   ]
+  },
+  {
+   "name": "church",
+   "clip": "2279a52a",
+   "in": 4.5,
+   "out": 8.6,
+   "gain": -4
+  },
+  {
+   "name": "plank",
+   "clip": "2279a52a",
+   "in": 8.7917,
+   "out": 12.0
+  },
+  {
+   "name": "roll",
+   "clip": "e9bf0b0be6",
+   "in": 18.4583,
+   "out": 19.2083
+  },
+  {
+   "name": "floor",
+   "clip": "e9bf0b0be6",
+   "in": 12.5,
+   "out": 14.0
+  },
+  {
+   "name": "knife",
+   "clip": "2279a52a",
+   "in": 15.1,
+   "out": 16.9,
+   "hflip": true
+  },
+  {
+   "name": "fist",
+   "clip": "e9bf0b0be6",
+   "in": 20.7917,
+   "out": 23.2083,
+   "move": [
+    1,
+    0.5,
+    0.5,
+    1.04,
+    0.45,
+    0.45
+   ],
+   "bed": null
+  },
+  {
+   "name": "pot",
+   "clip": "8d10344a",
+   "in": 0.9,
+   "out": 3.8167,
+   "bed": null
+  },
+  {
+   "name": "plates",
+   "clip": "8d10344a",
+   "in": 3.9583,
+   "out": 7.9167,
+   "bed": null,
+   "gain": -5
+  },
+  {
+   "name": "bhalo",
+   "clip": "8d10344a",
+   "in": 8.0833,
+   "out": 13.2083,
+   "bed": null,
+   "lines": [
+    {
+     "at": 12.35,
+     "to": 12.75,
+     "who": "Mizan",
+     "text": "Bhalo.",
+     "db": 0
+    }
+   ],
+   "sub": [
+    {
+     "at": 12.3,
+     "to": 13.2,
+     "text": "Good."
+    }
+   ]
+  },
+  {
+   "name": "holdsit",
+   "clip": "8d10344a",
+   "in": 13.375,
+   "out": 16.75,
+   "bed": null,
+   "gain": -4
+  },
+  {
+   "name": "cannot",
+   "clip": "e9bf0b0be6",
+   "in": 23.2917,
+   "out": 24.5833,
+   "ramp": [
+    [
+     23.2917,
+     0.45
+    ],
+    [
+     24.5833,
+     0.45
+    ]
+   ],
+   "smooth": true,
+   "mute": true,
+   "bed": null,
+   "move": [
+    1.04,
+    0.45,
+    0.45,
+    1.08,
+    0.42,
+    0.42
+   ]
+  },
+  {
+   "name": "bite",
+   "clip": "2279a52a",
+   "in": 21.9583,
+   "out": 24.6,
+   "bed": null
+  },
+  {
+   "name": "knees",
+   "clip": "e9bf0b0be6",
+   "in": 24.7917,
+   "out": 29.9167,
+   "gain": -9,
+   "bed": null
+  },
+  {
+   "name": "goes_in",
+   "clip": "2279a52a",
+   "in": 25.0,
+   "out": 29.5
+  },
+  {
+   "name": "pinkerton",
+   "clip": "e9da2c3405",
+   "in": 0.2083,
+   "out": 4.2083,
+   "grade": "huesaturation=colors=b:saturation=-0.75:intensity=-0.05",
+   "crop": "1296:729:0:200",
+   "lines": [
+    {
+     "at": 1.8,
+     "to": 3.1,
+     "who": "Agnes",
+     "text": "Pinkerton Agency.",
+     "db": 0
+    },
+    {
+     "at": 3.45,
+     "to": 4.0,
+     "who": "Agnes",
+     "text": "Don't get up.",
+     "db": 0
+    }
+   ]
+  },
+  {
+   "name": "sumit",
+   "clip": "e9da2c3405",
+   "in": 4.875,
+   "out": 9.625,
+   "grade": "eq=gamma=1.25",
+   "lines": [
+    {
+     "at": 5.15,
+     "to": 7.05,
+     "who": "Sumit",
+     "text": "I was never a lawyer, Mizan bhai.",
+     "db": 0
+    },
+    {
+     "at": 8.05,
+     "to": 9.35,
+     "who": "Sumit",
+     "text": "I only kept the papers.",
+     "db": 0
+    }
+   ],
+   "gain": -5
+  },
+  {
+   "name": "samehand",
+   "clip": "e9da2c3405",
+   "in": 10.0833,
+   "out": 12.375,
+   "lines": [
+    {
+     "at": 10.5,
+     "to": 11.65,
+     "who": "Agnes",
+     "text": "Same hand wrote both.",
+     "db": 0
+    }
+   ]
+  },
+  {
+   "name": "papers",
+   "clip": "e9da2c3405",
+   "in": 12.625,
+   "out": 15.4583,
+   "gain": -9,
+   "bed": null
+  },
+  {
+   "name": "sold",
+   "clip": "e9da2c3405",
+   "in": 15.7917,
+   "out": 20.7917,
+   "lines": [
+    {
+     "at": 17.0,
+     "to": 18.95,
+     "who": "Fahim",
+     "text": "He wrote us down as brothers.",
+     "db": 0
+    },
+    {
+     "at": 19.55,
+     "to": 20.45,
+     "who": "Fahim",
+     "text": "Then he sold us.",
+     "db": 0
+    }
+   ],
+   "gain": -8,
+   "bed": null
+  },
+  {
+   "name": "plate",
+   "clip": "8d10344a",
+   "in": 16.95,
+   "out": 20.625,
+   "bed": null,
+   "gain": -2
+  },
+  {
+   "name": "eat",
+   "clip": "e9da2c3405",
+   "in": 20.9583,
+   "out": 24.7917,
+   "smooth": true,
+   "ramp": [
+    [
+     20.9583,
+     1
+    ],
+    [
+     24.28,
+     1
+    ],
+    [
+     24.36,
+     0.42
+    ],
+    [
+     24.7917,
+     0.42
+    ]
+   ],
+   "grade": "huesaturation=colors=r+m:saturation=-0.3",
+   "lines": [
+    {
+     "at": 23.45,
+     "to": 24.25,
+     "who": "Fahim",
+     "text": "She says eat.",
+     "db": -7
+    }
+   ],
+   "gain": -9,
+   "bed": null
+  },
+  {
+   "name": "young",
+   "clip": "8d10344a",
+   "in": 20.9,
+   "out": 25.2,
+   "bed": null,
+   "gain": -7,
+   "aud": [
+    "e9da2c3405",
+    25.3
+   ],
+   "crop": "1478:832:70:170"
+  },
+  {
+   "name": "tears",
+   "clip": "e9da2c3405",
+   "in": 24.9583,
+   "out": 29.95,
+   "speed": 0.85,
+   "smooth": true,
+   "xf": 16,
+   "bed": null,
+   "gain": -7
+  },
+  {
+   "name": "with_me",
+   "clip": "e97f73dced",
+   "in": 1.4,
+   "out": 3.6667,
+   "lines": [
+    {
+     "at": 2.5,
+     "to": 3.35,
+     "who": "Agnes",
+     "text": "He comes with me.",
+     "db": 0
+    }
+   ],
+   "gain": -5
+  },
+  {
+   "name": "after",
+   "clip": "e97f73dced",
+   "in": 4.75,
+   "out": 7.25,
+   "lines": [
+    {
+     "at": 6.05,
+     "to": 7.0,
+     "who": "Fahim",
+     "text": "After he eats.",
+     "db": 0
+    }
+   ],
+   "gain": -5
+  },
+  {
+   "name": "cups",
+   "clip": "e97f73dced",
+   "in": 7.5,
+   "out": 9.8
+  },
+  {
+   "name": "eats",
+   "clip": "e97f73dced",
+   "in": 10.8333,
+   "out": 14.9167,
+   "gain": -5,
+   "bed": null
+  },
+  {
+   "name": "rice",
+   "clip": "e97f73dced",
+   "in": 15.1667,
+   "out": 21.7083,
+   "lines": [
+    {
+     "at": 16.3,
+     "to": 17.95,
+     "who": "Mizan",
+     "text": "Fridays, she burned the rice.",
+     "db": 0
+    },
+    {
+     "at": 20.15,
+     "to": 21.05,
+     "who": "Fahim",
+     "text": "We ate it anyway.",
+     "db": 0
+    }
+   ],
+   "gain": -7,
+   "bed": null
+  },
+  {
+   "name": "laugh",
+   "clip": "e97f73dced",
+   "in": 21.875,
+   "out": 25.0833,
+   "bed": null
+  },
+  {
+   "name": "home",
+   "clip": "8d10344a",
+   "in": 25.5,
+   "out": 29.9167,
+   "bed": null
+  },
+  {
+   "name": "cuffs",
+   "clip": "e97f73dced",
+   "in": 25.2917,
+   "out": 28.0,
+   "mute": true,
+   "over": [
+    {
+     "clip": "7f73dced",
+     "in": 28.75,
+     "out": 29.95,
+     "at": 0.5,
+     "fade": 0.25,
+     "db": 5
+    }
+   ]
+  },
+  {
+   "name": "hat",
+   "clip": "e974cd6c0c",
+   "in": 9.4583,
+   "out": 12.5833,
+   "bed": "b_prairie",
+   "gain": -4
+  },
+  {
+   "name": "yours",
+   "clip": "e974cd6c0c",
+   "in": 13.4,
+   "out": 16.4583,
+   "bed": "b_prairie",
+   "lines": [
+    {
+     "at": 14.5,
+     "to": 15.6,
+     "who": "Apurbo",
+     "text": "On the paper, I'm yours.",
+     "db": 0
+    }
+   ],
+   "gain": -6
+  },
+  {
+   "name": "unsaid",
+   "clip": "e974cd6c0c",
+   "in": 16.7083,
+   "out": 19.0,
+   "bed": "b_prairie",
+   "gain": -7
+  },
+  {
+   "name": "stays",
+   "clip": "e9c1d97875",
+   "in": 20.125,
+   "out": 24.0,
+   "bed": null
+  },
+  {
+   "name": "puts",
+   "clip": "e974cd6c0c",
+   "in": 20.9167,
+   "out": 26.5,
+   "mute": true,
+   "bed": "b_prairie",
+   "over": [
+    {
+     "clip": "74cd6c0c",
+     "in": 20.92,
+     "out": 24.75,
+     "at": 0,
+     "fade": 0.12
+    }
+   ]
+  },
+  {
+   "name": "ledger",
+   "clip": "2fe6df08",
+   "in": 27.4167,
+   "out": 29.8333,
+   "bed": "b_prairie",
+   "gain": -3,
+   "over": [
+    {
+     "clip": "7f73dced",
+     "in": 25.3,
+     "out": 28.6,
+     "at": 1.1,
+     "line": true,
+     "db": -5
+    }
+   ]
+  },
+  {
+   "name": "pierce",
+   "clip": "74cd6c0c",
+   "in": 25.0,
+   "out": 29.9583,
+   "grade": "eq=gamma=1.28:saturation=0.9",
+   "bed": null
+  },
+  {
+   "black": 1.6,
+   "name": "black"
+  },
+  {
+   "card": "end",
+   "name": "end"
+  }
+ ],
+ "music": [
+  {
+   "file": "cues/e9_home",
+   "cue_in": 0,
+   "from": "laugh",
+   "offset": 0.1,
+   "to": "home",
+   "end_offset": 0,
+   "db": -8,
+   "fin": 0.01,
+   "fout": 1.0
+  },
+  {
+   "file": "cues/boy_tune",
+   "cue_in": 0,
+   "from": "stays",
+   "offset": 1.7,
+   "to": "puts",
+   "end_offset": -1.0,
+   "db": -9,
+   "fin": 0.01,
+   "fout": 1.0
+  },
+  {
+   "file": "cues/card",
+   "cue_in": 0,
+   "from": "end",
+   "offset": 0,
+   "to": "end",
+   "end_offset": 0,
+   "db": -8,
+   "fin": 0.01,
+   "fout": 0.5
+  }
+ ],
+ "fx": [
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/wind_silence.wav",
+   "shot": "dark",
+   "offset": 0,
+   "db": -24,
+   "dur": 3.4,
+   "fin": 0.3,
+   "fout": 1.2
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/gallop_one.wav",
+   "shot": "dark",
+   "offset": -0.6,
+   "db": -15,
+   "dur": 1.9,
+   "fin": 0.6,
+   "fout": 0.03
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/church_doors_blown.wav",
+   "shot": "door",
+   "offset": 0.06,
+   "db": -8
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/paper_storm_2.wav",
+   "shot": "charge",
+   "offset": 1.2,
+   "db": -14,
+   "fout": 0.5
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/pew_break.wav",
+   "shot": "pew",
+   "offset": 0.9,
+   "db": -9
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/sub_impact.wav",
+   "shot": "pew",
+   "offset": 0.9,
+   "db": -11,
+   "dur": 1.4,
+   "fout": 0.8
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/pew_break_2.wav",
+   "shot": "church",
+   "offset": 3.5,
+   "db": -5,
+   "dur": 1.5,
+   "fout": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/sub_impact.wav",
+   "shot": "church",
+   "offset": 3.5,
+   "db": -12,
+   "dur": 1,
+   "fout": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/plank_slam.wav",
+   "shot": "plank",
+   "offset": 1.7,
+   "db": -6,
+   "dur": 1.0,
+   "fout": 0.4
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/body_slam_earth_2.wav",
+   "shot": "roll",
+   "offset": 0.35,
+   "db": -11,
+   "dur": 0.5,
+   "fout": 0.05
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/human_heartbeat.wav",
+   "shot": "fist",
+   "offset": 0.2,
+   "db": -13,
+   "dur": 2.2,
+   "fin": 0.2,
+   "fout": 0.02
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/human_heartbeat.wav",
+   "shot": "cannot",
+   "offset": 0,
+   "db": -15,
+   "dur": 2.3,
+   "fout": 0.02,
+   "in": 2.0
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep09_bite.wav",
+   "shot": "bite",
+   "offset": 0.1,
+   "db": -1,
+   "fout": 0.3
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/sub_impact.wav",
+   "shot": "bite",
+   "offset": 0.1,
+   "db": -13,
+   "dur": 0.7,
+   "fout": 0.5
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/wind_silence.wav",
+   "shot": "cannot",
+   "offset": 0,
+   "db": -34,
+   "dur": 2.95,
+   "fin": 0.3,
+   "fout": 0.1
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/man_breath_hard.wav",
+   "shot": "cannot",
+   "offset": 0,
+   "db": -24,
+   "dur": 2.3,
+   "fin": 0.3,
+   "fout": 0.05
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/wind_silence.wav",
+   "shot": "knees",
+   "offset": 0,
+   "db": -32,
+   "dur": 5.1,
+   "fin": 0.5,
+   "fout": 0.5
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/wind_silence.wav",
+   "shot": "papers",
+   "offset": 0,
+   "db": -33,
+   "dur": 20,
+   "fin": 0.6,
+   "fout": 1.5
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/wind_silence.wav",
+   "shot": "young",
+   "offset": 0,
+   "db": -33,
+   "dur": 10.2,
+   "fin": 1.5,
+   "fout": 1.2
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/wind_silence.wav",
+   "shot": "eats",
+   "offset": 0,
+   "db": -33,
+   "dur": 10.6,
+   "fin": 0.4,
+   "fout": 0.5
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/tin_cups_set_down.wav",
+   "shot": "cups",
+   "offset": 0.1,
+   "db": -18,
+   "dur": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/handcuffs_lock.wav",
+   "shot": "cuffs",
+   "offset": 2.49,
+   "db": -3
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/rain_night.wav",
+   "shot": "stays",
+   "offset": 0,
+   "db": -15,
+   "dur": 3.9,
+   "fin": 0.05,
+   "fout": 0.03
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/door_slam_final.wav",
+   "shot": "pierce",
+   "offset": 4.83,
+   "db": -2
+  }
+ ]
+}

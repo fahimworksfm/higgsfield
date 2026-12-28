@@ -24,7 +24,7 @@
      "in": 20.95,
      "out": 23.9,
      "at": 0,
-     "db": 8,
+     "db": -2,
      "fade": 0.35
     }
    ],
@@ -76,6 +76,7 @@
    "clip": "27ade673",
    "in": 10.8,
    "out": 14.45,
+   "gain": -5,
    "bed": "b_prairie"
   },
   {
@@ -218,7 +219,7 @@
   {
    "name": "shut",
    "clip": "03ed05e3",
-   "in": 26.3,
+   "in": 27.5,
    "out": 29.6,
    "gain": -4,
    "tail": 0
@@ -228,7 +229,7 @@
    "clip": "ad0e6ec9",
    "in": 0.08,
    "out": 1.1,
-   "grade": "format=gbrp,split[fa][fb];[fa]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk.cube[fu];[fb]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk_mask.cube,split[m1][m2];[m1]gblur=sigma=12,lutrgb=r='clip(val*0.9,0,255)':g='clip(val*0.38,0,255)':b='val*0.06'[g1];[m2]gblur=sigma=70,lutrgb=r='clip(val*2.2,0,255)':g='clip(val*0.9,0,255)':b='val*0.2'[g2];[fu][g1]blend=all_mode=screen[s1];[s1][g2]blend=all_mode=screen",
+   "grade": "null[r0];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep06_rear_t1.mkv',setpts=PTS-STARTPTS,format=gbrp[rx];[r0]format=gbrp,split[fa][fb];[fa]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk.cube[fu];[fb]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk_mask.cube,split[m1][m2];[m1]gblur=sigma=12,lutrgb=r='clip(val*0.9,0,255)':g='clip(val*0.38,0,255)':b='val*0.06'[g1];[m2]gblur=sigma=70,lutrgb=r='clip(val*2.2,0,255)':g='clip(val*0.9,0,255)':b='val*0.2'[g2];[fu][g1]blend=all_mode=screen[s1];[s1][g2]blend=all_mode=screen[ry];[ry]format=gbrp[rz];[rz][rx]blend=all_mode=screen:eof_action=repeat",
    "gain": 6,
    "lead": 0,
    "tail": 0,
@@ -238,7 +239,7 @@
    "name": "tortilla",
    "clip": "9cdaac2c",
    "in": 6.9,
-   "out": 9.5,
+   "out": 8.4,
    "lead": 0,
    "bed": null
   },
@@ -369,7 +370,7 @@
    "clip": "ad0e6ec9",
    "in": 1.2,
    "out": 2.45,
-   "grade": "format=gbrp,split[fa][fb];[fa]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk.cube[fu];[fb]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk_mask.cube,split[m1][m2];[m1]gblur=sigma=12,lutrgb=r='clip(val*0.9,0,255)':g='clip(val*0.38,0,255)':b='val*0.06'[g1];[m2]gblur=sigma=70,lutrgb=r='clip(val*2.2,0,255)':g='clip(val*0.9,0,255)':b='val*0.2'[g2];[fu][g1]blend=all_mode=screen[s1];[s1][g2]blend=all_mode=screen",
+   "grade": "null[r0];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep06_rear_t2.mkv',setpts=PTS-STARTPTS,format=gbrp[rx];[r0]format=gbrp,split[fa][fb];[fa]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk.cube[fu];[fb]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk_mask.cube,split[m1][m2];[m1]gblur=sigma=12,lutrgb=r='clip(val*0.9,0,255)':g='clip(val*0.38,0,255)':b='val*0.06'[g1];[m2]gblur=sigma=70,lutrgb=r='clip(val*2.2,0,255)':g='clip(val*0.9,0,255)':b='val*0.2'[g2];[fu][g1]blend=all_mode=screen[s1];[s1][g2]blend=all_mode=screen[ry];[ry]format=gbrp[rz];[rz][rx]blend=all_mode=screen:eof_action=repeat",
    "gain": 8,
    "lead": 0,
    "tail": 0,
@@ -429,13 +430,6 @@
    "bed": "b_creek"
   },
   {
-   "name": "beans",
-   "clip": "695b2008",
-   "in": 18.2,
-   "out": 21.9,
-   "bed": "b_creek"
-  },
-  {
    "name": "tries",
    "clip": "695b2008",
    "in": 22.8,
@@ -455,13 +449,13 @@
    "name": "chews",
    "clip": "695b2008",
    "in": 26.13,
-   "out": 29.95,
+   "out": 28.6,
    "bed": "b_creek"
   },
   {
    "name": "thekey",
    "clip": "ae33a17c",
-   "in": 0.5,
+   "in": 1.8,
    "out": 5.05,
    "xf": 14,
    "lines": [
@@ -476,7 +470,7 @@
   {
    "name": "youlooked",
    "clip": "ae33a17c",
-   "in": 5.2,
+   "in": 5.9,
    "out": 9.1,
    "lines": [
     {
@@ -491,15 +485,15 @@
    "name": "map",
    "clip": "9cdaac2c",
    "in": 0.2,
-   "out": 6.1,
+   "out": 3.55,
    "xf": 20
   },
   {
    "name": "torch3",
    "clip": "ad0e6ec9",
-   "in": 2.2,
+   "in": 2.5,
    "out": 4.33,
-   "grade": "format=gbrp,split[pp][qq];[qq]split[fa][fb];[fa]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk.cube[fu];[fb]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk_mask.cube,split[m1][m2];[m1]gblur=sigma=12,lutrgb=r='clip(val*0.9,0,255)':g='clip(val*0.38,0,255)':b='val*0.06'[g1];[m2]gblur=sigma=70,lutrgb=r='clip(val*2.2,0,255)':g='clip(val*0.9,0,255)':b='val*0.2'[g2];[fu][g1]blend=all_mode=screen[s1];[s1][g2]blend=all_mode=screen[rr];[rr][pp]blend=all_mode=normal:all_opacity=.7",
+   "grade": "null[r0];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep06_rear_t3.mkv',setpts=PTS-STARTPTS,format=gbrp[rx];[r0]format=gbrp,split[pp][qq];[qq]split[fa][fb];[fa]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk.cube[fu];[fb]lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/dusk_mask.cube,split[m1][m2];[m1]gblur=sigma=12,lutrgb=r='clip(val*0.9,0,255)':g='clip(val*0.38,0,255)':b='val*0.06'[g1];[m2]gblur=sigma=70,lutrgb=r='clip(val*2.2,0,255)':g='clip(val*0.9,0,255)':b='val*0.2'[g2];[fu][g1]blend=all_mode=screen[s1];[s1][g2]blend=all_mode=screen[rr];[rr][pp]blend=all_mode=normal:all_opacity=.7[ry];[ry]format=gbrp[rz];[rz][rx]blend=all_mode=screen:eof_action=repeat",
    "gain": 8,
    "lead": 2.0,
    "bed": null
@@ -533,7 +527,7 @@
    "clip": "ad0e6ec9",
    "in": 13.42,
    "out": 15.35,
-   "gain": 0,
+   "gain": -4,
    "bed": null
   },
   {
@@ -541,7 +535,7 @@
    "clip": "ae33a17c",
    "in": 12.8,
    "out": 14.9,
-   "gain": 0,
+   "gain": -2,
    "bed": null
   },
   {
@@ -657,13 +651,20 @@
      "db": 2
     }
    ],
+   "sub": [
+    {
+     "at": 19.25,
+     "to": 20.7,
+     "text": "Brother Rakib!"
+    }
+   ],
    "bed": null
   },
   {
    "name": "mask",
    "clip": "9a2ef244",
    "in": 4.4,
-   "out": 8.1,
+   "out": 7.4,
    "gain": -3,
    "over": [
     {
@@ -682,6 +683,7 @@
    "clip": "9a2ef244",
    "in": 8.8,
    "out": 10.4,
+   "gain": -2,
    "bed": null
   },
   {
@@ -765,7 +767,7 @@
      0.5
     ]
    ],
-   "gain": 4,
+   "gain": 3,
    "bed": null
   },
   {
@@ -956,7 +958,7 @@
    "name": "looks",
    "clip": "09d81168",
    "in": 25.0,
-   "out": 29.95,
+   "out": 28.9,
    "speed": 0.85,
    "smooth": true,
    "mute": true,
@@ -1016,9 +1018,9 @@
   {
    "file": "cues/e6_dawn",
    "from": "youlooked",
-   "offset": 3.0,
+   "offset": 2.3,
    "to": "map",
-   "end_offset": -1.0,
+   "end_offset": -0.6,
    "db": -10,
    "cue_in": 0,
    "fin": 0.002,
@@ -1030,7 +1032,7 @@
    "offset": -0.1,
    "to": "beam",
    "end_offset": -0.95,
-   "db": -2,
+   "db": -5,
    "cue_in": 0,
    "fin": 0.002,
    "fout": 0.05
@@ -1041,7 +1043,7 @@
    "offset": 0,
    "to": "struck",
    "end_offset": -2.9158889380210473,
-   "db": 0,
+   "db": -1,
    "cue_in": 0,
    "fin": 0.002,
    "fout": 0.04
@@ -1063,7 +1065,7 @@
    "file": "sfx/barn_fire_near.wav",
    "shot": "wall",
    "offset": 0,
-   "db": -8,
+   "db": -15,
    "dur": 3.0,
    "fin": 0.02,
    "fout": 0.35
@@ -1190,7 +1192,7 @@
    "file": "sfx/whistle_two_near_2.wav",
    "shot": "whistle",
    "offset": 0.67,
-   "db": -9.5
+   "db": -11
   },
   {
    "file": "sfx/gallop_one.wav",
@@ -1204,13 +1206,13 @@
    "file": "sfx/beam_crack_fall.wav",
    "shot": "struck",
    "offset": 1.417,
-   "db": -3
+   "db": 3
   },
   {
    "file": "sfx/sub_impact_2.wav",
    "shot": "struck",
    "offset": 1.897,
-   "db": -5
+   "db": 0
   },
   {
    "file": "sfx/barn_front_collapse.wav",

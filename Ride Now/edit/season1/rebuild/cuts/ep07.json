@@ -209,7 +209,7 @@
    "name": "still",
    "clip": "c800e610",
    "in": 21.21,
-   "out": 24.79,
+   "out": 23.2,
    "grade": "huesaturation=colors=r+m:saturation=-0.22:intensity=-0.12",
    "mute": true,
    "bed": null
@@ -218,9 +218,18 @@
    "name": "backs",
    "clip": "c800e610",
    "in": 24.96,
-   "out": 28.2,
+   "out": 27.2,
    "grade": "huesaturation=colors=r+m:saturation=-0.22:intensity=-0.12",
    "mute": true,
+   "move": [
+    1,
+    0.5,
+    0.5,
+    1.04,
+    0.5,
+    0.5
+   ],
+   "ease": false,
    "bed": null
   },
   {
@@ -263,11 +272,11 @@
    "bed": null
   },
   {
-   "name": "shade",
+   "name": "wipes",
    "clip": "abd5e6fb",
-   "in": 25.08,
-   "out": 29.4,
-   "gain": -6,
+   "in": 21.46,
+   "out": 24.92,
+   "gain": 0,
    "lead": 0,
    "tail": 0,
    "grade": "eq=gamma=1.06:saturation=1.05",
@@ -406,27 +415,11 @@
    "bed": null
   },
   {
-   "name": "jaw",
-   "clip": "0fd25f98",
-   "in": 11.15,
-   "out": 12.0,
-   "shake": [
-    [
-     0.6,
-     8,
-     0.3
-    ]
-   ],
-   "gain": 5,
-   "lead": 0,
-   "tail": 0,
-   "bed": null
-  },
-  {
    "name": "rage",
    "clip": "0fd25f98",
    "in": 15.2,
    "out": 17.05,
+   "crop": "1820:1024:0:28",
    "gain": 5,
    "lead": 0,
    "tail": 0,
@@ -486,7 +479,7 @@
      0.7
     ]
    ],
-   "gain": 5,
+   "gain": 1,
    "bed": null
   },
   {
@@ -638,9 +631,10 @@
   {
    "name": "walks",
    "clip": "475255f4",
-   "in": 0.3,
+   "in": 0.9,
    "out": 3.95,
-   "gain": -6,
+   "lead": 0.85,
+   "gain": -3,
    "bed": "b_camp"
   },
   {
@@ -658,6 +652,26 @@
     }
    ],
    "bed": "b_camp"
+  },
+  {
+   "name": "stone",
+   "clip": "475255f4",
+   "in": 10.5,
+   "out": 11.3,
+   "speed": 0.55,
+   "smooth": true,
+   "mute": true,
+   "over": [
+    {
+     "clip": "475255f4",
+     "in": 2.0,
+     "out": 3.45,
+     "at": 0,
+     "db": 0,
+     "fade": 0.02
+    }
+   ],
+   "bed": null
   },
   {
    "name": "dark",
@@ -774,6 +788,15 @@
    "fout": 1.5
   },
   {
+   "file": "sfx/wind_silence.wav",
+   "shot": "still",
+   "offset": 0.2,
+   "db": -37,
+   "dur": 4.029999999999997,
+   "fin": 0.8,
+   "fout": 0.02
+  },
+  {
    "file": "sfx/shovel_earth.wav",
    "shot": "dig",
    "offset": 0,
@@ -837,46 +860,40 @@
    "dur": 0.9
   },
   {
-   "file": "sfx/punch_jaw.wav",
-   "shot": "jaw",
-   "offset": 0.57,
-   "db": -6
-  },
-  {
    "file": "sfx/punch_rib.wav",
    "shot": "catch",
    "offset": 0.12,
-   "db": -7
+   "db": -5
   },
   {
    "file": "sfx/punch_jaw_2.wav",
    "shot": "catch",
    "offset": 1.03,
-   "db": -6
+   "db": -11
   },
   {
-   "file": "sfx/punch_rib_2.wav",
+   "file": "sfx/hit_big.wav",
    "shot": "catch",
    "offset": 1.78,
-   "db": -5
+   "db": -1
   },
   {
    "file": "sfx/punch_jaw.wav",
    "shot": "catch",
-   "offset": 1.78,
-   "db": -9
+   "offset": 1.82,
+   "db": -7
   },
   {
    "file": "sfx/wrist_slap_grip.wav",
    "shot": "catch",
    "offset": 2.648,
-   "db": -2
+   "db": -3
   },
   {
    "file": "sfx/drum_low.wav",
    "shot": "catch",
-   "offset": 2.648,
-   "db": -7,
+   "offset": 2.688,
+   "db": -2,
    "dur": 2
   }
  ]
