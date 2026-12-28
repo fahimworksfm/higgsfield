@@ -1,58 +1,57 @@
-# Episode 5 · THE KID: editor's notes (rebuild)
-2:36 in all: 2:30 of picture, 1.2 s black, 5.5 s card. 48 entries, 45 shots. Cut list edl/ep05.json; night look for the torch rider: edl/ep05_torch.cube.
+# Episode 5 · THE KID: editor's notes (round 2, PICTURE LOCKED)
+2:12.8 in all: 2:06.1 of picture, 1.2 s black, 5.5 s card. 45 shots. Cut list edl/ep05.json, built by v2/tmp_05/build.py. Own files: edl/ep05_slam.wav (the wrist hit), edl/ep05_dawn.cube (sky of "They ride tomorrow"), v2/flame.txt (torch).
 
 ## Beats
 | Time | Beat |
 |---|---|
 | 0:00.6 | 1887. "Bhai!" The two hands; the big one closes |
-| 0:04.5 | Hard cut to dry: the bloody fingers slip, 60% speed, two heartbeats |
-| 0:06.1 | **The hand slams on the wrist and holds.** He looks up |
-| 0:08.8 | Back to the boy in the rain: his arm comes down. Title. (It also hides the cap: on before, gone after) |
-| 0:14.5 | Two men on their knees, five seconds, no music |
-| 0:19.6 | "Who sent you?" / "I came by myself." / "Little brother." / "You took a long time, brother." |
-| 0:32.1 | 1887: the rider reaches, and for the first time has a face: Fahim. He hears "Bhai!", bites it down, goes. "I know." |
-| 0:39.7 | Torches still searching (time passes; hides cap to felt hat, and the bandaged arm) |
-| 0:41.9 | The page: "Sumit bhai gave it to me." / finger / "One day before the robbery." |
-| 0:55.9 | White glove, packet, **grey sleeve** (3.4 s) |
-| 0:59.3 | Fahim, stone. Rakib's eyes come up. The boy, proud. Rakib looks at him. Nobody says a name |
-| 1:09.4 | Dawn. Udoy builds a sleeper from his coat. Boots. A **grey sleeve** lifts the blanket: that is the answer to the page |
-| 1:19.0 | "You'll be cold." / "It wasn't me." / Mizan holds out a cup to nobody and takes it back / his face |
-| 1:34.9 | Mist, three men on two horses. Stomach. Bread over the shoulder. "I'm not hungry." "Amma says eat." He eats. "Nobody will take it." |
-| 1:59.8 | "Why'd he keep you?" "On the paper, I'm his." Nobody answers: Fahim, then three backs on the road |
-| 2:13.5 | "They ride tomorrow." "Then we need Rosa." |
-| 2:21.0 | Rosa's house, one warm light |
-| 2:24.8 | Hooves, a mask, a torch: tonight. Cut dead to black |
+| 0:04.5 | Dry. The fingers slip, 0.7 s, one heartbeat |
+| 0:05.3 | **The hand slams on the wrist and holds** |
+| 0:08.0 | The boy's arm comes down in the rain. Title |
+| 0:13.7 | Two men on their knees, three seconds |
+| 0:16.7 | "Who sent you?" / "I came by myself." / "Little brother." / "You took a long time, brother." |
+| 0:29.2 | 1887: the rider reaches, and has a face: Fahim. "Bhai!" He goes. "I know." |
+| 0:36.8 | Torches searching |
+| 0:38.5 | A bloody hand holds out a page: "Sumit bhai gave it to me." (hand only, no face, no hat) / finger / "One day before the robbery." |
+| 0:52.0 | White glove, packet, grey sleeve |
+| 0:55.4 | Fahim, stone. Rakib's eyes come up. The boy's proud face, very close. Rakib |
+| 1:03.6 | Dawn. Udoy makes a sleeper of his coat. Boots. A grey sleeve lifts the blanket |
+| 1:11.0 | "You'll be cold." / "It wasn't me." / the cup for nobody / Mizan alone |
+| 1:23.6 | Mist. Stomach. Bread. "Amma says eat." "Nobody will take it." |
+| 1:43.3 | "Why'd he keep you?" "On the paper, I'm his." Fahim. Three backs |
+| 1:52.6 | "They ride tomorrow." "Then we need Rosa." |
+| 1:58.7 | Rosa's house; hooves already under it |
+| 2:01.3 | Mask, torch. Cut dead at 2:06.1 |
 
-## Spotting list for the composer
-| Place | Feel | Hits and stops |
-|---|---|---|
-| 0:00-0:10 | SACRED: rain, heartbeat, slap. No score | - |
-| title 0:10.5-0:14.4 | Apurbo's tune B-C#-E-C#, one thin whistle inside the rain | gone by 0:14.4, before the kneeling shot. Temp: boy_tune |
-| 0:14.5-0:55.8 | SACRED: breath, crickets, fire; rain only for 1887 | - |
-| sleeve 0:56.0-1:03.9 | one bowed cello note, no vibrato, thins to bow noise. Same voice as Ep 1's 1887 | swell where the grey hand takes the packet, 0:57.8; must be air when the boy smiles (1:04.1). Temp: e5_page |
-| 1:04-1:34.8 | SACRED: steps, cloth, embers. No comedy music on "It wasn't me." | - |
-| mist 1:35.1-1:40.0 | brothers' guitar, two or three strums, first warmth of the episode | dies before the stomach growls, 1:40.5. Temp: e5_road_nochacha |
-| ammasays 1:50.4-1:59.7 | Amma's theme G-E-D-E on harmonica, first breath 0.3 s after "Amma says eat." | whole phrase, must end by "Why'd he keep you?" (words 2:02.4). Ep 9 answers with the same tune. Temp: e9_home |
-| 1:59.8-2:20.9 | silence. "On the paper, I'm his." needs only wind and hooves. If anything: one low cello note on rideon 2:09.4-2:13.4 | - |
-| ranch 2:21-2:24.7 | nothing, or one very high held string | - |
-| torch 2:24.8-2:29.6 | the hunt drum at full strength from its first beat | first hit on the cut; lift at 2:26.3 when flame enters; STOP DEAD at 2:29.58 |
-| black 2:29.6-2:30.8 | true silence; card cue at 2:30.8 | - |
+## Spotting list for the composer (final times)
+| In - out | Shot | Feel | Hits and stops |
+|---|---|---|---|
+| 0:00.0-0:09.6 | b0 to title | SACRED. Rain, one heartbeat, the hit (0:05.27) | no score |
+| 0:09.7-0:13.6 | title (starts 0:08.0) | Apurbo's tune B-C#-E-C#, one thin whistle inside the rain; title card fades in at 0:09.2 | gone by 0:13.6. Temp boy_tune |
+| 0:13.7-0:51.9 | knees to ekdin | SACRED. Breath, crickets, fire; rain only 0:29.2-0:34.2 | - |
+| 0:52.1-0:59.2 | sleeve, stone, flinch | one bowed cello note, no vibrato, thinning to bow noise; the 1887 voice of Ep 1 | swell as the grey hand takes the packet, about 0:54.0. Air before the boy's smile, 0:59.4. Temp e5_page |
+| 0:59.4-1:23.6 | proud to alone | SACRED. Steps, cloth, embers. No comedy music on "It wasn't me." | - |
+| 1:23.8-1:27.3 | mist (1:23.6) | brothers' guitar, two strums, first warmth | gone before the stomach, about 1:27.5. Temp e5_road_nochacha |
+| 1:35.3-1:43.7 | ammasays end to slowly | Amma's theme G-E-D-E, harmonica. First breath 0.1 s after "Amma says eat." (ends 1:35.2) | last note must die before "Why'd he keep you?" (1:44.5). Ep 9 answers with this tune. Temp e9_home |
+| 1:43.7-1:58.7 | keep to rosa | silence, wind and hooves | if anything: one low cello note under the three backs, 1:50.3-1:52.6 |
+| 1:58.7-2:01.2 | ranch | hooves swell, no pitch; or one high held string | - |
+| 2:01.25-2:06.08 | torch | hunt drum, full strength from its first beat | first hit on the cut 2:01.25; lift at 2:02.8 as the flame enters. STOP DEAD 2:06.08 |
+| 2:06.1-2:07.3 | black | TRUE SILENCE | card note 2:07.3 |
 
-## Where I left the plan
-- 2:36, not 3:00+: every clean second of these clips that carries something is in. I did not pad.
-- The rider's reach is shown before his face, so we see that he did come back for the boy.
-- The cup held out to nobody stays with "Morol." because it is Mizan missing the boy.
-- The three backs on the road answer "I'm his."; the night ranch is added so the torch has a target.
-- Not used: "Mizan bhai never knew" (22.0-23.65), the cap beat, the stranger's hand on the boy (kept for Ep 9).
+## Critic's list
+- Done: 1 (slam), 3, 4, 5, 6, 7, 8, 10. All the trims at the first-round slow places too.
+- 2, three hats, as far as the footage allows: the page is now offered by a hand alone, and the proud face is so close that the hat is only a dark edge. The full felt hat first appears next morning with the bandages. Flat cap, then bare, still happens across the title.
+- 6 in part: both silent shots after "I'm his." stay, but shorter (4.0 s for the pair, was 6.2). Fahim's face says he knows; the backs say nobody will answer.
+- 9: the ranch here is 9cdaac2c 3.6-6.15. Ep 6 should use another part.
+- 11 left alone.
 
 ## Weak spots
-- Hats: flat cap, bare head, felt hat. Covered by the title and by the searching torches, not explained.
-- The kneeling Fahim is heavier than elsewhere. His five-second hold is kept anyway.
-- 4df09272 is cropped to about 47% of its width for the torches: a little soft.
-- Sky jumps on the ride (pink, peach, grey); graded closer, not equal.
-- Checked by frames and meters only; nobody has listened. Please check: slap at 0:06.1, "Bhai!" under 0:34.4, stomach at 1:40.5.
+- "Sumit bhai gave it to me." is now heard over his hand; a stranger knows the voice only from the scene before.
+- Kneeling Fahim is heavier than elsewhere (3 s).
+- `search` and `give` are crops (2.1x, 1.7x): slightly soft.
+- Checked by frames and meters only. Ears needed: 0:05.3, "Bhai!" at 0:31.5, hooves under 1:58.7.
 
 ## What I would ask the creator to shoot (none needed)
-1. Apurbo in the felt hat, 3 s: Rakib or Fahim's hand puts it on his head by the fire. Ends the hat problem and gives a tender beat.
-2. Fahim folds the page and puts it inside his coat, silent, 4 s: he decides to carry it alone.
-3. A reaction of Udoy to "You'll be cold.", close, 3 s.
+1. 3 s: Rakib puts the felt hat on the bareheaded Apurbo by the fire. Solves the hats and gives Rakib a tender act.
+2. 4 s: Fahim folds the page into his coat, silent.
+3. 3 s: Udoy's face, close, after "You'll be cold."

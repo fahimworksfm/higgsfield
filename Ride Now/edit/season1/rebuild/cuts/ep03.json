@@ -1,13 +1,14 @@
 {
  "title": "Sundown",
+ "lufs": -16.8,
  "bed": "b_prairie",
  "shots": [
   {
    "name": "finger_up",
    "clip": "cef22f07",
-   "in": 8.75,
+   "in": 9.0,
    "out": 10.75,
-   "fin": 6,
+   "fin": 4,
    "mute": true,
    "bed": "b_rimwind",
    "move": [
@@ -82,7 +83,7 @@
   {
    "name": "salaam",
    "clip": "622c4d8c",
-   "in": 17.15,
+   "in": 18.3,
    "out": 22.75,
    "move": [
     1.0,
@@ -97,13 +98,15 @@
      "at": 19,
      "to": 20.45,
      "who": "Mizan",
-     "text": "Assalamu alaikum, Udoy."
+     "text": "Assalamu alaikum, Udoy.",
+     "db": -2.0
     },
     {
      "at": 21.6,
      "to": 22.35,
      "who": "Mizan",
-     "text": "Kemon achhish?"
+     "text": "Kemon achhish?",
+     "db": -2.0
     }
    ],
    "sub": [
@@ -135,7 +138,8 @@
      "at": 26.25,
      "to": 27.35,
      "who": "Mizan",
-     "text": "You still keep your sums?"
+     "text": "You still keep your sums?",
+     "db": -2.0
     }
    ]
   },
@@ -149,14 +153,15 @@
      "at": 2.5,
      "to": 3.3,
      "who": "Udoy",
-     "text": "Somebody had to."
+     "text": "Somebody had to.",
+     "db": -2.0
     }
    ]
   },
   {
    "name": "terms",
    "clip": "74bacf13",
-   "in": 3.75,
+   "in": 4.9,
    "out": 9.8,
    "crop": "1780:1001:140:30",
    "move": [
@@ -172,13 +177,15 @@
      "at": 5.5,
      "to": 6.5,
      "who": "Mizan",
-     "text": "You've got something of mine."
+     "text": "You've got something of mine.",
+     "db": -2.0
     },
     {
      "at": 8.3,
      "to": 9.55,
      "who": "Mizan",
-     "text": "And now I've got something of yours."
+     "text": "And now I've got something of yours.",
+     "db": -2.0
     }
    ]
   },
@@ -186,7 +193,7 @@
    "name": "closed",
    "clip": "74bacf13",
    "in": 9.95,
-   "out": 13.7,
+   "out": 12.6,
    "move": [
     1.04,
     0.35,
@@ -212,7 +219,8 @@
      "at": 16.15,
      "to": 16.5,
      "who": "Cutter",
-     "text": "Don't."
+     "text": "Don't.",
+     "db": -2.0
     }
    ]
   },
@@ -220,7 +228,7 @@
    "name": "smile",
    "clip": "74bacf13",
    "in": 17.05,
-   "out": 20.35,
+   "out": 19.6,
    "move": [
     1.0,
     0.5,
@@ -246,7 +254,7 @@
   {
    "name": "sprint",
    "clip": "9a022e30",
-   "in": 0.05,
+   "in": 0.75,
    "out": 3.25,
    "gain": -4
   },
@@ -255,7 +263,7 @@
    "clip": "49864a79",
    "in": 8.28,
    "out": 9.04,
-   "gain": -5
+   "gain": -1
   },
   {
    "name": "hat_sky",
@@ -303,8 +311,20 @@
   {
    "name": "hat",
    "clip": "49864a79",
-   "in": 15.65,
-   "out": 20.1
+   "in": 16.2,
+   "out": 19.6
+  },
+  {
+   "name": "train",
+   "clip": "49864a79",
+   "in": 20.75,
+   "out": 23.1
+  },
+  {
+   "name": "gets_up",
+   "clip": "49864a79",
+   "in": 25.1,
+   "out": 27.5
   },
   {
    "name": "miss",
@@ -354,7 +374,7 @@
    "name": "hoist",
    "clip": "74e4fa90",
    "in": 6.7,
-   "out": 8.62,
+   "out": 8.45,
    "ramp": [
     [
      6.7,
@@ -366,11 +386,11 @@
     ],
     [
      8.05,
-     0.55
+     0.6
     ],
     [
-     8.62,
-     0.55
+     8.45,
+     0.6
     ]
    ],
    "smooth": true
@@ -387,18 +407,6 @@
      0.4
     ]
    ]
-  },
-  {
-   "name": "gets_up",
-   "clip": "49864a79",
-   "in": 25.1,
-   "out": 27.5
-  },
-  {
-   "name": "train",
-   "clip": "49864a79",
-   "in": 20.62,
-   "out": 24.3
   },
   {
    "name": "grass",
@@ -442,7 +450,7 @@
    "clip": "9a022e30",
    "in": 19.375,
    "out": 21.7917,
-   "grade": "lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep03_trousers.cube",
+   "grade": "lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep03_trousers.cube,lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep03_trousers.cube",
    "ramp": [
     [
      19.375,
@@ -475,7 +483,7 @@
    "clip": "9a022e30",
    "in": 21.7917,
    "out": 21.9583,
-   "grade": "lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep03_trousers.cube",
+   "grade": "lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep03_trousers.cube,lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep03_trousers.cube",
    "speed": 0.4,
    "smooth": true,
    "mute": true
@@ -485,7 +493,7 @@
    "clip": "9a022e30",
    "in": 21.9583,
    "out": 23.6,
-   "grade": "lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep03_trousers.cube",
+   "grade": "lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep03_trousers.cube,lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep03_trousers.cube",
    "mute": true,
    "shake": [
     [
@@ -534,13 +542,15 @@
      "at": 22.55,
      "to": 23.0,
      "who": "Cutter",
-     "text": "Told you."
+     "text": "Told you.",
+     "db": -2.0
     },
     {
      "at": 23.75,
      "to": 24.0,
      "who": "Cutter",
-     "text": "Don't."
+     "text": "Don't.",
+     "db": -2.0
     }
    ]
   },
@@ -574,7 +584,8 @@
      "at": 5.5,
      "to": 7.45,
      "who": "Mizan",
-     "text": "Bring me the book, Udoy. You come with it."
+     "text": "Bring me the book, Udoy. You come with it.",
+     "db": -2.0
     }
    ]
   },
@@ -597,7 +608,8 @@
      "out": 10.7,
      "at": -0.05,
      "line": true,
-     "fade": 0.03
+     "fade": 0.03,
+     "db": -2.0
     }
    ],
    "lines": [
@@ -605,7 +617,8 @@
      "at": 9.65,
      "to": 10.65,
      "who": "Fahim",
-     "text": "He's not going anywhere with you."
+     "text": "He's not going anywhere with you.",
+     "db": -2.0
     }
    ]
   },
@@ -619,32 +632,17 @@
      "at": 9.75,
      "to": 11.45,
      "who": "Mizan",
-     "text": "Then nobody's going anywhere, Fahim."
+     "text": "Then nobody's going anywhere, Fahim.",
+     "db": -2.0
     },
     {
      "at": 12.0,
      "to": 13.25,
      "who": "Mizan",
-     "text": "We'll all sit here and get old."
+     "text": "We'll all sit here and get old.",
+     "db": -2.0
     }
    ]
-  },
-  {
-   "name": "specks",
-   "clip": "dabdf1cd",
-   "in": 12.0,
-   "out": 15.65,
-   "mute": true,
-   "crop": "1440:810:480:90",
-   "move": [
-    1.0,
-    0.6,
-    0.5,
-    1.08,
-    0.75,
-    0.5
-   ],
-   "grade": "eq=gamma=1.25:contrast=1.04"
   },
   {
    "name": "forehead",
@@ -682,7 +680,8 @@
      "at": 19.3,
      "to": 21.25,
      "who": "Mizan",
-     "text": "Amma, amar salam niben."
+     "text": "Amma, amar salam niben.",
+     "db": -2.0
     }
    ],
    "sub": [
@@ -705,7 +704,8 @@
      "in": 23.85,
      "out": 24.8,
      "at": 0.95,
-     "line": true
+     "line": true,
+     "db": -2.0
     }
    ],
    "move": [
@@ -728,7 +728,8 @@
      "in": 25.2,
      "out": 26.35,
      "at": 0.35,
-     "line": true
+     "line": true,
+     "db": -2.0
     }
    ]
   },
@@ -756,7 +757,8 @@
      "at": 14.5,
      "to": 15.0,
      "who": "Udoy",
-     "text": "I'll go."
+     "text": "I'll go.",
+     "db": -2.0
     }
    ]
   },
@@ -771,7 +773,8 @@
      "at": 17.0,
      "to": 18.6,
      "who": "Fahim",
-     "text": "Udoy. Jas na."
+     "text": "Udoy. Jas na.",
+     "db": -2.0
     }
    ],
    "sub": [
@@ -792,7 +795,8 @@
      "at": 21.05,
      "to": 22.4,
      "who": "Udoy",
-     "text": "Somebody has to close the book."
+     "text": "Somebody has to close the book.",
+     "db": -2.0
     }
    ]
   },
@@ -872,7 +876,8 @@
      "at": 19.45,
      "to": 21.45,
      "who": "Fahim",
-     "text": "Ay. Amader shathe."
+     "text": "Ay. Amader shathe.",
+     "db": -2.0
     }
    ],
    "sub": [
@@ -933,6 +938,7 @@
      "text": "Brother!"
     }
    ],
+   "grade": "format=yuv420p,geq=lum='16+(lum(X,Y)-16)*(1-0.62*clip((Y-830)/130,0,1))':cb='128+(cb(X,Y)-128)*(1-0.62*clip((Y-415)/65,0,1))':cr='128+(cr(X,Y)-128)*(1-0.62*clip((Y-415)/65,0,1))'",
    "move": [
     1.0,
     0.5,
@@ -1002,102 +1008,80 @@
  ],
  "music": [
   {
-   "file": "cues/e3_face",
+   "file": "cues/n_ep03_shape",
    "cue_in": 0,
    "to": "salaam",
-   "offset": -4.3,
-   "end_offset": -4.000000000000002,
-   "db": -7,
-   "fin": 0.002,
-   "fout": 0.4,
-   "from": "salaam"
+   "offset": -0.01,
+   "end_offset": -3.749999999999999,
+   "db": -8,
+   "fin": 0.004,
+   "fout": 0.03,
+   "from": "shape"
   },
   {
-   "file": "cues/e3_terms",
+   "file": "cues/n_ep03_terms",
    "cue_in": 0,
    "to": "closed",
-   "offset": -5.9,
-   "end_offset": -0.05,
+   "offset": -4.906,
+   "end_offset": 0,
    "db": -8,
-   "fin": 0.002,
-   "fout": 0.5,
+   "fin": 0.004,
+   "fout": 0.05,
    "from": "closed"
   },
   {
-   "file": "cues/e3_toofan",
+   "file": "cues/n_ep03_toofan",
    "cue_in": 0,
-   "to": "scarf",
-   "offset": 0.75,
-   "end_offset": -1.2,
+   "to": "forehead",
+   "offset": 1.25,
+   "end_offset": 0,
    "db": -9,
-   "fin": 0.002,
-   "fout": 0.4,
+   "fin": 0.004,
+   "fout": 0.05,
    "from": "forehead"
   },
   {
-   "file": "cues/e3_hut",
+   "file": "cues/n_ep03_hut",
    "cue_in": 0,
    "to": "shuts_eyes",
-   "offset": -0.25,
-   "end_offset": -0.3,
-   "db": -8,
-   "fin": 0.002,
-   "fout": 0.5,
+   "offset": -0.03,
+   "end_offset": 0,
+   "db": -9,
+   "fin": 0.004,
+   "fout": 0.05,
    "from": "hut"
   },
   {
-   "file": "cues/e3_away",
+   "file": "cues/n_ep03_away",
    "cue_in": 0,
    "to": "away",
-   "offset": -0.2,
+   "offset": 0,
    "end_offset": 0,
-   "db": -4,
-   "fin": 0.002,
-   "fout": 0.03,
+   "db": -3,
+   "fin": 0.004,
+   "fout": 0.01,
    "from": "bag"
   },
   {
-   "file": "cues/e3_ship",
-   "cue_in": 4.6,
-   "to": "boy_smiles",
-   "offset": 0.4,
-   "end_offset": -4.0,
-   "db": -10,
-   "fin": 0.002,
-   "fout": 0.3,
+   "file": "cues/n_ep03_ship",
+   "cue_in": 0,
+   "to": "hands86",
+   "offset": 0,
+   "end_offset": 0,
+   "db": -5,
+   "fin": 0.004,
+   "fout": 0.01,
    "from": "fahim86"
   },
   {
-   "file": "cues/boy_tune",
-   "cue_in": 0,
-   "to": "with_us",
-   "offset": 0.2,
-   "end_offset": -1.6,
-   "db": -6,
-   "fin": 0.002,
-   "fout": 0.3,
-   "from": "boy_smiles"
-  },
-  {
-   "file": "cues/e3_brothers",
-   "cue_in": 0,
-   "to": "hands86",
-   "offset": -3.3,
-   "end_offset": 0,
-   "db": -4,
-   "fin": 0.002,
-   "fout": 0.02,
-   "from": "hands86"
-  },
-  {
-   "file": "cues/card",
+   "file": "cues/n_ep03_note",
    "cue_in": 0,
    "to": "end",
    "offset": 0,
    "end_offset": 0,
-   "db": -10,
-   "fin": 0.002,
-   "fout": 0.6,
+   "db": -11,
+   "fin": 0.004,
+   "fout": 0.05,
    "from": "end"
   }
  ],
@@ -1106,7 +1090,7 @@
    "file": "music/rim_take1",
    "shot": "riders",
    "offset": -0.02,
-   "db": -9,
+   "db": -12,
    "fin": 0.002,
    "fout": 0.08,
    "in": 10.17,
@@ -1116,7 +1100,7 @@
    "file": "sfx/drum_low",
    "shot": "riders",
    "offset": 0,
-   "db": -6,
+   "db": -9,
    "fin": 0.003,
    "fout": 0.15,
    "in": 0
@@ -1133,7 +1117,7 @@
   {
    "file": "sfx/tackle_grass",
    "shot": "sprint",
-   "offset": 2.41,
+   "offset": 1.71,
    "db": -13,
    "fin": 0.003,
    "fout": 0.15,
@@ -1143,7 +1127,16 @@
    "file": "sfx/hit_big",
    "shot": "punch",
    "offset": 0.66,
-   "db": -1,
+   "db": -4,
+   "fin": 0.003,
+   "fout": 0.15,
+   "in": 0
+  },
+  {
+   "file": "sfx/punch_jaw",
+   "shot": "punch",
+   "offset": 0.66,
+   "db": -10,
    "fin": 0.003,
    "fout": 0.15,
    "in": 0
@@ -1151,8 +1144,8 @@
   {
    "file": "sfx/sub_impact",
    "shot": "punch",
-   "offset": 0.66,
-   "db": -7,
+   "offset": 0.68,
+   "db": -8,
    "fin": 0.003,
    "fout": 0.6,
    "in": 0,
@@ -1171,7 +1164,7 @@
    "file": "sfx/body_slam_earth",
    "shot": "ground",
    "offset": 0.3,
-   "db": -5,
+   "db": -10,
    "fin": 0.003,
    "fout": 0.15,
    "in": 0
@@ -1179,8 +1172,8 @@
   {
    "file": "sfx/tackle_grass_2",
    "shot": "train",
-   "offset": 0.52,
-   "db": -9,
+   "offset": 0.39,
+   "db": -14,
    "fin": 0.003,
    "fout": 0.15,
    "in": 0
@@ -1188,8 +1181,8 @@
   {
    "file": "sfx/body_slam_earth_2",
    "shot": "train",
-   "offset": 1.23,
-   "db": -9,
+   "offset": 1.0999999999999999,
+   "db": -12,
    "fin": 0.003,
    "fout": 0.15,
    "in": 0
@@ -1198,7 +1191,7 @@
    "file": "sfx/punch_rib",
    "shot": "grass",
    "offset": 1.179,
-   "db": -6,
+   "db": -9,
    "fin": 0.003,
    "fout": 0.15,
    "in": 0
@@ -1207,7 +1200,7 @@
    "file": "sfx/slam_big",
    "shot": "sun_down",
    "offset": 0.12,
-   "db": -2,
+   "db": -7,
    "fin": 0.003,
    "fout": 0.15,
    "in": 0
@@ -1226,7 +1219,7 @@
    "file": "sfx/sub_impact",
    "shot": "rain_horse",
    "offset": 0,
-   "db": -7,
+   "db": -10,
    "fin": 0.003,
    "fout": 0.15,
    "in": 0

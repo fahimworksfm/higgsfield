@@ -1,0 +1,883 @@
+{
+ "title": "The Man in the River",
+ "bed": "b_prairie",
+ "lufs": -18,
+ "shots": [
+  {
+   "name": "scrub",
+   "clip": "9a2ef244",
+   "in": 16.25,
+   "out": 19.0,
+   "fin": 4,
+   "grade": "eq=gamma=1.18:contrast=1.04",
+   "tail": 0.0,
+   "bed": null
+  },
+  {
+   "name": "press",
+   "clip": "444eeb3c",
+   "in": 1.2,
+   "out": 3.88,
+   "lead": 0.12,
+   "tail": 0,
+   "gain": 3,
+   "bed": null
+  },
+  {
+   "name": "man",
+   "clip": "9a2ef244",
+   "in": 20.6,
+   "out": 22.5,
+   "grade": "eq=gamma=1.18:contrast=1.04",
+   "lead": 0,
+   "tail": 0,
+   "bed": null
+  },
+  {
+   "name": "flash",
+   "clip": "9a2ef244",
+   "in": 7.9,
+   "out": 8.62,
+   "lead": 0,
+   "tail": 0,
+   "gain": 3,
+   "over": [
+    {
+     "clip": "ae33a17c",
+     "in": 19.25,
+     "out": 19.97,
+     "at": 0,
+     "db": 0,
+     "fade": 0.02
+    }
+   ],
+   "bed": null
+  },
+  {
+   "name": "man2",
+   "clip": "9a2ef244",
+   "in": 22.5,
+   "out": 23.7,
+   "grade": "eq=gamma=1.18:contrast=1.04",
+   "lead": 0,
+   "tail": 0,
+   "bed": null
+  },
+  {
+   "name": "lamp",
+   "clip": "444eeb3c",
+   "in": 8.13,
+   "out": 11.5,
+   "speed": 0.75,
+   "smooth": true,
+   "title": {
+    "at": 0.5,
+    "dur": 3.7,
+    "style": "left"
+   },
+   "bed": null
+  },
+  {
+   "name": "doc",
+   "clip": "444eeb3c",
+   "in": 4.3,
+   "out": 6.7,
+   "bed": null
+  },
+  {
+   "name": "stroke",
+   "clip": "444eeb3c",
+   "in": 12.6,
+   "out": 15.95,
+   "bed": null
+  },
+  {
+   "name": "listen",
+   "clip": "444eeb3c",
+   "in": 16.1,
+   "out": 21.62,
+   "gain": -7,
+   "over": [
+    {
+     "clip": "444eeb3c",
+     "in": 19.4,
+     "out": 19.95,
+     "at": 4.62,
+     "db": -4,
+     "fade": 0.05
+    }
+   ],
+   "bed": null
+  },
+  {
+   "name": "knows",
+   "clip": "444eeb3c",
+   "in": 21.8,
+   "out": 29.9,
+   "gain": -12,
+   "over": [
+    {
+     "clip": "444eeb3c",
+     "in": 19.4,
+     "out": 19.95,
+     "at": 0.8200000000000001,
+     "db": -7,
+     "fade": 0.05
+    },
+    {
+     "clip": "444eeb3c",
+     "in": 19.4,
+     "out": 19.95,
+     "at": 2.92,
+     "db": -10,
+     "fade": 0.05
+    }
+   ],
+   "move": [
+    1,
+    0.4,
+    0.5,
+    1.07,
+    0.34,
+    0.45
+   ],
+   "bed": null
+  },
+  {
+   "name": "pray",
+   "clip": "c800e610",
+   "in": 0.08,
+   "out": 4.5,
+   "xf": 22,
+   "grade": "huesaturation=colors=r+m:saturation=-0.22:intensity=-0.12",
+   "gain": -6,
+   "bed": null
+  },
+  {
+   "name": "sugar",
+   "clip": "c800e610",
+   "in": 4.7,
+   "out": 8.2,
+   "gain": -3,
+   "bed": null
+  },
+  {
+   "name": "eating",
+   "clip": "c800e610",
+   "in": 10.42,
+   "out": 15.1,
+   "gain": -6,
+   "grade": "curves=all='0/0 0.7/0.7 1/0.94'",
+   "lines": [
+    {
+     "at": 12.0,
+     "to": 13.75,
+     "who": "Rakib",
+     "text": "Dekho... khachchhe."
+    }
+   ],
+   "sub": [
+    {
+     "at": 11.95,
+     "to": 14.1,
+     "text": "See... he's eating."
+    }
+   ],
+   "tail": 0.05,
+   "bed": null
+  },
+  {
+   "name": "nod",
+   "clip": "c800e610",
+   "in": 15.25,
+   "out": 18.4,
+   "gain": -8,
+   "grade": "curves=all='0/0 0.7/0.7 1/0.94'",
+   "bed": null
+  },
+  {
+   "name": "last",
+   "clip": "c800e610",
+   "in": 19.21,
+   "out": 21.21,
+   "grade": "huesaturation=colors=r+m:saturation=-0.22:intensity=-0.12",
+   "gain": 0,
+   "tail": 0.3,
+   "bed": null
+  },
+  {
+   "name": "still",
+   "clip": "c800e610",
+   "in": 21.21,
+   "out": 24.79,
+   "grade": "huesaturation=colors=r+m:saturation=-0.22:intensity=-0.12",
+   "mute": true,
+   "bed": null
+  },
+  {
+   "name": "backs",
+   "clip": "c800e610",
+   "in": 24.96,
+   "out": 28.2,
+   "grade": "huesaturation=colors=r+m:saturation=-0.22:intensity=-0.12",
+   "mute": true,
+   "bed": null
+  },
+  {
+   "name": "black",
+   "black": 2.0
+  },
+  {
+   "name": "dig",
+   "clip": "6b60ab3d",
+   "in": 0.92,
+   "out": 3.7,
+   "gain": 8,
+   "lead": 0,
+   "shake": [
+    [
+     0,
+     7,
+     0.4
+    ]
+   ],
+   "bed": null
+  },
+  {
+   "name": "bare",
+   "clip": "6b60ab3d",
+   "in": 4.35,
+   "out": 8.3,
+   "gain": 0,
+   "bed": null
+  },
+  {
+   "name": "mound",
+   "clip": "6b60ab3d",
+   "in": 8.62,
+   "out": 11.6,
+   "crop": "1440:810:330:120",
+   "tail": 0.3,
+   "gain": -3,
+   "grade": "colorbalance=rm=.01:bm=-.03,eq=gamma=0.82:saturation=0.68",
+   "bed": null
+  },
+  {
+   "name": "shade",
+   "clip": "abd5e6fb",
+   "in": 25.08,
+   "out": 29.4,
+   "gain": -6,
+   "lead": 0,
+   "tail": 0,
+   "grade": "eq=gamma=1.06:saturation=1.05",
+   "bed": null
+  },
+  {
+   "name": "left",
+   "clip": "d0bf508d",
+   "in": 3.95,
+   "out": 7.3,
+   "gain": -9,
+   "lead": 0,
+   "bed": "b_prairie"
+  },
+  {
+   "name": "string",
+   "clip": "d0bf508d",
+   "in": 8.4,
+   "out": 12.3,
+   "xf": 14,
+   "gain": -4,
+   "grade": "eq=gamma=1.28:saturation=0.9",
+   "bed": "b_prairie"
+  },
+  {
+   "name": "gallop",
+   "clip": "6b60ab3d",
+   "in": 15.95,
+   "out": 17.9,
+   "speed": 1.1,
+   "gain": 5,
+   "lead": 0,
+   "tail": 0,
+   "grade": "eq=gamma=1.3:contrast=1.08:saturation=0.85",
+   "bed": null
+  },
+  {
+   "name": "hears",
+   "clip": "9a2ef244",
+   "in": 23.7,
+   "out": 25.68,
+   "gain": -5,
+   "grade": "eq=gamma=1.18:contrast=1.04",
+   "lead": 0,
+   "bed": "b_creek2"
+  },
+  {
+   "name": "stands",
+   "clip": "9a2ef244",
+   "in": 25.85,
+   "out": 29.95,
+   "grade": "eq=gamma=1.15",
+   "bed": "b_creek2"
+  },
+  {
+   "name": "come",
+   "clip": "472a9c6e",
+   "in": 0.08,
+   "out": 4.2,
+   "gain": 0,
+   "bed": null
+  },
+  {
+   "name": "hooves",
+   "clip": "0fd25f98",
+   "in": 0.2,
+   "out": 2.75,
+   "ramp": [
+    [
+     0.2,
+     1.3
+    ],
+    [
+     1.2,
+     1.3
+    ],
+    [
+     1.45,
+     0.6
+    ],
+    [
+     2.4,
+     0.6
+    ],
+    [
+     2.75,
+     1
+    ]
+   ],
+   "smooth": true,
+   "gain": 1,
+   "bed": null
+  },
+  {
+   "name": "palms",
+   "clip": "472a9c6e",
+   "in": 11.2,
+   "out": 13.05,
+   "gain": 0,
+   "bed": null
+  },
+  {
+   "name": "leap",
+   "clip": "0fd25f98",
+   "in": 7.3,
+   "out": 9.12,
+   "ramp": [
+    [
+     7.3,
+     1.35
+    ],
+    [
+     8.0,
+     1.35
+    ],
+    [
+     8.5,
+     1
+    ],
+    [
+     8.62,
+     0.45
+    ],
+    [
+     8.95,
+     0.45
+    ],
+    [
+     9.12,
+     1
+    ]
+   ],
+   "smooth": true,
+   "gain": 5,
+   "tail": 0,
+   "bed": null
+  },
+  {
+   "name": "jaw",
+   "clip": "0fd25f98",
+   "in": 11.15,
+   "out": 12.0,
+   "shake": [
+    [
+     0.6,
+     8,
+     0.3
+    ]
+   ],
+   "gain": 5,
+   "lead": 0,
+   "tail": 0,
+   "bed": null
+  },
+  {
+   "name": "rage",
+   "clip": "0fd25f98",
+   "in": 15.2,
+   "out": 17.05,
+   "gain": 5,
+   "lead": 0,
+   "tail": 0,
+   "bed": null
+  },
+  {
+   "name": "catch",
+   "clip": "0fd25f98",
+   "in": 18.3,
+   "out": 23.45,
+   "ramp": [
+    [
+     18.3,
+     1
+    ],
+    [
+     20.9,
+     1
+    ],
+    [
+     20.98,
+     0.4
+    ],
+    [
+     21.3,
+     0.4
+    ],
+    [
+     21.45,
+     1
+    ],
+    [
+     23.45,
+     1
+    ]
+   ],
+   "smooth": true,
+   "shake": [
+    [
+     0.12,
+     7,
+     0.3
+    ],
+    [
+     1.03,
+     8,
+     0.3
+    ],
+    [
+     1.79,
+     9,
+     0.35
+    ],
+    [
+     2.72,
+     10,
+     0.7
+    ]
+   ],
+   "gain": 5,
+   "bed": null
+  },
+  {
+   "name": "held",
+   "clip": "472a9c6e",
+   "in": 5.0,
+   "out": 8.8,
+   "gain": -9,
+   "bed": "b_creek2"
+  },
+  {
+   "name": "opens",
+   "clip": "0fd25f98",
+   "in": 23.65,
+   "out": 29.85,
+   "gain": -7,
+   "crop": "1728:972:192:0",
+   "grade": "lut3d=file='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep07_red.cube'",
+   "bed": "b_creek2"
+  },
+  {
+   "name": "lives",
+   "clip": "472a9c6e",
+   "in": 18.6,
+   "out": 23.45,
+   "gain": -7,
+   "bed": "b_creek2"
+  },
+  {
+   "name": "scarf",
+   "clip": "472a9c6e",
+   "in": 23.7,
+   "out": 29.5,
+   "gain": -5,
+   "grade": "eq=gamma=1.15",
+   "bed": "b_creek2"
+  },
+  {
+   "name": "wash",
+   "clip": "b8975431",
+   "in": 0.1,
+   "out": 3.4,
+   "xf": 16,
+   "grade": "huesaturation=colors=r+m:hue=14:saturation=-0.1,eq=gamma=1.05",
+   "bed": "b_creek2"
+  },
+  {
+   "name": "stop",
+   "clip": "b8975431",
+   "in": 8.5,
+   "out": 11.6,
+   "gain": -3,
+   "grade": "eq=gamma=1.1",
+   "lines": [
+    {
+     "at": 9.6,
+     "to": 10.6,
+     "who": "Niloy",
+     "text": "You could just stop, you know."
+    }
+   ],
+   "bed": "b_creek2"
+  },
+  {
+   "name": "weighs",
+   "clip": "b8975431",
+   "in": 15.1,
+   "out": 18.2,
+   "gain": -3,
+   "grade": "eq=gamma=1.1",
+   "bed": "b_creek2"
+  },
+  {
+   "name": "alone",
+   "clip": "b8975431",
+   "in": 18.45,
+   "out": 20.7,
+   "gain": -3,
+   "grade": "eq=gamma=1.15",
+   "bed": "b_creek2"
+  },
+  {
+   "name": "iknow",
+   "clip": "b8975431",
+   "in": 21.2,
+   "out": 24.6,
+   "gain": -3,
+   "grade": "eq=gamma=1.1",
+   "lines": [
+    {
+     "at": 22.9,
+     "to": 23.25,
+     "who": "Fahim",
+     "text": "I know."
+    }
+   ],
+   "bed": "b_creek2"
+  },
+  {
+   "name": "sits",
+   "clip": "b8975431",
+   "in": 27.0,
+   "out": 29.95,
+   "grade": "eq=gamma=1.1",
+   "bed": "b_creek2"
+  },
+  {
+   "name": "guide",
+   "clip": "abdb08fa",
+   "in": 15.0,
+   "out": 18.3,
+   "bed": "b_camp"
+  },
+  {
+   "name": "mother",
+   "clip": "abdb08fa",
+   "in": 19.6,
+   "out": 24.79,
+   "lines": [
+    {
+     "at": 20.3,
+     "to": 20.85,
+     "who": "Luis",
+     "text": "Who taught you?"
+    },
+    {
+     "at": 23.4,
+     "to": 24.0,
+     "who": "Cutter",
+     "text": "My mother."
+    }
+   ],
+   "bed": "b_camp"
+  },
+  {
+   "name": "cup",
+   "clip": "d0bf508d",
+   "in": 22.6,
+   "out": 25.62,
+   "bed": "b_camp"
+  },
+  {
+   "name": "awake",
+   "clip": "d0bf508d",
+   "in": 25.95,
+   "out": 29.0,
+   "bed": "b_camp"
+  },
+  {
+   "name": "walks",
+   "clip": "475255f4",
+   "in": 0.3,
+   "out": 3.95,
+   "gain": -6,
+   "bed": "b_camp"
+  },
+  {
+   "name": "came",
+   "clip": "475255f4",
+   "in": 4.2,
+   "out": 6.92,
+   "tail": 0,
+   "lines": [
+    {
+     "at": 5.45,
+     "to": 6.1,
+     "who": "Mizan",
+     "text": "You came alone."
+    }
+   ],
+   "bed": "b_camp"
+  },
+  {
+   "name": "dark",
+   "black": 1.0
+  },
+  {
+   "name": "end",
+   "card": "end"
+  }
+ ],
+ "music": [
+  {
+   "file": "cues/e7_drum",
+   "from": "come",
+   "offset": 3.056,
+   "to": "leap",
+   "end_offset": -0.911,
+   "db": -6,
+   "cue_in": 0,
+   "fin": 0.01,
+   "fout": 0.01
+  },
+  {
+   "file": "cues/e7_answer",
+   "from": "scarf",
+   "offset": 1.2,
+   "to": "scarf",
+   "end_offset": 0.9,
+   "db": -10,
+   "cue_in": 0,
+   "fin": 0.01,
+   "fout": 0.3
+  },
+  {
+   "file": "cues/e7_far",
+   "from": "cup",
+   "offset": 0.8,
+   "to": "walks",
+   "end_offset": 0,
+   "db": -13,
+   "cue_in": 0,
+   "fin": 0.01,
+   "fout": 0.8
+  },
+  {
+   "file": "cues/card",
+   "from": "end",
+   "offset": 0,
+   "to": "end",
+   "end_offset": 0,
+   "db": -8,
+   "cue_in": 0,
+   "fin": 0.01,
+   "fout": 0.5
+  }
+ ],
+ "fx": [
+  {
+   "file": "sfx/barn_fire_near.wav",
+   "shot": "flash",
+   "offset": 0,
+   "db": -7,
+   "dur": 0.7199999999999989,
+   "fin": 0.01,
+   "fout": 0.02
+  },
+  {
+   "file": "sfx/horse_heart_slowing.wav",
+   "shot": "listen",
+   "offset": 2.35,
+   "db": -11,
+   "dur": 1.2,
+   "fout": 0.5
+  },
+  {
+   "file": "sfx/horse_heart_slowing.wav",
+   "shot": "listen",
+   "offset": 3.35,
+   "db": -11,
+   "dur": 1.2,
+   "fout": 0.5
+  },
+  {
+   "file": "sfx/horse_heart_slowing.wav",
+   "shot": "listen",
+   "offset": 4.68,
+   "db": -12,
+   "dur": 1.2,
+   "fout": 0.5
+  },
+  {
+   "file": "sfx/horse_heart_slowing.wav",
+   "shot": "knows",
+   "offset": 0.88,
+   "db": -14,
+   "dur": 1.2,
+   "fout": 0.5
+  },
+  {
+   "file": "sfx/horse_heart_slowing.wav",
+   "shot": "knows",
+   "offset": 2.98,
+   "db": -16,
+   "dur": 1.2,
+   "fout": 0.5
+  },
+  {
+   "file": "sfx/wind_silence.wav",
+   "shot": "listen",
+   "offset": 0,
+   "db": -31,
+   "dur": 13.5,
+   "fin": 0.8,
+   "fout": 1.5
+  },
+  {
+   "file": "sfx/shovel_earth.wav",
+   "shot": "dig",
+   "offset": 0,
+   "db": -2
+  },
+  {
+   "file": "sfx/shovel_earth_2.wav",
+   "shot": "dig",
+   "offset": 1.5,
+   "db": -5
+  },
+  {
+   "file": "sfx/sub_impact.wav",
+   "shot": "dig",
+   "offset": 0,
+   "db": -9
+  },
+  {
+   "file": "sfx/wind_silence.wav",
+   "shot": "mound",
+   "offset": 0,
+   "db": -27,
+   "dur": 7,
+   "fin": 0.5,
+   "fout": 0.8
+  },
+  {
+   "file": "sfx/whistle_two_near_2.wav",
+   "shot": "mound",
+   "offset": 1.0,
+   "db": -22
+  },
+  {
+   "file": "sfx/gallop_one.wav",
+   "shot": "hears",
+   "offset": 0,
+   "db": -26,
+   "dur": 6.0,
+   "fin": 1.0,
+   "fout": 0.5
+  },
+  {
+   "file": "sfx/gallop_water.wav",
+   "shot": "hooves",
+   "offset": 0.806,
+   "db": -12
+  },
+  {
+   "file": "sfx/splash_heavy.wav",
+   "shot": "leap",
+   "offset": 1.01,
+   "db": -3,
+   "fout": 0.6,
+   "dur": 1.6
+  },
+  {
+   "file": "sfx/sub_impact.wav",
+   "shot": "leap",
+   "offset": 1.21,
+   "db": -7,
+   "dur": 0.9
+  },
+  {
+   "file": "sfx/punch_jaw.wav",
+   "shot": "jaw",
+   "offset": 0.57,
+   "db": -6
+  },
+  {
+   "file": "sfx/punch_rib.wav",
+   "shot": "catch",
+   "offset": 0.12,
+   "db": -7
+  },
+  {
+   "file": "sfx/punch_jaw_2.wav",
+   "shot": "catch",
+   "offset": 1.03,
+   "db": -6
+  },
+  {
+   "file": "sfx/punch_rib_2.wav",
+   "shot": "catch",
+   "offset": 1.78,
+   "db": -5
+  },
+  {
+   "file": "sfx/punch_jaw.wav",
+   "shot": "catch",
+   "offset": 1.78,
+   "db": -9
+  },
+  {
+   "file": "sfx/wrist_slap_grip.wav",
+   "shot": "catch",
+   "offset": 2.648,
+   "db": -2
+  },
+  {
+   "file": "sfx/drum_low.wav",
+   "shot": "catch",
+   "offset": 2.648,
+   "db": -7,
+   "dur": 2
+  }
+ ]
+}

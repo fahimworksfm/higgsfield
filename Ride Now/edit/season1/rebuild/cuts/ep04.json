@@ -20,35 +20,8 @@
 "name": "leap",
 "clip": "144c46f8",
 "in": 6.78,
-"out": 8.74,
-"gain": -4,
-"smooth": true,
-"ramp": [
-[
-6.78,
-1
-],
-[
-7.62,
-1
-],
-[
-7.85,
-0.42
-],
-[
-8.4,
-0.36
-],
-[
-8.6,
-0.55
-],
-[
-8.74,
-0.7
-]
-]
+"out": 8.88,
+"gain": -4
 },
 {
 "name": "fall",
@@ -306,7 +279,7 @@
 "name": "yank",
 "clip": "12939039",
 "in": 17.12,
-"out": 18.6,
+"out": 18.25,
 "bed": "b_camp"
 },
 {
@@ -328,7 +301,7 @@
 "name": "problems",
 "clip": "12939039",
 "in": 22.78,
-"out": 29.5,
+"out": 28.2,
 "lines": [
 {
 "at": 24.0,
@@ -459,31 +432,6 @@
 "bed": "b_camp"
 },
 {
-"name": "looks",
-"clip": "f074ba96",
-"in": 17.95,
-"out": 21.1,
-"grade": "eq=gamma=1.12",
-"bed": "b_camp"
-},
-{
-"name": "ridge",
-"clip": "fc13f85a",
-"in": 0.15,
-"out": 3.7,
-"crop": "1280:720:240:260",
-"grade": "eq=gamma=1.6:contrast=1.02:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
-"move": [
-1,
-0.45,
-0.5,
-1.08,
-0.45,
-0.35
-],
-"bed": "b_rimwind"
-},
-{
 "name": "pour",
 "clip": "f074ba96",
 "in": 21.3,
@@ -497,6 +445,23 @@
 "in": 6.95,
 "out": 9.0,
 "grade": "eq=gamma=1.45:contrast=1.1:brightness=-0.014:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
+"bed": "b_rimwind"
+},
+{
+"name": "ridge",
+"clip": "fc13f85a",
+"in": 0.15,
+"out": 3.7,
+"crop": "900:506:470:400",
+"grade": "eq=gamma=1.6:contrast=1.02:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
+"move": [
+1,
+0.45,
+0.5,
+1.05,
+0.35,
+0.4
+],
 "bed": "b_rimwind"
 },
 {
@@ -518,7 +483,7 @@
 {
 "name": "iknow",
 "clip": "fc13f85a",
-"in": 12.76,
+"in": 14.2,
 "out": 16.5,
 "grade": "eq=gamma=1.45:contrast=1.1:brightness=-0.014:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
 "lines": [
@@ -557,7 +522,7 @@
 "name": "clerk",
 "clip": "11ebad6b",
 "in": 17.05,
-"out": 21.35,
+"out": 20.9,
 "lines": [
 {
 "at": 19.0,
@@ -569,7 +534,7 @@
 "sub": [
 {
 "at": 19.0,
-"to": 20.9,
+"to": 20.85,
 "text": "Now you're a clerk."
 }
 ],
@@ -579,7 +544,7 @@
 "name": "steam",
 "clip": "f074ba96",
 "in": 25.8,
-"out": 29.95,
+"out": 28.3,
 "move": [
 1,
 0.7,
@@ -641,15 +606,15 @@
 "name": "slip",
 "clip": "68daac47",
 "in": 16.08,
-"out": 20.85,
+"out": 19.6,
 "bed": "b_camp"
 },
 {
 "name": "rice",
 "clip": "68daac47",
 "in": 22.4,
-"out": 25.4,
-"crop": "1024:576:560:470",
+"out": 25.5,
+"crop": "800:450:480:620",
 "grade": "eq=gamma=1.3",
 "bed": "b_camp"
 },
@@ -728,7 +693,8 @@
 "in": 17.2,
 "out": 17.75,
 "at": 0.95,
-"line": true
+"line": true,
+"db": -3
 }
 ],
 "sub": [
@@ -751,7 +717,8 @@
 "at": 19.8,
 "to": 21.1,
 "who": "Moral",
-"text": "Egaro..."
+"text": "Egaro...",
+"db": -4
 }
 ],
 "sub": [
@@ -768,7 +735,7 @@
 "clip": "cf7e7262",
 "in": 22.96,
 "out": 24.1,
-"gain": 8,
+"gain": 0,
 "lead": 0,
 "shake": [
 [
@@ -842,7 +809,7 @@
 "clip": "9c1910cb",
 "in": 8.29,
 "out": 9.3,
-"grade": "eq=gamma=1.1",
+"grade": "eq=gamma=1.1,split[va][vb];[vb]lut3d='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep04_vest.cube',format=yuva420p,geq=lum='p(X,Y)':cb='p(X,Y)':cr='p(X,Y)':a='255*clip((690-Y)/80,0,1)'[vc];[va][vc]overlay",
 "shake": [
 [
 0.86,
@@ -858,7 +825,7 @@
 "in": 9.95,
 "out": 11.3,
 "grade": "eq=gamma=1.1",
-"crop": "1440:810:480:200",
+"crop": "1180:664:740:260",
 "bed": "b_rimwind"
 },
 {
@@ -866,14 +833,15 @@
 "clip": "9c1910cb",
 "in": 12.0,
 "out": 12.66,
-"grade": "eq=gamma=1.25",
+"grade": "eq=gamma=1.25,split[va][vb];[vb]lut3d='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep04_vest2.cube',format=yuva420p,geq=lum='p(X,Y)':cb='p(X,Y)':cr='p(X,Y)':a='255*clip((980-X)/80,0,1)'[vc];[va][vc]overlay",
 "bed": "b_rimwind"
 },
 {
 "name": "push",
 "clip": "9c1910cb",
-"in": 16.8,
-"out": 17.95,
+"in": 16.9,
+"out": 18.0,
+"crop": "1700:956:0:60",
 "grade": "eq=gamma=1.45:saturation=0.95",
 "bed": "b_rimwind"
 },
@@ -882,7 +850,7 @@
 "clip": "9c1910cb",
 "in": 20.72,
 "out": 21.72,
-"grade": "null[gs];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep04_slip.mkv',setpts=PTS-STARTPTS,format=yuv420p[os];[gs]format=yuv420p[hs];[hs][os]overlay=0:0:eof_action=repeat,eq=gamma=1.25:saturation=0.92",
+"grade": "null[gs];movie='/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep04_slip.mkv',setpts=PTS-STARTPTS,format=yuv420p[os];[gs]format=yuv420p[hs];[hs][os]overlay=0:0:eof_action=repeat,eq=gamma=1.25:saturation=0.919",
 "smooth": true,
 "speed": 0.3872,
 "bed": "b_rimwind",
@@ -992,6 +960,15 @@
 "db": -3,
 "fin": 0.002,
 "fout": 0.06
+},
+{
+"file": "cues/card",
+"cue_in": 0,
+"from": "end",
+"to": "end",
+"db": -10,
+"fin": 0.002,
+"fout": 0.6
 }
 ],
 "fx": [
@@ -1047,16 +1024,10 @@
 "db": -19
 },
 {
-"file": "sfx/gunshot_canyon_2",
+"file": "edl/ep04_bang",
 "shot": "bang",
 "offset": 0.57,
-"db": -1
-},
-{
-"file": "sfx/sub_impact_2",
-"shot": "bang",
-"offset": 0.57,
-"db": -6
+"db": -1.6
 },
 {
 "file": "sfx/pebble_tin_cup",
