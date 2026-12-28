@@ -43,12 +43,12 @@ Temps: e7_drum, e7_answer, e7_far, card.
 ## Changed in round 2
 - Silence rebuilt as the critic asked: 6.2 s in place of 8.8, slow push, air, then zero only on black.
 - Shade memory replaced by the wiping and the pat (abd5e6fb 21.46-24.92): nobody looks dead.
-- `jaw` dropped: splash, his face, three blows. Blows now build and the wrist is the loudest.
+- `jaw` dropped: splash, his face, three blows. Loudest 0.1 s: blows -16.4, -10.1, -8.7 dB, wrist -7.8. The take is split at 1:40.6 in the cut list (`blows`/`catch`) for level only; the frames run on unbroken.
 - Boots heard under Udoy; new last shot of Fahim (475255f4 10.5-11.3, slowed). Ep 8 must not use those seconds.
 - Not taken: trimming `weighs`. His slow turn needs its lead-in.
 
 ## Choices kept
-- No sneeze (94fa37a2). Whistle is the kit's rising pair, as in Ep 6. `opens` is cropped to lose a stranger on the far bank. Mastered about 3 dB lower than the other episodes so that silence counts.
+- No sneeze (94fa37a2). Whistle is the kit's rising pair, as in Ep 6. `opens` is cropped to lose a stranger on the far bank. Mastered about 2.5 dB lower than the other episodes so that silence counts.
 
 ## Weak spots
 - Red neck cloth, bandage and the man's shirt change between shots; sky goes from blue to pink.

@@ -1,5 +1,6 @@
 {
  "title": "Two Notes",
+ "lufs": -17,
  "bed": "b_camp",
  "shots": [
   {
@@ -248,14 +249,14 @@
    "clip": "2359a3e1",
    "in": 0.2,
    "out": 2.9,
-   "bed": null
+   "bed": "b_camp"
   },
   {
    "name": "plate",
    "clip": "2359a3e1",
    "in": 3.13,
    "out": 4.45,
-   "bed": null
+   "bed": "b_camp"
   },
   {
    "name": "notmuch",
@@ -279,7 +280,7 @@
      "text": "I'm not much for writing."
     }
    ],
-   "bed": null
+   "bed": "b_camp"
   },
   {
    "name": "noglasses",
@@ -294,14 +295,14 @@
      "text": "No. That's your friend with the glasses."
     }
    ],
-   "bed": null
+   "bed": "b_camp"
   },
   {
    "name": "cup",
    "clip": "2359a3e1",
    "in": 16.04,
    "out": 18.67,
-   "bed": null
+   "bed": "b_camp"
   },
   {
    "name": "fedus",
@@ -322,7 +323,7 @@
      "text": "She fed us."
     }
    ],
-   "bed": null
+   "bed": "b_camp"
   },
   {
    "name": "call",
@@ -340,7 +341,7 @@
      "fade": 0.1
     }
    ],
-   "bed": null
+   "bed": "b_camp"
   },
   {
    "name": "twonotes",
@@ -363,7 +364,7 @@
      "text": "He'd come through a wall."
     }
    ],
-   "bed": null
+   "bed": "b_camp"
   },
   {
    "name": "torch2",
@@ -724,7 +725,7 @@
    "clip": "f1399b0b",
    "in": 8.13,
    "out": 12.28,
-   "gain": 4,
+   "gain": 1.5,
    "lead": 0,
    "bed": null
   },
@@ -767,7 +768,7 @@
      0.5
     ]
    ],
-   "gain": 3,
+   "gain": 0.5,
    "bed": null
   },
   {
@@ -783,7 +784,7 @@
    "clip": "44198f26",
    "in": 22.35,
    "out": 23.75,
-   "gain": 0,
+   "gain": -1,
    "bed": null
   },
   {
@@ -825,7 +826,7 @@
      0.8
     ]
    ],
-   "gain": 4,
+   "gain": 2,
    "bed": null
   },
   {
@@ -994,70 +995,70 @@
  ],
  "music": [
   {
-   "file": "cues/e6_gate",
+   "file": "cues/n_ep06_gate",
    "from": "title",
-   "offset": -0.17,
+   "offset": 0.31,
    "to": "key",
-   "end_offset": 0,
+   "end_offset": -0.25,
    "db": -8,
-   "cue_in": 0,
-   "fin": 0.002,
-   "fout": 0.4
-  },
-  {
-   "file": "cues/e6_supper",
-   "from": "hungry",
-   "offset": 0.2,
-   "to": "cup",
-   "end_offset": 2,
-   "db": -12,
-   "cue_in": 0,
-   "fin": 0.002,
-   "fout": 0.5
-  },
-  {
-   "file": "cues/e6_dawn",
-   "from": "youlooked",
-   "offset": 2.3,
-   "to": "map",
-   "end_offset": -0.6,
-   "db": -10,
-   "cue_in": 0,
-   "fin": 0.002,
-   "fout": 1
-  },
-  {
-   "file": "cues/e6_fire",
-   "from": "cutter",
-   "offset": -0.1,
-   "to": "beam",
-   "end_offset": -0.95,
-   "db": -5,
    "cue_in": 0,
    "fin": 0.002,
    "fout": 0.05
   },
   {
-   "file": "cues/e6_ride",
+   "file": "cues/n_ep06_supper",
+   "from": "hungry",
+   "offset": 0.17,
+   "to": "cup",
+   "end_offset": 0,
+   "db": -12,
+   "cue_in": 0,
+   "fin": 0.002,
+   "fout": 0.05
+  },
+  {
+   "file": "cues/n_ep06_line",
+   "from": "youlooked",
+   "offset": 2.31,
+   "to": "map",
+   "end_offset": -0.1,
+   "db": -10,
+   "cue_in": 0,
+   "fin": 0.002,
+   "fout": 0.05
+  },
+  {
+   "file": "cues/n_ep06_climb",
+   "from": "cutter",
+   "offset": 0.02,
+   "to": "beam",
+   "end_offset": -0.97,
+   "db": -5,
+   "cue_in": 0,
+   "fin": 0.002,
+   "fout": 0.005
+  },
+  {
+   "file": "cues/n_ep06_ride",
    "from": "gallop",
    "offset": 0,
    "to": "struck",
    "end_offset": -2.9158889380210473,
-   "db": -1,
+   "db": 0.5,
    "cue_in": 0,
    "fin": 0.002,
-   "fout": 0.04
+   "fout": 0.005
   },
   {
-   "file": "cues/e6_toofan",
+   "file": "cues/n_ep06_embrace",
    "from": "embrace",
-   "offset": -0.3,
+   "offset": -0.06,
    "to": "mad",
-   "end_offset": -1.5,
+   "end_offset": -1.75,
    "db": -9,
    "cue_in": 0,
    "fin": 0.002,
-   "fout": 0.5
+   "fout": 0.05
   }
  ],
  "fx": [
@@ -1154,13 +1155,13 @@
    "file": "sfx/beam_crack_fall.wav",
    "shot": "beam",
    "offset": 0.54,
-   "db": -3
+   "db": -5
   },
   {
    "file": "sfx/sub_impact.wav",
    "shot": "beam",
    "offset": 1.02,
-   "db": -8
+   "db": -10
   },
   {
    "file": "sfx/rain_night.wav",
@@ -1192,7 +1193,7 @@
    "file": "sfx/whistle_two_near_2.wav",
    "shot": "whistle",
    "offset": 0.67,
-   "db": -11
+   "db": -14
   },
   {
    "file": "sfx/gallop_one.wav",
@@ -1206,25 +1207,25 @@
    "file": "sfx/beam_crack_fall.wav",
    "shot": "struck",
    "offset": 1.417,
-   "db": 3
+   "db": 0
   },
   {
    "file": "sfx/sub_impact_2.wav",
    "shot": "struck",
    "offset": 1.897,
-   "db": 0
+   "db": -0.5
   },
   {
    "file": "sfx/barn_front_collapse.wav",
    "shot": "gable",
    "offset": 0.536,
-   "db": -4
+   "db": -6
   },
   {
    "file": "sfx/barn_front_hit.wav",
    "shot": "gable",
    "offset": 1.386,
-   "db": -2,
+   "db": -5,
    "fout": 1.5
   },
   {

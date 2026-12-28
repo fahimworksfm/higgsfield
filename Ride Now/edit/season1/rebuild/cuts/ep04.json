@@ -104,7 +104,11 @@
 "at": 3.75,
 "dur": 3.4,
 "style": "left"
-}
+},
+"aud": [
+"../edl/ep04_bootaud",
+0.5
+]
 },
 {
 "name": "ektara",
@@ -184,8 +188,8 @@
 {
 "name": "valley",
 "clip": "1a4bf76d",
-"in": 12.45,
-"out": 17.8,
+"in": 13.05,
+"out": 17.45,
 "lines": [
 {
 "at": 13.55,
@@ -199,8 +203,8 @@
 {
 "name": "lapel",
 "clip": "1a4bf76d",
-"in": 17.98,
-"out": 21.65,
+"in": 18.4,
+"out": 21.5,
 "crop": "1456:819:314:20",
 "grade": "eq=gamma=1.15",
 "lines": [
@@ -216,16 +220,16 @@
 {
 "name": "heard",
 "clip": "1a4bf76d",
-"in": 22.0,
-"out": 24.7,
+"in": 22.2,
+"out": 23.9,
 "grade": "split[lp][lq];[lq]crop=240:150:660:400,eq=saturation=0.5:brightness=-0.006,format=yuva420p,geq=lum='p(X,Y)':cb='p(X,Y)':cr='p(X,Y)':a='255*clip(2.2*(1-hypot((X-120)/120,(Y-75)/75)),0,1)'[lr];[lp][lr]overlay=660:400",
 "bed": "b_camp"
 },
 {
 "name": "haton",
 "clip": "1a4bf76d",
-"in": 26.8,
-"out": 29.95,
+"in": 26.95,
+"out": 29.0,
 "crop": "1344:756:576:0",
 "grade": "eq=gamma=1.12",
 "bed": "b_camp"
@@ -234,14 +238,14 @@
 "name": "plates",
 "clip": "12939039",
 "in": 0.08,
-"out": 3.55,
+"out": 3.1,
 "lead": 0,
 "bed": "b_camp"
 },
 {
 "name": "morol",
 "clip": "12939039",
-"in": 7.0,
+"in": 7.35,
 "out": 9.05,
 "lines": [
 {
@@ -256,7 +260,7 @@
 {
 "name": "notme",
 "clip": "12939039",
-"in": 9.25,
+"in": 9.6,
 "out": 11.8,
 "lines": [
 {
@@ -285,8 +289,8 @@
 {
 "name": "peace",
 "clip": "12939039",
-"in": 19.25,
-"out": 22.55,
+"in": 19.6,
+"out": 22.1,
 "lines": [
 {
 "at": 20.6,
@@ -300,7 +304,7 @@
 {
 "name": "problems",
 "clip": "12939039",
-"in": 22.78,
+"in": 23.1,
 "out": 28.2,
 "lines": [
 {
@@ -316,7 +320,7 @@
 "name": "twofire",
 "clip": "f074ba96",
 "in": 0.08,
-"out": 3.9,
+"out": 3.2,
 "move": [
 1,
 0.5,
@@ -328,17 +332,9 @@
 "bed": "b_camp"
 },
 {
-"name": "gate",
-"clip": "ea2acc23",
-"in": 1.2,
-"out": 3.6,
-"grade": "eq=gamma=1.2:contrast=1.08:brightness=-0.012:saturation=1.06",
-"bed": "b_camp"
-},
-{
 "name": "never",
 "clip": "f074ba96",
-"in": 4.2,
+"in": 5.25,
 "out": 7.65,
 "lines": [
 {
@@ -351,28 +347,10 @@
 "bed": "b_camp"
 },
 {
-"name": "sentry",
-"clip": "ea2acc23",
-"in": 9.15,
-"out": 13.5,
-"grade": "eq=gamma=1.2:contrast=1.08:brightness=-0.012:saturation=1.06",
-"over": [
-{
-"clip": "ea2acc23",
-"in": 20.0,
-"out": 20.85,
-"at": 3.2,
-"db": -3,
-"line": true
-}
-],
-"bed": "b_camp"
-},
-{
 "name": "fahim",
 "clip": "f074ba96",
-"in": 7.85,
-"out": 11.65,
+"in": 9.3,
+"out": 11.6,
 "grade": "split[lp][lq];[lq]crop=240:200:735:530,eq=saturation=0.5:brightness=-0.006,format=yuva420p,geq=lum='p(X,Y)':cb='p(X,Y)':cr='p(X,Y)':a='255*clip(2.2*(1-hypot((X-120)/120,(Y-100)/100)),0,1)'[lr];[lp][lr]overlay=735:530",
 "lines": [
 {
@@ -385,24 +363,76 @@
 "bed": "b_camp"
 },
 {
-"name": "late",
-"clip": "f074ba96",
-"in": 11.95,
-"out": 17.72,
+"name": "ridge",
+"clip": "fc13f85a",
+"in": 0.15,
+"out": 3.0,
+"crop": "900:506:470:400",
+"grade": "eq=gamma=1.6:contrast=1.02:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
 "move": [
 1,
-0.6,
 0.45,
-1.07,
-0.62,
-0.45
+0.5,
+1.05,
+0.35,
+0.4
 ],
+"bed": "b_rimwind",
+"gain": -5
+},
+{
+"name": "gate",
+"clip": "ea2acc23",
+"in": 1.5,
+"out": 3.4,
+"grade": "eq=gamma=1.2:contrast=1.08:brightness=-0.012:saturation=1.06",
+"bed": "b_camp"
+},
+{
+"name": "late",
+"clip": "f074ba96",
+"in": 13.7,
+"out": 15.75,
 "lines": [
 {
-"at": 13.9,
-"to": 17.5,
+"at": 13.98,
+"to": 15.55,
 "who": "Mizan",
-"text": "Fahim comes back for his people. Late. But he comes."
+"text": "Fahim comes back for his people."
+}
+],
+"bed": "b_camp"
+},
+{
+"name": "sentry",
+"clip": "ea2acc23",
+"in": 9.15,
+"out": 13.25,
+"grade": "eq=gamma=1.2:contrast=1.08:brightness=-0.012:saturation=1.06",
+"over": [
+{
+"clip": "ea2acc23",
+"in": 20.0,
+"out": 20.85,
+"at": 3.15,
+"db": -3,
+"line": true
+}
+],
+"bed": "b_camp"
+},
+{
+"name": "late2",
+"clip": "f074ba96",
+"in": 15.85,
+"out": 16.95,
+"crop": "1344:756:500:54",
+"lines": [
+{
+"at": 16.12,
+"to": 16.55,
+"who": "Mizan",
+"text": "Late."
 }
 ],
 "bed": "b_camp"
@@ -410,9 +440,18 @@
 {
 "name": "many",
 "clip": "ea2acc23",
-"in": 21.9,
-"out": 25.3,
+"in": 22.1,
+"out": 25.2,
 "grade": "eq=gamma=1.1",
+"over": [
+{
+"clip": "f074ba96",
+"in": 17.02,
+"out": 17.62,
+"at": 0.08,
+"line": true
+}
+],
 "lines": [
 {
 "at": 23.65,
@@ -427,7 +466,7 @@
 "name": "holds",
 "clip": "ea2acc23",
 "in": 25.62,
-"out": 29.95,
+"out": 29.65,
 "grade": "eq=gamma=1.18",
 "bed": "b_camp"
 },
@@ -442,32 +481,15 @@
 {
 "name": "pour2",
 "clip": "fc13f85a",
-"in": 6.95,
-"out": 9.0,
+"in": 7.2,
+"out": 8.9,
 "grade": "eq=gamma=1.45:contrast=1.1:brightness=-0.014:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
-"bed": "b_rimwind"
-},
-{
-"name": "ridge",
-"clip": "fc13f85a",
-"in": 0.15,
-"out": 3.7,
-"crop": "900:506:470:400",
-"grade": "eq=gamma=1.6:contrast=1.02:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
-"move": [
-1,
-0.45,
-0.5,
-1.05,
-0.35,
-0.4
-],
 "bed": "b_rimwind"
 },
 {
 "name": "nothere",
 "clip": "fc13f85a",
-"in": 9.4,
+"in": 10.7,
 "out": 12.6,
 "grade": "eq=gamma=1.45:contrast=1.1:brightness=-0.014:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
 "lines": [
@@ -483,7 +505,7 @@
 {
 "name": "iknow",
 "clip": "fc13f85a",
-"in": 14.2,
+"in": 14.6,
 "out": 16.5,
 "grade": "eq=gamma=1.45:contrast=1.1:brightness=-0.014:saturation=1.08,colorbalance=bs=.03:bm=.03:rm=-.01",
 "lines": [
@@ -509,14 +531,16 @@
 "in": 4.2,
 "out": 8.55,
 "crop": "1440:810:240:120",
-"bed": null
+"bed": null,
+"gain": -7
 },
 {
 "name": "collar",
 "clip": "11ebad6b",
 "in": 13.55,
 "out": 16.6,
-"bed": null
+"bed": null,
+"gain": -7
 },
 {
 "name": "clerk",
@@ -558,7 +582,7 @@
 {
 "name": "hand",
 "clip": "68daac47",
-"in": 0.7,
+"in": 1.55,
 "out": 4.22,
 "tail": 0.3,
 "lines": [
@@ -574,8 +598,8 @@
 {
 "name": "lawyer",
 "clip": "68daac47",
-"in": 5.55,
-"out": 8.15,
+"in": 5.85,
+"out": 7.85,
 "grade": "eq=gamma=1.1",
 "lines": [
 {
@@ -590,8 +614,8 @@
 {
 "name": "somebody",
 "clip": "68daac47",
-"in": 9.75,
-"out": 12.15,
+"in": 9.9,
+"out": 11.85,
 "lines": [
 {
 "at": 10.2,
@@ -606,7 +630,7 @@
 "name": "slip",
 "clip": "68daac47",
 "in": 16.08,
-"out": 19.6,
+"out": 19.4,
 "bed": "b_camp"
 },
 {
@@ -633,7 +657,8 @@
 "in": 0.1,
 "out": 3.85,
 "grade": "eq=gamma=1.18",
-"bed": "b_camp"
+"bed": "b_camp",
+"gain": -5
 },
 {
 "name": "plea",
@@ -910,26 +935,26 @@
 "file": "cues/n_ep04_buggy",
 "from": "glove",
 "offset": -2.17,
-"to": "valley",
-"end_offset": 0,
+"to": "bare",
+"end_offset": 0.3,
 "db": -8,
 "fin": 0.003,
 "fout": 0.03
 },
 {
 "file": "cues/n_ep04_heart",
-"from": "gate",
+"from": "ridge",
 "offset": 0,
-"to": "sentry",
-"end_offset": 0,
+"to": "late",
+"end_offset": 0.71,
 "db": -11,
 "fin": 0.003,
 "fout": 0.01
 },
 {
 "file": "cues/n_ep04_coat",
-"from": "jacket",
-"offset": 0,
+"from": "collar",
+"offset": -2.787,
 "to": "steam",
 "end_offset": 0,
 "db": -8,
@@ -1022,7 +1047,7 @@
 "file": "edl/ep04_bang",
 "shot": "bang",
 "offset": 0.57,
-"db": -1.6
+"db": -3.4
 },
 {
 "file": "sfx/pebble_tin_cup",
@@ -1078,6 +1103,15 @@
 "db": -9,
 "dur": 0.52,
 "fout": 0.02
+},
+{
+"file": "edl/ep04_heart_mid.wav",
+"shot": "ridge",
+"offset": 0,
+"db": -16,
+"dur": 7.5,
+"fin": 0.01,
+"fout": 0.01
 }
 ]
 }

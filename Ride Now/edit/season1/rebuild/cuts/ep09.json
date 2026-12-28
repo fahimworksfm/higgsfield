@@ -1,7 +1,7 @@
 {
  "title": "Forty-One",
  "bed": "b_rimwind",
- "lufs": -18,
+ "lufs": -17.5,
  "shots": [
   {
    "black": 1.3,
@@ -683,18 +683,18 @@
  ],
  "music": [
   {
-   "file": "cues/e9_home",
+   "file": "cues/n_ep09_home",
    "cue_in": 0,
    "from": "laugh",
    "offset": 0.1,
    "to": "home",
    "end_offset": 0,
-   "db": -8,
+   "db": -7,
    "fin": 0.01,
-   "fout": 1.0
+   "fout": 0.05
   },
   {
-   "file": "cues/boy_tune",
+   "file": "cues/n_ep09_boy",
    "cue_in": 0,
    "from": "stays",
    "offset": 1.7,
@@ -702,7 +702,18 @@
    "end_offset": -1.0,
    "db": -9,
    "fin": 0.01,
-   "fout": 1.0
+   "fout": 0.05
+  },
+  {
+   "file": "cues/n_ep09_door",
+   "cue_in": 0,
+   "from": "pierce",
+   "offset": 2.06,
+   "to": "pierce",
+   "end_offset": -0.125,
+   "db": -9,
+   "fin": 0.01,
+   "fout": 0.004
   },
   {
    "file": "cues/card",

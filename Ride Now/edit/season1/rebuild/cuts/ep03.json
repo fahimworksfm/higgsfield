@@ -1,6 +1,6 @@
 {
  "title": "Sundown",
- "lufs": -16.8,
+ "lufs": -17.0,
  "bed": "b_prairie",
  "shots": [
   {
@@ -318,7 +318,8 @@
    "name": "train",
    "clip": "49864a79",
    "in": 20.75,
-   "out": 23.1
+   "out": 23.1,
+   "gain": -4
   },
   {
    "name": "gets_up",
@@ -331,6 +332,7 @@
    "clip": "74e4fa90",
    "in": 0.85,
    "out": 2.4,
+   "gain": -5,
    "ramp": [
     [
      0.85,
@@ -400,6 +402,7 @@
    "clip": "74e4fa90",
    "in": 9.05,
    "out": 9.92,
+   "gain": -3,
    "shake": [
     [
      0.33,
@@ -413,6 +416,7 @@
    "clip": "9a022e30",
    "in": 14.85,
    "out": 19.02,
+   "gain": -4,
    "grade": "lut3d=/tmp/claude-0/s/715059960935/scratchpad/s1/edl/ep03_trousers.cube",
    "ramp": [
     [
@@ -848,6 +852,7 @@
    "clip": "3c069c80",
    "in": 4.1,
    "out": 7.85,
+   "gain": -5,
    "bed": null
   },
   {
@@ -855,6 +860,7 @@
    "clip": "3c069c80",
    "in": 12.2,
    "out": 16.65,
+   "gain": -7,
    "bed": null,
    "move": [
     1.0,
@@ -1012,10 +1018,10 @@
    "cue_in": 0,
    "to": "salaam",
    "offset": -0.01,
-   "end_offset": -3.749999999999999,
+   "end_offset": -2.0499999999999994,
    "db": -8,
    "fin": 0.004,
-   "fout": 0.03,
+   "fout": 0.05,
    "from": "shape"
   },
   {
@@ -1127,7 +1133,7 @@
    "file": "sfx/hit_big",
    "shot": "punch",
    "offset": 0.66,
-   "db": -4,
+   "db": -5,
    "fin": 0.003,
    "fout": 0.15,
    "in": 0
@@ -1145,7 +1151,7 @@
    "file": "sfx/sub_impact",
    "shot": "punch",
    "offset": 0.68,
-   "db": -8,
+   "db": -12,
    "fin": 0.003,
    "fout": 0.6,
    "in": 0,
@@ -1225,10 +1231,19 @@
    "in": 0
   },
   {
+   "file": "sfx/sub_impact_phone",
+   "shot": "rain_horse",
+   "offset": 0,
+   "db": -7,
+   "fin": 0.003,
+   "fout": 0.15,
+   "in": 0
+  },
+  {
    "file": "sfx/thunder_low",
    "shot": "rain_horse",
    "offset": 0.05,
-   "db": -11,
+   "db": -13,
    "fin": 0.003,
    "fout": 0.02,
    "in": 0,
@@ -1238,7 +1253,7 @@
    "file": "sfx/rain_night",
    "shot": "rain_horse",
    "offset": 0,
-   "db": -12,
+   "db": -15,
    "fin": 0.005,
    "fout": 0.02,
    "in": 1.0,
@@ -1248,7 +1263,7 @@
    "file": "sfx/night_train_rain",
    "shot": "rain_horse",
    "offset": 1.0,
-   "db": -15,
+   "db": -17,
    "fin": 0.3,
    "fout": 0.02,
    "in": 1.1,

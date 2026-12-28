@@ -474,7 +474,8 @@
    "clip": "73614fc7",
    "in": 9.05,
    "out": 12.58,
-   "grade": "eq=gamma=1.12:saturation=0.95"
+   "grade": "eq=gamma=1.12:saturation=0.95",
+   "gain": -4
   },
   {
    "name": "slam",
@@ -567,7 +568,7 @@
    "out": 17.2,
    "grade": "eq=saturation=0.92:gamma=1.04,colorbalance=rm=-.015:bm=.02",
    "bed": null,
-   "gain": 2,
+   "gain": 4,
    "shake": [
     [
      0.75,
@@ -928,59 +929,59 @@
  ],
  "music": [
   {
-   "file": "cues/e8_step",
-   "cue_in": 0.84,
+   "file": "cues/n_ep08_walk",
+   "cue_in": 0,
    "from": "walk",
    "offset": 0,
    "to": "trough",
    "end_offset": -2.85,
-   "db": -2,
+   "db": -5.5,
    "fin": 0.02,
-   "fout": 0.04
+   "fout": 0.02
   },
   {
-   "file": "cues/e8_saw",
-   "cue_in": 3.0,
+   "file": "cues/n_ep08_slam",
+   "cue_in": 0,
    "from": "slam",
    "offset": 0.18,
    "to": "hand",
    "end_offset": 0,
    "db": -3,
-   "fin": 0.02,
-   "fout": 0.03
+   "fin": 0.003,
+   "fout": 0.01
   },
   {
-   "file": "cues/e8_saw",
-   "cue_in": 9.13,
+   "file": "cues/n_ep08_lift",
+   "cue_in": 0,
    "from": "lift",
    "offset": 0,
-   "to": "fall",
-   "end_offset": -0.1,
-   "db": -1,
-   "fin": 0.25,
-   "fout": 0.3
+   "to": "breath",
+   "end_offset": -3.18,
+   "db": -2,
+   "fin": 0.003,
+   "fout": 0.01
   },
   {
-   "file": "cues/e8_dry",
+   "file": "cues/n_ep08_dry",
    "cue_in": 0,
    "from": "notme",
    "offset": 2.75,
-   "to": "notme",
-   "end_offset": 1.2,
+   "to": "glasses",
+   "end_offset": -2.1,
    "db": -8,
    "fin": 0.002,
-   "fout": 1.0
+   "fout": 0.01
   },
   {
-   "file": "../score2/s1_chase",
-   "cue_in": 4.4,
+   "file": "cues/n_ep08_hunt",
+   "cue_in": 0,
    "from": "gate",
-   "offset": 1.0,
+   "offset": 1.077,
    "to": "teeth",
    "end_offset": 0,
-   "db": 2,
-   "fin": 0.002,
-   "fout": 0.03
+   "db": 0.5,
+   "fin": 0.003,
+   "fout": 0.01
   },
   {
    "file": "cues/e8_church",
@@ -1033,7 +1034,7 @@
    "file": "sfx/punch_jaw.wav",
    "shot": "punch",
    "offset": 0.35,
-   "db": -2
+   "db": -5
   },
   {
    "file": "sfx/hit_big.wav",
@@ -1045,7 +1046,7 @@
    "file": "sfx/punch_jaw_2.wav",
    "shot": "punch",
    "offset": 0.92,
-   "db": -5
+   "db": -4
   },
   {
    "file": "sfx/punch_rib.wav",
@@ -1075,13 +1076,13 @@
    "file": "sfx/drum_low_2.wav",
    "shot": "looksup",
    "offset": 2.8,
-   "db": -9
+   "db": -11
   },
   {
    "file": "sfx/slam_big.wav",
    "shot": "slam",
    "offset": 0.18,
-   "db": -4
+   "db": -5
   },
   {
    "file": "sfx/human_heartbeat.wav",
@@ -1109,16 +1110,16 @@
    "dur": 1.45
   },
   {
-   "file": "sfx/body_slam_earth_2.wav",
+   "file": "edl/ep08_fall.wav",
    "shot": "fall",
    "offset": 0.72,
-   "db": 0
+   "db": -5
   },
   {
    "file": "sfx/sub_impact.wav",
    "shot": "fall",
    "offset": 0.75,
-   "db": -6
+   "db": -13
   },
   {
    "file": "sfx/leather_creak.wav",
@@ -1146,8 +1147,9 @@
   {
    "file": "sfx/sub_impact_2.wav",
    "shot": "gate",
-   "offset": 1.0,
-   "db": -8
+   "offset": 1.02,
+   "db": -8,
+   "in": 0.02
   },
   {
    "file": "sfx/gallop_many.wav",
@@ -1157,6 +1159,15 @@
    "dur": 10,
    "fin": 0.4,
    "fout": 0.03
+  },
+  {
+   "file": "edl/ep08_heart_mid.wav",
+   "shot": "heads",
+   "offset": 0,
+   "db": -14,
+   "dur": 3.9,
+   "fin": 0.2,
+   "fout": 0.1
   }
  ]
 }

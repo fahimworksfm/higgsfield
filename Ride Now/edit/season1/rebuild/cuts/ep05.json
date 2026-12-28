@@ -876,7 +876,7 @@
    "fout": 0.5
   }
  ],
- "lufs": -17.5,
+ "lufs": -17.1,
  "fx": [
   {
    "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/thunder_low.wav",
@@ -891,6 +891,14 @@
    "shot": "slip",
    "offset": 0.02,
    "db": -13,
+   "dur": 0.42,
+   "fout": 0.04
+  },
+  {
+   "file": "/tmp/claude-0/s/715059960935/scratchpad/s1/sfx/human_heartbeat_phone.wav",
+   "shot": "slip",
+   "offset": 0.02,
+   "db": -18,
    "dur": 0.42,
    "fout": 0.04
   },
