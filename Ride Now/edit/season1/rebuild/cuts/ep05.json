@@ -832,13 +832,13 @@
    "fout": 0.05
   },
   {
-   "file": "cues/n_ep05_home",
+   "file": "cues/n_ep05_home_t",
    "cue_in": 0,
    "from": "ammasays",
    "offset": 1.794,
    "to": "keep",
-   "end_offset": 1.1,
-   "db": -7,
+   "end_offset": 3.7,
+   "db": -8.06,
    "fin": 0.005,
    "fout": 0.05
   },

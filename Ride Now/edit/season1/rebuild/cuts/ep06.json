@@ -1039,12 +1039,12 @@
    "fout": 0.005
   },
   {
-   "file": "cues/n_ep06_ride",
+   "file": "cues/n_ep06_ride_t",
    "from": "gallop",
    "offset": 0,
    "to": "struck",
-   "end_offset": -2.9158889380210473,
-   "db": 0.5,
+   "end_offset": -2.1158889380210475,
+   "db": 0.47,
    "cue_in": 0,
    "fin": 0.002,
    "fout": 0.005

@@ -940,24 +940,24 @@
    "fout": 0.02
   },
   {
-   "file": "cues/n_ep08_slam",
+   "file": "cues/n_ep08_slam_t",
    "cue_in": 0,
    "from": "slam",
    "offset": 0.18,
    "to": "hand",
-   "end_offset": 0,
-   "db": -3,
+   "end_offset": 1.9,
+   "db": -3.12,
    "fin": 0.003,
    "fout": 0.01
   },
   {
-   "file": "cues/n_ep08_lift",
+   "file": "cues/n_ep08_lift_t",
    "cue_in": 0,
    "from": "lift",
    "offset": 0,
    "to": "breath",
-   "end_offset": -3.18,
-   "db": -2,
+   "end_offset": -1.6800000000000002,
+   "db": -4.11,
    "fin": 0.003,
    "fout": 0.01
   },
