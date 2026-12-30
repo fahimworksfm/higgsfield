@@ -374,3 +374,9 @@ Style: photorealistic period film, 35mm, natural colour, cold blue dusk, one war
 Sound (natural sound only, no music, no score): wind, low laughter, a lamp creaking.
 ```
 Edit: the filmed hammer hit (1C 2.4-3.0, tight on the nail) · poster still, slow push, 2.5 s · the hunters (1C 4.0-8.4) · new Pierce shot 1 · poster still, close, sliding along the five faces, 3-4 s, laughter under it · new shot 2 · Arafat (1C 14.0 onward). Snow and grain over the stills.
+
+## Checks, 30 Dec 2026
+- **10B filmed, good, no redo.** 0-3.4 Mizan by the fire; 3.6-7.8 pouring tea; 8-11.4 both men; 11.6-16.4 "Tell her... I ate."; 16.6-19.4 the red patch grows; 19.6-25.8 Fahim holds him, "Mizan bhai"; 26-30 two cups.
+- **7A short version (15 s) filmed, good.** 0-3.4 "You crossed his name out!"; 3.6-11.2 "He didn't cross it out." / "I did."; 11.3-14.8 Arafat in the rain.
+- Spoken lines in both still to be checked by ear.
+- New scenes in `SEASON_2_SCRIPT.md` have no filming prompts yet. Prayers and the burial need a religious scholar's check before filming.

@@ -1,4 +1,6 @@
 # Season 2: "The Seventh Name" (draft 4, 26 Dec 2026)
+**The full scene by scene script is now `SEASON_2_SCRIPT.md` (30 Dec 2026). Where this plan and the script differ, the script is current.**
+
 **[creator]** Arafat is version 3: he arrives with Pierce's hunters and everyone expects revenge, but he took the job because it was the only way to find his brothers. **He is Amma's real son.** Everything else is a proposal, not locked.
 Draft 3 scores: screenwriter 8.8, Critics B 8.7 (every seat 8 or more). Draft 4 merges their notes and has not been scored.
 
