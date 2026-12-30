@@ -8,13 +8,13 @@ import numpy as np
 from scipy.ndimage import maximum_filter1d, uniform_filter1d
 M, W9, FXS, MUS, DEER, NILOY, D, OUT0 = sys.argv[1:]
 SR = 48000; A, B = 473, 4047; os.makedirs(D, exist_ok=True)     # v9 key frames: Udoy at the water, Fahim riding on
-ND, NN, SK = 96, 113, 8                                          # frames used; the deer starts 8 frames in
+ND, NN, SK, NS = 96, 77, 8, 36                                          # frames used; the deer starts 8 frames in, Niloy 36 (the pot jumps as he sets it down)
 run = lambda *c, **k: subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", *c], check=True, **k)
 def enc(src, out, skip, n, look):                                # 24 fps film in a 30 fps file: every fifth frame is a repeat
     run("-i", src, "-an", "-vf", f"select='not(eq(mod(n,5),1))',setpts=N/24/TB,trim=start_frame={skip}:end_frame={skip+n},setpts=N/24/TB,format=gbrp10le,{look},scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1",
         "-r", "24", "-c:v", "libx264", "-preset", "fast", "-crf", "10", "-level", "4.0", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", "-video_track_timescale", "24000", out)
 enc(DEER, f"{D}/deer.mp4", SK, ND, "eq=saturation=.88,curves=master='0/0 .1/.105 .5/.51 1/1'")
-enc(NILOY, f"{D}/niloy.mp4", 0, NN, "curves=master='0/0 .06/.075 .2/.235 .5/.53 .8/.81 1/1'")
+enc(NILOY, f"{D}/niloy.mp4", NS, NN, "curves=master='0/0 .06/.075 .2/.235 .5/.53 .8/.81 1/1'")
 run("-i", M, "-map", "0:v", "-c", "copy", "-f", "segment", "-segment_frames", f"{A},{B}", "-reset_timestamps", "1", "-segment_format_options", "video_track_timescale=24000", f"{D}/p%d.mp4")
 L4 = ("p0", "deer", "p1", "niloy", "p2"); open(f"{D}/list.txt", "w").write("".join(f"file '{p}.mp4'\n" for p in L4))
 for p in L4: print(p, subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-count_packets", "-show_data_hash", "md5", "-show_entries", "stream=extradata_hash,nb_read_packets", "-of", "csv=p=0", f"{D}/{p}.mp4"], capture_output=True, text=True).stdout.strip())
@@ -44,7 +44,7 @@ for k, out in ((0, OUT0),):
     put(F[S(167.3 - sh):S(tb + e - sh)], 167.3 + da, .1, 2 * e)
     put(U[S(167.3 - sh):S(174.1 - sh)], 167.3 + da, .1, .1)                       # the whistle rings out over the empty camp
     put(bed[:S(dn + 2 * e)] * amp(-1), tb + da - e, 2 * e, 2 * e)
-    put(knee(Y[:S(4.68)] * amp(9), .35, .2), tb + da, .05, .1)
+    put(knee(Y[S(NS / 24):S(4.68)] * amp(9), .35, .2), tb + da, .05, .1)
     put(F[S(tb - e - sh):S(174.1 - sh)], tb + da + dn - e, 2 * e, .1)
     put(L[S(174.0):], 174.0 + da + dn, .1, 0)
     a, b = S(167.0 + da), S(175.5 + da + dn); z = y[a:b]; pk = np.abs(z).max(1)     # the stems have no bus limiter: hold them where the locked mix is held
