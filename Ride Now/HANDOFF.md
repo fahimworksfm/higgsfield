@@ -1,5 +1,7 @@
 # HANDOFF: where Ride Now stands (20 Dec 2026)
 
+**Episode 1 is locked: v12** (1080p, 3:52, `RideNow_S1E1_1080p_v12_MASTER.mp4`, md5 faf45953db98c64187b2739c51c3bb92). It replaces v7. Built from v7 by `edit/ep01_v7_twelve_years_closeup.py`, `edit/ep01_v9_sugar_fishing.py` (use its same-voice output) and `edit/ep01_v10_deer_niloy.py`. Do not change it unless Fahim asks. Media is not in the repo.
+
 Read this first in a new session, then `.claude/skills/film-director/SKILL.md` (it loads automatically) and the files named below.
 
 ## The project
