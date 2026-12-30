@@ -18,7 +18,7 @@ if not os.path.exists(f"{D}/mid.mp4"):
          f"[1:v]select='{h}',{T},format=gbrp10le,curves=master='0/0 .06/.08 .2/.25 .5/.56 .8/.83 1/1',eq=saturation=.95,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[b];"
          f"[2:v]select='if(lt(n,166),not(eq(mod(n,5),1)),not(eq(mod(n,5),0)))',{T},format=gbrp10le,curves=master='0/0 .06/.07 .2/.22 .5/.52 1/1',scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[d];"
          "[a][b][c][d]concat=n=4:v=1,settb=1/24000,setsar=1[v]")
-    s = f"{K0/24:.4f}"
+    s = f"{K0/24 - .015:.4f}"          # the file rounds its times down to the millisecond: seek a little early or the first frame is lost
     run("-ss", s, "-i", M, "-i", HORSE, "-i", FISH, "-ss", s, "-i", M, "-filter_complex", g, "-map", "[v]", "-r", "24", "-c:v", "libx264", "-preset", "fast", "-crf", "10", "-level", "4.0",
         "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", "-video_track_timescale", "24000", f"{D}/mid.mp4")
     run("-i", M, "-map", "0:v", "-c", "copy", "-f", "segment", "-segment_frames", f"{K0},{K1},{X0},{X1}", "-reset_timestamps", "1", "-segment_format_options", "video_track_timescale=24000", f"{D}/p%d.mp4")
