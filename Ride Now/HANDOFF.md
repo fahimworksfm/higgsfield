@@ -1,8 +1,6 @@
 # HANDOFF: where Ride Now stands (20 Dec 2026)
 
-**Episode 1 is locked: v15** (1080p, 3:49, `RideNow_S1E1_1080p_v15_MASTER.mp4`, md5 2ecb7320c1caf9eaed83bc92cb09ce43). It replaces v12. Build order from v7, in `edit/`: `ep01_v7_twelve_years_closeup.py`, `ep01_v9_sugar_fishing.py` (same-voice output), `ep01_v10_deer_niloy.py` (v12), `ep01_v13_no_fishing.py`, `ep01_v15_pot_before_amma.py`. Do not change it unless Fahim asks. Media is not in the repo.
-
-**Newest Episode 1 cut: v16** (3:48), at Fahim's request: v15 with the canyon two-shot at 3:06 swapped to clip 851d4cf7, where Udoy has the round glasses, approved voice kept (`edit/ep01_v16_round_glasses.py`). Option B (`--cu`) also takes Fahim's reply from that clip. Waiting for Fahim to choose and lock.
+**Episode 1 is locked: v16B** (1080p, 3:48, `RideNow_S1E1_1080p_v16B_MASTER.mp4`, md5 4d8e9edea8f837d671a805284e2752c8). It replaces v15. Build order from v7, in `edit/`: `ep01_v7_twelve_years_closeup.py`, `ep01_v9_sugar_fishing.py` (same-voice output), `ep01_v10_deer_niloy.py` (v12), `ep01_v13_no_fishing.py`, `ep01_v15_pot_before_amma.py`, `ep01_v16_round_glasses.py --cu`. Do not change it unless Fahim asks. Media is not in the repo.
 
 Read this first in a new session, then `.claude/skills/film-director/SKILL.md` (it loads automatically) and the files named below.
 
