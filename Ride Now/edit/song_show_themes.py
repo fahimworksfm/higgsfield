@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ride Now: puts the show's own themes on a song clip. Amma's harmonica (G E D E) opens, Rakib's two-note whistle closes, both moved to the song's key.
 
-    python3 song_show_themes.py SONG.mp3 e1_home.wav whistle.wav OUT.mp3 [seconds before the song enters, 9.15]
+    python3 song_show_themes.py SONG.mp3 e1_home.wav whistle.wav OUT.mp3 [seconds before the song enters, 9.15] [seconds of harmonica to skip, 0] [semitones to move the themes, for a dark song whose key is misread: E minor 0, D minor -2]
 """
 import subprocess,sys
 import numpy as np
@@ -20,13 +20,13 @@ def key(x,t):     # best major scale, as its major tonic, and how sure; a minor 
 def level(x):return np.sqrt((x[abs(x).max(1)>.1*abs(x).max()]**2).mean())
 def master(o,out):
     subprocess.run(["ffmpeg","-v","error","-y","-f","f32le","-ar","48000","-ac","2","-i","-","-af","loudnorm=I=-15:TP=-1.2:LRA=14,aresample=48000","-b:a","320k",out],input=o.astype(np.float32).tobytes(),check=True)
-def main(song,harm,whis,out,enter=9.15):
+def main(song,harm,whis,out,enter=9.15,skip=0,move=None):
     g=dec(song);t=tuning(g);k=key(g,t);e=np.array([np.sqrt((g[i:i+2400]**2).mean()) for i in range(0,len(g)-2400,2400)])/level(g)
     first=np.argmax(e>.1)*.05;last=(len(e)-np.argmax(e[::-1]>.12))*.05
     r=max((a for a in k if a[2]==7),default=k[0]);r=r if r[0]>k[0][0]-.06 else k[0]    # the songs are ordered in G; the themes fit G and D as they are
-    s=(r[2]-7+6)%12-6;h0=dec(harm);tr=2**((s+(t-tuning(h0))/100)/12);n=int(2.2*SR)
+    s=(r[2]-7+6)%12-6 if move is None else int(move);h0=dec(harm);tr=2**((s+(t-tuning(h0))/100)/12);n=int(2.2*SR)
     print(song,"key",[(a[1],round(a[0],2)) for a in k],"tuning %.0f cents"%t,"starts %.2f ends %.2f"%(first,last),"themes moved",s)
-    h=dec(harm,f"rubberband=tempo=1.2:pitch={tr:.6f}:pitchq=quality");w=dec(whis,f"rubberband=tempo=.85:pitch={2**((-4+s+t/100)/12):.6f}:pitchq=quality,highpass=f=450")
+    h=dec(harm,f"rubberband=tempo=1.2:pitch={tr:.6f}:pitchq=quality")[int(float(skip)*SR):];f=int(.03*SR);h[:f]*=np.linspace(0,1,f)[:,None];w=dec(whis,f"rubberband=tempo=.85:pitch={2**((-4+s+t/100)/12):.6f}:pitchq=quality,highpass=f=450")
     rv=np.random.default_rng(2);ir=np.stack([rv.standard_normal(n) for _ in'LR'],1)*np.exp(-np.arange(n)/SR*3.2)[:,None];ir[:int(.03*SR)]=0;ir=sosfilt(butter(2,[300,4000],"band",fs=SR,output="sos"),ir,axis=0);ir/=np.sqrt((ir**2).sum(0))
     def room(x,a):
         y=np.zeros((len(x)+n,2));y[:len(x)]=x
