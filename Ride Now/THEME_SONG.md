@@ -125,3 +125,7 @@ Six went out by the western gate / And I count them, one by one
 **Man**  Mother, I lie in the western ground / And I've lain there all this year
 
 **Both** (chorus, slower; the last line is the woman alone)
+
+## Songs made from these three (31 Dec 2026)
+One take each, ElevenLabs Music v2.5, AI singers, 4,350 credits in all: Widow's Well 3:10, White as Lime 3:10, A Little Way Behind 3:20. Audio is not in this repo.
+Offline word check: Widow's Well is sung as written; White as Lime too, with a few extra sung words before the break (about 1:46); in A Little Way Behind the two voices overlap at about 0:33 and 1:55 and bury "And I've brought you all the news" and "He's a little way behind".

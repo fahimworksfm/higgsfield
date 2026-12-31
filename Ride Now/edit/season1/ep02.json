@@ -187,6 +187,15 @@
    ]
   },
   {
+   "name": "history",
+   "clip": "histcard",
+   "in": 0.25,
+   "out": 6.4,
+   "speed": 0.85,
+   "mute": true,
+   "bed": null
+  },
+  {
    "name": "gallopin",
    "clip": "lockE2",
    "in": 25.8293,
@@ -780,8 +789,8 @@
    "cue_in": 0,
    "from": "dust",
    "offset": -0.0013,
-   "to": "gallopin",
-   "end_offset": -1.4596,
+   "to": "history",
+   "end_offset": -5.8346,
    "db": -12,
    "fin": 0.002,
    "fout": 1.4
@@ -864,5 +873,14 @@
    "fout": 0.3
   }
  ],
- "fx": []
+ "fx": [
+  {
+   "file": "cues/e2_hooves",
+   "shot": "history",
+   "offset": 0,
+   "db": -9,
+   "fin": 0.01,
+   "fout": 0.012
+  }
+ ]
 }
