@@ -132,7 +132,7 @@ def frames(o,extra=0,only=None):
     return F
 def ttl():
     if n==4:a=textimg([D['title'][0]],92,BN,y=165);b=textimg([D['title'][1]],26,FN+"PlayfairDisplay.ttf",y=305,track=14)
-    else:a=textimg([D['title'][0]],84,FN+"PlayfairDisplay.ttf",y=455,track=26);b=textimg([D['title'][1]],34,FN+"PlayfairDisplay-Italic.ttf",y=590,track=3)
+    else:a=textimg([D['title'][0]],84,FN+"PlayfairDisplay.ttf",y=(735 if n==1 else 455),track=26);b=textimg([D['title'][1]],34,FN+"PlayfairDisplay-Italic.ttf",y=(862 if n==1 else 590),track=3)
     al=np.maximum(a[1],b[1]);c=np.full_like(a[0],(214,232,240));return c,al
 def end():return textimg(["RIDE NOW"],120,FN+"Rye-Regular.ttf",(240,232,214),y=455,track=8)
 def ramp(t,a,b,f=.6):return float(np.clip((t-a)/f,0,1)*np.clip((b-t)/f,0,1))
