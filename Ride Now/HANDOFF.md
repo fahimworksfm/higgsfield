@@ -2,6 +2,8 @@
 
 **Episode 1 is locked: v16B** (1080p, 3:48, `RideNow_S1E1_1080p_v16B_MASTER.mp4`, md5 4d8e9edea8f837d671a805284e2752c8). It replaces v15. Build order from v7, in `edit/`: `ep01_v7_twelve_years_closeup.py`, `ep01_v9_sugar_fishing.py` (same-voice output), `ep01_v10_deer_niloy.py` (v12), `ep01_v13_no_fishing.py`, `ep01_v15_pot_before_amma.py`, `ep01_v16_round_glasses.py --cu`. Do not change it unless Fahim asks. Media is not in the repo.
 
+**Theme song (choosing a singer):** AI singers only, no clones (the music model refuses cloned voices). Five 30 s clips made in ElevenLabs flow "Song voice tests": English older man, young man, woman; Bangla folk man, woman. `edit/song_show_themes.py` opens a song with Amma's harmonica and closes it with Rakib's whistle in the song's key. Check ElevenLabs' film/TV music terms before using a song in the show.
+
 Read this first in a new session, then `.claude/skills/film-director/SKILL.md` (it loads automatically) and the files named below.
 
 ## The project
