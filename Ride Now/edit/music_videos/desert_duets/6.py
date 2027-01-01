@@ -79,7 +79,7 @@ CREEP=_e*.75+_n*.45
 PL=1-.07*cv2.resize(_n,(QW,QH))-.05*_r.random((QH,QW)).astype(np.float32)
 DV=1-.38*np.clip(_e,0,1.1)**2.6          # ordinary dark vignette, used while the world is still dark
 LC=np.float32([230,247,245])              # lime white, BGR
-MAN=np.zeros((QH,QW),np.float32);cv2.ellipse(MAN,(int(.722*QW),int(.24*QH)),(int(.05*QW),int(.20*QH)),0,0,360,1,-1);cv2.ellipse(MAN,(int(.737*QW),int(.17*QH)),(int(.085*QW),int(.07*QH)),0,0,360,1,-1);cv2.rectangle(MAN,(int(.605*QW),int(.31*QH)),(int(.885*QW),QH),1,-1);MAN=cv2.GaussianBlur(MAN,(0,0),5)
+MAN=np.zeros((QH,QW),np.float32);cv2.ellipse(MAN,(int(.722*QW),int(.24*QH)),(int(.05*QW),int(.20*QH)),0,0,360,1,-1);cv2.ellipse(MAN,(int(.735*QW),int(.17*QH)),(int(.066*QW),int(.05*QH)),0,0,360,1,-1);cv2.rectangle(MAN,(int(.605*QW),int(.31*QH)),(int(.885*QW),QH),1,-1);MAN=cv2.GaussianBlur(MAN,(0,0),4)
 def _sm(v):return v*v*(3-2*v)
 def grade(x,o,t):
     wc=LIME(t);w=min(wc,1.05);q=cv2.resize(x,(QW,QH),interpolation=cv2.INTER_AREA);h=cv2.cvtColor(q,cv2.COLOR_BGR2HSV)
