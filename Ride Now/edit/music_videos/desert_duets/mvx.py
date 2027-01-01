@@ -6,12 +6,12 @@ FN="/home/user/higgsfield/Ride Now/edit/fonts/"
 n=int(sys.argv[1]);AUD=ROOT+f"mv/a/s{n}.mp3"
 _s=importlib.util.spec_from_file_location("ed",ROOT+f"mv/ed/{n}.py");ED=importlib.util.module_from_spec(_s);_s.loader.exec_module(ED)
 T=float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",AUD],capture_output=True,text=True).stdout);NF=int(T*FPS)
-PB,P0={5:(3,1),6:(4,0),7:(3,0)}[n]
+PB,P0={5:(3,1),6:(4,0),7:(3,0),8:(4,0)}[n]
 _g=json.load(open(ROOT+f"mv/a/s{n}_grid.json"))["beats"][P0::PB]
 _d0=np.median(np.diff(_g[:8]));_g=[_g[0]-_d0*k for k in range(int(_g[0]/_d0),0,-1)]+_g
 def bt(b):   # bar number -> seconds (bar 0 = first downbeat of the song)
     return float(np.interp(b,range(len(_g)),_g)) if b<=len(_g)-1 else _g[-1]+(b-len(_g)+1)*float(np.median(np.diff(_g[-8:])))
-ALLOW={c for c,*_ in json.load(open(ROOT+"mv/cat.json"))}
+ALLOW={c for c,*_ in json.load(open(ROOT+("mv/cat8.json" if n==8 else "mv/cat.json")))}
 def parse():
     L=[];b=0
     for tk in ED.E.replace("\n",";").split(";"):
