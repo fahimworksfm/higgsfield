@@ -8,19 +8,20 @@ E="""
 2.5 207.1 o1.1 d.5 g1.1
 2.5 200.1 o1.2 d.5
 3 138.2 o.4 g1.25
-3 138.6 d.5 g1.4
+3 138.6 g1.4
 3 264.5 o0 s1 g1.25
 3 138.3 g1.2
-3 138.0 d.5 g1.4
+3 182.3 d.5 g1.35
 3 138.4 d1 g1.3
-3 249.0 d1
+3 249.0
 2.5 249.1 h
 2.5 249.2 o.65 s1
 1 132.6
 2 249.3 o.45 s1
 1.5 249.3 o3.75 s1
 3 249.4
-3.5 249.5 d.5 y.7
+2 127.2 d.5
+1.5 127.6 o.1
 3 208.6 d.5 g1.3
 2 208.4 o1.8 g1.3
 2 208.5 g1.2
@@ -43,17 +44,17 @@ E="""
 2 176.6 o.4
 2 175.1 o.7
 1.5 175.2 o1.6
-2.5 177.3 d.5
+2.5 177.3
 3 178.1
 2 178.2 o1.2
 2 182.0 o.4
 2 182.2 o.2
 2.5 182.4 g1.2
 2.5 264.3 o1
-2 139.1 d.5
+2 150.0 o1.6 s1
 1.5 150.5 o.2
 2.5 150.6 o0 s1
-2 178.5 d.5
+2 178.5
 1.5 200.0 o1 d.5
 E 249.5 o0 s.4 d1 y.7
 """
@@ -108,31 +109,18 @@ def region(x,x0,y0,x1,y1,lo,hi,sat=300):   # bright hide inside a soft box
     return S(h[...,2].astype(np.float32),lo,hi)*(1-S(h[...,1].astype(np.float32),sat-30,sat))*cv2.resize(cv2.GaussianBlur(b,(0,0),5),(W,BH))
 _BK=np.clip(255*(.06+.48*_i**1.1),0,255).astype(np.uint8)   # he stands against the sun
 _DK=np.clip(255*(_i**1.6)*.74,0,255).astype(np.uint8)
-PALES={(138,1),(209,2),(207,1),(200,1),(138,2),(138,3),(138,6),(264,5),(138,0),(138,4),(264,3),(139,1),(200,0)}
+PALES={(138,1),(209,2),(207,1),(200,1),(138,2),(138,3),(138,6),(264,5),(182,3),(138,4),(264,3),(200,0)}
 YG=np.arange(BH,dtype=np.float32)[:,None]
 def stand(z,j,cx,fy,ht,k,flip=False,grass=.10,halo=.45,soft=0):   # the ghost stands in a pale shot, hoofs lost in the grass
     _,_,w=toofan(j,cx,fy,ht,flip);w=cv2.GaussianBlur(w,(0,0),soft) if soft else w;return shine(z,w*(1-S(YG,fy-ht*grass,fy)),k,halo*k)
 def extra(x,o,j,N,t):
     k=(o['c'],o['s']);b=o['b'];u=j/N;s=j/FPS
     if k==(249,5) and b==0:return push(pale(cv2.LUT(oak(x,u),_DK)),1.03+.05*u,.72,.9)
-    if k==(249,5) and b>100:            # the end: nobody, then the white of him, then all of him, and the colour comes back
-        p=oak(x,u);c,m,w=toofan(j,1352,750,112,True,.45);pg=cv2.cvtColor(p,cv2.COLOR_BGR2GRAY).astype(np.float32);pg-=cv2.GaussianBlur(pg,(0,0),4);g=1-.97*ss(YG+pg*.9,718,747);full=float(ss(s,3.9,6.7));gh=float(ss(s,1.0,3.0))
-        z=pale(cv2.LUT(p,_DK));wr=cv2.convertScaleAbs(warm(p,.9)*np.float32([1.02,.965,1.0]))
-        if full>0:
-            mm=cv2.merge([m*g*full]*3);wr=np.clip(wr*(1-mm)+cv2.GaussianBlur(cv2.LUT(c,_BK),(0,0),1.1)*np.float32([.64,.86,1.04])*mm,0,255).astype(np.uint8)
-            z=cv2.addWeighted(z,1-full,wr,full,0)
-        z=shine(z,w*g,gh*(1-.45*full),.5*gh*(1-.5*full));v=float(ss(s,0,9));return push(z,1.03+1.22*v,.735,.95)
+    if k==(249,5) and b>100:            # the end: the real shot, the two of them walking home; the colour comes back. Nobody appears or fades.
+        full=float(ss(s,2.2,6.0));z=cv2.addWeighted(pale(cv2.LUT(x,_DK)),1-full,cv2.convertScaleAbs(warm(x,.95)*np.float32([1.02,.965,1.0])),full,0);return push(z,1.03+.62*float(ss(s,0,9.5)),.735,.95)
     if k in PALES:
         z=pale(x)
-        if k==(138,2):z=stand(z,j,640,612,120,float(ss(u,.12,.6)))
-        if k==(138,0):z=stand(z,j,760,690,330,float(ss(u,.05,.45))*.95,True)
-        if k==(138,3):z=shine(z,region(x,.745,.16,.93,.98,165,215),.9,.45)
-        if k==(138,6):z=shine(z,region(x,.772,.82,.828,.94,85,135),1,.9)
         if k==(207,1):z=push(z,1.62+.06*u,1.0,1.0)   # the cord on his wrist is Toofan's own tail hair
-        if k==(139,1):                   # him in the water: upside down, broken by the ripples
-            _,_,w=toofan(j,880,640,600);w=cv2.flip(w,0);g=cv2.cvtColor(x,cv2.COLOR_BGR2GRAY).astype(np.float32);d=cv2.GaussianBlur(g,(0,0),5)-cv2.GaussianBlur(g,(0,0),30)
-            X,Y=np.meshgrid(np.arange(W,dtype=np.float32),np.arange(BH,dtype=np.float32));w=cv2.remap(w,(X+d*1.1+4*np.sin(Y/13+s*3)).astype(np.float32),(Y-60+d*.8).astype(np.float32),cv2.INTER_LINEAR);w=cv2.GaussianBlur(w,(0,0),2.2)
-            z=shine(cv2.addWeighted(z,.72,z,0,0),w,.8*float(ss(u,.0,.5)),.3)
         return z
     drain=float(np.interp(t,[141,150,160],[1.0,.72,.35])) if 140<t<161 or k==(182,4) else .6 if k==(178,5) else .85 if 78<b<95 else 1.05
     z=warm(x,drain)

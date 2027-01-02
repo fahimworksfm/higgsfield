@@ -2,7 +2,7 @@
 
 **Episode 1 is locked: v16B** (1080p, 3:48, `RideNow_S1E1_1080p_v16B_MASTER.mp4`, md5 4d8e9edea8f837d671a805284e2752c8). It replaces v15. Build order from v7, in `edit/`: `ep01_v7_twelve_years_closeup.py`, `ep01_v9_sugar_fishing.py` (same-voice output), `ep01_v10_deer_niloy.py` (v12), `ep01_v13_no_fishing.py`, `ep01_v15_pot_before_amma.py`, `ep01_v16_round_glasses.py --cu`. Do not change it unless Fahim asks. Media is not in the repo.
 
-**Toofan (1 Jan 2027):** the user asked about White as Lime for Toofan. Advice given: after his death, not during. Test of the Ep 7 grave scene with the first chorus sent (`desert_duets/grave.py`; 57.1 to 77.5 s, harmonica cue out); Ep 7 itself unchanged, waiting for the user. Toofan's own music video to the same song is number 8 in `desert_duets/` (uses `cat8.json`).
+**Toofan (1 Jan 2027):** the user asked about White as Lime for Toofan. Advice given: after his death, not during. Test of the Ep 7 grave scene with the first chorus sent (`desert_duets/grave.py`; 57.1 to 77.5 s, harmonica cue out); Ep 7 itself unchanged, waiting for the user. Toofan's own music video to the same song is number 8 in `desert_duets/` (uses `cat8.json`); version 2 has no ghost (the user's wish: no ghost Toofan, no fading in and out).
 
 **Desert duets music videos (1 Jan 2027):** Widow's Well (5), White as Lime (6), A Little Way Behind (7), Ride Now Seedance clips only, each directed by its own agent and then reviewed by a critic. Scripts, cut lists and directors' notes: `edit/music_videos/desert_duets/` (`mvx.py N check|still|test|render`, cuts follow the song's tracked bars). Render one video at a time: two at once runs out of memory.
 
